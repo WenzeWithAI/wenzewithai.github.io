@@ -1,0 +1,202 @@
+area_id,level,area,council,lot_band,year,sales,median_price,p25,p75,median_land_m2
+suburb:REDFERN,suburb,Redfern,City of Sydney,all,2001,146,419500,360000,549000,114
+suburb:REDFERN,suburb,Redfern,City of Sydney,all,2002,135,546000,421000,630500,114
+suburb:REDFERN,suburb,Redfern,City of Sydney,all,2003,110,565000,483125,709750,114
+suburb:REDFERN,suburb,Redfern,City of Sydney,all,2004,104,572500,510000,668750,126
+suburb:REDFERN,suburb,Redfern,City of Sydney,all,2005,87,565000,472500,708000,113
+suburb:REDFERN,suburb,Redfern,City of Sydney,all,2006,78,575000,464375,681000,114
+suburb:REDFERN,suburb,Redfern,City of Sydney,all,2007,112,616250,500000,737500,114
+suburb:REDFERN,suburb,Redfern,City of Sydney,all,2008,83,676000,585000,850000,125
+suburb:REDFERN,suburb,Redfern,City of Sydney,all,2009,95,752500,619000,919500,120
+suburb:REDFERN,suburb,Redfern,City of Sydney,all,2010,118,885000,736250,1111250,120
+suburb:REDFERN,suburb,Redfern,City of Sydney,all,2011,77,840000,730000,1050000,118
+suburb:REDFERN,suburb,Redfern,City of Sydney,all,2012,78,840500,751250,1053972,120
+suburb:REDFERN,suburb,Redfern,City of Sydney,all,2013,108,920750,798750,1300025,114
+suburb:REDFERN,suburb,Redfern,City of Sydney,all,2014,103,1065000,900000,1375000,114
+suburb:REDFERN,suburb,Redfern,City of Sydney,all,2015,107,1332500,1140000,1628750,120
+suburb:REDFERN,suburb,Redfern,City of Sydney,all,2016,84,1401500,1223750,1900000,114
+suburb:REDFERN,suburb,Redfern,City of Sydney,all,2017,88,1682500,1361250,2300000,123
+suburb:REDFERN,suburb,Redfern,City of Sydney,all,2018,67,1365000,1183125,1765000,112
+suburb:REDFERN,suburb,Redfern,City of Sydney,all,2019,96,1402500,1200000,1806875,114
+suburb:REDFERN,suburb,Redfern,City of Sydney,all,2020,74,1453750,1300000,1948750,114
+suburb:REDFERN,suburb,Redfern,City of Sydney,all,2021,128,1877500,1595000,2651250,114
+suburb:REDFERN,suburb,Redfern,City of Sydney,all,2022,98,1700000,1421250,2496250,114
+suburb:REDFERN,suburb,Redfern,City of Sydney,all,2023,88,1780500,1521000,2242500,108
+suburb:REDFERN,suburb,Redfern,City of Sydney,all,2024,94,1925000,1700000,2387500,114
+suburb:REDFERN,suburb,Redfern,City of Sydney,all,2025,87,2180000,1703500,3375444,117
+suburb:REDFERN,suburb,Redfern,City of Sydney,all,2026,72,2106944,1713500,2881250,113
+suburb:REDFERN,suburb,Redfern,City of Sydney,<250,2001,84,405000,353750,547766,112
+suburb:REDFERN,suburb,Redfern,City of Sydney,<250,2002,86,548000,435500,618788,113
+suburb:REDFERN,suburb,Redfern,City of Sydney,<250,2003,63,530000,475000,635000,108
+suburb:REDFERN,suburb,Redfern,City of Sydney,<250,2004,70,584500,511250,680000,124
+suburb:REDFERN,suburb,Redfern,City of Sydney,<250,2005,61,565000,480000,700000,112
+suburb:REDFERN,suburb,Redfern,City of Sydney,<250,2006,54,585000,460625,697500,114
+suburb:REDFERN,suburb,Redfern,City of Sydney,<250,2007,78,612750,496250,715000,108
+suburb:REDFERN,suburb,Redfern,City of Sydney,<250,2008,73,690000,580000,833000,120
+suburb:REDFERN,suburb,Redfern,City of Sydney,<250,2009,91,740000,619000,908750,120
+suburb:REDFERN,suburb,Redfern,City of Sydney,<250,2010,111,860000,730000,1077500,114
+suburb:REDFERN,suburb,Redfern,City of Sydney,<250,2011,77,840000,730000,1050000,118
+suburb:REDFERN,suburb,Redfern,City of Sydney,<250,2012,75,835000,750000,1040000,120
+suburb:REDFERN,suburb,Redfern,City of Sydney,<250,2013,105,920000,795000,1290000,114
+suburb:REDFERN,suburb,Redfern,City of Sydney,<250,2014,100,1047500,897500,1351250,114
+suburb:REDFERN,suburb,Redfern,City of Sydney,<250,2015,103,1321000,1123000,1572500,120
+suburb:REDFERN,suburb,Redfern,City of Sydney,<250,2016,80,1400000,1182500,1856500,114
+suburb:REDFERN,suburb,Redfern,City of Sydney,<250,2017,84,1672500,1348750,2185625,120
+suburb:REDFERN,suburb,Redfern,City of Sydney,<250,2018,65,1350000,1181250,1700000,111
+suburb:REDFERN,suburb,Redfern,City of Sydney,<250,2019,95,1400000,1200000,1787500,114
+suburb:REDFERN,suburb,Redfern,City of Sydney,<250,2020,69,1450000,1300000,1875000,108
+suburb:REDFERN,suburb,Redfern,City of Sydney,<250,2021,125,1875000,1580000,2520000,114
+suburb:REDFERN,suburb,Redfern,City of Sydney,<250,2022,95,1650000,1410000,2317500,114
+suburb:REDFERN,suburb,Redfern,City of Sydney,<250,2023,84,1713000,1507000,2192500,108
+suburb:REDFERN,suburb,Redfern,City of Sydney,<250,2024,91,1900000,1687500,2347500,113
+suburb:REDFERN,suburb,Redfern,City of Sydney,<250,2025,84,2125000,1698750,3231250,115
+suburb:REDFERN,suburb,Redfern,City of Sydney,<250,2026,71,2105888,1709000,2847500,112
+suburb:REDFERN,suburb,Redfern,City of Sydney,250-449,2001,3,,,,
+suburb:REDFERN,suburb,Redfern,City of Sydney,250-449,2002,1,,,,
+suburb:REDFERN,suburb,Redfern,City of Sydney,250-449,2003,1,,,,
+suburb:REDFERN,suburb,Redfern,City of Sydney,250-449,2004,1,,,,
+suburb:REDFERN,suburb,Redfern,City of Sydney,250-449,2005,3,,,,
+suburb:REDFERN,suburb,Redfern,City of Sydney,250-449,2006,4,,,,
+suburb:REDFERN,suburb,Redfern,City of Sydney,250-449,2007,2,,,,
+suburb:REDFERN,suburb,Redfern,City of Sydney,250-449,2008,2,,,,
+suburb:REDFERN,suburb,Redfern,City of Sydney,250-449,2009,4,,,,
+suburb:REDFERN,suburb,Redfern,City of Sydney,250-449,2010,6,1525000,1222250,1912500,291
+suburb:REDFERN,suburb,Redfern,City of Sydney,250-449,2012,3,,,,
+suburb:REDFERN,suburb,Redfern,City of Sydney,250-449,2013,3,,,,
+suburb:REDFERN,suburb,Redfern,City of Sydney,250-449,2014,1,,,,
+suburb:REDFERN,suburb,Redfern,City of Sydney,250-449,2015,4,,,,
+suburb:REDFERN,suburb,Redfern,City of Sydney,250-449,2016,2,,,,
+suburb:REDFERN,suburb,Redfern,City of Sydney,250-449,2017,2,,,,
+suburb:REDFERN,suburb,Redfern,City of Sydney,250-449,2018,2,,,,
+suburb:REDFERN,suburb,Redfern,City of Sydney,250-449,2019,1,,,,
+suburb:REDFERN,suburb,Redfern,City of Sydney,250-449,2020,5,2625000,1980000,3210000,288
+suburb:REDFERN,suburb,Redfern,City of Sydney,250-449,2021,1,,,,
+suburb:REDFERN,suburb,Redfern,City of Sydney,250-449,2022,3,,,,
+suburb:REDFERN,suburb,Redfern,City of Sydney,250-449,2023,4,,,,
+suburb:REDFERN,suburb,Redfern,City of Sydney,250-449,2024,1,,,,
+suburb:REDFERN,suburb,Redfern,City of Sydney,250-449,2025,2,,,,
+suburb:REDFERN,suburb,Redfern,City of Sydney,250-449,2026,1,,,,
+suburb:REDFERN,suburb,Redfern,City of Sydney,450-699,2002,2,,,,
+suburb:REDFERN,suburb,Redfern,City of Sydney,450-699,2003,1,,,,
+suburb:REDFERN,suburb,Redfern,City of Sydney,450-699,2007,1,,,,
+suburb:REDFERN,suburb,Redfern,City of Sydney,450-699,2014,1,,,,
+suburb:REDFERN,suburb,Redfern,City of Sydney,450-699,2016,1,,,,
+suburb:REDFERN,suburb,Redfern,City of Sydney,450-699,2017,2,,,,
+suburb:REDFERN,suburb,Redfern,City of Sydney,450-699,2021,1,,,,
+suburb:REDFERN,suburb,Redfern,City of Sydney,450-699,2024,1,,,,
+suburb:REDFERN,suburb,Redfern,City of Sydney,700-999,2001,1,,,,
+suburb:REDFERN,suburb,Redfern,City of Sydney,700-999,2002,1,,,,
+suburb:REDFERN,suburb,Redfern,City of Sydney,700-999,2007,1,,,,
+suburb:REDFERN,suburb,Redfern,City of Sydney,700-999,2014,1,,,,
+suburb:REDFERN,suburb,Redfern,City of Sydney,700-999,2016,1,,,,
+suburb:REDFERN,suburb,Redfern,City of Sydney,700-999,2021,1,,,,
+suburb:REDFERN,suburb,Redfern,City of Sydney,700-999,2024,1,,,,
+suburb:REDFERN,suburb,Redfern,City of Sydney,700-999,2025,1,,,,
+suburb:REDFERN,suburb,Redfern,City of Sydney,1000-3999,2001,1,,,,
+suburb:REDFERN,suburb,Redfern,City of Sydney,1000-3999,2007,1,,,,
+suburb:REDFERN,suburb,Redfern,City of Sydney,1000-3999,2008,1,,,,
+
+area_id,quarter,index_nominal,index_real,lo95,hi95,pairs
+suburb:REDFERN,2001-Q1,100.0,100.0,100.0,100.0,10
+suburb:REDFERN,2001-Q2,102.8,102.1,93.4,113.7,34
+suburb:REDFERN,2001-Q3,116.7,115.4,104.0,131.0,22
+suburb:REDFERN,2001-Q4,105.5,103.5,97.2,118.3,29
+suburb:REDFERN,2002-Q1,114.5,111.3,103.1,130.6,17
+suburb:REDFERN,2002-Q2,120.9,116.7,110.0,135.0,24
+suburb:REDFERN,2002-Q3,128.1,123.0,113.8,144.4,19
+suburb:REDFERN,2002-Q4,123.9,118.2,111.3,140.0,22
+suburb:REDFERN,2003-Q1,131.4,123.8,117.9,146.1,25
+suburb:REDFERN,2003-Q2,142.3,134.1,129.5,158.5,29
+suburb:REDFERN,2003-Q3,137.3,129.1,122.7,153.8,21
+suburb:REDFERN,2003-Q4,141.1,131.7,127.0,160.6,17
+suburb:REDFERN,2004-Q1,142.1,131.4,127.7,158.6,16
+suburb:REDFERN,2004-Q2,140.8,129.7,122.1,157.7,13
+suburb:REDFERN,2004-Q3,142.6,130.7,127.1,162.1,16
+suburb:REDFERN,2004-Q4,139.0,126.4,124.4,155.1,22
+suburb:REDFERN,2005-Q1,142.0,128.4,129.0,156.6,17
+suburb:REDFERN,2005-Q2,138.0,124.1,124.9,157.6,19
+suburb:REDFERN,2005-Q3,144.1,128.3,130.3,166.2,23
+suburb:REDFERN,2005-Q4,132.0,117.1,119.4,148.8,17
+suburb:REDFERN,2006-Q1,134.9,118.7,121.9,153.3,14
+suburb:REDFERN,2006-Q2,138.1,119.6,121.1,155.3,22
+suburb:REDFERN,2006-Q3,128.5,110.3,117.4,141.7,10
+suburb:REDFERN,2006-Q4,141.0,121.2,127.6,159.6,14
+suburb:REDFERN,2007-Q1,145.5,125.3,129.9,163.1,19
+suburb:REDFERN,2007-Q2,157.0,133.7,140.4,176.8,28
+suburb:REDFERN,2007-Q3,161.3,136.7,144.7,180.9,22
+suburb:REDFERN,2007-Q4,166.4,139.8,147.7,185.7,23
+suburb:REDFERN,2008-Q1,173.3,143.7,152.8,201.1,12
+suburb:REDFERN,2008-Q2,170.4,139.1,153.3,192.6,24
+suburb:REDFERN,2008-Q3,171.6,138.5,154.8,190.1,25
+suburb:REDFERN,2008-Q4,169.4,137.1,152.3,192.3,23
+suburb:REDFERN,2009-Q1,167.0,135.1,152.0,189.1,24
+suburb:REDFERN,2009-Q2,184.8,148.9,163.1,211.7,17
+suburb:REDFERN,2009-Q3,179.8,143.3,163.2,198.4,25
+suburb:REDFERN,2009-Q4,196.7,155.8,180.3,218.3,19
+suburb:REDFERN,2010-Q1,190.4,149.6,168.8,215.6,21
+suburb:REDFERN,2010-Q2,214.6,168.0,192.1,244.5,26
+suburb:REDFERN,2010-Q3,198.5,154.2,179.2,220.2,38
+suburb:REDFERN,2010-Q4,198.5,153.7,172.8,237.1,13
+suburb:REDFERN,2011-Q1,209.6,159.7,185.8,236.7,15
+suburb:REDFERN,2011-Q2,200.3,151.1,178.6,227.4,17
+suburb:REDFERN,2011-Q3,211.4,158.4,189.7,237.2,22
+suburb:REDFERN,2011-Q4,212.4,159.3,193.6,235.6,23
+suburb:REDFERN,2012-Q1,206.3,154.5,186.4,233.7,28
+suburb:REDFERN,2012-Q2,208.0,154.9,184.8,233.4,12
+suburb:REDFERN,2012-Q3,218.5,160.0,195.5,244.3,13
+suburb:REDFERN,2012-Q4,219.4,160.5,198.8,247.4,14
+suburb:REDFERN,2013-Q1,219.1,159.6,196.3,246.7,16
+suburb:REDFERN,2013-Q2,242.4,175.9,217.0,279.1,24
+suburb:REDFERN,2013-Q3,243.1,174.3,221.1,272.9,28
+suburb:REDFERN,2013-Q4,243.4,173.5,219.6,279.4,27
+suburb:REDFERN,2014-Q1,261.7,185.4,234.2,294.0,13
+suburb:REDFERN,2014-Q2,268.4,189.4,242.3,299.5,35
+suburb:REDFERN,2014-Q3,275.4,193.3,250.8,304.5,25
+suburb:REDFERN,2014-Q4,270.2,189.2,246.8,301.3,24
+suburb:REDFERN,2015-Q1,279.5,194.8,250.7,311.5,26
+suburb:REDFERN,2015-Q2,331.1,228.6,295.1,371.4,27
+suburb:REDFERN,2015-Q3,331.2,228.1,291.9,378.6,21
+suburb:REDFERN,2015-Q4,313.7,215.5,283.9,347.8,26
+suburb:REDFERN,2016-Q1,338.4,233.0,304.6,381.1,17
+suburb:REDFERN,2016-Q2,351.5,240.7,313.3,396.5,17
+suburb:REDFERN,2016-Q3,376.8,255.4,337.4,422.2,34
+suburb:REDFERN,2016-Q4,353.1,238.1,315.3,395.9,18
+suburb:REDFERN,2017-Q1,379.1,254.7,336.7,430.4,14
+suburb:REDFERN,2017-Q2,381.2,255.5,344.8,426.6,24
+suburb:REDFERN,2017-Q3,388.8,258.5,353.3,441.9,17
+suburb:REDFERN,2017-Q4,373.3,246.6,337.8,413.6,16
+suburb:REDFERN,2018-Q1,374.6,246.7,341.4,427.8,14
+suburb:REDFERN,2018-Q2,366.0,240.1,324.2,421.6,22
+suburb:REDFERN,2018-Q3,369.2,240.9,320.4,449.1,12
+suburb:REDFERN,2018-Q4,348.7,226.4,307.4,395.8,9
+suburb:REDFERN,2019-Q1,323.4,210.1,288.3,362.6,14
+suburb:REDFERN,2019-Q2,331.3,213.9,299.3,371.5,29
+suburb:REDFERN,2019-Q3,369.7,237.4,334.5,415.6,26
+suburb:REDFERN,2019-Q4,398.9,254.8,359.6,448.8,26
+suburb:REDFERN,2020-Q1,394.4,251.3,352.9,436.9,11
+suburb:REDFERN,2020-Q2,347.0,226.5,306.6,407.1,7
+suburb:REDFERN,2020-Q3,374.8,240.1,341.1,416.9,28
+suburb:REDFERN,2020-Q4,395.3,250.6,355.7,441.2,22
+suburb:REDFERN,2021-Q1,426.3,269.1,387.3,478.4,27
+suburb:REDFERN,2021-Q2,476.3,298.6,422.7,538.0,20
+suburb:REDFERN,2021-Q3,491.4,305.9,438.2,555.8,26
+suburb:REDFERN,2021-Q4,496.1,305.3,447.4,556.3,23
+suburb:REDFERN,2022-Q1,459.4,278.0,396.7,527.1,20
+suburb:REDFERN,2022-Q2,458.4,272.8,401.3,521.7,22
+suburb:REDFERN,2022-Q3,406.9,236.7,367.0,461.2,19
+suburb:REDFERN,2022-Q4,436.7,249.6,387.8,493.3,16
+suburb:REDFERN,2023-Q1,481.1,271.2,427.5,543.4,12
+suburb:REDFERN,2023-Q2,474.2,264.9,426.5,529.4,17
+suburb:REDFERN,2023-Q3,511.8,281.9,450.5,575.4,15
+suburb:REDFERN,2023-Q4,500.1,274.4,451.3,571.9,17
+suburb:REDFERN,2024-Q1,481.9,261.9,438.0,533.5,15
+suburb:REDFERN,2024-Q2,524.6,282.1,476.1,591.0,16
+suburb:REDFERN,2024-Q3,550.7,294.7,482.0,641.0,10
+suburb:REDFERN,2024-Q4,495.3,265.2,444.1,556.1,24
+suburb:REDFERN,2025-Q1,495.3,263.1,453.1,553.1,19
+suburb:REDFERN,2025-Q2,539.1,284.5,485.1,609.0,15
+suburb:REDFERN,2025-Q3,573.4,298.2,515.3,638.3,15
+suburb:REDFERN,2025-Q4,553.5,286.5,499.5,612.0,16
+suburb:REDFERN,2026-Q1,575.3,293.6,515.3,658.0,16
+suburb:REDFERN,2026-Q2,541.9,274.7,482.3,625.2,15
+suburb:REDFERN,2026-Q3,502.1,251.6,444.0,564.5,13

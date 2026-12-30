@@ -1,0 +1,3367 @@
+area_id,area,quarter,sales,sales_yoy_pct
+sydney,大悉尼,2002-Q1,15108,
+sydney,大悉尼,2002-Q2,17418,
+sydney,大悉尼,2002-Q3,15499,
+sydney,大悉尼,2002-Q4,14359,
+sydney,大悉尼,2003-Q1,12543,
+sydney,大悉尼,2003-Q2,15276,
+sydney,大悉尼,2003-Q3,16290,
+sydney,大悉尼,2003-Q4,12374,-7.6
+sydney,大悉尼,2004-Q1,9370,-22.7
+sydney,大悉尼,2004-Q2,11383,-23.5
+sydney,大悉尼,2004-Q3,9665,-38.6
+sydney,大悉尼,2004-Q4,10117,-20.3
+sydney,大悉尼,2005-Q1,8334,-9.7
+sydney,大悉尼,2005-Q2,9676,-13.8
+sydney,大悉尼,2005-Q3,10345,8.9
+sydney,大悉尼,2005-Q4,10634,13.5
+sydney,大悉尼,2006-Q1,9825,19.2
+sydney,大悉尼,2006-Q2,11114,18.3
+sydney,大悉尼,2006-Q3,10366,1.4
+sydney,大悉尼,2006-Q4,10868,4.2
+sydney,大悉尼,2007-Q1,10741,11.9
+sydney,大悉尼,2007-Q2,13146,17.7
+sydney,大悉尼,2007-Q3,12234,18.0
+sydney,大悉尼,2007-Q4,12092,13.0
+sydney,大悉尼,2008-Q1,8843,-9.6
+sydney,大悉尼,2008-Q2,9997,-18.9
+sydney,大悉尼,2008-Q3,10059,-15.4
+sydney,大悉尼,2008-Q4,10491,-11.3
+sydney,大悉尼,2009-Q1,11116,20.1
+sydney,大悉尼,2009-Q2,13239,25.9
+sydney,大悉尼,2009-Q3,13767,31.5
+sydney,大悉尼,2009-Q4,12043,10.1
+sydney,大悉尼,2010-Q1,10419,-9.7
+sydney,大悉尼,2010-Q2,12057,-8.3
+sydney,大悉尼,2010-Q3,10888,-19.0
+sydney,大悉尼,2010-Q4,11336,-3.4
+sydney,大悉尼,2011-Q1,9425,-4.5
+sydney,大悉尼,2011-Q2,10982,-6.6
+sydney,大悉尼,2011-Q3,10601,-0.5
+sydney,大悉尼,2011-Q4,12959,14.6
+sydney,大悉尼,2012-Q1,8905,-5.8
+sydney,大悉尼,2012-Q2,10251,-9.0
+sydney,大悉尼,2012-Q3,10655,1.0
+sydney,大悉尼,2012-Q4,11783,-11.9
+sydney,大悉尼,2013-Q1,10314,15.0
+sydney,大悉尼,2013-Q2,12818,30.0
+sydney,大悉尼,2013-Q3,13296,23.6
+sydney,大悉尼,2013-Q4,15074,29.5
+sydney,大悉尼,2014-Q1,11917,15.2
+sydney,大悉尼,2014-Q2,13793,3.8
+sydney,大悉尼,2014-Q3,13385,-4.1
+sydney,大悉尼,2014-Q4,14841,-3.8
+sydney,大悉尼,2015-Q1,11993,-2.5
+sydney,大悉尼,2015-Q2,13111,-8.0
+sydney,大悉尼,2015-Q3,13852,4.6
+sydney,大悉尼,2015-Q4,12236,-17.0
+sydney,大悉尼,2016-Q1,9229,-21.5
+sydney,大悉尼,2016-Q2,11321,-12.8
+sydney,大悉尼,2016-Q3,11113,-23.0
+sydney,大悉尼,2016-Q4,12468,0.3
+sydney,大悉尼,2017-Q1,9960,6.9
+sydney,大悉尼,2017-Q2,11043,-3.9
+sydney,大悉尼,2017-Q3,11157,3.2
+sydney,大悉尼,2017-Q4,10687,-12.9
+sydney,大悉尼,2018-Q1,8663,-11.7
+sydney,大悉尼,2018-Q2,9689,-11.2
+sydney,大悉尼,2018-Q3,8666,-17.6
+sydney,大悉尼,2018-Q4,8464,-17.9
+sydney,大悉尼,2019-Q1,7471,-9.6
+sydney,大悉尼,2019-Q2,9321,3.9
+sydney,大悉尼,2019-Q3,10926,27.7
+sydney,大悉尼,2019-Q4,12191,44.9
+sydney,大悉尼,2020-Q1,9151,21.2
+sydney,大悉尼,2020-Q2,8962,-6.8
+sydney,大悉尼,2020-Q3,12879,15.3
+sydney,大悉尼,2020-Q4,15133,19.7
+sydney,大悉尼,2021-Q1,13818,40.7
+sydney,大悉尼,2021-Q2,16081,70.1
+sydney,大悉尼,2021-Q3,13644,2.8
+sydney,大悉尼,2021-Q4,15792,4.6
+sydney,大悉尼,2022-Q1,11027,-15.7
+sydney,大悉尼,2022-Q2,10904,-29.3
+sydney,大悉尼,2022-Q3,10239,-21.0
+sydney,大悉尼,2022-Q4,10092,-34.5
+sydney,大悉尼,2023-Q1,8923,-18.5
+sydney,大悉尼,2023-Q2,11204,3.9
+sydney,大悉尼,2023-Q3,12004,17.0
+sydney,大悉尼,2023-Q4,11626,16.1
+sydney,大悉尼,2024-Q1,10694,20.8
+sydney,大悉尼,2024-Q2,12474,12.8
+sydney,大悉尼,2024-Q3,12340,3.1
+sydney,大悉尼,2024-Q4,12390,7.0
+sydney,大悉尼,2025-Q1,10355,-2.2
+sydney,大悉尼,2025-Q2,12560,0.4
+sydney,大悉尼,2025-Q3,13856,13.5
+sydney,大悉尼,2025-Q4,13510,8.4
+sydney,大悉尼,2026-Q1,9844,-5.2
+sydney,大悉尼,2026-Q2,9340,-23.5
+sydney,大悉尼,2026-Q3,7399,
+council:Bayside,Bayside,2002-Q1,271,
+council:Bayside,Bayside,2002-Q2,365,
+council:Bayside,Bayside,2002-Q3,317,
+council:Bayside,Bayside,2002-Q4,314,
+council:Bayside,Bayside,2003-Q1,246,
+council:Bayside,Bayside,2003-Q2,340,
+council:Bayside,Bayside,2003-Q3,329,
+council:Bayside,Bayside,2003-Q4,273,-4.4
+council:Bayside,Bayside,2004-Q1,207,-17.6
+council:Bayside,Bayside,2004-Q2,247,-29.0
+council:Bayside,Bayside,2004-Q3,218,-30.3
+council:Bayside,Bayside,2004-Q4,225,-25.0
+council:Bayside,Bayside,2005-Q1,166,-18.9
+council:Bayside,Bayside,2005-Q2,204,-16.3
+council:Bayside,Bayside,2005-Q3,217,1.1
+council:Bayside,Bayside,2005-Q4,260,23.3
+council:Bayside,Bayside,2006-Q1,197,20.9
+council:Bayside,Bayside,2006-Q2,267,34.7
+council:Bayside,Bayside,2006-Q3,225,5.3
+council:Bayside,Bayside,2006-Q4,238,-5.4
+council:Bayside,Bayside,2007-Q1,239,21.8
+council:Bayside,Bayside,2007-Q2,308,17.9
+council:Bayside,Bayside,2007-Q3,311,41.4
+council:Bayside,Bayside,2007-Q4,324,41.0
+council:Bayside,Bayside,2008-Q1,208,1.1
+council:Bayside,Bayside,2008-Q2,254,-11.5
+council:Bayside,Bayside,2008-Q3,213,-30.7
+council:Bayside,Bayside,2008-Q4,242,-25.0
+council:Bayside,Bayside,2009-Q1,230,0.5
+council:Bayside,Bayside,2009-Q2,328,19.2
+council:Bayside,Bayside,2009-Q3,321,49.0
+council:Bayside,Bayside,2009-Q4,316,27.0
+council:Bayside,Bayside,2010-Q1,236,7.3
+council:Bayside,Bayside,2010-Q2,292,-3.5
+council:Bayside,Bayside,2010-Q3,236,-26.3
+council:Bayside,Bayside,2010-Q4,291,-4.6
+council:Bayside,Bayside,2011-Q1,172,-32.4
+council:Bayside,Bayside,2011-Q2,236,-21.5
+council:Bayside,Bayside,2011-Q3,250,5.2
+council:Bayside,Bayside,2011-Q4,249,-14.1
+council:Bayside,Bayside,2012-Q1,221,35.7
+council:Bayside,Bayside,2012-Q2,237,1.4
+council:Bayside,Bayside,2012-Q3,219,-15.6
+council:Bayside,Bayside,2012-Q4,254,0.4
+council:Bayside,Bayside,2013-Q1,196,-6.8
+council:Bayside,Bayside,2013-Q2,282,19.6
+council:Bayside,Bayside,2013-Q3,266,27.0
+council:Bayside,Bayside,2013-Q4,314,23.3
+council:Bayside,Bayside,2014-Q1,235,16.4
+council:Bayside,Bayside,2014-Q2,279,-2.7
+council:Bayside,Bayside,2014-Q3,256,-4.6
+council:Bayside,Bayside,2014-Q4,304,-2.4
+council:Bayside,Bayside,2015-Q1,194,-20.4
+council:Bayside,Bayside,2015-Q2,243,-12.9
+council:Bayside,Bayside,2015-Q3,252,-4.8
+council:Bayside,Bayside,2015-Q4,237,-23.3
+council:Bayside,Bayside,2016-Q1,155,-23.8
+council:Bayside,Bayside,2016-Q2,225,-14.0
+council:Bayside,Bayside,2016-Q3,205,-20.2
+council:Bayside,Bayside,2016-Q4,263,7.0
+council:Bayside,Bayside,2017-Q1,204,36.8
+council:Bayside,Bayside,2017-Q2,211,-4.2
+council:Bayside,Bayside,2017-Q3,208,4.6
+council:Bayside,Bayside,2017-Q4,230,-12.2
+council:Bayside,Bayside,2018-Q1,190,-7.6
+council:Bayside,Bayside,2018-Q2,187,-8.7
+council:Bayside,Bayside,2018-Q3,150,-25.8
+council:Bayside,Bayside,2018-Q4,169,-21.9
+council:Bayside,Bayside,2019-Q1,131,-22.8
+council:Bayside,Bayside,2019-Q2,199,13.8
+council:Bayside,Bayside,2019-Q3,199,43.7
+council:Bayside,Bayside,2019-Q4,223,36.9
+council:Bayside,Bayside,2020-Q1,168,27.0
+council:Bayside,Bayside,2020-Q2,158,-24.7
+council:Bayside,Bayside,2020-Q3,222,3.1
+council:Bayside,Bayside,2020-Q4,296,32.1
+council:Bayside,Bayside,2021-Q1,229,26.5
+council:Bayside,Bayside,2021-Q2,321,111.2
+council:Bayside,Bayside,2021-Q3,269,25.5
+council:Bayside,Bayside,2021-Q4,333,10.6
+council:Bayside,Bayside,2022-Q1,234,9.2
+council:Bayside,Bayside,2022-Q2,222,-30.8
+council:Bayside,Bayside,2022-Q3,235,-14.3
+council:Bayside,Bayside,2022-Q4,238,-30.3
+council:Bayside,Bayside,2023-Q1,188,-24.3
+council:Bayside,Bayside,2023-Q2,199,-12.4
+council:Bayside,Bayside,2023-Q3,246,4.2
+council:Bayside,Bayside,2023-Q4,253,7.3
+council:Bayside,Bayside,2024-Q1,230,32.7
+council:Bayside,Bayside,2024-Q2,249,28.4
+council:Bayside,Bayside,2024-Q3,246,0.0
+council:Bayside,Bayside,2024-Q4,228,-9.8
+council:Bayside,Bayside,2025-Q1,178,-26.0
+council:Bayside,Bayside,2025-Q2,251,-0.9
+council:Bayside,Bayside,2025-Q3,263,11.2
+council:Bayside,Bayside,2025-Q4,272,18.4
+council:Bayside,Bayside,2026-Q1,220,22.6
+council:Bayside,Bayside,2026-Q2,194,-20.2
+council:Bayside,Bayside,2026-Q3,139,
+council:Blacktown,Blacktown,2002-Q1,1465,
+council:Blacktown,Blacktown,2002-Q2,1787,
+council:Blacktown,Blacktown,2002-Q3,1565,
+council:Blacktown,Blacktown,2002-Q4,1399,
+council:Blacktown,Blacktown,2003-Q1,1302,
+council:Blacktown,Blacktown,2003-Q2,1486,
+council:Blacktown,Blacktown,2003-Q3,1716,
+council:Blacktown,Blacktown,2003-Q4,1173,-4.1
+council:Blacktown,Blacktown,2004-Q1,904,-19.2
+council:Blacktown,Blacktown,2004-Q2,1169,-14.4
+council:Blacktown,Blacktown,2004-Q3,934,-43.8
+council:Blacktown,Blacktown,2004-Q4,889,-24.5
+council:Blacktown,Blacktown,2005-Q1,819,-4.5
+council:Blacktown,Blacktown,2005-Q2,815,-28.4
+council:Blacktown,Blacktown,2005-Q3,878,-5.0
+council:Blacktown,Blacktown,2005-Q4,889,6.7
+council:Blacktown,Blacktown,2006-Q1,908,6.2
+council:Blacktown,Blacktown,2006-Q2,974,21.8
+council:Blacktown,Blacktown,2006-Q3,920,6.3
+council:Blacktown,Blacktown,2006-Q4,933,6.8
+council:Blacktown,Blacktown,2007-Q1,1005,12.0
+council:Blacktown,Blacktown,2007-Q2,1145,17.5
+council:Blacktown,Blacktown,2007-Q3,1130,23.7
+council:Blacktown,Blacktown,2007-Q4,983,6.8
+council:Blacktown,Blacktown,2008-Q1,831,-9.1
+council:Blacktown,Blacktown,2008-Q2,869,-20.0
+council:Blacktown,Blacktown,2008-Q3,998,-8.8
+council:Blacktown,Blacktown,2008-Q4,1086,13.2
+council:Blacktown,Blacktown,2009-Q1,1323,50.1
+council:Blacktown,Blacktown,2009-Q2,1300,39.1
+council:Blacktown,Blacktown,2009-Q3,1389,26.1
+council:Blacktown,Blacktown,2009-Q4,983,-15.9
+council:Blacktown,Blacktown,2010-Q1,928,-33.8
+council:Blacktown,Blacktown,2010-Q2,1036,-19.4
+council:Blacktown,Blacktown,2010-Q3,976,-26.4
+council:Blacktown,Blacktown,2010-Q4,920,-2.6
+council:Blacktown,Blacktown,2011-Q1,931,9.6
+council:Blacktown,Blacktown,2011-Q2,962,-3.2
+council:Blacktown,Blacktown,2011-Q3,1074,15.2
+council:Blacktown,Blacktown,2011-Q4,1462,58.0
+council:Blacktown,Blacktown,2012-Q1,811,-12.9
+council:Blacktown,Blacktown,2012-Q2,944,-9.4
+council:Blacktown,Blacktown,2012-Q3,1043,-5.2
+council:Blacktown,Blacktown,2012-Q4,1072,-32.4
+council:Blacktown,Blacktown,2013-Q1,1089,29.0
+council:Blacktown,Blacktown,2013-Q2,1243,33.9
+council:Blacktown,Blacktown,2013-Q3,1355,26.9
+council:Blacktown,Blacktown,2013-Q4,1261,17.7
+council:Blacktown,Blacktown,2014-Q1,1200,3.0
+council:Blacktown,Blacktown,2014-Q2,1360,7.7
+council:Blacktown,Blacktown,2014-Q3,1405,-4.6
+council:Blacktown,Blacktown,2014-Q4,1327,1.4
+council:Blacktown,Blacktown,2015-Q1,1271,0.8
+council:Blacktown,Blacktown,2015-Q2,1302,-9.6
+council:Blacktown,Blacktown,2015-Q3,1420,2.0
+council:Blacktown,Blacktown,2015-Q4,1029,-20.0
+council:Blacktown,Blacktown,2016-Q1,961,-19.4
+council:Blacktown,Blacktown,2016-Q2,1077,-11.2
+council:Blacktown,Blacktown,2016-Q3,1194,-16.8
+council:Blacktown,Blacktown,2016-Q4,1260,15.6
+council:Blacktown,Blacktown,2017-Q1,1154,14.9
+council:Blacktown,Blacktown,2017-Q2,1112,-7.5
+council:Blacktown,Blacktown,2017-Q3,1211,4.3
+council:Blacktown,Blacktown,2017-Q4,1053,-10.2
+council:Blacktown,Blacktown,2018-Q1,919,-10.7
+council:Blacktown,Blacktown,2018-Q2,945,-7.3
+council:Blacktown,Blacktown,2018-Q3,944,-16.1
+council:Blacktown,Blacktown,2018-Q4,810,-17.0
+council:Blacktown,Blacktown,2019-Q1,801,-11.0
+council:Blacktown,Blacktown,2019-Q2,995,12.5
+council:Blacktown,Blacktown,2019-Q3,1361,33.0
+council:Blacktown,Blacktown,2019-Q4,1318,49.0
+council:Blacktown,Blacktown,2020-Q1,1109,27.8
+council:Blacktown,Blacktown,2020-Q2,978,-4.6
+council:Blacktown,Blacktown,2020-Q3,1532,12.0
+council:Blacktown,Blacktown,2020-Q4,1697,29.6
+council:Blacktown,Blacktown,2021-Q1,1722,58.3
+council:Blacktown,Blacktown,2021-Q2,1853,76.5
+council:Blacktown,Blacktown,2021-Q3,1530,5.7
+council:Blacktown,Blacktown,2021-Q4,1669,0.6
+council:Blacktown,Blacktown,2022-Q1,1304,-20.7
+council:Blacktown,Blacktown,2022-Q2,1096,-34.3
+council:Blacktown,Blacktown,2022-Q3,1010,-27.7
+council:Blacktown,Blacktown,2022-Q4,1035,-32.7
+council:Blacktown,Blacktown,2023-Q1,1041,-16.5
+council:Blacktown,Blacktown,2023-Q2,1288,20.7
+council:Blacktown,Blacktown,2023-Q3,1309,27.7
+council:Blacktown,Blacktown,2023-Q4,1163,11.9
+council:Blacktown,Blacktown,2024-Q1,1185,14.3
+council:Blacktown,Blacktown,2024-Q2,1389,6.5
+council:Blacktown,Blacktown,2024-Q3,1431,9.5
+council:Blacktown,Blacktown,2024-Q4,1299,13.0
+council:Blacktown,Blacktown,2025-Q1,1140,-2.9
+council:Blacktown,Blacktown,2025-Q2,1296,-5.0
+council:Blacktown,Blacktown,2025-Q3,1511,5.7
+council:Blacktown,Blacktown,2025-Q4,1411,8.8
+council:Blacktown,Blacktown,2026-Q1,1057,-8.8
+council:Blacktown,Blacktown,2026-Q2,945,-26.0
+council:Blacktown,Blacktown,2026-Q3,873,
+council:Blue Mountains,Blue Mountains,2002-Q1,528,
+council:Blue Mountains,Blue Mountains,2002-Q2,599,
+council:Blue Mountains,Blue Mountains,2002-Q3,538,
+council:Blue Mountains,Blue Mountains,2002-Q4,495,
+council:Blue Mountains,Blue Mountains,2003-Q1,474,
+council:Blue Mountains,Blue Mountains,2003-Q2,609,
+council:Blue Mountains,Blue Mountains,2003-Q3,584,
+council:Blue Mountains,Blue Mountains,2003-Q4,433,-10.3
+council:Blue Mountains,Blue Mountains,2004-Q1,335,-26.4
+council:Blue Mountains,Blue Mountains,2004-Q2,443,-29.1
+council:Blue Mountains,Blue Mountains,2004-Q3,341,-41.1
+council:Blue Mountains,Blue Mountains,2004-Q4,305,-30.6
+council:Blue Mountains,Blue Mountains,2005-Q1,275,-20.7
+council:Blue Mountains,Blue Mountains,2005-Q2,344,-19.0
+council:Blue Mountains,Blue Mountains,2005-Q3,351,8.7
+council:Blue Mountains,Blue Mountains,2005-Q4,354,19.5
+council:Blue Mountains,Blue Mountains,2006-Q1,351,36.3
+council:Blue Mountains,Blue Mountains,2006-Q2,414,22.8
+council:Blue Mountains,Blue Mountains,2006-Q3,373,4.4
+council:Blue Mountains,Blue Mountains,2006-Q4,382,10.0
+council:Blue Mountains,Blue Mountains,2007-Q1,376,5.0
+council:Blue Mountains,Blue Mountains,2007-Q2,443,4.3
+council:Blue Mountains,Blue Mountains,2007-Q3,424,10.2
+council:Blue Mountains,Blue Mountains,2007-Q4,371,-3.0
+council:Blue Mountains,Blue Mountains,2008-Q1,304,-15.9
+council:Blue Mountains,Blue Mountains,2008-Q2,322,-22.9
+council:Blue Mountains,Blue Mountains,2008-Q3,349,-14.9
+council:Blue Mountains,Blue Mountains,2008-Q4,325,-13.0
+council:Blue Mountains,Blue Mountains,2009-Q1,417,38.2
+council:Blue Mountains,Blue Mountains,2009-Q2,445,31.6
+council:Blue Mountains,Blue Mountains,2009-Q3,521,43.5
+council:Blue Mountains,Blue Mountains,2009-Q4,398,22.8
+council:Blue Mountains,Blue Mountains,2010-Q1,346,-19.0
+council:Blue Mountains,Blue Mountains,2010-Q2,396,-7.7
+council:Blue Mountains,Blue Mountains,2010-Q3,342,-32.6
+council:Blue Mountains,Blue Mountains,2010-Q4,374,-4.8
+council:Blue Mountains,Blue Mountains,2011-Q1,328,-3.4
+council:Blue Mountains,Blue Mountains,2011-Q2,381,-6.5
+council:Blue Mountains,Blue Mountains,2011-Q3,366,10.6
+council:Blue Mountains,Blue Mountains,2011-Q4,423,12.3
+council:Blue Mountains,Blue Mountains,2012-Q1,296,-10.7
+council:Blue Mountains,Blue Mountains,2012-Q2,315,-18.4
+council:Blue Mountains,Blue Mountains,2012-Q3,377,2.5
+council:Blue Mountains,Blue Mountains,2012-Q4,360,-13.6
+council:Blue Mountains,Blue Mountains,2013-Q1,330,13.8
+council:Blue Mountains,Blue Mountains,2013-Q2,440,45.7
+council:Blue Mountains,Blue Mountains,2013-Q3,463,24.5
+council:Blue Mountains,Blue Mountains,2013-Q4,435,19.0
+council:Blue Mountains,Blue Mountains,2014-Q1,369,12.5
+council:Blue Mountains,Blue Mountains,2014-Q2,421,-5.6
+council:Blue Mountains,Blue Mountains,2014-Q3,438,-6.4
+council:Blue Mountains,Blue Mountains,2014-Q4,473,8.9
+council:Blue Mountains,Blue Mountains,2015-Q1,423,17.3
+council:Blue Mountains,Blue Mountains,2015-Q2,453,7.2
+council:Blue Mountains,Blue Mountains,2015-Q3,433,-2.4
+council:Blue Mountains,Blue Mountains,2015-Q4,423,-9.8
+council:Blue Mountains,Blue Mountains,2016-Q1,332,-25.4
+council:Blue Mountains,Blue Mountains,2016-Q2,406,-10.4
+council:Blue Mountains,Blue Mountains,2016-Q3,345,-20.3
+council:Blue Mountains,Blue Mountains,2016-Q4,409,-2.7
+council:Blue Mountains,Blue Mountains,2017-Q1,360,12.3
+council:Blue Mountains,Blue Mountains,2017-Q2,368,-9.8
+council:Blue Mountains,Blue Mountains,2017-Q3,388,14.3
+council:Blue Mountains,Blue Mountains,2017-Q4,343,-16.7
+council:Blue Mountains,Blue Mountains,2018-Q1,311,-16.5
+council:Blue Mountains,Blue Mountains,2018-Q2,357,-3.2
+council:Blue Mountains,Blue Mountains,2018-Q3,292,-23.7
+council:Blue Mountains,Blue Mountains,2018-Q4,265,-21.2
+council:Blue Mountains,Blue Mountains,2019-Q1,269,-8.7
+council:Blue Mountains,Blue Mountains,2019-Q2,311,-9.5
+council:Blue Mountains,Blue Mountains,2019-Q3,367,25.8
+council:Blue Mountains,Blue Mountains,2019-Q4,359,35.4
+council:Blue Mountains,Blue Mountains,2020-Q1,316,16.3
+council:Blue Mountains,Blue Mountains,2020-Q2,287,-7.8
+council:Blue Mountains,Blue Mountains,2020-Q3,433,18.8
+council:Blue Mountains,Blue Mountains,2020-Q4,493,36.4
+council:Blue Mountains,Blue Mountains,2021-Q1,403,28.0
+council:Blue Mountains,Blue Mountains,2021-Q2,451,57.1
+council:Blue Mountains,Blue Mountains,2021-Q3,406,-6.8
+council:Blue Mountains,Blue Mountains,2021-Q4,512,4.2
+council:Blue Mountains,Blue Mountains,2022-Q1,376,-5.9
+council:Blue Mountains,Blue Mountains,2022-Q2,329,-28.2
+council:Blue Mountains,Blue Mountains,2022-Q3,341,-16.8
+council:Blue Mountains,Blue Mountains,2022-Q4,331,-36.2
+council:Blue Mountains,Blue Mountains,2023-Q1,267,-31.6
+council:Blue Mountains,Blue Mountains,2023-Q2,323,-1.3
+council:Blue Mountains,Blue Mountains,2023-Q3,330,-2.7
+council:Blue Mountains,Blue Mountains,2023-Q4,335,2.2
+council:Blue Mountains,Blue Mountains,2024-Q1,308,15.8
+council:Blue Mountains,Blue Mountains,2024-Q2,371,14.6
+council:Blue Mountains,Blue Mountains,2024-Q3,357,8.0
+council:Blue Mountains,Blue Mountains,2024-Q4,342,2.1
+council:Blue Mountains,Blue Mountains,2025-Q1,322,7.8
+council:Blue Mountains,Blue Mountains,2025-Q2,376,0.0
+council:Blue Mountains,Blue Mountains,2025-Q3,407,14.3
+council:Blue Mountains,Blue Mountains,2025-Q4,417,21.9
+council:Blue Mountains,Blue Mountains,2026-Q1,312,-2.5
+council:Blue Mountains,Blue Mountains,2026-Q2,312,-15.8
+council:Blue Mountains,Blue Mountains,2026-Q3,276,
+council:Burwood,Burwood,2002-Q1,81,
+council:Burwood,Burwood,2002-Q2,112,
+council:Burwood,Burwood,2002-Q3,80,
+council:Burwood,Burwood,2002-Q4,86,
+council:Burwood,Burwood,2003-Q1,41,
+council:Burwood,Burwood,2003-Q2,66,
+council:Burwood,Burwood,2003-Q3,82,
+council:Burwood,Burwood,2003-Q4,68,-11.8
+council:Burwood,Burwood,2004-Q1,46,16.7
+council:Burwood,Burwood,2004-Q2,41,-49.1
+council:Burwood,Burwood,2004-Q3,48,-41.4
+council:Burwood,Burwood,2004-Q4,59,-20.0
+council:Burwood,Burwood,2005-Q1,33,-48.6
+council:Burwood,Burwood,2005-Q2,39,28.6
+council:Burwood,Burwood,2005-Q3,43,-17.1
+council:Burwood,Burwood,2005-Q4,62,22.9
+council:Burwood,Burwood,2006-Q1,48,122.2
+council:Burwood,Burwood,2006-Q2,58,47.2
+council:Burwood,Burwood,2006-Q3,51,23.5
+council:Burwood,Burwood,2006-Q4,62,-10.2
+council:Burwood,Burwood,2007-Q1,56,0.0
+council:Burwood,Burwood,2007-Q2,88,37.7
+council:Burwood,Burwood,2007-Q3,50,9.5
+council:Burwood,Burwood,2007-Q4,74,24.5
+council:Burwood,Burwood,2008-Q1,34,-25.0
+council:Burwood,Burwood,2008-Q2,70,-17.8
+council:Burwood,Burwood,2008-Q3,54,6.5
+council:Burwood,Burwood,2008-Q4,66,-6.1
+council:Burwood,Burwood,2009-Q1,46,16.7
+council:Burwood,Burwood,2009-Q2,65,0.0
+council:Burwood,Burwood,2009-Q3,71,8.2
+council:Burwood,Burwood,2009-Q4,81,16.1
+council:Burwood,Burwood,2010-Q1,48,8.6
+council:Burwood,Burwood,2010-Q2,76,15.0
+council:Burwood,Burwood,2010-Q3,60,-1.9
+council:Burwood,Burwood,2010-Q4,74,-12.5
+council:Burwood,Burwood,2011-Q1,52,10.5
+council:Burwood,Burwood,2011-Q2,52,-27.5
+council:Burwood,Burwood,2011-Q3,38,-28.8
+council:Burwood,Burwood,2011-Q4,56,-27.0
+council:Burwood,Burwood,2012-Q1,33,-35.7
+council:Burwood,Burwood,2012-Q2,43,-22.0
+council:Burwood,Burwood,2012-Q3,49,16.2
+council:Burwood,Burwood,2012-Q4,68,23.9
+council:Burwood,Burwood,2013-Q1,49,59.3
+council:Burwood,Burwood,2013-Q2,67,64.1
+council:Burwood,Burwood,2013-Q3,74,65.1
+council:Burwood,Burwood,2013-Q4,88,40.4
+council:Burwood,Burwood,2014-Q1,59,11.6
+council:Burwood,Burwood,2014-Q2,65,-17.2
+council:Burwood,Burwood,2014-Q3,57,-26.8
+council:Burwood,Burwood,2014-Q4,100,6.2
+council:Burwood,Burwood,2015-Q1,56,0.0
+council:Burwood,Burwood,2015-Q2,78,20.8
+council:Burwood,Burwood,2015-Q3,60,-9.6
+council:Burwood,Burwood,2015-Q4,74,-28.2
+council:Burwood,Burwood,2016-Q1,34,-35.4
+council:Burwood,Burwood,2016-Q2,52,-32.8
+council:Burwood,Burwood,2016-Q3,39,-29.8
+council:Burwood,Burwood,2016-Q4,70,0.0
+council:Burwood,Burwood,2017-Q1,35,3.2
+council:Burwood,Burwood,2017-Q2,52,-11.6
+council:Burwood,Burwood,2017-Q3,54,39.4
+council:Burwood,Burwood,2017-Q4,46,-37.7
+council:Burwood,Burwood,2018-Q1,30,-28.1
+council:Burwood,Burwood,2018-Q2,42,-5.3
+council:Burwood,Burwood,2018-Q3,33,-34.8
+council:Burwood,Burwood,2018-Q4,54,28.9
+council:Burwood,Burwood,2019-Q1,19,-21.7
+council:Burwood,Burwood,2019-Q2,33,-11.1
+council:Burwood,Burwood,2019-Q3,36,20.0
+council:Burwood,Burwood,2019-Q4,45,-22.4
+council:Burwood,Burwood,2020-Q1,37,88.9
+council:Burwood,Burwood,2020-Q2,31,-18.8
+council:Burwood,Burwood,2020-Q3,31,-16.7
+council:Burwood,Burwood,2020-Q4,71,76.3
+council:Burwood,Burwood,2021-Q1,59,55.9
+council:Burwood,Burwood,2021-Q2,60,107.7
+council:Burwood,Burwood,2021-Q3,49,60.0
+council:Burwood,Burwood,2021-Q4,90,19.4
+council:Burwood,Burwood,2022-Q1,49,-15.1
+council:Burwood,Burwood,2022-Q2,55,0.0
+council:Burwood,Burwood,2022-Q3,42,-20.8
+council:Burwood,Burwood,2022-Q4,42,-50.0
+council:Burwood,Burwood,2023-Q1,29,-42.2
+council:Burwood,Burwood,2023-Q2,52,-14.8
+council:Burwood,Burwood,2023-Q3,60,34.2
+council:Burwood,Burwood,2023-Q4,68,57.5
+council:Burwood,Burwood,2024-Q1,33,19.2
+council:Burwood,Burwood,2024-Q2,51,0.0
+council:Burwood,Burwood,2024-Q3,63,13.7
+council:Burwood,Burwood,2024-Q4,62,-11.1
+council:Burwood,Burwood,2025-Q1,43,3.2
+council:Burwood,Burwood,2025-Q2,73,45.7
+council:Burwood,Burwood,2025-Q3,73,17.2
+council:Burwood,Burwood,2025-Q4,63,5.4
+council:Burwood,Burwood,2026-Q1,45,21.9
+council:Burwood,Burwood,2026-Q2,44,-38.8
+council:Burwood,Burwood,2026-Q3,23,
+council:Camden,Camden,2002-Q1,363,
+council:Camden,Camden,2002-Q2,357,
+council:Camden,Camden,2002-Q3,329,
+council:Camden,Camden,2002-Q4,289,
+council:Camden,Camden,2003-Q1,337,
+council:Camden,Camden,2003-Q2,374,
+council:Camden,Camden,2003-Q3,341,
+council:Camden,Camden,2003-Q4,252,-14.0
+council:Camden,Camden,2004-Q1,216,-33.9
+council:Camden,Camden,2004-Q2,242,-32.4
+council:Camden,Camden,2004-Q3,209,-36.8
+council:Camden,Camden,2004-Q4,220,-14.9
+council:Camden,Camden,2005-Q1,187,-15.7
+council:Camden,Camden,2005-Q2,204,-17.8
+council:Camden,Camden,2005-Q3,266,30.2
+council:Camden,Camden,2005-Q4,227,14.9
+council:Camden,Camden,2006-Q1,269,46.6
+council:Camden,Camden,2006-Q2,226,13.9
+council:Camden,Camden,2006-Q3,241,-9.2
+council:Camden,Camden,2006-Q4,222,-4.6
+council:Camden,Camden,2007-Q1,220,-15.3
+council:Camden,Camden,2007-Q2,273,25.4
+council:Camden,Camden,2007-Q3,273,11.9
+council:Camden,Camden,2007-Q4,234,4.9
+council:Camden,Camden,2008-Q1,159,-24.0
+council:Camden,Camden,2008-Q2,228,-15.6
+council:Camden,Camden,2008-Q3,233,-12.6
+council:Camden,Camden,2008-Q4,264,15.3
+council:Camden,Camden,2009-Q1,340,102.0
+council:Camden,Camden,2009-Q2,323,40.6
+council:Camden,Camden,2009-Q3,344,41.0
+council:Camden,Camden,2009-Q4,283,-1.6
+council:Camden,Camden,2010-Q1,271,-22.8
+council:Camden,Camden,2010-Q2,249,-24.9
+council:Camden,Camden,2010-Q3,254,-24.9
+council:Camden,Camden,2010-Q4,278,2.4
+council:Camden,Camden,2011-Q1,280,9.7
+council:Camden,Camden,2011-Q2,301,22.7
+council:Camden,Camden,2011-Q3,283,11.1
+council:Camden,Camden,2011-Q4,392,46.2
+council:Camden,Camden,2012-Q1,225,-20.8
+council:Camden,Camden,2012-Q2,298,-6.8
+council:Camden,Camden,2012-Q3,276,-3.1
+council:Camden,Camden,2012-Q4,304,-22.9
+council:Camden,Camden,2013-Q1,266,19.9
+council:Camden,Camden,2013-Q2,351,30.2
+council:Camden,Camden,2013-Q3,363,33.2
+council:Camden,Camden,2013-Q4,443,33.2
+council:Camden,Camden,2014-Q1,423,52.6
+council:Camden,Camden,2014-Q2,482,21.1
+council:Camden,Camden,2014-Q3,546,29.7
+council:Camden,Camden,2014-Q4,488,12.7
+council:Camden,Camden,2015-Q1,423,-3.4
+council:Camden,Camden,2015-Q2,491,-3.4
+council:Camden,Camden,2015-Q3,569,5.3
+council:Camden,Camden,2015-Q4,469,-8.7
+council:Camden,Camden,2016-Q1,369,-14.0
+council:Camden,Camden,2016-Q2,395,-18.5
+council:Camden,Camden,2016-Q3,415,-27.6
+council:Camden,Camden,2016-Q4,466,-0.3
+council:Camden,Camden,2017-Q1,448,24.9
+council:Camden,Camden,2017-Q2,455,22.2
+council:Camden,Camden,2017-Q3,571,43.5
+council:Camden,Camden,2017-Q4,482,0.3
+council:Camden,Camden,2018-Q1,444,-9.0
+council:Camden,Camden,2018-Q2,494,4.0
+council:Camden,Camden,2018-Q3,425,-16.3
+council:Camden,Camden,2018-Q4,413,-4.4
+council:Camden,Camden,2019-Q1,380,1.4
+council:Camden,Camden,2019-Q2,463,4.6
+council:Camden,Camden,2019-Q3,622,45.0
+council:Camden,Camden,2019-Q4,642,50.9
+council:Camden,Camden,2020-Q1,575,34.1
+council:Camden,Camden,2020-Q2,535,9.0
+council:Camden,Camden,2020-Q3,1006,40.5
+council:Camden,Camden,2020-Q4,1139,41.8
+council:Camden,Camden,2021-Q1,976,16.1
+council:Camden,Camden,2021-Q2,884,30.4
+council:Camden,Camden,2021-Q3,733,-29.6
+council:Camden,Camden,2021-Q4,922,-11.8
+council:Camden,Camden,2022-Q1,664,-7.5
+council:Camden,Camden,2022-Q2,595,-25.7
+council:Camden,Camden,2022-Q3,519,-17.2
+council:Camden,Camden,2022-Q4,478,-39.9
+council:Camden,Camden,2023-Q1,460,-20.8
+council:Camden,Camden,2023-Q2,560,13.6
+council:Camden,Camden,2023-Q3,543,3.8
+council:Camden,Camden,2023-Q4,547,15.4
+council:Camden,Camden,2024-Q1,601,34.0
+council:Camden,Camden,2024-Q2,694,21.2
+council:Camden,Camden,2024-Q3,686,28.4
+council:Camden,Camden,2024-Q4,683,27.6
+council:Camden,Camden,2025-Q1,560,-6.7
+council:Camden,Camden,2025-Q2,675,-4.1
+council:Camden,Camden,2025-Q3,736,8.7
+council:Camden,Camden,2025-Q4,649,-2.9
+council:Camden,Camden,2026-Q1,552,1.7
+council:Camden,Camden,2026-Q2,486,-22.1
+council:Camden,Camden,2026-Q3,387,
+council:Campbelltown,Campbelltown,2002-Q1,724,
+council:Campbelltown,Campbelltown,2002-Q2,874,
+council:Campbelltown,Campbelltown,2002-Q3,764,
+council:Campbelltown,Campbelltown,2002-Q4,694,
+council:Campbelltown,Campbelltown,2003-Q1,717,
+council:Campbelltown,Campbelltown,2003-Q2,760,
+council:Campbelltown,Campbelltown,2003-Q3,867,
+council:Campbelltown,Campbelltown,2003-Q4,579,-14.6
+council:Campbelltown,Campbelltown,2004-Q1,409,-44.1
+council:Campbelltown,Campbelltown,2004-Q2,481,-36.9
+council:Campbelltown,Campbelltown,2004-Q3,443,-46.4
+council:Campbelltown,Campbelltown,2004-Q4,429,-24.1
+council:Campbelltown,Campbelltown,2005-Q1,402,-2.8
+council:Campbelltown,Campbelltown,2005-Q2,405,-11.6
+council:Campbelltown,Campbelltown,2005-Q3,459,5.8
+council:Campbelltown,Campbelltown,2005-Q4,429,2.3
+council:Campbelltown,Campbelltown,2006-Q1,467,19.3
+council:Campbelltown,Campbelltown,2006-Q2,422,2.1
+council:Campbelltown,Campbelltown,2006-Q3,463,-0.7
+council:Campbelltown,Campbelltown,2006-Q4,458,5.9
+council:Campbelltown,Campbelltown,2007-Q1,485,8.7
+council:Campbelltown,Campbelltown,2007-Q2,521,25.4
+council:Campbelltown,Campbelltown,2007-Q3,532,14.9
+council:Campbelltown,Campbelltown,2007-Q4,446,-0.7
+council:Campbelltown,Campbelltown,2008-Q1,434,-7.3
+council:Campbelltown,Campbelltown,2008-Q2,397,-20.9
+council:Campbelltown,Campbelltown,2008-Q3,476,-10.4
+council:Campbelltown,Campbelltown,2008-Q4,557,24.6
+council:Campbelltown,Campbelltown,2009-Q1,632,32.3
+council:Campbelltown,Campbelltown,2009-Q2,638,49.9
+council:Campbelltown,Campbelltown,2009-Q3,656,25.4
+council:Campbelltown,Campbelltown,2009-Q4,424,-28.6
+council:Campbelltown,Campbelltown,2010-Q1,413,-31.8
+council:Campbelltown,Campbelltown,2010-Q2,443,-31.0
+council:Campbelltown,Campbelltown,2010-Q3,493,-19.9
+council:Campbelltown,Campbelltown,2010-Q4,401,-2.1
+council:Campbelltown,Campbelltown,2011-Q1,390,-4.8
+council:Campbelltown,Campbelltown,2011-Q2,523,25.0
+council:Campbelltown,Campbelltown,2011-Q3,523,8.4
+council:Campbelltown,Campbelltown,2011-Q4,674,68.7
+council:Campbelltown,Campbelltown,2012-Q1,394,0.0
+council:Campbelltown,Campbelltown,2012-Q2,413,-22.0
+council:Campbelltown,Campbelltown,2012-Q3,479,-8.2
+council:Campbelltown,Campbelltown,2012-Q4,499,-31.6
+council:Campbelltown,Campbelltown,2013-Q1,468,18.9
+council:Campbelltown,Campbelltown,2013-Q2,519,28.2
+council:Campbelltown,Campbelltown,2013-Q3,561,19.4
+council:Campbelltown,Campbelltown,2013-Q4,615,36.7
+council:Campbelltown,Campbelltown,2014-Q1,596,23.7
+council:Campbelltown,Campbelltown,2014-Q2,667,18.4
+council:Campbelltown,Campbelltown,2014-Q3,704,16.8
+council:Campbelltown,Campbelltown,2014-Q4,795,20.7
+council:Campbelltown,Campbelltown,2015-Q1,641,10.4
+council:Campbelltown,Campbelltown,2015-Q2,690,5.2
+council:Campbelltown,Campbelltown,2015-Q3,748,9.8
+council:Campbelltown,Campbelltown,2015-Q4,616,-24.5
+council:Campbelltown,Campbelltown,2016-Q1,482,-25.0
+council:Campbelltown,Campbelltown,2016-Q2,569,-22.8
+council:Campbelltown,Campbelltown,2016-Q3,607,-30.5
+council:Campbelltown,Campbelltown,2016-Q4,569,-8.6
+council:Campbelltown,Campbelltown,2017-Q1,548,12.4
+council:Campbelltown,Campbelltown,2017-Q2,471,-11.9
+council:Campbelltown,Campbelltown,2017-Q3,626,20.3
+council:Campbelltown,Campbelltown,2017-Q4,527,-2.5
+council:Campbelltown,Campbelltown,2018-Q1,497,-7.9
+council:Campbelltown,Campbelltown,2018-Q2,510,3.1
+council:Campbelltown,Campbelltown,2018-Q3,489,-22.8
+council:Campbelltown,Campbelltown,2018-Q4,408,-23.6
+council:Campbelltown,Campbelltown,2019-Q1,404,-18.6
+council:Campbelltown,Campbelltown,2019-Q2,399,-13.7
+council:Campbelltown,Campbelltown,2019-Q3,540,7.2
+council:Campbelltown,Campbelltown,2019-Q4,549,30.0
+council:Campbelltown,Campbelltown,2020-Q1,469,17.1
+council:Campbelltown,Campbelltown,2020-Q2,388,-0.3
+council:Campbelltown,Campbelltown,2020-Q3,538,5.7
+council:Campbelltown,Campbelltown,2020-Q4,673,21.6
+council:Campbelltown,Campbelltown,2021-Q1,682,36.2
+council:Campbelltown,Campbelltown,2021-Q2,762,73.7
+council:Campbelltown,Campbelltown,2021-Q3,683,20.1
+council:Campbelltown,Campbelltown,2021-Q4,752,19.3
+council:Campbelltown,Campbelltown,2022-Q1,559,-14.0
+council:Campbelltown,Campbelltown,2022-Q2,584,-21.6
+council:Campbelltown,Campbelltown,2022-Q3,482,-23.2
+council:Campbelltown,Campbelltown,2022-Q4,471,-39.4
+council:Campbelltown,Campbelltown,2023-Q1,430,-22.8
+council:Campbelltown,Campbelltown,2023-Q2,533,-8.4
+council:Campbelltown,Campbelltown,2023-Q3,644,27.2
+council:Campbelltown,Campbelltown,2023-Q4,556,21.7
+council:Campbelltown,Campbelltown,2024-Q1,570,35.1
+council:Campbelltown,Campbelltown,2024-Q2,604,19.4
+council:Campbelltown,Campbelltown,2024-Q3,648,5.3
+council:Campbelltown,Campbelltown,2024-Q4,572,7.1
+council:Campbelltown,Campbelltown,2025-Q1,480,-12.0
+council:Campbelltown,Campbelltown,2025-Q2,593,1.8
+council:Campbelltown,Campbelltown,2025-Q3,671,5.6
+council:Campbelltown,Campbelltown,2025-Q4,623,11.1
+council:Campbelltown,Campbelltown,2026-Q1,488,2.6
+council:Campbelltown,Campbelltown,2026-Q2,427,-26.5
+council:Campbelltown,Campbelltown,2026-Q3,413,
+council:Canada Bay,Canada Bay,2002-Q1,186,
+council:Canada Bay,Canada Bay,2002-Q2,219,
+council:Canada Bay,Canada Bay,2002-Q3,203,
+council:Canada Bay,Canada Bay,2002-Q4,186,
+council:Canada Bay,Canada Bay,2003-Q1,144,
+council:Canada Bay,Canada Bay,2003-Q2,185,
+council:Canada Bay,Canada Bay,2003-Q3,210,
+council:Canada Bay,Canada Bay,2003-Q4,207,4.3
+council:Canada Bay,Canada Bay,2004-Q1,113,-14.4
+council:Canada Bay,Canada Bay,2004-Q2,137,-27.2
+council:Canada Bay,Canada Bay,2004-Q3,173,-26.9
+council:Canada Bay,Canada Bay,2004-Q4,146,-23.1
+council:Canada Bay,Canada Bay,2005-Q1,106,-7.9
+council:Canada Bay,Canada Bay,2005-Q2,147,15.0
+council:Canada Bay,Canada Bay,2005-Q3,117,-18.9
+council:Canada Bay,Canada Bay,2005-Q4,153,15.9
+council:Canada Bay,Canada Bay,2006-Q1,109,-6.1
+council:Canada Bay,Canada Bay,2006-Q2,170,15.4
+council:Canada Bay,Canada Bay,2006-Q3,151,28.3
+council:Canada Bay,Canada Bay,2006-Q4,151,-3.8
+council:Canada Bay,Canada Bay,2007-Q1,148,51.9
+council:Canada Bay,Canada Bay,2007-Q2,174,-0.7
+council:Canada Bay,Canada Bay,2007-Q3,219,45.7
+council:Canada Bay,Canada Bay,2007-Q4,216,45.2
+council:Canada Bay,Canada Bay,2008-Q1,108,-18.8
+council:Canada Bay,Canada Bay,2008-Q2,139,-7.8
+council:Canada Bay,Canada Bay,2008-Q3,127,-38.9
+council:Canada Bay,Canada Bay,2008-Q4,122,-38.8
+council:Canada Bay,Canada Bay,2009-Q1,117,-5.3
+council:Canada Bay,Canada Bay,2009-Q2,165,9.2
+council:Canada Bay,Canada Bay,2009-Q3,169,28.3
+council:Canada Bay,Canada Bay,2009-Q4,182,43.8
+council:Canada Bay,Canada Bay,2010-Q1,147,40.0
+council:Canada Bay,Canada Bay,2010-Q2,180,8.5
+council:Canada Bay,Canada Bay,2010-Q3,165,0.0
+council:Canada Bay,Canada Bay,2010-Q4,165,-7.5
+council:Canada Bay,Canada Bay,2011-Q1,105,-30.2
+council:Canada Bay,Canada Bay,2011-Q2,149,-11.0
+council:Canada Bay,Canada Bay,2011-Q3,146,-9.7
+council:Canada Bay,Canada Bay,2011-Q4,154,-7.4
+council:Canada Bay,Canada Bay,2012-Q1,136,33.0
+council:Canada Bay,Canada Bay,2012-Q2,126,-16.8
+council:Canada Bay,Canada Bay,2012-Q3,144,0.8
+council:Canada Bay,Canada Bay,2012-Q4,186,26.1
+council:Canada Bay,Canada Bay,2013-Q1,113,-13.7
+council:Canada Bay,Canada Bay,2013-Q2,182,50.0
+council:Canada Bay,Canada Bay,2013-Q3,159,10.6
+council:Canada Bay,Canada Bay,2013-Q4,227,14.4
+council:Canada Bay,Canada Bay,2014-Q1,137,23.8
+council:Canada Bay,Canada Bay,2014-Q2,155,-19.3
+council:Canada Bay,Canada Bay,2014-Q3,181,8.9
+council:Canada Bay,Canada Bay,2014-Q4,208,-13.1
+council:Canada Bay,Canada Bay,2015-Q1,153,-1.6
+council:Canada Bay,Canada Bay,2015-Q2,172,2.2
+council:Canada Bay,Canada Bay,2015-Q3,166,-5.0
+council:Canada Bay,Canada Bay,2015-Q4,204,-4.0
+council:Canada Bay,Canada Bay,2016-Q1,98,-31.7
+council:Canada Bay,Canada Bay,2016-Q2,139,-14.9
+council:Canada Bay,Canada Bay,2016-Q3,114,-37.7
+council:Canada Bay,Canada Bay,2016-Q4,155,-19.9
+council:Canada Bay,Canada Bay,2017-Q1,115,15.5
+council:Canada Bay,Canada Bay,2017-Q2,144,4.2
+council:Canada Bay,Canada Bay,2017-Q3,126,14.9
+council:Canada Bay,Canada Bay,2017-Q4,137,-11.3
+council:Canada Bay,Canada Bay,2018-Q1,96,-13.4
+council:Canada Bay,Canada Bay,2018-Q2,108,-20.8
+council:Canada Bay,Canada Bay,2018-Q3,107,-7.4
+council:Canada Bay,Canada Bay,2018-Q4,94,-30.5
+council:Canada Bay,Canada Bay,2019-Q1,76,-20.2
+council:Canada Bay,Canada Bay,2019-Q2,125,13.1
+council:Canada Bay,Canada Bay,2019-Q3,123,13.0
+council:Canada Bay,Canada Bay,2019-Q4,148,73.2
+council:Canada Bay,Canada Bay,2020-Q1,116,67.2
+council:Canada Bay,Canada Bay,2020-Q2,104,-13.4
+council:Canada Bay,Canada Bay,2020-Q3,120,-1.8
+council:Canada Bay,Canada Bay,2020-Q4,158,5.6
+council:Canada Bay,Canada Bay,2021-Q1,145,19.6
+council:Canada Bay,Canada Bay,2021-Q2,174,62.9
+council:Canada Bay,Canada Bay,2021-Q3,138,17.1
+council:Canada Bay,Canada Bay,2021-Q4,201,20.0
+council:Canada Bay,Canada Bay,2022-Q1,126,-16.4
+council:Canada Bay,Canada Bay,2022-Q2,144,-20.3
+council:Canada Bay,Canada Bay,2022-Q3,137,-4.6
+council:Canada Bay,Canada Bay,2022-Q4,135,-36.1
+council:Canada Bay,Canada Bay,2023-Q1,88,-31.2
+council:Canada Bay,Canada Bay,2023-Q2,139,-2.4
+council:Canada Bay,Canada Bay,2023-Q3,162,16.1
+council:Canada Bay,Canada Bay,2023-Q4,157,20.9
+council:Canada Bay,Canada Bay,2024-Q1,124,40.3
+council:Canada Bay,Canada Bay,2024-Q2,153,9.8
+council:Canada Bay,Canada Bay,2024-Q3,162,3.5
+council:Canada Bay,Canada Bay,2024-Q4,151,-1.4
+council:Canada Bay,Canada Bay,2025-Q1,136,5.6
+council:Canada Bay,Canada Bay,2025-Q2,144,-9.6
+council:Canada Bay,Canada Bay,2025-Q3,164,-4.0
+council:Canada Bay,Canada Bay,2025-Q4,181,13.1
+council:Canada Bay,Canada Bay,2026-Q1,100,-28.1
+council:Canada Bay,Canada Bay,2026-Q2,131,-3.3
+council:Canada Bay,Canada Bay,2026-Q3,86,
+council:Canterbury-Bankstown,Canterbury-Bankstown,2002-Q1,1009,
+council:Canterbury-Bankstown,Canterbury-Bankstown,2002-Q2,1109,
+council:Canterbury-Bankstown,Canterbury-Bankstown,2002-Q3,952,
+council:Canterbury-Bankstown,Canterbury-Bankstown,2002-Q4,897,
+council:Canterbury-Bankstown,Canterbury-Bankstown,2003-Q1,738,
+council:Canterbury-Bankstown,Canterbury-Bankstown,2003-Q2,1059,
+council:Canterbury-Bankstown,Canterbury-Bankstown,2003-Q3,1071,
+council:Canterbury-Bankstown,Canterbury-Bankstown,2003-Q4,797,-7.6
+council:Canterbury-Bankstown,Canterbury-Bankstown,2004-Q1,528,-24.4
+council:Canterbury-Bankstown,Canterbury-Bankstown,2004-Q2,765,-23.8
+council:Canterbury-Bankstown,Canterbury-Bankstown,2004-Q3,665,-34.9
+council:Canterbury-Bankstown,Canterbury-Bankstown,2004-Q4,640,-17.8
+council:Canterbury-Bankstown,Canterbury-Bankstown,2005-Q1,517,-1.6
+council:Canterbury-Bankstown,Canterbury-Bankstown,2005-Q2,593,-21.8
+council:Canterbury-Bankstown,Canterbury-Bankstown,2005-Q3,652,0.3
+council:Canterbury-Bankstown,Canterbury-Bankstown,2005-Q4,680,13.7
+council:Canterbury-Bankstown,Canterbury-Bankstown,2006-Q1,622,20.9
+council:Canterbury-Bankstown,Canterbury-Bankstown,2006-Q2,691,17.9
+council:Canterbury-Bankstown,Canterbury-Bankstown,2006-Q3,665,1.3
+council:Canterbury-Bankstown,Canterbury-Bankstown,2006-Q4,683,-0.2
+council:Canterbury-Bankstown,Canterbury-Bankstown,2007-Q1,720,18.2
+council:Canterbury-Bankstown,Canterbury-Bankstown,2007-Q2,880,25.3
+council:Canterbury-Bankstown,Canterbury-Bankstown,2007-Q3,802,23.4
+council:Canterbury-Bankstown,Canterbury-Bankstown,2007-Q4,736,13.0
+council:Canterbury-Bankstown,Canterbury-Bankstown,2008-Q1,599,-9.6
+council:Canterbury-Bankstown,Canterbury-Bankstown,2008-Q2,674,-19.0
+council:Canterbury-Bankstown,Canterbury-Bankstown,2008-Q3,707,-11.6
+council:Canterbury-Bankstown,Canterbury-Bankstown,2008-Q4,799,5.9
+council:Canterbury-Bankstown,Canterbury-Bankstown,2009-Q1,750,15.1
+council:Canterbury-Bankstown,Canterbury-Bankstown,2009-Q2,938,32.5
+council:Canterbury-Bankstown,Canterbury-Bankstown,2009-Q3,1105,45.7
+council:Canterbury-Bankstown,Canterbury-Bankstown,2009-Q4,811,-5.6
+council:Canterbury-Bankstown,Canterbury-Bankstown,2010-Q1,693,-9.0
+council:Canterbury-Bankstown,Canterbury-Bankstown,2010-Q2,830,-10.2
+council:Canterbury-Bankstown,Canterbury-Bankstown,2010-Q3,762,-26.6
+council:Canterbury-Bankstown,Canterbury-Bankstown,2010-Q4,745,-2.0
+council:Canterbury-Bankstown,Canterbury-Bankstown,2011-Q1,649,-0.7
+council:Canterbury-Bankstown,Canterbury-Bankstown,2011-Q2,762,-6.9
+council:Canterbury-Bankstown,Canterbury-Bankstown,2011-Q3,766,1.6
+council:Canterbury-Bankstown,Canterbury-Bankstown,2011-Q4,903,21.8
+council:Canterbury-Bankstown,Canterbury-Bankstown,2012-Q1,574,-10.9
+council:Canterbury-Bankstown,Canterbury-Bankstown,2012-Q2,708,-8.1
+council:Canterbury-Bankstown,Canterbury-Bankstown,2012-Q3,727,-4.3
+council:Canterbury-Bankstown,Canterbury-Bankstown,2012-Q4,826,-12.2
+council:Canterbury-Bankstown,Canterbury-Bankstown,2013-Q1,688,17.6
+council:Canterbury-Bankstown,Canterbury-Bankstown,2013-Q2,883,27.0
+council:Canterbury-Bankstown,Canterbury-Bankstown,2013-Q3,938,23.8
+council:Canterbury-Bankstown,Canterbury-Bankstown,2013-Q4,1060,28.2
+council:Canterbury-Bankstown,Canterbury-Bankstown,2014-Q1,762,5.7
+council:Canterbury-Bankstown,Canterbury-Bankstown,2014-Q2,926,2.7
+council:Canterbury-Bankstown,Canterbury-Bankstown,2014-Q3,893,-9.7
+council:Canterbury-Bankstown,Canterbury-Bankstown,2014-Q4,964,-11.1
+council:Canterbury-Bankstown,Canterbury-Bankstown,2015-Q1,778,-2.6
+council:Canterbury-Bankstown,Canterbury-Bankstown,2015-Q2,860,-14.6
+council:Canterbury-Bankstown,Canterbury-Bankstown,2015-Q3,898,5.4
+council:Canterbury-Bankstown,Canterbury-Bankstown,2015-Q4,775,-17.7
+council:Canterbury-Bankstown,Canterbury-Bankstown,2016-Q1,615,-16.3
+council:Canterbury-Bankstown,Canterbury-Bankstown,2016-Q2,781,-4.5
+council:Canterbury-Bankstown,Canterbury-Bankstown,2016-Q3,724,-21.0
+council:Canterbury-Bankstown,Canterbury-Bankstown,2016-Q4,879,14.2
+council:Canterbury-Bankstown,Canterbury-Bankstown,2017-Q1,623,1.3
+council:Canterbury-Bankstown,Canterbury-Bankstown,2017-Q2,763,-1.7
+council:Canterbury-Bankstown,Canterbury-Bankstown,2017-Q3,683,-4.7
+council:Canterbury-Bankstown,Canterbury-Bankstown,2017-Q4,703,-16.9
+council:Canterbury-Bankstown,Canterbury-Bankstown,2018-Q1,550,-7.6
+council:Canterbury-Bankstown,Canterbury-Bankstown,2018-Q2,614,-18.1
+council:Canterbury-Bankstown,Canterbury-Bankstown,2018-Q3,524,-19.2
+council:Canterbury-Bankstown,Canterbury-Bankstown,2018-Q4,509,-26.1
+council:Canterbury-Bankstown,Canterbury-Bankstown,2019-Q1,453,-15.6
+council:Canterbury-Bankstown,Canterbury-Bankstown,2019-Q2,570,-1.6
+council:Canterbury-Bankstown,Canterbury-Bankstown,2019-Q3,658,30.7
+council:Canterbury-Bankstown,Canterbury-Bankstown,2019-Q4,780,57.1
+council:Canterbury-Bankstown,Canterbury-Bankstown,2020-Q1,480,6.9
+council:Canterbury-Bankstown,Canterbury-Bankstown,2020-Q2,514,-10.3
+council:Canterbury-Bankstown,Canterbury-Bankstown,2020-Q3,724,9.4
+council:Canterbury-Bankstown,Canterbury-Bankstown,2020-Q4,777,-2.1
+council:Canterbury-Bankstown,Canterbury-Bankstown,2021-Q1,797,63.8
+council:Canterbury-Bankstown,Canterbury-Bankstown,2021-Q2,1055,104.9
+council:Canterbury-Bankstown,Canterbury-Bankstown,2021-Q3,817,10.7
+council:Canterbury-Bankstown,Canterbury-Bankstown,2021-Q4,1037,33.2
+council:Canterbury-Bankstown,Canterbury-Bankstown,2022-Q1,691,-11.7
+council:Canterbury-Bankstown,Canterbury-Bankstown,2022-Q2,750,-28.9
+council:Canterbury-Bankstown,Canterbury-Bankstown,2022-Q3,675,-16.7
+council:Canterbury-Bankstown,Canterbury-Bankstown,2022-Q4,681,-37.4
+council:Canterbury-Bankstown,Canterbury-Bankstown,2023-Q1,529,-23.7
+council:Canterbury-Bankstown,Canterbury-Bankstown,2023-Q2,779,1.0
+council:Canterbury-Bankstown,Canterbury-Bankstown,2023-Q3,836,22.0
+council:Canterbury-Bankstown,Canterbury-Bankstown,2023-Q4,771,18.6
+council:Canterbury-Bankstown,Canterbury-Bankstown,2024-Q1,655,21.3
+council:Canterbury-Bankstown,Canterbury-Bankstown,2024-Q2,816,7.8
+council:Canterbury-Bankstown,Canterbury-Bankstown,2024-Q3,817,0.3
+council:Canterbury-Bankstown,Canterbury-Bankstown,2024-Q4,844,6.1
+council:Canterbury-Bankstown,Canterbury-Bankstown,2025-Q1,620,-6.4
+council:Canterbury-Bankstown,Canterbury-Bankstown,2025-Q2,838,0.3
+council:Canterbury-Bankstown,Canterbury-Bankstown,2025-Q3,903,8.6
+council:Canterbury-Bankstown,Canterbury-Bankstown,2025-Q4,898,4.4
+council:Canterbury-Bankstown,Canterbury-Bankstown,2026-Q1,565,-11.4
+council:Canterbury-Bankstown,Canterbury-Bankstown,2026-Q2,609,-25.9
+council:Canterbury-Bankstown,Canterbury-Bankstown,2026-Q3,452,
+council:City of Parramatta,City of Parramatta,2002-Q1,659,
+council:City of Parramatta,City of Parramatta,2002-Q2,689,
+council:City of Parramatta,City of Parramatta,2002-Q3,617,
+council:City of Parramatta,City of Parramatta,2002-Q4,564,
+council:City of Parramatta,City of Parramatta,2003-Q1,555,
+council:City of Parramatta,City of Parramatta,2003-Q2,617,
+council:City of Parramatta,City of Parramatta,2003-Q3,618,
+council:City of Parramatta,City of Parramatta,2003-Q4,479,-8.2
+council:City of Parramatta,City of Parramatta,2004-Q1,396,-30.6
+council:City of Parramatta,City of Parramatta,2004-Q2,437,-22.5
+council:City of Parramatta,City of Parramatta,2004-Q3,355,-39.8
+council:City of Parramatta,City of Parramatta,2004-Q4,362,-22.4
+council:City of Parramatta,City of Parramatta,2005-Q1,340,-0.7
+council:City of Parramatta,City of Parramatta,2005-Q2,398,-5.1
+council:City of Parramatta,City of Parramatta,2005-Q3,374,10.3
+council:City of Parramatta,City of Parramatta,2005-Q4,376,10.5
+council:City of Parramatta,City of Parramatta,2006-Q1,373,16.6
+council:City of Parramatta,City of Parramatta,2006-Q2,447,13.8
+council:City of Parramatta,City of Parramatta,2006-Q3,397,5.7
+council:City of Parramatta,City of Parramatta,2006-Q4,377,0.6
+council:City of Parramatta,City of Parramatta,2007-Q1,421,8.0
+council:City of Parramatta,City of Parramatta,2007-Q2,560,24.7
+council:City of Parramatta,City of Parramatta,2007-Q3,521,29.3
+council:City of Parramatta,City of Parramatta,2007-Q4,507,34.5
+council:City of Parramatta,City of Parramatta,2008-Q1,370,-4.0
+council:City of Parramatta,City of Parramatta,2008-Q2,407,-18.8
+council:City of Parramatta,City of Parramatta,2008-Q3,426,-15.6
+council:City of Parramatta,City of Parramatta,2008-Q4,387,-17.2
+council:City of Parramatta,City of Parramatta,2009-Q1,413,10.7
+council:City of Parramatta,City of Parramatta,2009-Q2,530,23.9
+council:City of Parramatta,City of Parramatta,2009-Q3,535,18.8
+council:City of Parramatta,City of Parramatta,2009-Q4,466,19.7
+council:City of Parramatta,City of Parramatta,2010-Q1,406,-5.7
+council:City of Parramatta,City of Parramatta,2010-Q2,464,-12.8
+council:City of Parramatta,City of Parramatta,2010-Q3,465,-11.2
+council:City of Parramatta,City of Parramatta,2010-Q4,459,-5.0
+council:City of Parramatta,City of Parramatta,2011-Q1,408,5.1
+council:City of Parramatta,City of Parramatta,2011-Q2,426,-5.3
+council:City of Parramatta,City of Parramatta,2011-Q3,386,-15.8
+council:City of Parramatta,City of Parramatta,2011-Q4,499,10.1
+council:City of Parramatta,City of Parramatta,2012-Q1,340,-19.6
+council:City of Parramatta,City of Parramatta,2012-Q2,406,-5.1
+council:City of Parramatta,City of Parramatta,2012-Q3,451,20.2
+council:City of Parramatta,City of Parramatta,2012-Q4,491,-4.8
+council:City of Parramatta,City of Parramatta,2013-Q1,417,16.9
+council:City of Parramatta,City of Parramatta,2013-Q2,483,16.6
+council:City of Parramatta,City of Parramatta,2013-Q3,522,12.9
+council:City of Parramatta,City of Parramatta,2013-Q4,614,25.1
+council:City of Parramatta,City of Parramatta,2014-Q1,519,26.9
+council:City of Parramatta,City of Parramatta,2014-Q2,573,8.9
+council:City of Parramatta,City of Parramatta,2014-Q3,532,-8.4
+council:City of Parramatta,City of Parramatta,2014-Q4,590,-7.5
+council:City of Parramatta,City of Parramatta,2015-Q1,446,-14.6
+council:City of Parramatta,City of Parramatta,2015-Q2,479,-13.9
+council:City of Parramatta,City of Parramatta,2015-Q3,577,13.2
+council:City of Parramatta,City of Parramatta,2015-Q4,434,-23.9
+council:City of Parramatta,City of Parramatta,2016-Q1,370,-15.5
+council:City of Parramatta,City of Parramatta,2016-Q2,403,-15.4
+council:City of Parramatta,City of Parramatta,2016-Q3,387,-31.7
+council:City of Parramatta,City of Parramatta,2016-Q4,465,7.3
+council:City of Parramatta,City of Parramatta,2017-Q1,361,-0.6
+council:City of Parramatta,City of Parramatta,2017-Q2,417,-0.3
+council:City of Parramatta,City of Parramatta,2017-Q3,368,-7.0
+council:City of Parramatta,City of Parramatta,2017-Q4,341,-28.5
+council:City of Parramatta,City of Parramatta,2018-Q1,270,-25.4
+council:City of Parramatta,City of Parramatta,2018-Q2,357,-10.1
+council:City of Parramatta,City of Parramatta,2018-Q3,293,-13.8
+council:City of Parramatta,City of Parramatta,2018-Q4,280,-10.9
+council:City of Parramatta,City of Parramatta,2019-Q1,257,-0.4
+council:City of Parramatta,City of Parramatta,2019-Q2,340,3.9
+council:City of Parramatta,City of Parramatta,2019-Q3,373,35.0
+council:City of Parramatta,City of Parramatta,2019-Q4,453,58.0
+council:City of Parramatta,City of Parramatta,2020-Q1,305,21.4
+council:City of Parramatta,City of Parramatta,2020-Q2,290,-18.3
+council:City of Parramatta,City of Parramatta,2020-Q3,405,6.8
+council:City of Parramatta,City of Parramatta,2020-Q4,512,13.5
+council:City of Parramatta,City of Parramatta,2021-Q1,462,44.7
+council:City of Parramatta,City of Parramatta,2021-Q2,550,89.7
+council:City of Parramatta,City of Parramatta,2021-Q3,459,13.7
+council:City of Parramatta,City of Parramatta,2021-Q4,555,9.1
+council:City of Parramatta,City of Parramatta,2022-Q1,368,-15.6
+council:City of Parramatta,City of Parramatta,2022-Q2,395,-25.3
+council:City of Parramatta,City of Parramatta,2022-Q3,373,-18.3
+council:City of Parramatta,City of Parramatta,2022-Q4,385,-31.6
+council:City of Parramatta,City of Parramatta,2023-Q1,305,-23.1
+council:City of Parramatta,City of Parramatta,2023-Q2,390,-5.1
+council:City of Parramatta,City of Parramatta,2023-Q3,420,11.1
+council:City of Parramatta,City of Parramatta,2023-Q4,445,16.8
+council:City of Parramatta,City of Parramatta,2024-Q1,403,39.3
+council:City of Parramatta,City of Parramatta,2024-Q2,402,3.7
+council:City of Parramatta,City of Parramatta,2024-Q3,407,-3.8
+council:City of Parramatta,City of Parramatta,2024-Q4,428,-1.0
+council:City of Parramatta,City of Parramatta,2025-Q1,343,-17.2
+council:City of Parramatta,City of Parramatta,2025-Q2,463,18.3
+council:City of Parramatta,City of Parramatta,2025-Q3,497,28.2
+council:City of Parramatta,City of Parramatta,2025-Q4,470,6.7
+council:City of Parramatta,City of Parramatta,2026-Q1,318,-6.8
+council:City of Parramatta,City of Parramatta,2026-Q2,333,-27.4
+council:City of Parramatta,City of Parramatta,2026-Q3,253,
+council:City of Sydney,City of Sydney,2002-Q1,280,
+council:City of Sydney,City of Sydney,2002-Q2,379,
+council:City of Sydney,City of Sydney,2002-Q3,320,
+council:City of Sydney,City of Sydney,2002-Q4,305,
+council:City of Sydney,City of Sydney,2003-Q1,203,
+council:City of Sydney,City of Sydney,2003-Q2,296,
+council:City of Sydney,City of Sydney,2003-Q3,304,
+council:City of Sydney,City of Sydney,2003-Q4,264,-14.6
+council:City of Sydney,City of Sydney,2004-Q1,181,-4.8
+council:City of Sydney,City of Sydney,2004-Q2,233,-17.4
+council:City of Sydney,City of Sydney,2004-Q3,180,-34.6
+council:City of Sydney,City of Sydney,2004-Q4,234,-12.0
+council:City of Sydney,City of Sydney,2005-Q1,162,-12.9
+council:City of Sydney,City of Sydney,2005-Q2,222,-10.8
+council:City of Sydney,City of Sydney,2005-Q3,211,15.5
+council:City of Sydney,City of Sydney,2005-Q4,265,25.1
+council:City of Sydney,City of Sydney,2006-Q1,175,9.9
+council:City of Sydney,City of Sydney,2006-Q2,238,18.1
+council:City of Sydney,City of Sydney,2006-Q3,211,5.0
+council:City of Sydney,City of Sydney,2006-Q4,270,0.0
+council:City of Sydney,City of Sydney,2007-Q1,212,29.3
+council:City of Sydney,City of Sydney,2007-Q2,314,31.2
+council:City of Sydney,City of Sydney,2007-Q3,273,30.3
+council:City of Sydney,City of Sydney,2007-Q4,312,20.9
+council:City of Sydney,City of Sydney,2008-Q1,156,-15.7
+council:City of Sydney,City of Sydney,2008-Q2,265,-14.2
+council:City of Sydney,City of Sydney,2008-Q3,229,-13.9
+council:City of Sydney,City of Sydney,2008-Q4,195,-37.0
+council:City of Sydney,City of Sydney,2009-Q1,148,-14.5
+council:City of Sydney,City of Sydney,2009-Q2,248,-8.7
+council:City of Sydney,City of Sydney,2009-Q3,260,12.3
+council:City of Sydney,City of Sydney,2009-Q4,248,22.5
+council:City of Sydney,City of Sydney,2010-Q1,201,37.1
+council:City of Sydney,City of Sydney,2010-Q2,271,11.8
+council:City of Sydney,City of Sydney,2010-Q3,246,-3.0
+council:City of Sydney,City of Sydney,2010-Q4,283,19.3
+council:City of Sydney,City of Sydney,2011-Q1,188,1.2
+council:City of Sydney,City of Sydney,2011-Q2,249,-3.6
+council:City of Sydney,City of Sydney,2011-Q3,208,-15.2
+council:City of Sydney,City of Sydney,2011-Q4,206,-27.1
+council:City of Sydney,City of Sydney,2012-Q1,183,-3.5
+council:City of Sydney,City of Sydney,2012-Q2,198,-26.1
+council:City of Sydney,City of Sydney,2012-Q3,205,0.5
+council:City of Sydney,City of Sydney,2012-Q4,230,2.1
+council:City of Sydney,City of Sydney,2013-Q1,152,-18.1
+council:City of Sydney,City of Sydney,2013-Q2,231,19.3
+council:City of Sydney,City of Sydney,2013-Q3,216,1.5
+council:City of Sydney,City of Sydney,2013-Q4,324,47.0
+council:City of Sydney,City of Sydney,2014-Q1,184,15.4
+council:City of Sydney,City of Sydney,2014-Q2,261,14.8
+council:City of Sydney,City of Sydney,2014-Q3,222,5.0
+council:City of Sydney,City of Sydney,2014-Q4,264,-16.5
+council:City of Sydney,City of Sydney,2015-Q1,191,7.6
+council:City of Sydney,City of Sydney,2015-Q2,226,-19.9
+council:City of Sydney,City of Sydney,2015-Q3,250,-2.4
+council:City of Sydney,City of Sydney,2015-Q4,255,-8.2
+council:City of Sydney,City of Sydney,2016-Q1,168,-16.0
+council:City of Sydney,City of Sydney,2016-Q2,227,4.1
+council:City of Sydney,City of Sydney,2016-Q3,212,-12.3
+council:City of Sydney,City of Sydney,2016-Q4,217,-18.4
+council:City of Sydney,City of Sydney,2017-Q1,140,-11.3
+council:City of Sydney,City of Sydney,2017-Q2,191,-10.9
+council:City of Sydney,City of Sydney,2017-Q3,228,9.5
+council:City of Sydney,City of Sydney,2017-Q4,192,-4.4
+council:City of Sydney,City of Sydney,2018-Q1,152,7.9
+council:City of Sydney,City of Sydney,2018-Q2,188,-7.3
+council:City of Sydney,City of Sydney,2018-Q3,152,-28.6
+council:City of Sydney,City of Sydney,2018-Q4,185,-2.3
+council:City of Sydney,City of Sydney,2019-Q1,128,-11.8
+council:City of Sydney,City of Sydney,2019-Q2,168,-4.8
+council:City of Sydney,City of Sydney,2019-Q3,205,39.3
+council:City of Sydney,City of Sydney,2019-Q4,215,19.4
+council:City of Sydney,City of Sydney,2020-Q1,153,15.0
+council:City of Sydney,City of Sydney,2020-Q2,181,6.3
+council:City of Sydney,City of Sydney,2020-Q3,209,4.6
+council:City of Sydney,City of Sydney,2020-Q4,256,21.7
+council:City of Sydney,City of Sydney,2021-Q1,245,71.7
+council:City of Sydney,City of Sydney,2021-Q2,239,35.7
+council:City of Sydney,City of Sydney,2021-Q3,294,37.7
+council:City of Sydney,City of Sydney,2021-Q4,295,13.4
+council:City of Sydney,City of Sydney,2022-Q1,203,-19.0
+council:City of Sydney,City of Sydney,2022-Q2,220,-8.3
+council:City of Sydney,City of Sydney,2022-Q3,197,-32.0
+council:City of Sydney,City of Sydney,2022-Q4,216,-29.3
+council:City of Sydney,City of Sydney,2023-Q1,139,-35.4
+council:City of Sydney,City of Sydney,2023-Q2,197,-11.0
+council:City of Sydney,City of Sydney,2023-Q3,193,-5.2
+council:City of Sydney,City of Sydney,2023-Q4,219,7.1
+council:City of Sydney,City of Sydney,2024-Q1,179,35.5
+council:City of Sydney,City of Sydney,2024-Q2,226,13.4
+council:City of Sydney,City of Sydney,2024-Q3,211,9.4
+council:City of Sydney,City of Sydney,2024-Q4,211,-6.6
+council:City of Sydney,City of Sydney,2025-Q1,178,-6.5
+council:City of Sydney,City of Sydney,2025-Q2,224,-3.3
+council:City of Sydney,City of Sydney,2025-Q3,244,19.2
+council:City of Sydney,City of Sydney,2025-Q4,250,19.2
+council:City of Sydney,City of Sydney,2026-Q1,180,12.1
+council:City of Sydney,City of Sydney,2026-Q2,200,-5.9
+council:City of Sydney,City of Sydney,2026-Q3,141,
+council:Cumberland,Cumberland,2002-Q1,634,
+council:Cumberland,Cumberland,2002-Q2,713,
+council:Cumberland,Cumberland,2002-Q3,692,
+council:Cumberland,Cumberland,2002-Q4,597,
+council:Cumberland,Cumberland,2003-Q1,519,
+council:Cumberland,Cumberland,2003-Q2,617,
+council:Cumberland,Cumberland,2003-Q3,676,
+council:Cumberland,Cumberland,2003-Q4,516,-6.8
+council:Cumberland,Cumberland,2004-Q1,341,-24.5
+council:Cumberland,Cumberland,2004-Q2,470,-15.1
+council:Cumberland,Cumberland,2004-Q3,363,-40.4
+council:Cumberland,Cumberland,2004-Q4,392,-24.1
+council:Cumberland,Cumberland,2005-Q1,314,-7.8
+council:Cumberland,Cumberland,2005-Q2,380,-22.3
+council:Cumberland,Cumberland,2005-Q3,401,8.8
+council:Cumberland,Cumberland,2005-Q4,379,5.3
+council:Cumberland,Cumberland,2006-Q1,366,22.8
+council:Cumberland,Cumberland,2006-Q2,389,15.1
+council:Cumberland,Cumberland,2006-Q3,403,2.2
+council:Cumberland,Cumberland,2006-Q4,414,11.2
+council:Cumberland,Cumberland,2007-Q1,428,18.9
+council:Cumberland,Cumberland,2007-Q2,552,37.7
+council:Cumberland,Cumberland,2007-Q3,517,26.0
+council:Cumberland,Cumberland,2007-Q4,445,8.0
+council:Cumberland,Cumberland,2008-Q1,433,7.1
+council:Cumberland,Cumberland,2008-Q2,415,-21.9
+council:Cumberland,Cumberland,2008-Q3,468,-5.9
+council:Cumberland,Cumberland,2008-Q4,464,4.9
+council:Cumberland,Cumberland,2009-Q1,498,4.9
+council:Cumberland,Cumberland,2009-Q2,589,29.6
+council:Cumberland,Cumberland,2009-Q3,653,24.0
+council:Cumberland,Cumberland,2009-Q4,496,-6.3
+council:Cumberland,Cumberland,2010-Q1,445,-16.2
+council:Cumberland,Cumberland,2010-Q2,605,-2.8
+council:Cumberland,Cumberland,2010-Q3,469,-26.4
+council:Cumberland,Cumberland,2010-Q4,505,13.5
+council:Cumberland,Cumberland,2011-Q1,374,-5.9
+council:Cumberland,Cumberland,2011-Q2,484,-8.9
+council:Cumberland,Cumberland,2011-Q3,533,20.0
+council:Cumberland,Cumberland,2011-Q4,623,26.7
+council:Cumberland,Cumberland,2012-Q1,362,-4.2
+council:Cumberland,Cumberland,2012-Q2,469,-9.5
+council:Cumberland,Cumberland,2012-Q3,495,-9.5
+council:Cumberland,Cumberland,2012-Q4,462,-27.3
+council:Cumberland,Cumberland,2013-Q1,447,13.1
+council:Cumberland,Cumberland,2013-Q2,547,20.5
+council:Cumberland,Cumberland,2013-Q3,542,14.5
+council:Cumberland,Cumberland,2013-Q4,619,32.8
+council:Cumberland,Cumberland,2014-Q1,472,14.0
+council:Cumberland,Cumberland,2014-Q2,575,4.8
+council:Cumberland,Cumberland,2014-Q3,533,-7.1
+council:Cumberland,Cumberland,2014-Q4,588,-6.8
+council:Cumberland,Cumberland,2015-Q1,470,-2.9
+council:Cumberland,Cumberland,2015-Q2,509,-11.1
+council:Cumberland,Cumberland,2015-Q3,512,-0.9
+council:Cumberland,Cumberland,2015-Q4,487,-18.4
+council:Cumberland,Cumberland,2016-Q1,344,-27.1
+council:Cumberland,Cumberland,2016-Q2,404,-20.0
+council:Cumberland,Cumberland,2016-Q3,408,-23.5
+council:Cumberland,Cumberland,2016-Q4,428,-10.7
+council:Cumberland,Cumberland,2017-Q1,363,10.6
+council:Cumberland,Cumberland,2017-Q2,403,2.5
+council:Cumberland,Cumberland,2017-Q3,430,8.1
+council:Cumberland,Cumberland,2017-Q4,370,-10.1
+council:Cumberland,Cumberland,2018-Q1,274,-23.5
+council:Cumberland,Cumberland,2018-Q2,340,-14.9
+council:Cumberland,Cumberland,2018-Q3,263,-33.2
+council:Cumberland,Cumberland,2018-Q4,260,-29.5
+council:Cumberland,Cumberland,2019-Q1,257,-8.9
+council:Cumberland,Cumberland,2019-Q2,307,-5.4
+council:Cumberland,Cumberland,2019-Q3,359,37.6
+council:Cumberland,Cumberland,2019-Q4,396,61.1
+council:Cumberland,Cumberland,2020-Q1,302,27.9
+council:Cumberland,Cumberland,2020-Q2,278,-12.5
+council:Cumberland,Cumberland,2020-Q3,354,-2.9
+council:Cumberland,Cumberland,2020-Q4,451,9.1
+council:Cumberland,Cumberland,2021-Q1,403,30.1
+council:Cumberland,Cumberland,2021-Q2,599,118.5
+council:Cumberland,Cumberland,2021-Q3,405,12.9
+council:Cumberland,Cumberland,2021-Q4,602,27.9
+council:Cumberland,Cumberland,2022-Q1,431,4.5
+council:Cumberland,Cumberland,2022-Q2,426,-31.3
+council:Cumberland,Cumberland,2022-Q3,359,-11.1
+council:Cumberland,Cumberland,2022-Q4,343,-40.8
+council:Cumberland,Cumberland,2023-Q1,336,-23.7
+council:Cumberland,Cumberland,2023-Q2,426,2.1
+council:Cumberland,Cumberland,2023-Q3,488,36.1
+council:Cumberland,Cumberland,2023-Q4,446,30.8
+council:Cumberland,Cumberland,2024-Q1,388,22.3
+council:Cumberland,Cumberland,2024-Q2,467,9.6
+council:Cumberland,Cumberland,2024-Q3,454,-6.4
+council:Cumberland,Cumberland,2024-Q4,438,-1.0
+council:Cumberland,Cumberland,2025-Q1,357,-6.5
+council:Cumberland,Cumberland,2025-Q2,432,-6.9
+council:Cumberland,Cumberland,2025-Q3,508,12.6
+council:Cumberland,Cumberland,2025-Q4,478,6.3
+council:Cumberland,Cumberland,2026-Q1,347,-6.4
+council:Cumberland,Cumberland,2026-Q2,311,-25.9
+council:Cumberland,Cumberland,2026-Q3,230,
+council:Fairfield,Fairfield,2002-Q1,769,
+council:Fairfield,Fairfield,2002-Q2,794,
+council:Fairfield,Fairfield,2002-Q3,776,
+council:Fairfield,Fairfield,2002-Q4,634,
+council:Fairfield,Fairfield,2003-Q1,500,
+council:Fairfield,Fairfield,2003-Q2,640,
+council:Fairfield,Fairfield,2003-Q3,791,
+council:Fairfield,Fairfield,2003-Q4,546,12.2
+council:Fairfield,Fairfield,2004-Q1,383,-17.8
+council:Fairfield,Fairfield,2004-Q2,505,-16.3
+council:Fairfield,Fairfield,2004-Q3,396,-49.0
+council:Fairfield,Fairfield,2004-Q4,384,-35.7
+council:Fairfield,Fairfield,2005-Q1,345,-6.0
+council:Fairfield,Fairfield,2005-Q2,346,-27.5
+council:Fairfield,Fairfield,2005-Q3,422,7.4
+council:Fairfield,Fairfield,2005-Q4,388,10.9
+council:Fairfield,Fairfield,2006-Q1,365,7.8
+council:Fairfield,Fairfield,2006-Q2,438,27.5
+council:Fairfield,Fairfield,2006-Q3,412,0.5
+council:Fairfield,Fairfield,2006-Q4,402,8.9
+council:Fairfield,Fairfield,2007-Q1,399,9.1
+council:Fairfield,Fairfield,2007-Q2,445,3.0
+council:Fairfield,Fairfield,2007-Q3,410,0.5
+council:Fairfield,Fairfield,2007-Q4,467,18.0
+council:Fairfield,Fairfield,2008-Q1,363,-0.6
+council:Fairfield,Fairfield,2008-Q2,408,-4.6
+council:Fairfield,Fairfield,2008-Q3,461,12.3
+council:Fairfield,Fairfield,2008-Q4,515,8.5
+council:Fairfield,Fairfield,2009-Q1,563,43.9
+council:Fairfield,Fairfield,2009-Q2,572,32.7
+council:Fairfield,Fairfield,2009-Q3,655,38.5
+council:Fairfield,Fairfield,2009-Q4,484,-12.6
+council:Fairfield,Fairfield,2010-Q1,418,-27.9
+council:Fairfield,Fairfield,2010-Q2,487,-11.3
+council:Fairfield,Fairfield,2010-Q3,481,-27.3
+council:Fairfield,Fairfield,2010-Q4,452,-4.3
+council:Fairfield,Fairfield,2011-Q1,393,-1.1
+council:Fairfield,Fairfield,2011-Q2,453,-11.9
+council:Fairfield,Fairfield,2011-Q3,448,-6.7
+council:Fairfield,Fairfield,2011-Q4,603,36.8
+council:Fairfield,Fairfield,2012-Q1,347,-11.3
+council:Fairfield,Fairfield,2012-Q2,435,-4.4
+council:Fairfield,Fairfield,2012-Q3,442,0.2
+council:Fairfield,Fairfield,2012-Q4,441,-29.8
+council:Fairfield,Fairfield,2013-Q1,365,4.8
+council:Fairfield,Fairfield,2013-Q2,525,29.9
+council:Fairfield,Fairfield,2013-Q3,488,13.9
+council:Fairfield,Fairfield,2013-Q4,514,24.4
+council:Fairfield,Fairfield,2014-Q1,381,4.2
+council:Fairfield,Fairfield,2014-Q2,551,2.0
+council:Fairfield,Fairfield,2014-Q3,467,-4.3
+council:Fairfield,Fairfield,2014-Q4,470,-11.2
+council:Fairfield,Fairfield,2015-Q1,374,-0.3
+council:Fairfield,Fairfield,2015-Q2,485,-13.8
+council:Fairfield,Fairfield,2015-Q3,480,2.5
+council:Fairfield,Fairfield,2015-Q4,378,-20.2
+council:Fairfield,Fairfield,2016-Q1,315,-16.3
+council:Fairfield,Fairfield,2016-Q2,412,-14.0
+council:Fairfield,Fairfield,2016-Q3,424,-16.4
+council:Fairfield,Fairfield,2016-Q4,417,12.5
+council:Fairfield,Fairfield,2017-Q1,308,0.0
+council:Fairfield,Fairfield,2017-Q2,350,-13.6
+council:Fairfield,Fairfield,2017-Q3,388,-6.4
+council:Fairfield,Fairfield,2017-Q4,379,-7.3
+council:Fairfield,Fairfield,2018-Q1,285,-7.7
+council:Fairfield,Fairfield,2018-Q2,334,-7.0
+council:Fairfield,Fairfield,2018-Q3,268,-27.2
+council:Fairfield,Fairfield,2018-Q4,253,-34.1
+council:Fairfield,Fairfield,2019-Q1,221,-22.3
+council:Fairfield,Fairfield,2019-Q2,303,-5.2
+council:Fairfield,Fairfield,2019-Q3,351,31.5
+council:Fairfield,Fairfield,2019-Q4,371,44.9
+council:Fairfield,Fairfield,2020-Q1,264,20.4
+council:Fairfield,Fairfield,2020-Q2,262,-15.2
+council:Fairfield,Fairfield,2020-Q3,353,1.2
+council:Fairfield,Fairfield,2020-Q4,452,22.8
+council:Fairfield,Fairfield,2021-Q1,395,37.5
+council:Fairfield,Fairfield,2021-Q2,511,98.0
+council:Fairfield,Fairfield,2021-Q3,354,-3.2
+council:Fairfield,Fairfield,2021-Q4,488,6.2
+council:Fairfield,Fairfield,2022-Q1,387,8.5
+council:Fairfield,Fairfield,2022-Q2,403,-20.7
+council:Fairfield,Fairfield,2022-Q3,371,9.1
+council:Fairfield,Fairfield,2022-Q4,368,-22.6
+council:Fairfield,Fairfield,2023-Q1,293,-24.3
+council:Fairfield,Fairfield,2023-Q2,402,0.8
+council:Fairfield,Fairfield,2023-Q3,423,15.0
+council:Fairfield,Fairfield,2023-Q4,421,17.7
+council:Fairfield,Fairfield,2024-Q1,342,14.3
+council:Fairfield,Fairfield,2024-Q2,428,6.7
+council:Fairfield,Fairfield,2024-Q3,442,2.4
+council:Fairfield,Fairfield,2024-Q4,444,5.7
+council:Fairfield,Fairfield,2025-Q1,333,-1.6
+council:Fairfield,Fairfield,2025-Q2,407,-7.5
+council:Fairfield,Fairfield,2025-Q3,521,17.9
+council:Fairfield,Fairfield,2025-Q4,461,-1.6
+council:Fairfield,Fairfield,2026-Q1,330,0.0
+council:Fairfield,Fairfield,2026-Q2,303,-22.9
+council:Fairfield,Fairfield,2026-Q3,227,
+council:Georges River,Georges River,2002-Q1,401,
+council:Georges River,Georges River,2002-Q2,436,
+council:Georges River,Georges River,2002-Q3,437,
+council:Georges River,Georges River,2002-Q4,443,
+council:Georges River,Georges River,2003-Q1,326,
+council:Georges River,Georges River,2003-Q2,432,
+council:Georges River,Georges River,2003-Q3,458,
+council:Georges River,Georges River,2003-Q4,340,-19.4
+council:Georges River,Georges River,2004-Q1,225,-34.4
+council:Georges River,Georges River,2004-Q2,302,-26.8
+council:Georges River,Georges River,2004-Q3,250,-42.6
+council:Georges River,Georges River,2004-Q4,243,-28.1
+council:Georges River,Georges River,2005-Q1,220,4.9
+council:Georges River,Georges River,2005-Q2,259,-14.8
+council:Georges River,Georges River,2005-Q3,304,15.8
+council:Georges River,Georges River,2005-Q4,302,33.5
+council:Georges River,Georges River,2006-Q1,262,20.9
+council:Georges River,Georges River,2006-Q2,330,34.7
+council:Georges River,Georges River,2006-Q3,283,-0.4
+council:Georges River,Georges River,2006-Q4,301,-0.4
+council:Georges River,Georges River,2007-Q1,284,15.4
+council:Georges River,Georges River,2007-Q2,344,0.7
+council:Georges River,Georges River,2007-Q3,353,10.2
+council:Georges River,Georges River,2007-Q4,365,20.2
+council:Georges River,Georges River,2008-Q1,258,-2.9
+council:Georges River,Georges River,2008-Q2,325,-2.0
+council:Georges River,Georges River,2008-Q3,324,4.6
+council:Georges River,Georges River,2008-Q4,290,-17.5
+council:Georges River,Georges River,2009-Q1,297,9.0
+council:Georges River,Georges River,2009-Q2,385,18.9
+council:Georges River,Georges River,2009-Q3,428,30.3
+council:Georges River,Georges River,2009-Q4,409,37.3
+council:Georges River,Georges River,2010-Q1,300,-5.1
+council:Georges River,Georges River,2010-Q2,368,-5.8
+council:Georges River,Georges River,2010-Q3,306,-25.1
+council:Georges River,Georges River,2010-Q4,343,-10.1
+council:Georges River,Georges River,2011-Q1,257,-3.3
+council:Georges River,Georges River,2011-Q2,297,-18.7
+council:Georges River,Georges River,2011-Q3,312,-1.4
+council:Georges River,Georges River,2011-Q4,323,-6.2
+council:Georges River,Georges River,2012-Q1,256,-2.1
+council:Georges River,Georges River,2012-Q2,287,2.6
+council:Georges River,Georges River,2012-Q3,287,-4.6
+council:Georges River,Georges River,2012-Q4,350,5.6
+council:Georges River,Georges River,2013-Q1,286,10.1
+council:Georges River,Georges River,2013-Q2,340,18.0
+council:Georges River,Georges River,2013-Q3,403,27.8
+council:Georges River,Georges River,2013-Q4,433,21.4
+council:Georges River,Georges River,2014-Q1,313,10.0
+council:Georges River,Georges River,2014-Q2,368,3.7
+council:Georges River,Georges River,2014-Q3,364,-7.8
+council:Georges River,Georges River,2014-Q4,426,-2.6
+council:Georges River,Georges River,2015-Q1,290,-8.7
+council:Georges River,Georges River,2015-Q2,324,-12.6
+council:Georges River,Georges River,2015-Q3,350,0.0
+council:Georges River,Georges River,2015-Q4,315,-23.9
+council:Georges River,Georges River,2016-Q1,219,-27.4
+council:Georges River,Georges River,2016-Q2,307,-8.6
+council:Georges River,Georges River,2016-Q3,285,-27.4
+council:Georges River,Georges River,2016-Q4,358,5.9
+council:Georges River,Georges River,2017-Q1,225,8.7
+council:Georges River,Georges River,2017-Q2,298,-4.1
+council:Georges River,Georges River,2017-Q3,297,8.7
+council:Georges River,Georges River,2017-Q4,254,-27.7
+council:Georges River,Georges River,2018-Q1,190,-25.1
+council:Georges River,Georges River,2018-Q2,228,-21.2
+council:Georges River,Georges River,2018-Q3,240,-13.5
+council:Georges River,Georges River,2018-Q4,214,-8.2
+council:Georges River,Georges River,2019-Q1,168,0.0
+council:Georges River,Georges River,2019-Q2,225,3.5
+council:Georges River,Georges River,2019-Q3,264,14.7
+council:Georges River,Georges River,2019-Q4,343,56.2
+council:Georges River,Georges River,2020-Q1,202,25.5
+council:Georges River,Georges River,2020-Q2,191,-11.5
+council:Georges River,Georges River,2020-Q3,241,-8.0
+council:Georges River,Georges River,2020-Q4,337,-1.3
+council:Georges River,Georges River,2021-Q1,312,47.6
+council:Georges River,Georges River,2021-Q2,371,80.4
+council:Georges River,Georges River,2021-Q3,277,15.7
+council:Georges River,Georges River,2021-Q4,387,19.4
+council:Georges River,Georges River,2022-Q1,226,-25.0
+council:Georges River,Georges River,2022-Q2,276,-25.3
+council:Georges River,Georges River,2022-Q3,254,-10.2
+council:Georges River,Georges River,2022-Q4,258,-35.9
+council:Georges River,Georges River,2023-Q1,191,-17.4
+council:Georges River,Georges River,2023-Q2,263,0.8
+council:Georges River,Georges River,2023-Q3,275,9.7
+council:Georges River,Georges River,2023-Q4,288,11.4
+council:Georges River,Georges River,2024-Q1,251,36.8
+council:Georges River,Georges River,2024-Q2,301,13.2
+council:Georges River,Georges River,2024-Q3,273,-1.1
+council:Georges River,Georges River,2024-Q4,303,8.0
+council:Georges River,Georges River,2025-Q1,239,-3.8
+council:Georges River,Georges River,2025-Q2,327,4.2
+council:Georges River,Georges River,2025-Q3,314,15.5
+council:Georges River,Georges River,2025-Q4,324,3.9
+council:Georges River,Georges River,2026-Q1,196,-20.0
+council:Georges River,Georges River,2026-Q2,225,-28.5
+council:Georges River,Georges River,2026-Q3,145,
+council:Hawkesbury,Hawkesbury,2002-Q1,349,
+council:Hawkesbury,Hawkesbury,2002-Q2,400,
+council:Hawkesbury,Hawkesbury,2002-Q3,422,
+council:Hawkesbury,Hawkesbury,2002-Q4,288,
+council:Hawkesbury,Hawkesbury,2003-Q1,307,
+council:Hawkesbury,Hawkesbury,2003-Q2,323,
+council:Hawkesbury,Hawkesbury,2003-Q3,420,
+council:Hawkesbury,Hawkesbury,2003-Q4,289,0.0
+council:Hawkesbury,Hawkesbury,2004-Q1,225,-20.7
+council:Hawkesbury,Hawkesbury,2004-Q2,247,-26.5
+council:Hawkesbury,Hawkesbury,2004-Q3,207,-51.2
+council:Hawkesbury,Hawkesbury,2004-Q4,216,-25.4
+council:Hawkesbury,Hawkesbury,2005-Q1,180,-22.3
+council:Hawkesbury,Hawkesbury,2005-Q2,212,-17.3
+council:Hawkesbury,Hawkesbury,2005-Q3,218,3.9
+council:Hawkesbury,Hawkesbury,2005-Q4,223,10.4
+council:Hawkesbury,Hawkesbury,2006-Q1,203,17.8
+council:Hawkesbury,Hawkesbury,2006-Q2,219,12.8
+council:Hawkesbury,Hawkesbury,2006-Q3,204,-3.8
+council:Hawkesbury,Hawkesbury,2006-Q4,212,-3.5
+council:Hawkesbury,Hawkesbury,2007-Q1,190,-0.6
+council:Hawkesbury,Hawkesbury,2007-Q2,219,3.1
+council:Hawkesbury,Hawkesbury,2007-Q3,268,34.3
+council:Hawkesbury,Hawkesbury,2007-Q4,231,12.4
+council:Hawkesbury,Hawkesbury,2008-Q1,196,1.8
+council:Hawkesbury,Hawkesbury,2008-Q2,204,-6.5
+council:Hawkesbury,Hawkesbury,2008-Q3,190,-28.0
+council:Hawkesbury,Hawkesbury,2008-Q4,232,1.8
+council:Hawkesbury,Hawkesbury,2009-Q1,291,51.1
+council:Hawkesbury,Hawkesbury,2009-Q2,317,52.9
+council:Hawkesbury,Hawkesbury,2009-Q3,288,54.7
+council:Hawkesbury,Hawkesbury,2009-Q4,227,-5.9
+council:Hawkesbury,Hawkesbury,2010-Q1,201,-30.4
+council:Hawkesbury,Hawkesbury,2010-Q2,246,-22.0
+council:Hawkesbury,Hawkesbury,2010-Q3,233,-18.4
+council:Hawkesbury,Hawkesbury,2010-Q4,215,-4.3
+council:Hawkesbury,Hawkesbury,2011-Q1,180,-12.0
+council:Hawkesbury,Hawkesbury,2011-Q2,198,-17.5
+council:Hawkesbury,Hawkesbury,2011-Q3,215,-9.7
+council:Hawkesbury,Hawkesbury,2011-Q4,292,38.5
+council:Hawkesbury,Hawkesbury,2012-Q1,170,-3.7
+council:Hawkesbury,Hawkesbury,2012-Q2,188,-3.8
+council:Hawkesbury,Hawkesbury,2012-Q3,202,-4.6
+council:Hawkesbury,Hawkesbury,2012-Q4,199,-34.3
+council:Hawkesbury,Hawkesbury,2013-Q1,219,33.5
+council:Hawkesbury,Hawkesbury,2013-Q2,278,45.8
+council:Hawkesbury,Hawkesbury,2013-Q3,292,48.1
+council:Hawkesbury,Hawkesbury,2013-Q4,320,61.5
+council:Hawkesbury,Hawkesbury,2014-Q1,295,34.3
+council:Hawkesbury,Hawkesbury,2014-Q2,290,5.8
+council:Hawkesbury,Hawkesbury,2014-Q3,339,14.4
+council:Hawkesbury,Hawkesbury,2014-Q4,318,2.4
+council:Hawkesbury,Hawkesbury,2015-Q1,285,-10.4
+council:Hawkesbury,Hawkesbury,2015-Q2,318,6.6
+council:Hawkesbury,Hawkesbury,2015-Q3,315,-6.3
+council:Hawkesbury,Hawkesbury,2015-Q4,261,-18.3
+council:Hawkesbury,Hawkesbury,2016-Q1,225,-16.9
+council:Hawkesbury,Hawkesbury,2016-Q2,234,-26.5
+council:Hawkesbury,Hawkesbury,2016-Q3,273,-16.2
+council:Hawkesbury,Hawkesbury,2016-Q4,243,-6.9
+council:Hawkesbury,Hawkesbury,2017-Q1,222,-2.4
+council:Hawkesbury,Hawkesbury,2017-Q2,248,4.2
+council:Hawkesbury,Hawkesbury,2017-Q3,251,-8.0
+council:Hawkesbury,Hawkesbury,2017-Q4,199,-18.8
+council:Hawkesbury,Hawkesbury,2018-Q1,197,-9.9
+council:Hawkesbury,Hawkesbury,2018-Q2,201,-20.6
+council:Hawkesbury,Hawkesbury,2018-Q3,185,-24.5
+council:Hawkesbury,Hawkesbury,2018-Q4,161,-19.4
+council:Hawkesbury,Hawkesbury,2019-Q1,142,-24.7
+council:Hawkesbury,Hawkesbury,2019-Q2,198,6.8
+council:Hawkesbury,Hawkesbury,2019-Q3,251,40.5
+council:Hawkesbury,Hawkesbury,2019-Q4,254,62.0
+council:Hawkesbury,Hawkesbury,2020-Q1,186,27.0
+council:Hawkesbury,Hawkesbury,2020-Q2,227,9.5
+council:Hawkesbury,Hawkesbury,2020-Q3,291,15.6
+council:Hawkesbury,Hawkesbury,2020-Q4,326,25.1
+council:Hawkesbury,Hawkesbury,2021-Q1,338,70.7
+council:Hawkesbury,Hawkesbury,2021-Q2,337,44.0
+council:Hawkesbury,Hawkesbury,2021-Q3,319,1.4
+council:Hawkesbury,Hawkesbury,2021-Q4,354,-1.6
+council:Hawkesbury,Hawkesbury,2022-Q1,272,-20.2
+council:Hawkesbury,Hawkesbury,2022-Q2,214,-34.2
+council:Hawkesbury,Hawkesbury,2022-Q3,238,-22.8
+council:Hawkesbury,Hawkesbury,2022-Q4,196,-40.8
+council:Hawkesbury,Hawkesbury,2023-Q1,196,-24.1
+council:Hawkesbury,Hawkesbury,2023-Q2,226,4.1
+council:Hawkesbury,Hawkesbury,2023-Q3,258,8.6
+council:Hawkesbury,Hawkesbury,2023-Q4,247,26.6
+council:Hawkesbury,Hawkesbury,2024-Q1,227,12.2
+council:Hawkesbury,Hawkesbury,2024-Q2,274,20.1
+council:Hawkesbury,Hawkesbury,2024-Q3,303,13.8
+council:Hawkesbury,Hawkesbury,2024-Q4,280,16.1
+council:Hawkesbury,Hawkesbury,2025-Q1,271,21.3
+council:Hawkesbury,Hawkesbury,2025-Q2,291,11.4
+council:Hawkesbury,Hawkesbury,2025-Q3,320,13.6
+council:Hawkesbury,Hawkesbury,2025-Q4,354,28.8
+council:Hawkesbury,Hawkesbury,2026-Q1,255,-2.9
+council:Hawkesbury,Hawkesbury,2026-Q2,229,-19.4
+council:Hawkesbury,Hawkesbury,2026-Q3,150,
+council:Hornsby,Hornsby,2002-Q1,571,
+council:Hornsby,Hornsby,2002-Q2,628,
+council:Hornsby,Hornsby,2002-Q3,546,
+council:Hornsby,Hornsby,2002-Q4,511,
+council:Hornsby,Hornsby,2003-Q1,457,
+council:Hornsby,Hornsby,2003-Q2,531,
+council:Hornsby,Hornsby,2003-Q3,566,
+council:Hornsby,Hornsby,2003-Q4,420,-5.8
+council:Hornsby,Hornsby,2004-Q1,338,-33.9
+council:Hornsby,Hornsby,2004-Q2,369,-33.0
+council:Hornsby,Hornsby,2004-Q3,383,-26.4
+council:Hornsby,Hornsby,2004-Q4,333,-24.1
+council:Hornsby,Hornsby,2005-Q1,311,-12.2
+council:Hornsby,Hornsby,2005-Q2,376,4.9
+council:Hornsby,Hornsby,2005-Q3,417,0.0
+council:Hornsby,Hornsby,2005-Q4,412,25.6
+council:Hornsby,Hornsby,2006-Q1,363,28.3
+council:Hornsby,Hornsby,2006-Q2,387,12.3
+council:Hornsby,Hornsby,2006-Q3,374,3.7
+council:Hornsby,Hornsby,2006-Q4,387,8.0
+council:Hornsby,Hornsby,2007-Q1,424,24.1
+council:Hornsby,Hornsby,2007-Q2,498,29.8
+council:Hornsby,Hornsby,2007-Q3,449,18.0
+council:Hornsby,Hornsby,2007-Q4,425,11.7
+council:Hornsby,Hornsby,2008-Q1,306,-19.4
+council:Hornsby,Hornsby,2008-Q2,331,-28.6
+council:Hornsby,Hornsby,2008-Q3,336,-24.8
+council:Hornsby,Hornsby,2008-Q4,349,-14.6
+council:Hornsby,Hornsby,2009-Q1,389,24.8
+council:Hornsby,Hornsby,2009-Q2,465,32.5
+council:Hornsby,Hornsby,2009-Q3,484,39.9
+council:Hornsby,Hornsby,2009-Q4,412,14.1
+council:Hornsby,Hornsby,2010-Q1,370,-5.9
+council:Hornsby,Hornsby,2010-Q2,401,-11.3
+council:Hornsby,Hornsby,2010-Q3,370,-21.1
+council:Hornsby,Hornsby,2010-Q4,396,-0.5
+council:Hornsby,Hornsby,2011-Q1,332,-11.9
+council:Hornsby,Hornsby,2011-Q2,382,-6.2
+council:Hornsby,Hornsby,2011-Q3,371,6.0
+council:Hornsby,Hornsby,2011-Q4,432,5.8
+council:Hornsby,Hornsby,2012-Q1,347,9.1
+council:Hornsby,Hornsby,2012-Q2,357,-3.2
+council:Hornsby,Hornsby,2012-Q3,416,9.7
+council:Hornsby,Hornsby,2012-Q4,443,2.0
+council:Hornsby,Hornsby,2013-Q1,397,14.6
+council:Hornsby,Hornsby,2013-Q2,445,24.5
+council:Hornsby,Hornsby,2013-Q3,498,18.4
+council:Hornsby,Hornsby,2013-Q4,560,29.3
+council:Hornsby,Hornsby,2014-Q1,416,4.9
+council:Hornsby,Hornsby,2014-Q2,433,-3.4
+council:Hornsby,Hornsby,2014-Q3,470,-10.5
+council:Hornsby,Hornsby,2014-Q4,539,-9.6
+council:Hornsby,Hornsby,2015-Q1,401,-9.0
+council:Hornsby,Hornsby,2015-Q2,434,-2.5
+council:Hornsby,Hornsby,2015-Q3,454,4.6
+council:Hornsby,Hornsby,2015-Q4,414,-18.8
+council:Hornsby,Hornsby,2016-Q1,346,-12.2
+council:Hornsby,Hornsby,2016-Q2,399,-8.4
+council:Hornsby,Hornsby,2016-Q3,412,-14.7
+council:Hornsby,Hornsby,2016-Q4,411,-0.5
+council:Hornsby,Hornsby,2017-Q1,314,-6.8
+council:Hornsby,Hornsby,2017-Q2,389,0.0
+council:Hornsby,Hornsby,2017-Q3,296,-25.2
+council:Hornsby,Hornsby,2017-Q4,367,-12.2
+council:Hornsby,Hornsby,2018-Q1,270,-15.6
+council:Hornsby,Hornsby,2018-Q2,309,-22.2
+council:Hornsby,Hornsby,2018-Q3,269,-7.0
+council:Hornsby,Hornsby,2018-Q4,291,-18.0
+council:Hornsby,Hornsby,2019-Q1,233,-9.0
+council:Hornsby,Hornsby,2019-Q2,288,-2.1
+council:Hornsby,Hornsby,2019-Q3,340,30.3
+council:Hornsby,Hornsby,2019-Q4,414,43.9
+council:Hornsby,Hornsby,2020-Q1,273,16.7
+council:Hornsby,Hornsby,2020-Q2,295,1.1
+council:Hornsby,Hornsby,2020-Q3,359,5.1
+council:Hornsby,Hornsby,2020-Q4,456,10.0
+council:Hornsby,Hornsby,2021-Q1,399,45.9
+council:Hornsby,Hornsby,2021-Q2,470,61.7
+council:Hornsby,Hornsby,2021-Q3,411,14.7
+council:Hornsby,Hornsby,2021-Q4,535,14.8
+council:Hornsby,Hornsby,2022-Q1,331,-17.5
+council:Hornsby,Hornsby,2022-Q2,330,-31.5
+council:Hornsby,Hornsby,2022-Q3,323,-23.6
+council:Hornsby,Hornsby,2022-Q4,367,-31.1
+council:Hornsby,Hornsby,2023-Q1,288,-14.7
+council:Hornsby,Hornsby,2023-Q2,358,12.1
+council:Hornsby,Hornsby,2023-Q3,391,22.3
+council:Hornsby,Hornsby,2023-Q4,355,-2.3
+council:Hornsby,Hornsby,2024-Q1,302,7.1
+council:Hornsby,Hornsby,2024-Q2,364,1.2
+council:Hornsby,Hornsby,2024-Q3,339,-13.4
+council:Hornsby,Hornsby,2024-Q4,367,0.0
+council:Hornsby,Hornsby,2025-Q1,285,-6.3
+council:Hornsby,Hornsby,2025-Q2,354,-6.0
+council:Hornsby,Hornsby,2025-Q3,412,21.1
+council:Hornsby,Hornsby,2025-Q4,423,17.9
+council:Hornsby,Hornsby,2026-Q1,281,-0.7
+council:Hornsby,Hornsby,2026-Q2,280,-16.8
+council:Hornsby,Hornsby,2026-Q3,230,
+council:Hunters Hill,Hunters Hill,2002-Q1,52,
+council:Hunters Hill,Hunters Hill,2002-Q2,51,
+council:Hunters Hill,Hunters Hill,2002-Q3,56,
+council:Hunters Hill,Hunters Hill,2002-Q4,51,
+council:Hunters Hill,Hunters Hill,2003-Q1,33,
+council:Hunters Hill,Hunters Hill,2003-Q2,51,
+council:Hunters Hill,Hunters Hill,2003-Q3,48,
+council:Hunters Hill,Hunters Hill,2003-Q4,35,-21.1
+council:Hunters Hill,Hunters Hill,2004-Q1,26,-22.7
+council:Hunters Hill,Hunters Hill,2004-Q2,34,-29.4
+council:Hunters Hill,Hunters Hill,2004-Q3,31,-41.7
+council:Hunters Hill,Hunters Hill,2004-Q4,43,-16.7
+council:Hunters Hill,Hunters Hill,2005-Q1,26,-11.8
+council:Hunters Hill,Hunters Hill,2005-Q2,39,8.3
+council:Hunters Hill,Hunters Hill,2005-Q3,49,42.9
+council:Hunters Hill,Hunters Hill,2005-Q4,33,-4.0
+council:Hunters Hill,Hunters Hill,2006-Q1,25,26.7
+council:Hunters Hill,Hunters Hill,2006-Q2,35,11.5
+council:Hunters Hill,Hunters Hill,2006-Q3,31,-40.0
+council:Hunters Hill,Hunters Hill,2006-Q4,40,45.8
+council:Hunters Hill,Hunters Hill,2007-Q1,44,47.4
+council:Hunters Hill,Hunters Hill,2007-Q2,45,13.8
+council:Hunters Hill,Hunters Hill,2007-Q3,46,105.6
+council:Hunters Hill,Hunters Hill,2007-Q4,40,-5.7
+council:Hunters Hill,Hunters Hill,2008-Q1,18,-46.4
+council:Hunters Hill,Hunters Hill,2008-Q2,40,0.0
+council:Hunters Hill,Hunters Hill,2008-Q3,24,-45.9
+council:Hunters Hill,Hunters Hill,2008-Q4,28,-33.3
+council:Hunters Hill,Hunters Hill,2009-Q1,21,6.7
+council:Hunters Hill,Hunters Hill,2009-Q2,43,0.0
+council:Hunters Hill,Hunters Hill,2009-Q3,42,45.0
+council:Hunters Hill,Hunters Hill,2009-Q4,31,22.7
+council:Hunters Hill,Hunters Hill,2010-Q1,44,93.8
+council:Hunters Hill,Hunters Hill,2010-Q2,58,51.5
+council:Hunters Hill,Hunters Hill,2010-Q3,38,6.9
+council:Hunters Hill,Hunters Hill,2010-Q4,45,25.9
+council:Hunters Hill,Hunters Hill,2011-Q1,41,12.9
+council:Hunters Hill,Hunters Hill,2011-Q2,37,-32.0
+council:Hunters Hill,Hunters Hill,2011-Q3,36,6.5
+council:Hunters Hill,Hunters Hill,2011-Q4,44,8.8
+council:Hunters Hill,Hunters Hill,2012-Q1,25,-42.9
+council:Hunters Hill,Hunters Hill,2012-Q2,46,14.7
+council:Hunters Hill,Hunters Hill,2012-Q3,32,-24.2
+council:Hunters Hill,Hunters Hill,2012-Q4,34,-35.1
+council:Hunters Hill,Hunters Hill,2013-Q1,36,50.0
+council:Hunters Hill,Hunters Hill,2013-Q2,47,5.1
+council:Hunters Hill,Hunters Hill,2013-Q3,39,44.0
+council:Hunters Hill,Hunters Hill,2013-Q4,44,66.7
+council:Hunters Hill,Hunters Hill,2014-Q1,36,-13.3
+council:Hunters Hill,Hunters Hill,2014-Q2,50,7.3
+council:Hunters Hill,Hunters Hill,2014-Q3,29,-27.8
+council:Hunters Hill,Hunters Hill,2014-Q4,52,5.0
+council:Hunters Hill,Hunters Hill,2015-Q1,53,73.1
+council:Hunters Hill,Hunters Hill,2015-Q2,41,-22.7
+council:Hunters Hill,Hunters Hill,2015-Q3,53,76.9
+council:Hunters Hill,Hunters Hill,2015-Q4,49,-2.4
+council:Hunters Hill,Hunters Hill,2016-Q1,27,-51.1
+council:Hunters Hill,Hunters Hill,2016-Q2,33,-35.3
+council:Hunters Hill,Hunters Hill,2016-Q3,32,-45.7
+council:Hunters Hill,Hunters Hill,2016-Q4,42,-4.9
+council:Hunters Hill,Hunters Hill,2017-Q1,33,4.5
+council:Hunters Hill,Hunters Hill,2017-Q2,31,13.6
+council:Hunters Hill,Hunters Hill,2017-Q3,22,-28.0
+council:Hunters Hill,Hunters Hill,2017-Q4,28,-43.6
+council:Hunters Hill,Hunters Hill,2018-Q1,25,-21.7
+council:Hunters Hill,Hunters Hill,2018-Q2,38,28.0
+council:Hunters Hill,Hunters Hill,2018-Q3,24,16.7
+council:Hunters Hill,Hunters Hill,2018-Q4,29,4.5
+council:Hunters Hill,Hunters Hill,2019-Q1,31,50.0
+council:Hunters Hill,Hunters Hill,2019-Q2,23,-34.4
+council:Hunters Hill,Hunters Hill,2019-Q3,32,47.6
+council:Hunters Hill,Hunters Hill,2019-Q4,44,52.2
+council:Hunters Hill,Hunters Hill,2020-Q1,27,-18.5
+council:Hunters Hill,Hunters Hill,2020-Q2,25,9.5
+council:Hunters Hill,Hunters Hill,2020-Q3,49,41.9
+council:Hunters Hill,Hunters Hill,2020-Q4,51,34.3
+council:Hunters Hill,Hunters Hill,2021-Q1,37,40.9
+council:Hunters Hill,Hunters Hill,2021-Q2,30,8.7
+council:Hunters Hill,Hunters Hill,2021-Q3,47,-13.6
+council:Hunters Hill,Hunters Hill,2021-Q4,41,-29.8
+council:Hunters Hill,Hunters Hill,2022-Q1,25,-32.3
+council:Hunters Hill,Hunters Hill,2022-Q2,34,16.0
+council:Hunters Hill,Hunters Hill,2022-Q3,29,-39.5
+council:Hunters Hill,Hunters Hill,2022-Q4,37,-18.2
+council:Hunters Hill,Hunters Hill,2023-Q1,18,-38.1
+council:Hunters Hill,Hunters Hill,2023-Q2,40,10.3
+council:Hunters Hill,Hunters Hill,2023-Q3,31,4.3
+council:Hunters Hill,Hunters Hill,2023-Q4,26,-37.0
+council:Hunters Hill,Hunters Hill,2024-Q1,31,46.2
+council:Hunters Hill,Hunters Hill,2024-Q2,36,-6.2
+council:Hunters Hill,Hunters Hill,2024-Q3,33,25.0
+council:Hunters Hill,Hunters Hill,2024-Q4,35,70.6
+council:Hunters Hill,Hunters Hill,2025-Q1,33,31.6
+council:Hunters Hill,Hunters Hill,2025-Q2,39,10.0
+council:Hunters Hill,Hunters Hill,2025-Q3,37,3.3
+council:Hunters Hill,Hunters Hill,2025-Q4,34,-24.1
+council:Hunters Hill,Hunters Hill,2026-Q1,29,-4.0
+council:Hunters Hill,Hunters Hill,2026-Q2,28,-30.3
+council:Hunters Hill,Hunters Hill,2026-Q3,12,
+council:Inner West,Inner West,2002-Q1,591,
+council:Inner West,Inner West,2002-Q2,835,
+council:Inner West,Inner West,2002-Q3,626,
+council:Inner West,Inner West,2002-Q4,678,
+council:Inner West,Inner West,2003-Q1,482,
+council:Inner West,Inner West,2003-Q2,619,
+council:Inner West,Inner West,2003-Q3,687,
+council:Inner West,Inner West,2003-Q4,565,-17.8
+council:Inner West,Inner West,2004-Q1,398,-16.1
+council:Inner West,Inner West,2004-Q2,545,-9.4
+council:Inner West,Inner West,2004-Q3,447,-33.6
+council:Inner West,Inner West,2004-Q4,550,-4.1
+council:Inner West,Inner West,2005-Q1,367,-8.1
+council:Inner West,Inner West,2005-Q2,473,-14.3
+council:Inner West,Inner West,2005-Q3,532,24.7
+council:Inner West,Inner West,2005-Q4,524,0.7
+council:Inner West,Inner West,2006-Q1,433,18.2
+council:Inner West,Inner West,2006-Q2,557,26.3
+council:Inner West,Inner West,2006-Q3,537,2.3
+council:Inner West,Inner West,2006-Q4,593,24.0
+council:Inner West,Inner West,2007-Q1,494,18.0
+council:Inner West,Inner West,2007-Q2,671,23.3
+council:Inner West,Inner West,2007-Q3,614,12.9
+council:Inner West,Inner West,2007-Q4,666,10.2
+council:Inner West,Inner West,2008-Q1,366,-17.7
+council:Inner West,Inner West,2008-Q2,514,-18.2
+council:Inner West,Inner West,2008-Q3,457,-23.9
+council:Inner West,Inner West,2008-Q4,481,-26.7
+council:Inner West,Inner West,2009-Q1,383,1.2
+council:Inner West,Inner West,2009-Q2,563,3.8
+council:Inner West,Inner West,2009-Q3,560,21.8
+council:Inner West,Inner West,2009-Q4,614,28.7
+council:Inner West,Inner West,2010-Q1,391,-5.5
+council:Inner West,Inner West,2010-Q2,562,1.2
+council:Inner West,Inner West,2010-Q3,500,-7.6
+council:Inner West,Inner West,2010-Q4,570,-7.0
+council:Inner West,Inner West,2011-Q1,384,4.0
+council:Inner West,Inner West,2011-Q2,512,-8.7
+council:Inner West,Inner West,2011-Q3,444,-11.0
+council:Inner West,Inner West,2011-Q4,526,-7.9
+council:Inner West,Inner West,2012-Q1,380,1.2
+council:Inner West,Inner West,2012-Q2,437,-15.4
+council:Inner West,Inner West,2012-Q3,425,-3.6
+council:Inner West,Inner West,2012-Q4,566,9.2
+council:Inner West,Inner West,2013-Q1,372,-8.5
+council:Inner West,Inner West,2013-Q2,541,27.9
+council:Inner West,Inner West,2013-Q3,520,21.8
+council:Inner West,Inner West,2013-Q4,637,12.6
+council:Inner West,Inner West,2014-Q1,397,15.0
+council:Inner West,Inner West,2014-Q2,592,6.0
+council:Inner West,Inner West,2014-Q3,426,-20.8
+council:Inner West,Inner West,2014-Q4,606,-6.2
+council:Inner West,Inner West,2015-Q1,392,-3.1
+council:Inner West,Inner West,2015-Q2,486,-18.4
+council:Inner West,Inner West,2015-Q3,569,37.1
+council:Inner West,Inner West,2015-Q4,568,-7.6
+council:Inner West,Inner West,2016-Q1,335,-14.6
+council:Inner West,Inner West,2016-Q2,488,-0.9
+council:Inner West,Inner West,2016-Q3,406,-30.3
+council:Inner West,Inner West,2016-Q4,510,-9.4
+council:Inner West,Inner West,2017-Q1,331,-3.0
+council:Inner West,Inner West,2017-Q2,470,-4.1
+council:Inner West,Inner West,2017-Q3,427,1.1
+council:Inner West,Inner West,2017-Q4,478,-4.5
+council:Inner West,Inner West,2018-Q1,312,-1.7
+council:Inner West,Inner West,2018-Q2,412,-10.9
+council:Inner West,Inner West,2018-Q3,365,-5.1
+council:Inner West,Inner West,2018-Q4,375,-22.0
+council:Inner West,Inner West,2019-Q1,314,2.8
+council:Inner West,Inner West,2019-Q2,409,6.6
+council:Inner West,Inner West,2019-Q3,416,12.5
+council:Inner West,Inner West,2019-Q4,545,49.3
+council:Inner West,Inner West,2020-Q1,355,17.5
+council:Inner West,Inner West,2020-Q2,369,-13.0
+council:Inner West,Inner West,2020-Q3,519,26.7
+council:Inner West,Inner West,2020-Q4,592,8.4
+council:Inner West,Inner West,2021-Q1,467,30.6
+council:Inner West,Inner West,2021-Q2,577,54.4
+council:Inner West,Inner West,2021-Q3,533,1.8
+council:Inner West,Inner West,2021-Q4,654,9.5
+council:Inner West,Inner West,2022-Q1,421,-13.2
+council:Inner West,Inner West,2022-Q2,457,-18.6
+council:Inner West,Inner West,2022-Q3,428,-20.3
+council:Inner West,Inner West,2022-Q4,434,-33.9
+council:Inner West,Inner West,2023-Q1,353,-13.4
+council:Inner West,Inner West,2023-Q2,449,-6.4
+council:Inner West,Inner West,2023-Q3,475,10.3
+council:Inner West,Inner West,2023-Q4,454,3.2
+council:Inner West,Inner West,2024-Q1,398,10.7
+council:Inner West,Inner West,2024-Q2,537,23.4
+council:Inner West,Inner West,2024-Q3,462,-3.6
+council:Inner West,Inner West,2024-Q4,525,17.0
+council:Inner West,Inner West,2025-Q1,396,-0.8
+council:Inner West,Inner West,2025-Q2,479,-11.8
+council:Inner West,Inner West,2025-Q3,505,12.2
+council:Inner West,Inner West,2025-Q4,549,3.4
+council:Inner West,Inner West,2026-Q1,368,-10.5
+council:Inner West,Inner West,2026-Q2,389,-16.8
+council:Inner West,Inner West,2026-Q3,301,
+council:Ku-ring-gai,Ku-ring-gai,2002-Q1,427,
+council:Ku-ring-gai,Ku-ring-gai,2002-Q2,501,
+council:Ku-ring-gai,Ku-ring-gai,2002-Q3,450,
+council:Ku-ring-gai,Ku-ring-gai,2002-Q4,483,
+council:Ku-ring-gai,Ku-ring-gai,2003-Q1,351,
+council:Ku-ring-gai,Ku-ring-gai,2003-Q2,479,
+council:Ku-ring-gai,Ku-ring-gai,2003-Q3,483,
+council:Ku-ring-gai,Ku-ring-gai,2003-Q4,446,-3.0
+council:Ku-ring-gai,Ku-ring-gai,2004-Q1,330,-14.1
+council:Ku-ring-gai,Ku-ring-gai,2004-Q2,378,-23.9
+council:Ku-ring-gai,Ku-ring-gai,2004-Q3,351,-25.2
+council:Ku-ring-gai,Ku-ring-gai,2004-Q4,384,-17.9
+council:Ku-ring-gai,Ku-ring-gai,2005-Q1,256,-20.1
+council:Ku-ring-gai,Ku-ring-gai,2005-Q2,343,-9.1
+council:Ku-ring-gai,Ku-ring-gai,2005-Q3,346,3.4
+council:Ku-ring-gai,Ku-ring-gai,2005-Q4,413,15.6
+council:Ku-ring-gai,Ku-ring-gai,2006-Q1,343,37.1
+council:Ku-ring-gai,Ku-ring-gai,2006-Q2,387,20.4
+council:Ku-ring-gai,Ku-ring-gai,2006-Q3,358,5.6
+council:Ku-ring-gai,Ku-ring-gai,2006-Q4,437,8.7
+council:Ku-ring-gai,Ku-ring-gai,2007-Q1,346,7.9
+council:Ku-ring-gai,Ku-ring-gai,2007-Q2,464,17.9
+council:Ku-ring-gai,Ku-ring-gai,2007-Q3,422,24.9
+council:Ku-ring-gai,Ku-ring-gai,2007-Q4,484,19.6
+council:Ku-ring-gai,Ku-ring-gai,2008-Q1,274,-3.9
+council:Ku-ring-gai,Ku-ring-gai,2008-Q2,337,-19.8
+council:Ku-ring-gai,Ku-ring-gai,2008-Q3,335,-21.3
+council:Ku-ring-gai,Ku-ring-gai,2008-Q4,306,-35.9
+council:Ku-ring-gai,Ku-ring-gai,2009-Q1,262,-12.4
+council:Ku-ring-gai,Ku-ring-gai,2009-Q2,429,21.6
+council:Ku-ring-gai,Ku-ring-gai,2009-Q3,449,37.5
+council:Ku-ring-gai,Ku-ring-gai,2009-Q4,470,51.8
+council:Ku-ring-gai,Ku-ring-gai,2010-Q1,361,36.2
+council:Ku-ring-gai,Ku-ring-gai,2010-Q2,413,0.6
+council:Ku-ring-gai,Ku-ring-gai,2010-Q3,344,-22.3
+council:Ku-ring-gai,Ku-ring-gai,2010-Q4,408,-11.4
+council:Ku-ring-gai,Ku-ring-gai,2011-Q1,308,-9.4
+council:Ku-ring-gai,Ku-ring-gai,2011-Q2,342,-11.6
+council:Ku-ring-gai,Ku-ring-gai,2011-Q3,287,-10.7
+council:Ku-ring-gai,Ku-ring-gai,2011-Q4,387,-5.9
+council:Ku-ring-gai,Ku-ring-gai,2012-Q1,300,-3.0
+council:Ku-ring-gai,Ku-ring-gai,2012-Q2,334,-6.6
+council:Ku-ring-gai,Ku-ring-gai,2012-Q3,362,25.1
+council:Ku-ring-gai,Ku-ring-gai,2012-Q4,450,14.5
+council:Ku-ring-gai,Ku-ring-gai,2013-Q1,358,21.8
+council:Ku-ring-gai,Ku-ring-gai,2013-Q2,500,59.5
+council:Ku-ring-gai,Ku-ring-gai,2013-Q3,461,26.6
+council:Ku-ring-gai,Ku-ring-gai,2013-Q4,613,42.7
+council:Ku-ring-gai,Ku-ring-gai,2014-Q1,401,17.0
+council:Ku-ring-gai,Ku-ring-gai,2014-Q2,463,-9.0
+council:Ku-ring-gai,Ku-ring-gai,2014-Q3,451,-4.7
+council:Ku-ring-gai,Ku-ring-gai,2014-Q4,528,-17.2
+council:Ku-ring-gai,Ku-ring-gai,2015-Q1,418,0.3
+council:Ku-ring-gai,Ku-ring-gai,2015-Q2,500,-0.2
+council:Ku-ring-gai,Ku-ring-gai,2015-Q3,462,5.2
+council:Ku-ring-gai,Ku-ring-gai,2015-Q4,471,-8.6
+council:Ku-ring-gai,Ku-ring-gai,2016-Q1,318,-26.3
+council:Ku-ring-gai,Ku-ring-gai,2016-Q2,345,-27.5
+council:Ku-ring-gai,Ku-ring-gai,2016-Q3,391,-21.7
+council:Ku-ring-gai,Ku-ring-gai,2016-Q4,451,-5.7
+council:Ku-ring-gai,Ku-ring-gai,2017-Q1,356,13.8
+council:Ku-ring-gai,Ku-ring-gai,2017-Q2,385,3.2
+council:Ku-ring-gai,Ku-ring-gai,2017-Q3,302,-18.4
+council:Ku-ring-gai,Ku-ring-gai,2017-Q4,341,-25.1
+council:Ku-ring-gai,Ku-ring-gai,2018-Q1,292,-16.6
+council:Ku-ring-gai,Ku-ring-gai,2018-Q2,270,-25.9
+council:Ku-ring-gai,Ku-ring-gai,2018-Q3,257,-11.8
+council:Ku-ring-gai,Ku-ring-gai,2018-Q4,305,-10.4
+council:Ku-ring-gai,Ku-ring-gai,2019-Q1,225,-21.1
+council:Ku-ring-gai,Ku-ring-gai,2019-Q2,307,21.2
+council:Ku-ring-gai,Ku-ring-gai,2019-Q3,342,37.7
+council:Ku-ring-gai,Ku-ring-gai,2019-Q4,381,31.3
+council:Ku-ring-gai,Ku-ring-gai,2020-Q1,269,24.8
+council:Ku-ring-gai,Ku-ring-gai,2020-Q2,274,-13.7
+council:Ku-ring-gai,Ku-ring-gai,2020-Q3,387,11.9
+council:Ku-ring-gai,Ku-ring-gai,2020-Q4,460,19.4
+council:Ku-ring-gai,Ku-ring-gai,2021-Q1,400,35.8
+council:Ku-ring-gai,Ku-ring-gai,2021-Q2,475,73.3
+council:Ku-ring-gai,Ku-ring-gai,2021-Q3,423,3.8
+council:Ku-ring-gai,Ku-ring-gai,2021-Q4,448,-7.9
+council:Ku-ring-gai,Ku-ring-gai,2022-Q1,306,-22.1
+council:Ku-ring-gai,Ku-ring-gai,2022-Q2,335,-28.3
+council:Ku-ring-gai,Ku-ring-gai,2022-Q3,346,-19.9
+council:Ku-ring-gai,Ku-ring-gai,2022-Q4,332,-20.9
+council:Ku-ring-gai,Ku-ring-gai,2023-Q1,283,-7.4
+council:Ku-ring-gai,Ku-ring-gai,2023-Q2,377,10.6
+council:Ku-ring-gai,Ku-ring-gai,2023-Q3,351,6.9
+council:Ku-ring-gai,Ku-ring-gai,2023-Q4,340,-0.3
+council:Ku-ring-gai,Ku-ring-gai,2024-Q1,302,4.0
+council:Ku-ring-gai,Ku-ring-gai,2024-Q2,341,-9.3
+council:Ku-ring-gai,Ku-ring-gai,2024-Q3,361,-1.2
+council:Ku-ring-gai,Ku-ring-gai,2024-Q4,395,14.7
+council:Ku-ring-gai,Ku-ring-gai,2025-Q1,294,-1.1
+council:Ku-ring-gai,Ku-ring-gai,2025-Q2,370,6.4
+council:Ku-ring-gai,Ku-ring-gai,2025-Q3,381,9.0
+council:Ku-ring-gai,Ku-ring-gai,2025-Q4,403,3.9
+council:Ku-ring-gai,Ku-ring-gai,2026-Q1,266,-6.9
+council:Ku-ring-gai,Ku-ring-gai,2026-Q2,236,-34.8
+council:Ku-ring-gai,Ku-ring-gai,2026-Q3,195,
+council:Lane Cove,Lane Cove,2002-Q1,85,
+council:Lane Cove,Lane Cove,2002-Q2,97,
+council:Lane Cove,Lane Cove,2002-Q3,91,
+council:Lane Cove,Lane Cove,2002-Q4,104,
+council:Lane Cove,Lane Cove,2003-Q1,78,
+council:Lane Cove,Lane Cove,2003-Q2,105,
+council:Lane Cove,Lane Cove,2003-Q3,101,
+council:Lane Cove,Lane Cove,2003-Q4,70,-29.8
+council:Lane Cove,Lane Cove,2004-Q1,54,-40.0
+council:Lane Cove,Lane Cove,2004-Q2,71,-36.5
+council:Lane Cove,Lane Cove,2004-Q3,78,-25.0
+council:Lane Cove,Lane Cove,2004-Q4,87,0.0
+council:Lane Cove,Lane Cove,2005-Q1,57,5.6
+council:Lane Cove,Lane Cove,2005-Q2,79,16.7
+council:Lane Cove,Lane Cove,2005-Q3,71,-19.0
+council:Lane Cove,Lane Cove,2005-Q4,73,5.1
+council:Lane Cove,Lane Cove,2006-Q1,73,34.2
+council:Lane Cove,Lane Cove,2006-Q2,77,11.1
+council:Lane Cove,Lane Cove,2006-Q3,79,19.6
+council:Lane Cove,Lane Cove,2006-Q4,76,6.5
+council:Lane Cove,Lane Cove,2007-Q1,88,23.5
+council:Lane Cove,Lane Cove,2007-Q2,104,35.7
+council:Lane Cove,Lane Cove,2007-Q3,96,23.0
+council:Lane Cove,Lane Cove,2007-Q4,93,22.7
+council:Lane Cove,Lane Cove,2008-Q1,57,-17.5
+council:Lane Cove,Lane Cove,2008-Q2,72,-28.4
+council:Lane Cove,Lane Cove,2008-Q3,50,-36.0
+council:Lane Cove,Lane Cove,2008-Q4,65,-34.6
+council:Lane Cove,Lane Cove,2009-Q1,51,-11.5
+council:Lane Cove,Lane Cove,2009-Q2,75,-5.9
+council:Lane Cove,Lane Cove,2009-Q3,79,39.6
+council:Lane Cove,Lane Cove,2009-Q4,110,90.6
+council:Lane Cove,Lane Cove,2010-Q1,84,43.5
+council:Lane Cove,Lane Cove,2010-Q2,90,15.6
+council:Lane Cove,Lane Cove,2010-Q3,77,-6.0
+council:Lane Cove,Lane Cove,2010-Q4,96,-21.8
+council:Lane Cove,Lane Cove,2011-Q1,53,-33.3
+council:Lane Cove,Lane Cove,2011-Q2,73,-18.9
+council:Lane Cove,Lane Cove,2011-Q3,67,-11.1
+council:Lane Cove,Lane Cove,2011-Q4,91,7.6
+council:Lane Cove,Lane Cove,2012-Q1,62,18.2
+council:Lane Cove,Lane Cove,2012-Q2,73,11.7
+council:Lane Cove,Lane Cove,2012-Q3,53,-14.3
+council:Lane Cove,Lane Cove,2012-Q4,90,-8.2
+council:Lane Cove,Lane Cove,2013-Q1,75,30.8
+council:Lane Cove,Lane Cove,2013-Q2,87,20.9
+council:Lane Cove,Lane Cove,2013-Q3,92,77.1
+council:Lane Cove,Lane Cove,2013-Q4,128,48.7
+council:Lane Cove,Lane Cove,2014-Q1,81,10.3
+council:Lane Cove,Lane Cove,2014-Q2,85,-18.5
+council:Lane Cove,Lane Cove,2014-Q3,90,-20.0
+council:Lane Cove,Lane Cove,2014-Q4,126,-10.3
+council:Lane Cove,Lane Cove,2015-Q1,69,-17.3
+council:Lane Cove,Lane Cove,2015-Q2,99,27.3
+council:Lane Cove,Lane Cove,2015-Q3,93,20.6
+council:Lane Cove,Lane Cove,2015-Q4,91,-20.2
+council:Lane Cove,Lane Cove,2016-Q1,63,-12.9
+council:Lane Cove,Lane Cove,2016-Q2,75,-27.4
+council:Lane Cove,Lane Cove,2016-Q3,52,-46.3
+council:Lane Cove,Lane Cove,2016-Q4,101,10.8
+council:Lane Cove,Lane Cove,2017-Q1,52,-33.3
+council:Lane Cove,Lane Cove,2017-Q2,90,27.9
+council:Lane Cove,Lane Cove,2017-Q3,63,4.5
+council:Lane Cove,Lane Cove,2017-Q4,108,-4.3
+council:Lane Cove,Lane Cove,2018-Q1,77,83.3
+council:Lane Cove,Lane Cove,2018-Q2,62,-32.1
+council:Lane Cove,Lane Cove,2018-Q3,68,15.2
+council:Lane Cove,Lane Cove,2018-Q4,61,-40.9
+council:Lane Cove,Lane Cove,2019-Q1,51,-31.8
+council:Lane Cove,Lane Cove,2019-Q2,67,11.3
+council:Lane Cove,Lane Cove,2019-Q3,56,0.0
+council:Lane Cove,Lane Cove,2019-Q4,90,65.4
+council:Lane Cove,Lane Cove,2020-Q1,46,-6.7
+council:Lane Cove,Lane Cove,2020-Q2,53,-16.9
+council:Lane Cove,Lane Cove,2020-Q3,52,-3.8
+council:Lane Cove,Lane Cove,2020-Q4,89,-3.5
+council:Lane Cove,Lane Cove,2021-Q1,71,45.2
+council:Lane Cove,Lane Cove,2021-Q2,88,69.4
+council:Lane Cove,Lane Cove,2021-Q3,76,43.1
+council:Lane Cove,Lane Cove,2021-Q4,94,4.8
+council:Lane Cove,Lane Cove,2022-Q1,53,-24.6
+council:Lane Cove,Lane Cove,2022-Q2,70,-20.5
+council:Lane Cove,Lane Cove,2022-Q3,62,-19.2
+council:Lane Cove,Lane Cove,2022-Q4,69,-26.4
+council:Lane Cove,Lane Cove,2023-Q1,54,-10.9
+council:Lane Cove,Lane Cove,2023-Q2,46,-43.9
+council:Lane Cove,Lane Cove,2023-Q3,65,-3.4
+council:Lane Cove,Lane Cove,2023-Q4,72,-1.6
+council:Lane Cove,Lane Cove,2024-Q1,62,31.7
+council:Lane Cove,Lane Cove,2024-Q2,56,37.8
+council:Lane Cove,Lane Cove,2024-Q3,70,14.0
+council:Lane Cove,Lane Cove,2024-Q4,54,-23.8
+council:Lane Cove,Lane Cove,2025-Q1,55,-13.0
+council:Lane Cove,Lane Cove,2025-Q2,64,9.8
+council:Lane Cove,Lane Cove,2025-Q3,61,-13.8
+council:Lane Cove,Lane Cove,2025-Q4,70,10.4
+council:Lane Cove,Lane Cove,2026-Q1,56,6.4
+council:Lane Cove,Lane Cove,2026-Q2,46,-23.2
+council:Lane Cove,Lane Cove,2026-Q3,28,
+council:Liverpool,Liverpool,2002-Q1,841,
+council:Liverpool,Liverpool,2002-Q2,917,
+council:Liverpool,Liverpool,2002-Q3,851,
+council:Liverpool,Liverpool,2002-Q4,676,
+council:Liverpool,Liverpool,2003-Q1,651,
+council:Liverpool,Liverpool,2003-Q2,813,
+council:Liverpool,Liverpool,2003-Q3,849,
+council:Liverpool,Liverpool,2003-Q4,621,-4.0
+council:Liverpool,Liverpool,2004-Q1,455,-28.8
+council:Liverpool,Liverpool,2004-Q2,557,-30.2
+council:Liverpool,Liverpool,2004-Q3,442,-44.8
+council:Liverpool,Liverpool,2004-Q4,447,-31.3
+council:Liverpool,Liverpool,2005-Q1,427,-5.1
+council:Liverpool,Liverpool,2005-Q2,443,-19.1
+council:Liverpool,Liverpool,2005-Q3,487,7.5
+council:Liverpool,Liverpool,2005-Q4,477,10.9
+council:Liverpool,Liverpool,2006-Q1,520,16.9
+council:Liverpool,Liverpool,2006-Q2,556,29.7
+council:Liverpool,Liverpool,2006-Q3,507,3.4
+council:Liverpool,Liverpool,2006-Q4,460,-1.2
+council:Liverpool,Liverpool,2007-Q1,521,4.4
+council:Liverpool,Liverpool,2007-Q2,588,-1.0
+council:Liverpool,Liverpool,2007-Q3,531,9.2
+council:Liverpool,Liverpool,2007-Q4,513,15.7
+council:Liverpool,Liverpool,2008-Q1,422,-13.4
+council:Liverpool,Liverpool,2008-Q2,436,-17.2
+council:Liverpool,Liverpool,2008-Q3,501,-4.6
+council:Liverpool,Liverpool,2008-Q4,551,7.7
+council:Liverpool,Liverpool,2009-Q1,609,36.3
+council:Liverpool,Liverpool,2009-Q2,677,43.4
+council:Liverpool,Liverpool,2009-Q3,652,24.3
+council:Liverpool,Liverpool,2009-Q4,480,-16.9
+council:Liverpool,Liverpool,2010-Q1,504,-18.2
+council:Liverpool,Liverpool,2010-Q2,564,-13.0
+council:Liverpool,Liverpool,2010-Q3,568,-9.9
+council:Liverpool,Liverpool,2010-Q4,510,10.7
+council:Liverpool,Liverpool,2011-Q1,489,1.8
+council:Liverpool,Liverpool,2011-Q2,541,-0.4
+council:Liverpool,Liverpool,2011-Q3,522,-8.8
+council:Liverpool,Liverpool,2011-Q4,672,30.6
+council:Liverpool,Liverpool,2012-Q1,394,-19.2
+council:Liverpool,Liverpool,2012-Q2,446,-23.2
+council:Liverpool,Liverpool,2012-Q3,492,-3.7
+council:Liverpool,Liverpool,2012-Q4,499,-33.4
+council:Liverpool,Liverpool,2013-Q1,526,30.2
+council:Liverpool,Liverpool,2013-Q2,615,42.3
+council:Liverpool,Liverpool,2013-Q3,616,19.4
+council:Liverpool,Liverpool,2013-Q4,662,35.2
+council:Liverpool,Liverpool,2014-Q1,606,14.3
+council:Liverpool,Liverpool,2014-Q2,676,4.4
+council:Liverpool,Liverpool,2014-Q3,645,-2.0
+council:Liverpool,Liverpool,2014-Q4,668,3.6
+council:Liverpool,Liverpool,2015-Q1,648,2.2
+council:Liverpool,Liverpool,2015-Q2,677,-5.6
+council:Liverpool,Liverpool,2015-Q3,704,4.4
+council:Liverpool,Liverpool,2015-Q4,620,-14.6
+council:Liverpool,Liverpool,2016-Q1,432,-32.6
+council:Liverpool,Liverpool,2016-Q2,584,-13.0
+council:Liverpool,Liverpool,2016-Q3,598,-16.2
+council:Liverpool,Liverpool,2016-Q4,654,7.7
+council:Liverpool,Liverpool,2017-Q1,559,25.1
+council:Liverpool,Liverpool,2017-Q2,577,-4.9
+council:Liverpool,Liverpool,2017-Q3,615,3.3
+council:Liverpool,Liverpool,2017-Q4,498,-20.5
+council:Liverpool,Liverpool,2018-Q1,407,-22.2
+council:Liverpool,Liverpool,2018-Q2,493,-14.0
+council:Liverpool,Liverpool,2018-Q3,369,-33.3
+council:Liverpool,Liverpool,2018-Q4,362,-23.9
+council:Liverpool,Liverpool,2019-Q1,322,-19.4
+council:Liverpool,Liverpool,2019-Q2,445,4.3
+council:Liverpool,Liverpool,2019-Q3,501,40.5
+council:Liverpool,Liverpool,2019-Q4,577,56.7
+council:Liverpool,Liverpool,2020-Q1,453,29.7
+council:Liverpool,Liverpool,2020-Q2,436,-14.4
+council:Liverpool,Liverpool,2020-Q3,785,35.7
+council:Liverpool,Liverpool,2020-Q4,862,28.0
+council:Liverpool,Liverpool,2021-Q1,845,52.1
+council:Liverpool,Liverpool,2021-Q2,999,90.2
+council:Liverpool,Liverpool,2021-Q3,834,-10.6
+council:Liverpool,Liverpool,2021-Q4,856,8.1
+council:Liverpool,Liverpool,2022-Q1,584,-11.4
+council:Liverpool,Liverpool,2022-Q2,609,-24.8
+council:Liverpool,Liverpool,2022-Q3,542,-14.0
+council:Liverpool,Liverpool,2022-Q4,506,-36.5
+council:Liverpool,Liverpool,2023-Q1,454,-17.6
+council:Liverpool,Liverpool,2023-Q2,575,3.9
+council:Liverpool,Liverpool,2023-Q3,620,17.9
+council:Liverpool,Liverpool,2023-Q4,595,27.4
+council:Liverpool,Liverpool,2024-Q1,565,23.9
+council:Liverpool,Liverpool,2024-Q2,726,28.4
+council:Liverpool,Liverpool,2024-Q3,748,21.0
+council:Liverpool,Liverpool,2024-Q4,712,13.1
+council:Liverpool,Liverpool,2025-Q1,555,0.4
+council:Liverpool,Liverpool,2025-Q2,709,-2.7
+council:Liverpool,Liverpool,2025-Q3,880,17.1
+council:Liverpool,Liverpool,2025-Q4,749,6.9
+council:Liverpool,Liverpool,2026-Q1,525,-9.0
+council:Liverpool,Liverpool,2026-Q2,557,-19.2
+council:Liverpool,Liverpool,2026-Q3,420,
+council:Mosman,Mosman,2002-Q1,81,
+council:Mosman,Mosman,2002-Q2,106,
+council:Mosman,Mosman,2002-Q3,77,
+council:Mosman,Mosman,2002-Q4,83,
+council:Mosman,Mosman,2003-Q1,75,
+council:Mosman,Mosman,2003-Q2,101,
+council:Mosman,Mosman,2003-Q3,109,
+council:Mosman,Mosman,2003-Q4,79,-6.8
+council:Mosman,Mosman,2004-Q1,65,-4.3
+council:Mosman,Mosman,2004-Q2,87,-18.7
+council:Mosman,Mosman,2004-Q3,69,-42.0
+council:Mosman,Mosman,2004-Q4,76,-18.2
+council:Mosman,Mosman,2005-Q1,49,-29.5
+council:Mosman,Mosman,2005-Q2,81,1.6
+council:Mosman,Mosman,2005-Q3,74,2.1
+council:Mosman,Mosman,2005-Q4,85,33.3
+council:Mosman,Mosman,2006-Q1,78,25.8
+council:Mosman,Mosman,2006-Q2,102,14.5
+council:Mosman,Mosman,2006-Q3,102,60.4
+council:Mosman,Mosman,2006-Q4,100,35.0
+council:Mosman,Mosman,2007-Q1,90,64.1
+council:Mosman,Mosman,2007-Q2,126,25.4
+council:Mosman,Mosman,2007-Q3,101,-2.6
+council:Mosman,Mosman,2007-Q4,91,-11.1
+council:Mosman,Mosman,2008-Q1,62,-32.8
+council:Mosman,Mosman,2008-Q2,81,-21.3
+council:Mosman,Mosman,2008-Q3,63,-33.3
+council:Mosman,Mosman,2008-Q4,58,-27.8
+council:Mosman,Mosman,2009-Q1,50,0.0
+council:Mosman,Mosman,2009-Q2,94,10.0
+council:Mosman,Mosman,2009-Q3,84,38.0
+council:Mosman,Mosman,2009-Q4,81,32.7
+council:Mosman,Mosman,2010-Q1,80,20.9
+council:Mosman,Mosman,2010-Q2,99,10.4
+council:Mosman,Mosman,2010-Q3,69,-23.2
+council:Mosman,Mosman,2010-Q4,86,-7.2
+council:Mosman,Mosman,2011-Q1,66,-7.7
+council:Mosman,Mosman,2011-Q2,58,-51.8
+council:Mosman,Mosman,2011-Q3,63,-5.7
+council:Mosman,Mosman,2011-Q4,80,1.6
+council:Mosman,Mosman,2012-Q1,57,0.0
+council:Mosman,Mosman,2012-Q2,80,75.6
+council:Mosman,Mosman,2012-Q3,68,14.0
+council:Mosman,Mosman,2012-Q4,78,-1.5
+council:Mosman,Mosman,2013-Q1,50,-16.7
+council:Mosman,Mosman,2013-Q2,92,13.9
+council:Mosman,Mosman,2013-Q3,96,47.4
+council:Mosman,Mosman,2013-Q4,127,75.0
+council:Mosman,Mosman,2014-Q1,71,57.5
+council:Mosman,Mosman,2014-Q2,90,-4.9
+council:Mosman,Mosman,2014-Q3,71,-29.8
+council:Mosman,Mosman,2014-Q4,126,0.0
+council:Mosman,Mosman,2015-Q1,95,22.2
+council:Mosman,Mosman,2015-Q2,92,3.8
+council:Mosman,Mosman,2015-Q3,89,18.6
+council:Mosman,Mosman,2015-Q4,83,-38.4
+council:Mosman,Mosman,2016-Q1,64,-32.5
+council:Mosman,Mosman,2016-Q2,73,-24.7
+council:Mosman,Mosman,2016-Q3,79,-21.4
+council:Mosman,Mosman,2016-Q4,91,10.1
+council:Mosman,Mosman,2017-Q1,65,1.9
+council:Mosman,Mosman,2017-Q2,75,-9.8
+council:Mosman,Mosman,2017-Q3,68,-3.6
+council:Mosman,Mosman,2017-Q4,65,-38.2
+council:Mosman,Mosman,2018-Q1,52,-18.9
+council:Mosman,Mosman,2018-Q2,57,-20.0
+council:Mosman,Mosman,2018-Q3,53,-11.3
+council:Mosman,Mosman,2018-Q4,56,4.3
+council:Mosman,Mosman,2019-Q1,41,-14.0
+council:Mosman,Mosman,2019-Q2,61,20.5
+council:Mosman,Mosman,2019-Q3,49,-6.4
+council:Mosman,Mosman,2019-Q4,91,63.3
+council:Mosman,Mosman,2020-Q1,47,18.9
+council:Mosman,Mosman,2020-Q2,55,-17.0
+council:Mosman,Mosman,2020-Q3,56,20.5
+council:Mosman,Mosman,2020-Q4,88,-3.7
+council:Mosman,Mosman,2021-Q1,76,47.7
+council:Mosman,Mosman,2021-Q2,94,81.8
+council:Mosman,Mosman,2021-Q3,81,26.4
+council:Mosman,Mosman,2021-Q4,79,-22.1
+council:Mosman,Mosman,2022-Q1,60,-21.5
+council:Mosman,Mosman,2022-Q2,39,-56.2
+council:Mosman,Mosman,2022-Q3,64,-14.9
+council:Mosman,Mosman,2022-Q4,60,-15.0
+council:Mosman,Mosman,2023-Q1,50,-21.6
+council:Mosman,Mosman,2023-Q2,62,20.0
+council:Mosman,Mosman,2023-Q3,68,12.3
+council:Mosman,Mosman,2023-Q4,57,-13.7
+council:Mosman,Mosman,2024-Q1,75,57.5
+council:Mosman,Mosman,2024-Q2,64,16.7
+council:Mosman,Mosman,2024-Q3,59,-28.1
+council:Mosman,Mosman,2024-Q4,60,13.6
+council:Mosman,Mosman,2025-Q1,48,-33.3
+council:Mosman,Mosman,2025-Q2,70,4.1
+council:Mosman,Mosman,2025-Q3,56,13.0
+council:Mosman,Mosman,2025-Q4,61,-6.0
+council:Mosman,Mosman,2026-Q1,51,0.0
+council:Mosman,Mosman,2026-Q2,38,-37.3
+council:Mosman,Mosman,2026-Q3,30,
+council:North Sydney,North Sydney,2002-Q1,100,
+council:North Sydney,North Sydney,2002-Q2,158,
+council:North Sydney,North Sydney,2002-Q3,120,
+council:North Sydney,North Sydney,2002-Q4,125,
+council:North Sydney,North Sydney,2003-Q1,83,
+council:North Sydney,North Sydney,2003-Q2,114,
+council:North Sydney,North Sydney,2003-Q3,118,
+council:North Sydney,North Sydney,2003-Q4,91,-34.6
+council:North Sydney,North Sydney,2004-Q1,78,-1.7
+council:North Sydney,North Sydney,2004-Q2,99,-20.2
+council:North Sydney,North Sydney,2004-Q3,83,-34.0
+council:North Sydney,North Sydney,2004-Q4,92,-4.3
+council:North Sydney,North Sydney,2005-Q1,72,-15.8
+council:North Sydney,North Sydney,2005-Q2,87,-4.0
+council:North Sydney,North Sydney,2005-Q3,85,10.3
+council:North Sydney,North Sydney,2005-Q4,95,17.9
+council:North Sydney,North Sydney,2006-Q1,90,41.7
+council:North Sydney,North Sydney,2006-Q2,112,22.2
+council:North Sydney,North Sydney,2006-Q3,101,8.0
+council:North Sydney,North Sydney,2006-Q4,84,-8.9
+council:North Sydney,North Sydney,2007-Q1,105,17.6
+council:North Sydney,North Sydney,2007-Q2,97,-4.5
+council:North Sydney,North Sydney,2007-Q3,88,-18.5
+council:North Sydney,North Sydney,2007-Q4,134,65.3
+council:North Sydney,North Sydney,2008-Q1,70,-27.5
+council:North Sydney,North Sydney,2008-Q2,98,7.1
+council:North Sydney,North Sydney,2008-Q3,70,-16.7
+council:North Sydney,North Sydney,2008-Q4,63,-50.4
+council:North Sydney,North Sydney,2009-Q1,53,-27.6
+council:North Sydney,North Sydney,2009-Q2,100,-1.1
+council:North Sydney,North Sydney,2009-Q3,95,47.3
+council:North Sydney,North Sydney,2009-Q4,112,61.0
+council:North Sydney,North Sydney,2010-Q1,91,73.8
+council:North Sydney,North Sydney,2010-Q2,88,-19.1
+council:North Sydney,North Sydney,2010-Q3,77,-21.0
+council:North Sydney,North Sydney,2010-Q4,96,-12.6
+council:North Sydney,North Sydney,2011-Q1,62,-30.1
+council:North Sydney,North Sydney,2011-Q2,76,-12.5
+council:North Sydney,North Sydney,2011-Q3,76,7.8
+council:North Sydney,North Sydney,2011-Q4,81,-12.0
+council:North Sydney,North Sydney,2012-Q1,66,0.0
+council:North Sydney,North Sydney,2012-Q2,68,-3.2
+council:North Sydney,North Sydney,2012-Q3,68,-10.1
+council:North Sydney,North Sydney,2012-Q4,101,27.4
+council:North Sydney,North Sydney,2013-Q1,79,35.3
+council:North Sydney,North Sydney,2013-Q2,94,34.4
+council:North Sydney,North Sydney,2013-Q3,107,50.0
+council:North Sydney,North Sydney,2013-Q4,96,-9.7
+council:North Sydney,North Sydney,2014-Q1,74,-2.9
+council:North Sydney,North Sydney,2014-Q2,101,8.5
+council:North Sydney,North Sydney,2014-Q3,74,-25.8
+council:North Sydney,North Sydney,2014-Q4,108,19.0
+council:North Sydney,North Sydney,2015-Q1,81,1.5
+council:North Sydney,North Sydney,2015-Q2,85,-12.4
+council:North Sydney,North Sydney,2015-Q3,71,-15.9
+council:North Sydney,North Sydney,2015-Q4,83,-28.0
+council:North Sydney,North Sydney,2016-Q1,60,-27.9
+council:North Sydney,North Sydney,2016-Q2,67,-30.8
+council:North Sydney,North Sydney,2016-Q3,64,-6.9
+council:North Sydney,North Sydney,2016-Q4,74,-15.3
+council:North Sydney,North Sydney,2017-Q1,68,16.3
+council:North Sydney,North Sydney,2017-Q2,81,27.8
+council:North Sydney,North Sydney,2017-Q3,69,11.1
+council:North Sydney,North Sydney,2017-Q4,61,-11.5
+council:North Sydney,North Sydney,2018-Q1,58,-10.5
+council:North Sydney,North Sydney,2018-Q2,62,-24.6
+council:North Sydney,North Sydney,2018-Q3,53,-21.7
+council:North Sydney,North Sydney,2018-Q4,70,16.7
+council:North Sydney,North Sydney,2019-Q1,60,0.0
+council:North Sydney,North Sydney,2019-Q2,57,-3.8
+council:North Sydney,North Sydney,2019-Q3,66,27.7
+council:North Sydney,North Sydney,2019-Q4,99,39.7
+council:North Sydney,North Sydney,2020-Q1,53,-2.0
+council:North Sydney,North Sydney,2020-Q2,63,6.0
+council:North Sydney,North Sydney,2020-Q3,66,-6.7
+council:North Sydney,North Sydney,2020-Q4,84,-17.0
+council:North Sydney,North Sydney,2021-Q1,97,56.0
+council:North Sydney,North Sydney,2021-Q2,99,77.4
+council:North Sydney,North Sydney,2021-Q3,85,39.3
+council:North Sydney,North Sydney,2021-Q4,95,16.4
+council:North Sydney,North Sydney,2022-Q1,65,-28.2
+council:North Sydney,North Sydney,2022-Q2,61,-41.5
+council:North Sydney,North Sydney,2022-Q3,58,-33.3
+council:North Sydney,North Sydney,2022-Q4,45,-54.1
+council:North Sydney,North Sydney,2023-Q1,48,-28.6
+council:North Sydney,North Sydney,2023-Q2,60,-5.5
+council:North Sydney,North Sydney,2023-Q3,80,34.6
+council:North Sydney,North Sydney,2023-Q4,81,89.7
+council:North Sydney,North Sydney,2024-Q1,69,57.5
+council:North Sydney,North Sydney,2024-Q2,73,28.8
+council:North Sydney,North Sydney,2024-Q3,68,-11.4
+council:North Sydney,North Sydney,2024-Q4,78,-14.9
+council:North Sydney,North Sydney,2025-Q1,70,-1.6
+council:North Sydney,North Sydney,2025-Q2,84,9.0
+council:North Sydney,North Sydney,2025-Q3,69,1.6
+council:North Sydney,North Sydney,2025-Q4,81,9.5
+council:North Sydney,North Sydney,2026-Q1,74,9.7
+council:North Sydney,North Sydney,2026-Q2,44,-45.2
+council:North Sydney,North Sydney,2026-Q3,37,
+council:Northern Beaches,Northern Beaches,2002-Q1,853,
+council:Northern Beaches,Northern Beaches,2002-Q2,950,
+council:Northern Beaches,Northern Beaches,2002-Q3,810,
+council:Northern Beaches,Northern Beaches,2002-Q4,841,
+council:Northern Beaches,Northern Beaches,2003-Q1,708,
+council:Northern Beaches,Northern Beaches,2003-Q2,854,
+council:Northern Beaches,Northern Beaches,2003-Q3,857,
+council:Northern Beaches,Northern Beaches,2003-Q4,733,-9.4
+council:Northern Beaches,Northern Beaches,2004-Q1,612,-15.8
+council:Northern Beaches,Northern Beaches,2004-Q2,730,-15.5
+council:Northern Beaches,Northern Beaches,2004-Q3,604,-28.9
+council:Northern Beaches,Northern Beaches,2004-Q4,771,-2.9
+council:Northern Beaches,Northern Beaches,2005-Q1,531,-10.2
+council:Northern Beaches,Northern Beaches,2005-Q2,667,-6.2
+council:Northern Beaches,Northern Beaches,2005-Q3,691,17.2
+council:Northern Beaches,Northern Beaches,2005-Q4,758,16.5
+council:Northern Beaches,Northern Beaches,2006-Q1,605,15.0
+council:Northern Beaches,Northern Beaches,2006-Q2,734,15.9
+council:Northern Beaches,Northern Beaches,2006-Q3,637,-5.7
+council:Northern Beaches,Northern Beaches,2006-Q4,795,5.7
+council:Northern Beaches,Northern Beaches,2007-Q1,677,15.8
+council:Northern Beaches,Northern Beaches,2007-Q2,922,26.4
+council:Northern Beaches,Northern Beaches,2007-Q3,745,20.3
+council:Northern Beaches,Northern Beaches,2007-Q4,881,14.0
+council:Northern Beaches,Northern Beaches,2008-Q1,547,-11.8
+council:Northern Beaches,Northern Beaches,2008-Q2,626,-29.3
+council:Northern Beaches,Northern Beaches,2008-Q3,576,-21.6
+council:Northern Beaches,Northern Beaches,2008-Q4,547,-35.8
+council:Northern Beaches,Northern Beaches,2009-Q1,543,-2.9
+council:Northern Beaches,Northern Beaches,2009-Q2,742,12.3
+council:Northern Beaches,Northern Beaches,2009-Q3,764,35.5
+council:Northern Beaches,Northern Beaches,2009-Q4,885,57.0
+council:Northern Beaches,Northern Beaches,2010-Q1,685,24.2
+council:Northern Beaches,Northern Beaches,2010-Q2,742,3.1
+council:Northern Beaches,Northern Beaches,2010-Q3,669,-13.2
+council:Northern Beaches,Northern Beaches,2010-Q4,755,-11.2
+council:Northern Beaches,Northern Beaches,2011-Q1,549,-14.6
+council:Northern Beaches,Northern Beaches,2011-Q2,652,-7.5
+council:Northern Beaches,Northern Beaches,2011-Q3,577,-9.6
+council:Northern Beaches,Northern Beaches,2011-Q4,701,-7.9
+council:Northern Beaches,Northern Beaches,2012-Q1,577,3.9
+council:Northern Beaches,Northern Beaches,2012-Q2,613,-6.4
+council:Northern Beaches,Northern Beaches,2012-Q3,600,3.4
+council:Northern Beaches,Northern Beaches,2012-Q4,749,6.2
+council:Northern Beaches,Northern Beaches,2013-Q1,610,5.5
+council:Northern Beaches,Northern Beaches,2013-Q2,728,21.3
+council:Northern Beaches,Northern Beaches,2013-Q3,804,37.4
+council:Northern Beaches,Northern Beaches,2013-Q4,961,31.2
+council:Northern Beaches,Northern Beaches,2014-Q1,729,21.9
+council:Northern Beaches,Northern Beaches,2014-Q2,829,11.9
+council:Northern Beaches,Northern Beaches,2014-Q3,744,-9.6
+council:Northern Beaches,Northern Beaches,2014-Q4,904,-5.3
+council:Northern Beaches,Northern Beaches,2015-Q1,662,-10.1
+council:Northern Beaches,Northern Beaches,2015-Q2,712,-16.8
+council:Northern Beaches,Northern Beaches,2015-Q3,729,-3.4
+council:Northern Beaches,Northern Beaches,2015-Q4,778,-16.5
+council:Northern Beaches,Northern Beaches,2016-Q1,557,-15.4
+council:Northern Beaches,Northern Beaches,2016-Q2,622,-9.0
+council:Northern Beaches,Northern Beaches,2016-Q3,601,-22.8
+council:Northern Beaches,Northern Beaches,2016-Q4,778,-5.3
+council:Northern Beaches,Northern Beaches,2017-Q1,607,2.0
+council:Northern Beaches,Northern Beaches,2017-Q2,585,-10.9
+council:Northern Beaches,Northern Beaches,2017-Q3,606,3.1
+council:Northern Beaches,Northern Beaches,2017-Q4,675,-5.6
+council:Northern Beaches,Northern Beaches,2018-Q1,483,-18.9
+council:Northern Beaches,Northern Beaches,2018-Q2,553,-5.5
+council:Northern Beaches,Northern Beaches,2018-Q3,517,-10.9
+council:Northern Beaches,Northern Beaches,2018-Q4,559,-17.2
+council:Northern Beaches,Northern Beaches,2019-Q1,484,6.8
+council:Northern Beaches,Northern Beaches,2019-Q2,554,10.0
+council:Northern Beaches,Northern Beaches,2019-Q3,589,20.3
+council:Northern Beaches,Northern Beaches,2019-Q4,760,39.9
+council:Northern Beaches,Northern Beaches,2020-Q1,534,15.2
+council:Northern Beaches,Northern Beaches,2020-Q2,548,-4.9
+council:Northern Beaches,Northern Beaches,2020-Q3,716,23.0
+council:Northern Beaches,Northern Beaches,2020-Q4,841,11.3
+council:Northern Beaches,Northern Beaches,2021-Q1,669,18.5
+council:Northern Beaches,Northern Beaches,2021-Q2,834,57.3
+council:Northern Beaches,Northern Beaches,2021-Q3,761,-0.7
+council:Northern Beaches,Northern Beaches,2021-Q4,814,-5.5
+council:Northern Beaches,Northern Beaches,2022-Q1,531,-19.8
+council:Northern Beaches,Northern Beaches,2022-Q2,533,-39.1
+council:Northern Beaches,Northern Beaches,2022-Q3,507,-30.9
+council:Northern Beaches,Northern Beaches,2022-Q4,566,-31.5
+council:Northern Beaches,Northern Beaches,2023-Q1,465,-15.1
+council:Northern Beaches,Northern Beaches,2023-Q2,534,-1.2
+council:Northern Beaches,Northern Beaches,2023-Q3,603,18.6
+council:Northern Beaches,Northern Beaches,2023-Q4,590,4.2
+council:Northern Beaches,Northern Beaches,2024-Q1,526,11.2
+council:Northern Beaches,Northern Beaches,2024-Q2,596,14.1
+council:Northern Beaches,Northern Beaches,2024-Q3,596,-2.5
+council:Northern Beaches,Northern Beaches,2024-Q4,646,9.4
+council:Northern Beaches,Northern Beaches,2025-Q1,560,6.8
+council:Northern Beaches,Northern Beaches,2025-Q2,595,0.2
+council:Northern Beaches,Northern Beaches,2025-Q3,652,9.5
+council:Northern Beaches,Northern Beaches,2025-Q4,708,6.4
+council:Northern Beaches,Northern Beaches,2026-Q1,528,-4.3
+council:Northern Beaches,Northern Beaches,2026-Q2,466,-24.0
+council:Northern Beaches,Northern Beaches,2026-Q3,369,
+council:Penrith,Penrith,2002-Q1,971,
+council:Penrith,Penrith,2002-Q2,992,
+council:Penrith,Penrith,2002-Q3,861,
+council:Penrith,Penrith,2002-Q4,879,
+council:Penrith,Penrith,2003-Q1,849,
+council:Penrith,Penrith,2003-Q2,960,
+council:Penrith,Penrith,2003-Q3,1051,
+council:Penrith,Penrith,2003-Q4,777,-2.0
+council:Penrith,Penrith,2004-Q1,638,-11.4
+council:Penrith,Penrith,2004-Q2,711,-24.7
+council:Penrith,Penrith,2004-Q3,542,-44.3
+council:Penrith,Penrith,2004-Q4,605,-19.4
+council:Penrith,Penrith,2005-Q1,520,-19.3
+council:Penrith,Penrith,2005-Q2,545,-21.6
+council:Penrith,Penrith,2005-Q3,605,13.2
+council:Penrith,Penrith,2005-Q4,572,-4.3
+council:Penrith,Penrith,2006-Q1,631,18.9
+council:Penrith,Penrith,2006-Q2,616,14.0
+council:Penrith,Penrith,2006-Q3,608,1.8
+council:Penrith,Penrith,2006-Q4,564,1.1
+council:Penrith,Penrith,2007-Q1,572,-6.3
+council:Penrith,Penrith,2007-Q2,625,1.4
+council:Penrith,Penrith,2007-Q3,629,3.0
+council:Penrith,Penrith,2007-Q4,624,12.5
+council:Penrith,Penrith,2008-Q1,512,-6.2
+council:Penrith,Penrith,2008-Q2,520,-15.7
+council:Penrith,Penrith,2008-Q3,549,-14.0
+council:Penrith,Penrith,2008-Q4,601,-3.5
+council:Penrith,Penrith,2009-Q1,812,51.2
+council:Penrith,Penrith,2009-Q2,764,39.6
+council:Penrith,Penrith,2009-Q3,699,24.3
+council:Penrith,Penrith,2009-Q4,562,-10.5
+council:Penrith,Penrith,2010-Q1,523,-36.3
+council:Penrith,Penrith,2010-Q2,595,-17.9
+council:Penrith,Penrith,2010-Q3,559,-17.5
+council:Penrith,Penrith,2010-Q4,536,-4.2
+council:Penrith,Penrith,2011-Q1,570,15.0
+council:Penrith,Penrith,2011-Q2,602,-0.5
+council:Penrith,Penrith,2011-Q3,634,11.7
+council:Penrith,Penrith,2011-Q4,797,47.2
+council:Penrith,Penrith,2012-Q1,496,-16.2
+council:Penrith,Penrith,2012-Q2,566,-8.5
+council:Penrith,Penrith,2012-Q3,677,8.4
+council:Penrith,Penrith,2012-Q4,599,-27.3
+council:Penrith,Penrith,2013-Q1,636,28.6
+council:Penrith,Penrith,2013-Q2,732,31.0
+council:Penrith,Penrith,2013-Q3,801,18.6
+council:Penrith,Penrith,2013-Q4,833,41.7
+council:Penrith,Penrith,2014-Q1,817,24.0
+council:Penrith,Penrith,2014-Q2,806,2.7
+council:Penrith,Penrith,2014-Q3,871,2.1
+council:Penrith,Penrith,2014-Q4,823,-3.8
+council:Penrith,Penrith,2015-Q1,838,0.7
+council:Penrith,Penrith,2015-Q2,844,5.8
+council:Penrith,Penrith,2015-Q3,889,6.1
+council:Penrith,Penrith,2015-Q4,674,-14.0
+council:Penrith,Penrith,2016-Q1,591,-24.6
+council:Penrith,Penrith,2016-Q2,732,-10.1
+council:Penrith,Penrith,2016-Q3,727,-18.7
+council:Penrith,Penrith,2016-Q4,670,-3.5
+council:Penrith,Penrith,2017-Q1,631,6.8
+council:Penrith,Penrith,2017-Q2,593,-22.0
+council:Penrith,Penrith,2017-Q3,747,0.9
+council:Penrith,Penrith,2017-Q4,647,-0.5
+council:Penrith,Penrith,2018-Q1,594,-7.5
+council:Penrith,Penrith,2018-Q2,577,0.8
+council:Penrith,Penrith,2018-Q3,519,-26.2
+council:Penrith,Penrith,2018-Q4,505,-20.6
+council:Penrith,Penrith,2019-Q1,478,-15.2
+council:Penrith,Penrith,2019-Q2,532,-1.2
+council:Penrith,Penrith,2019-Q3,593,16.4
+council:Penrith,Penrith,2019-Q4,611,24.3
+council:Penrith,Penrith,2020-Q1,510,5.7
+council:Penrith,Penrith,2020-Q2,489,-9.0
+council:Penrith,Penrith,2020-Q3,688,14.8
+council:Penrith,Penrith,2020-Q4,710,13.0
+council:Penrith,Penrith,2021-Q1,694,33.1
+council:Penrith,Penrith,2021-Q2,882,70.4
+council:Penrith,Penrith,2021-Q3,751,6.2
+council:Penrith,Penrith,2021-Q4,815,12.1
+council:Penrith,Penrith,2022-Q1,624,-7.5
+council:Penrith,Penrith,2022-Q2,582,-30.5
+council:Penrith,Penrith,2022-Q3,594,-18.7
+council:Penrith,Penrith,2022-Q4,494,-37.9
+council:Penrith,Penrith,2023-Q1,525,-18.2
+council:Penrith,Penrith,2023-Q2,546,-7.8
+council:Penrith,Penrith,2023-Q3,659,10.5
+council:Penrith,Penrith,2023-Q4,620,24.6
+council:Penrith,Penrith,2024-Q1,580,11.5
+council:Penrith,Penrith,2024-Q2,673,26.5
+council:Penrith,Penrith,2024-Q3,692,4.9
+council:Penrith,Penrith,2024-Q4,638,4.1
+council:Penrith,Penrith,2025-Q1,599,5.9
+council:Penrith,Penrith,2025-Q2,631,-7.0
+council:Penrith,Penrith,2025-Q3,754,10.8
+council:Penrith,Penrith,2025-Q4,637,0.5
+council:Penrith,Penrith,2026-Q1,488,-18.3
+council:Penrith,Penrith,2026-Q2,503,-17.8
+council:Penrith,Penrith,2026-Q3,425,
+council:Randwick,Randwick,2002-Q1,201,
+council:Randwick,Randwick,2002-Q2,256,
+council:Randwick,Randwick,2002-Q3,269,
+council:Randwick,Randwick,2002-Q4,233,
+council:Randwick,Randwick,2003-Q1,196,
+council:Randwick,Randwick,2003-Q2,277,
+council:Randwick,Randwick,2003-Q3,248,
+council:Randwick,Randwick,2003-Q4,203,-6.6
+council:Randwick,Randwick,2004-Q1,174,-16.4
+council:Randwick,Randwick,2004-Q2,203,-24.2
+council:Randwick,Randwick,2004-Q3,157,-29.1
+council:Randwick,Randwick,2004-Q4,188,-10.9
+council:Randwick,Randwick,2005-Q1,163,-2.5
+council:Randwick,Randwick,2005-Q2,189,-4.3
+council:Randwick,Randwick,2005-Q3,165,-2.2
+council:Randwick,Randwick,2005-Q4,206,19.4
+council:Randwick,Randwick,2006-Q1,177,1.7
+council:Randwick,Randwick,2006-Q2,222,15.4
+council:Randwick,Randwick,2006-Q3,195,16.0
+council:Randwick,Randwick,2006-Q4,265,39.2
+council:Randwick,Randwick,2007-Q1,226,29.8
+council:Randwick,Randwick,2007-Q2,293,27.2
+council:Randwick,Randwick,2007-Q3,227,18.4
+council:Randwick,Randwick,2007-Q4,269,-4.8
+council:Randwick,Randwick,2008-Q1,163,-10.2
+council:Randwick,Randwick,2008-Q2,207,-22.7
+council:Randwick,Randwick,2008-Q3,178,-13.9
+council:Randwick,Randwick,2008-Q4,164,-34.1
+council:Randwick,Randwick,2009-Q1,159,-9.2
+council:Randwick,Randwick,2009-Q2,244,19.2
+council:Randwick,Randwick,2009-Q3,209,12.3
+council:Randwick,Randwick,2009-Q4,258,51.0
+council:Randwick,Randwick,2010-Q1,241,18.0
+council:Randwick,Randwick,2010-Q2,310,3.8
+council:Randwick,Randwick,2010-Q3,238,-1.7
+council:Randwick,Randwick,2010-Q4,238,-9.6
+council:Randwick,Randwick,2011-Q1,170,-9.9
+council:Randwick,Randwick,2011-Q2,220,-12.3
+council:Randwick,Randwick,2011-Q3,160,-15.8
+council:Randwick,Randwick,2011-Q4,226,3.0
+council:Randwick,Randwick,2012-Q1,156,-0.7
+council:Randwick,Randwick,2012-Q2,167,-24.0
+council:Randwick,Randwick,2012-Q3,185,13.9
+council:Randwick,Randwick,2012-Q4,224,-3.9
+council:Randwick,Randwick,2013-Q1,192,12.6
+council:Randwick,Randwick,2013-Q2,245,60.3
+council:Randwick,Randwick,2013-Q3,213,15.2
+council:Randwick,Randwick,2013-Q4,276,26.0
+council:Randwick,Randwick,2014-Q1,195,12.5
+council:Randwick,Randwick,2014-Q2,250,-6.0
+council:Randwick,Randwick,2014-Q3,223,2.1
+council:Randwick,Randwick,2014-Q4,256,-10.5
+council:Randwick,Randwick,2015-Q1,209,-2.9
+council:Randwick,Randwick,2015-Q2,201,-17.3
+council:Randwick,Randwick,2015-Q3,210,-4.7
+council:Randwick,Randwick,2015-Q4,223,-9.0
+council:Randwick,Randwick,2016-Q1,146,-24.1
+council:Randwick,Randwick,2016-Q2,215,-2.7
+council:Randwick,Randwick,2016-Q3,186,-19.0
+council:Randwick,Randwick,2016-Q4,216,-8.0
+council:Randwick,Randwick,2017-Q1,150,-1.6
+council:Randwick,Randwick,2017-Q2,186,-9.0
+council:Randwick,Randwick,2017-Q3,179,-3.4
+council:Randwick,Randwick,2017-Q4,209,-5.9
+council:Randwick,Randwick,2018-Q1,167,10.5
+council:Randwick,Randwick,2018-Q2,190,-8.7
+council:Randwick,Randwick,2018-Q3,162,-2.8
+council:Randwick,Randwick,2018-Q4,162,-19.5
+council:Randwick,Randwick,2019-Q1,133,-19.0
+council:Randwick,Randwick,2019-Q2,177,1.4
+council:Randwick,Randwick,2019-Q3,174,15.7
+council:Randwick,Randwick,2019-Q4,200,31.4
+council:Randwick,Randwick,2020-Q1,153,22.5
+council:Randwick,Randwick,2020-Q2,158,-1.3
+council:Randwick,Randwick,2020-Q3,220,20.4
+council:Randwick,Randwick,2020-Q4,254,25.0
+council:Randwick,Randwick,2021-Q1,235,55.1
+council:Randwick,Randwick,2021-Q2,291,69.4
+council:Randwick,Randwick,2021-Q3,250,13.3
+council:Randwick,Randwick,2021-Q4,264,-2.6
+council:Randwick,Randwick,2022-Q1,189,-23.7
+council:Randwick,Randwick,2022-Q2,177,-39.8
+council:Randwick,Randwick,2022-Q3,161,-33.9
+council:Randwick,Randwick,2022-Q4,200,-26.3
+council:Randwick,Randwick,2023-Q1,172,-23.6
+council:Randwick,Randwick,2023-Q2,200,8.7
+council:Randwick,Randwick,2023-Q3,189,9.6
+council:Randwick,Randwick,2023-Q4,223,14.5
+council:Randwick,Randwick,2024-Q1,205,37.4
+council:Randwick,Randwick,2024-Q2,246,27.0
+council:Randwick,Randwick,2024-Q3,213,20.0
+council:Randwick,Randwick,2024-Q4,203,-9.0
+council:Randwick,Randwick,2025-Q1,213,1.8
+council:Randwick,Randwick,2025-Q2,247,1.4
+council:Randwick,Randwick,2025-Q3,251,13.0
+council:Randwick,Randwick,2025-Q4,255,25.6
+council:Randwick,Randwick,2026-Q1,205,-6.4
+council:Randwick,Randwick,2026-Q2,169,-30.5
+council:Randwick,Randwick,2026-Q3,109,
+council:Ryde,Ryde,2002-Q1,259,
+council:Ryde,Ryde,2002-Q2,317,
+council:Ryde,Ryde,2002-Q3,279,
+council:Ryde,Ryde,2002-Q4,251,
+council:Ryde,Ryde,2003-Q1,200,
+council:Ryde,Ryde,2003-Q2,258,
+council:Ryde,Ryde,2003-Q3,288,
+council:Ryde,Ryde,2003-Q4,214,-14.6
+council:Ryde,Ryde,2004-Q1,175,-12.3
+council:Ryde,Ryde,2004-Q2,211,-13.7
+council:Ryde,Ryde,2004-Q3,197,-31.2
+council:Ryde,Ryde,2004-Q4,188,-17.1
+council:Ryde,Ryde,2005-Q1,167,-4.9
+council:Ryde,Ryde,2005-Q2,208,1.1
+council:Ryde,Ryde,2005-Q3,217,18.8
+council:Ryde,Ryde,2005-Q4,222,45.5
+council:Ryde,Ryde,2006-Q1,186,13.2
+council:Ryde,Ryde,2006-Q2,214,1.1
+council:Ryde,Ryde,2006-Q3,209,-6.9
+council:Ryde,Ryde,2006-Q4,225,-2.8
+council:Ryde,Ryde,2007-Q1,208,16.2
+council:Ryde,Ryde,2007-Q2,257,22.6
+council:Ryde,Ryde,2007-Q3,252,17.0
+council:Ryde,Ryde,2007-Q4,243,10.7
+council:Ryde,Ryde,2008-Q1,159,-19.0
+council:Ryde,Ryde,2008-Q2,191,-21.1
+council:Ryde,Ryde,2008-Q3,203,-15.5
+council:Ryde,Ryde,2008-Q4,188,-22.9
+council:Ryde,Ryde,2009-Q1,159,-3.4
+council:Ryde,Ryde,2009-Q2,228,16.1
+council:Ryde,Ryde,2009-Q3,231,6.5
+council:Ryde,Ryde,2009-Q4,259,37.1
+council:Ryde,Ryde,2010-Q1,202,26.4
+council:Ryde,Ryde,2010-Q2,275,22.5
+council:Ryde,Ryde,2010-Q3,201,-5.6
+council:Ryde,Ryde,2010-Q4,220,-13.3
+council:Ryde,Ryde,2011-Q1,183,-7.9
+council:Ryde,Ryde,2011-Q2,236,-13.3
+council:Ryde,Ryde,2011-Q3,186,-10.7
+council:Ryde,Ryde,2011-Q4,239,-1.9
+council:Ryde,Ryde,2012-Q1,199,-1.2
+council:Ryde,Ryde,2012-Q2,220,-16.7
+council:Ryde,Ryde,2012-Q3,212,9.6
+council:Ryde,Ryde,2012-Q4,262,17.2
+council:Ryde,Ryde,2013-Q1,194,3.7
+council:Ryde,Ryde,2013-Q2,260,37.3
+council:Ryde,Ryde,2013-Q3,255,25.7
+council:Ryde,Ryde,2013-Q4,313,19.2
+council:Ryde,Ryde,2014-Q1,189,2.4
+council:Ryde,Ryde,2014-Q2,250,-6.3
+council:Ryde,Ryde,2014-Q3,243,-9.6
+council:Ryde,Ryde,2014-Q4,293,-7.0
+council:Ryde,Ryde,2015-Q1,214,8.8
+council:Ryde,Ryde,2015-Q2,280,1.3
+council:Ryde,Ryde,2015-Q3,259,10.6
+council:Ryde,Ryde,2015-Q4,242,-17.4
+council:Ryde,Ryde,2016-Q1,143,-33.9
+council:Ryde,Ryde,2016-Q2,231,-15.8
+council:Ryde,Ryde,2016-Q3,197,-30.0
+council:Ryde,Ryde,2016-Q4,234,-4.1
+council:Ryde,Ryde,2017-Q1,168,16.3
+council:Ryde,Ryde,2017-Q2,241,-3.9
+council:Ryde,Ryde,2017-Q3,186,-0.6
+council:Ryde,Ryde,2017-Q4,204,-12.9
+council:Ryde,Ryde,2018-Q1,131,-19.6
+council:Ryde,Ryde,2018-Q2,189,-15.4
+council:Ryde,Ryde,2018-Q3,170,0.6
+council:Ryde,Ryde,2018-Q4,173,-13.7
+council:Ryde,Ryde,2019-Q1,153,22.6
+council:Ryde,Ryde,2019-Q2,174,-1.2
+council:Ryde,Ryde,2019-Q3,190,11.2
+council:Ryde,Ryde,2019-Q4,205,21.5
+council:Ryde,Ryde,2020-Q1,141,-9.2
+council:Ryde,Ryde,2020-Q2,135,-24.5
+council:Ryde,Ryde,2020-Q3,195,1.7
+council:Ryde,Ryde,2020-Q4,269,31.8
+council:Ryde,Ryde,2021-Q1,207,37.5
+council:Ryde,Ryde,2021-Q2,337,136.6
+council:Ryde,Ryde,2021-Q3,245,22.5
+council:Ryde,Ryde,2021-Q4,320,11.5
+council:Ryde,Ryde,2022-Q1,183,-8.5
+council:Ryde,Ryde,2022-Q2,206,-36.4
+council:Ryde,Ryde,2022-Q3,202,-22.4
+council:Ryde,Ryde,2022-Q4,202,-35.5
+council:Ryde,Ryde,2023-Q1,175,-2.5
+council:Ryde,Ryde,2023-Q2,243,20.5
+council:Ryde,Ryde,2023-Q3,264,41.0
+council:Ryde,Ryde,2023-Q4,261,26.4
+council:Ryde,Ryde,2024-Q1,220,26.8
+council:Ryde,Ryde,2024-Q2,289,20.6
+council:Ryde,Ryde,2024-Q3,263,-2.0
+council:Ryde,Ryde,2024-Q4,295,11.7
+council:Ryde,Ryde,2025-Q1,199,-12.6
+council:Ryde,Ryde,2025-Q2,310,1.5
+council:Ryde,Ryde,2025-Q3,306,20.5
+council:Ryde,Ryde,2025-Q4,302,0.0
+council:Ryde,Ryde,2026-Q1,211,0.0
+council:Ryde,Ryde,2026-Q2,218,-25.6
+council:Ryde,Ryde,2026-Q3,139,
+council:Strathfield,Strathfield,2002-Q1,88,
+council:Strathfield,Strathfield,2002-Q2,103,
+council:Strathfield,Strathfield,2002-Q3,85,
+council:Strathfield,Strathfield,2002-Q4,108,
+council:Strathfield,Strathfield,2003-Q1,72,
+council:Strathfield,Strathfield,2003-Q2,87,
+council:Strathfield,Strathfield,2003-Q3,111,
+council:Strathfield,Strathfield,2003-Q4,89,-13.3
+council:Strathfield,Strathfield,2004-Q1,65,4.7
+council:Strathfield,Strathfield,2004-Q2,56,-35.9
+council:Strathfield,Strathfield,2004-Q3,53,-57.3
+council:Strathfield,Strathfield,2004-Q4,63,-36.9
+council:Strathfield,Strathfield,2005-Q1,33,-48.9
+council:Strathfield,Strathfield,2005-Q2,54,-7.3
+council:Strathfield,Strathfield,2005-Q3,60,57.1
+council:Strathfield,Strathfield,2005-Q4,78,56.1
+council:Strathfield,Strathfield,2006-Q1,43,30.4
+council:Strathfield,Strathfield,2006-Q2,58,31.6
+council:Strathfield,Strathfield,2006-Q3,72,14.5
+council:Strathfield,Strathfield,2006-Q4,72,3.1
+council:Strathfield,Strathfield,2007-Q1,74,76.7
+council:Strathfield,Strathfield,2007-Q2,69,12.0
+council:Strathfield,Strathfield,2007-Q3,65,-14.3
+council:Strathfield,Strathfield,2007-Q4,84,12.1
+council:Strathfield,Strathfield,2008-Q1,60,0.0
+council:Strathfield,Strathfield,2008-Q2,55,-14.3
+council:Strathfield,Strathfield,2008-Q3,69,5.6
+council:Strathfield,Strathfield,2008-Q4,54,-37.8
+council:Strathfield,Strathfield,2009-Q1,60,-5.7
+council:Strathfield,Strathfield,2009-Q2,62,6.2
+council:Strathfield,Strathfield,2009-Q3,75,17.5
+council:Strathfield,Strathfield,2009-Q4,77,37.0
+council:Strathfield,Strathfield,2010-Q1,58,-10.0
+council:Strathfield,Strathfield,2010-Q2,69,3.9
+council:Strathfield,Strathfield,2010-Q3,68,-11.9
+council:Strathfield,Strathfield,2010-Q4,82,12.7
+council:Strathfield,Strathfield,2011-Q1,55,15.6
+council:Strathfield,Strathfield,2011-Q2,62,-3.8
+council:Strathfield,Strathfield,2011-Q3,55,-16.9
+council:Strathfield,Strathfield,2011-Q4,78,-11.3
+council:Strathfield,Strathfield,2012-Q1,62,5.8
+council:Strathfield,Strathfield,2012-Q2,55,-5.9
+council:Strathfield,Strathfield,2012-Q3,48,-18.4
+council:Strathfield,Strathfield,2012-Q4,76,7.9
+council:Strathfield,Strathfield,2013-Q1,51,-18.2
+council:Strathfield,Strathfield,2013-Q2,76,52.1
+council:Strathfield,Strathfield,2013-Q3,83,67.5
+council:Strathfield,Strathfield,2013-Q4,107,35.3
+council:Strathfield,Strathfield,2014-Q1,78,40.0
+council:Strathfield,Strathfield,2014-Q2,83,1.4
+council:Strathfield,Strathfield,2014-Q3,74,-11.9
+council:Strathfield,Strathfield,2014-Q4,116,-13.0
+council:Strathfield,Strathfield,2015-Q1,72,-23.8
+council:Strathfield,Strathfield,2015-Q2,75,-21.6
+council:Strathfield,Strathfield,2015-Q3,93,23.7
+council:Strathfield,Strathfield,2015-Q4,86,-21.3
+council:Strathfield,Strathfield,2016-Q1,44,-29.2
+council:Strathfield,Strathfield,2016-Q2,89,19.0
+council:Strathfield,Strathfield,2016-Q3,49,-47.9
+council:Strathfield,Strathfield,2016-Q4,73,-30.2
+council:Strathfield,Strathfield,2017-Q1,54,-2.9
+council:Strathfield,Strathfield,2017-Q2,59,-42.0
+council:Strathfield,Strathfield,2017-Q3,49,0.0
+council:Strathfield,Strathfield,2017-Q4,48,-13.6
+council:Strathfield,Strathfield,2018-Q1,36,-42.4
+council:Strathfield,Strathfield,2018-Q2,44,-15.0
+council:Strathfield,Strathfield,2018-Q3,29,-31.6
+council:Strathfield,Strathfield,2018-Q4,42,-5.3
+council:Strathfield,Strathfield,2019-Q1,26,5.3
+council:Strathfield,Strathfield,2019-Q2,49,20.6
+council:Strathfield,Strathfield,2019-Q3,48,61.5
+council:Strathfield,Strathfield,2019-Q4,54,44.4
+council:Strathfield,Strathfield,2020-Q1,45,105.0
+council:Strathfield,Strathfield,2020-Q2,40,-14.6
+council:Strathfield,Strathfield,2020-Q3,51,-2.4
+council:Strathfield,Strathfield,2020-Q4,72,23.1
+council:Strathfield,Strathfield,2021-Q1,54,17.1
+council:Strathfield,Strathfield,2021-Q2,76,94.3
+council:Strathfield,Strathfield,2021-Q3,63,22.0
+council:Strathfield,Strathfield,2021-Q4,89,20.3
+council:Strathfield,Strathfield,2022-Q1,48,-16.7
+council:Strathfield,Strathfield,2022-Q2,47,-36.8
+council:Strathfield,Strathfield,2022-Q3,53,-12.0
+council:Strathfield,Strathfield,2022-Q4,49,-51.9
+council:Strathfield,Strathfield,2023-Q1,32,-32.5
+council:Strathfield,Strathfield,2023-Q2,55,11.6
+council:Strathfield,Strathfield,2023-Q3,75,59.1
+council:Strathfield,Strathfield,2023-Q4,55,21.6
+council:Strathfield,Strathfield,2024-Q1,55,59.3
+council:Strathfield,Strathfield,2024-Q2,66,22.9
+council:Strathfield,Strathfield,2024-Q3,59,-35.7
+council:Strathfield,Strathfield,2024-Q4,74,40.0
+council:Strathfield,Strathfield,2025-Q1,44,-16.3
+council:Strathfield,Strathfield,2025-Q2,66,-20.3
+council:Strathfield,Strathfield,2025-Q3,50,4.4
+council:Strathfield,Strathfield,2025-Q4,60,-27.0
+council:Strathfield,Strathfield,2026-Q1,47,-13.9
+council:Strathfield,Strathfield,2026-Q2,36,-36.2
+council:Strathfield,Strathfield,2026-Q3,34,
+council:Sutherland,Sutherland,2002-Q1,747,
+council:Sutherland,Sutherland,2002-Q2,837,
+council:Sutherland,Sutherland,2002-Q3,731,
+council:Sutherland,Sutherland,2002-Q4,706,
+council:Sutherland,Sutherland,2003-Q1,671,
+council:Sutherland,Sutherland,2003-Q2,709,
+council:Sutherland,Sutherland,2003-Q3,703,
+council:Sutherland,Sutherland,2003-Q4,582,-6.2
+council:Sutherland,Sutherland,2004-Q1,468,-28.6
+council:Sutherland,Sutherland,2004-Q2,489,-29.7
+council:Sutherland,Sutherland,2004-Q3,475,-28.1
+council:Sutherland,Sutherland,2004-Q4,505,-9.9
+council:Sutherland,Sutherland,2005-Q1,429,-7.1
+council:Sutherland,Sutherland,2005-Q2,467,-4.4
+council:Sutherland,Sutherland,2005-Q3,526,14.2
+council:Sutherland,Sutherland,2005-Q4,558,22.6
+council:Sutherland,Sutherland,2006-Q1,514,24.3
+council:Sutherland,Sutherland,2006-Q2,554,17.7
+council:Sutherland,Sutherland,2006-Q3,501,-4.6
+council:Sutherland,Sutherland,2006-Q4,522,-12.0
+council:Sutherland,Sutherland,2007-Q1,565,13.2
+council:Sutherland,Sutherland,2007-Q2,672,25.9
+council:Sutherland,Sutherland,2007-Q3,615,21.5
+council:Sutherland,Sutherland,2007-Q4,573,12.1
+council:Sutherland,Sutherland,2008-Q1,491,-1.3
+council:Sutherland,Sutherland,2008-Q2,486,-21.6
+council:Sutherland,Sutherland,2008-Q3,478,-19.0
+council:Sutherland,Sutherland,2008-Q4,508,-10.0
+council:Sutherland,Sutherland,2009-Q1,523,1.8
+council:Sutherland,Sutherland,2009-Q2,601,18.3
+council:Sutherland,Sutherland,2009-Q3,612,22.7
+council:Sutherland,Sutherland,2009-Q4,625,20.5
+council:Sutherland,Sutherland,2010-Q1,573,4.5
+council:Sutherland,Sutherland,2010-Q2,626,5.4
+council:Sutherland,Sutherland,2010-Q3,566,-2.6
+council:Sutherland,Sutherland,2010-Q4,568,-6.3
+council:Sutherland,Sutherland,2011-Q1,478,-17.5
+council:Sutherland,Sutherland,2011-Q2,586,-5.3
+council:Sutherland,Sutherland,2011-Q3,500,-13.0
+council:Sutherland,Sutherland,2011-Q4,582,4.6
+council:Sutherland,Sutherland,2012-Q1,459,3.7
+council:Sutherland,Sutherland,2012-Q2,539,-3.6
+council:Sutherland,Sutherland,2012-Q3,514,5.8
+council:Sutherland,Sutherland,2012-Q4,602,0.7
+council:Sutherland,Sutherland,2013-Q1,521,11.8
+council:Sutherland,Sutherland,2013-Q2,627,16.1
+council:Sutherland,Sutherland,2013-Q3,596,15.2
+council:Sutherland,Sutherland,2013-Q4,777,33.8
+council:Sutherland,Sutherland,2014-Q1,553,6.9
+council:Sutherland,Sutherland,2014-Q2,659,1.2
+council:Sutherland,Sutherland,2014-Q3,571,-4.0
+council:Sutherland,Sutherland,2014-Q4,732,-9.6
+council:Sutherland,Sutherland,2015-Q1,560,-4.0
+council:Sutherland,Sutherland,2015-Q2,559,-22.1
+council:Sutherland,Sutherland,2015-Q3,647,6.7
+council:Sutherland,Sutherland,2015-Q4,662,-10.3
+council:Sutherland,Sutherland,2016-Q1,401,-25.4
+council:Sutherland,Sutherland,2016-Q2,536,-2.5
+council:Sutherland,Sutherland,2016-Q3,525,-23.6
+council:Sutherland,Sutherland,2016-Q4,673,1.5
+council:Sutherland,Sutherland,2017-Q1,456,11.0
+council:Sutherland,Sutherland,2017-Q2,632,18.5
+council:Sutherland,Sutherland,2017-Q3,532,7.5
+council:Sutherland,Sutherland,2017-Q4,570,-19.8
+council:Sutherland,Sutherland,2018-Q1,440,-5.3
+council:Sutherland,Sutherland,2018-Q2,525,-14.9
+council:Sutherland,Sutherland,2018-Q3,503,1.3
+council:Sutherland,Sutherland,2018-Q4,499,-5.8
+council:Sutherland,Sutherland,2019-Q1,411,0.0
+council:Sutherland,Sutherland,2019-Q2,509,4.1
+council:Sutherland,Sutherland,2019-Q3,541,8.8
+council:Sutherland,Sutherland,2019-Q4,585,21.6
+council:Sutherland,Sutherland,2020-Q1,456,15.5
+council:Sutherland,Sutherland,2020-Q2,456,-11.8
+council:Sutherland,Sutherland,2020-Q3,622,16.8
+council:Sutherland,Sutherland,2020-Q4,757,24.9
+council:Sutherland,Sutherland,2021-Q1,648,34.5
+council:Sutherland,Sutherland,2021-Q2,746,56.3
+council:Sutherland,Sutherland,2021-Q3,699,6.6
+council:Sutherland,Sutherland,2021-Q4,773,4.1
+council:Sutherland,Sutherland,2022-Q1,507,-21.3
+council:Sutherland,Sutherland,2022-Q2,524,-31.5
+council:Sutherland,Sutherland,2022-Q3,488,-29.8
+council:Sutherland,Sutherland,2022-Q4,466,-40.9
+council:Sutherland,Sutherland,2023-Q1,430,-16.6
+council:Sutherland,Sutherland,2023-Q2,547,7.2
+council:Sutherland,Sutherland,2023-Q3,550,14.0
+council:Sutherland,Sutherland,2023-Q4,609,31.4
+council:Sutherland,Sutherland,2024-Q1,508,18.6
+council:Sutherland,Sutherland,2024-Q2,589,9.4
+council:Sutherland,Sutherland,2024-Q3,530,-2.0
+council:Sutherland,Sutherland,2024-Q4,615,0.2
+council:Sutherland,Sutherland,2025-Q1,520,2.2
+council:Sutherland,Sutherland,2025-Q2,592,0.4
+council:Sutherland,Sutherland,2025-Q3,620,13.4
+council:Sutherland,Sutherland,2025-Q4,679,9.3
+council:Sutherland,Sutherland,2026-Q1,475,-7.8
+council:Sutherland,Sutherland,2026-Q2,488,-14.3
+council:Sutherland,Sutherland,2026-Q3,377,
+council:The Hills,The Hills,2002-Q1,850,
+council:The Hills,The Hills,2002-Q2,944,
+council:The Hills,The Hills,2002-Q3,828,
+council:The Hills,The Hills,2002-Q4,699,
+council:The Hills,The Hills,2003-Q1,685,
+council:The Hills,The Hills,2003-Q2,719,
+council:The Hills,The Hills,2003-Q3,800,
+council:The Hills,The Hills,2003-Q4,541,-6.9
+council:The Hills,The Hills,2004-Q1,497,-20.8
+council:The Hills,The Hills,2004-Q2,485,-29.3
+council:The Hills,The Hills,2004-Q3,446,-43.0
+council:The Hills,The Hills,2004-Q4,495,-14.2
+council:The Hills,The Hills,2005-Q1,439,-6.9
+council:The Hills,The Hills,2005-Q2,460,0.3
+council:The Hills,The Hills,2005-Q3,497,23.7
+council:The Hills,The Hills,2005-Q4,508,8.1
+council:The Hills,The Hills,2006-Q1,477,8.8
+council:The Hills,The Hills,2006-Q2,528,19.0
+council:The Hills,The Hills,2006-Q3,462,-11.4
+council:The Hills,The Hills,2006-Q4,480,-1.2
+council:The Hills,The Hills,2007-Q1,525,9.9
+council:The Hills,The Hills,2007-Q2,652,16.8
+council:The Hills,The Hills,2007-Q3,601,29.4
+council:The Hills,The Hills,2007-Q4,567,19.5
+council:The Hills,The Hills,2008-Q1,392,-17.3
+council:The Hills,The Hills,2008-Q2,451,-21.5
+council:The Hills,The Hills,2008-Q3,445,-23.7
+council:The Hills,The Hills,2008-Q4,445,-17.5
+council:The Hills,The Hills,2009-Q1,505,29.0
+council:The Hills,The Hills,2009-Q2,573,18.3
+council:The Hills,The Hills,2009-Q3,624,38.4
+council:The Hills,The Hills,2009-Q4,546,17.1
+council:The Hills,The Hills,2010-Q1,573,12.2
+council:The Hills,The Hills,2010-Q2,569,-1.6
+council:The Hills,The Hills,2010-Q3,482,-21.9
+council:The Hills,The Hills,2010-Q4,526,0.4
+council:The Hills,The Hills,2011-Q1,480,-16.9
+council:The Hills,The Hills,2011-Q2,553,-7.8
+council:The Hills,The Hills,2011-Q3,501,0.0
+council:The Hills,The Hills,2011-Q4,544,-6.4
+council:The Hills,The Hills,2012-Q1,509,1.0
+council:The Hills,The Hills,2012-Q2,623,0.2
+council:The Hills,The Hills,2012-Q3,508,10.6
+council:The Hills,The Hills,2012-Q4,586,7.2
+council:The Hills,The Hills,2013-Q1,566,15.6
+council:The Hills,The Hills,2013-Q2,638,26.8
+council:The Hills,The Hills,2013-Q3,716,30.2
+council:The Hills,The Hills,2013-Q4,802,31.2
+council:The Hills,The Hills,2014-Q1,668,14.9
+council:The Hills,The Hills,2014-Q2,675,1.4
+council:The Hills,The Hills,2014-Q3,716,-9.2
+council:The Hills,The Hills,2014-Q4,727,-12.1
+council:The Hills,The Hills,2015-Q1,576,-18.1
+council:The Hills,The Hills,2015-Q2,622,-13.3
+council:The Hills,The Hills,2015-Q3,670,-1.3
+council:The Hills,The Hills,2015-Q4,535,-16.5
+council:The Hills,The Hills,2016-Q1,456,-14.8
+council:The Hills,The Hills,2016-Q2,509,-16.5
+council:The Hills,The Hills,2016-Q3,566,-17.1
+council:The Hills,The Hills,2016-Q4,587,4.2
+council:The Hills,The Hills,2017-Q1,480,-2.0
+council:The Hills,The Hills,2017-Q2,534,7.8
+council:The Hills,The Hills,2017-Q3,571,2.6
+council:The Hills,The Hills,2017-Q4,518,-11.0
+council:The Hills,The Hills,2018-Q1,392,-12.5
+council:The Hills,The Hills,2018-Q2,477,-11.2
+council:The Hills,The Hills,2018-Q3,438,-19.1
+council:The Hills,The Hills,2018-Q4,414,-14.6
+council:The Hills,The Hills,2019-Q1,370,-0.3
+council:The Hills,The Hills,2019-Q2,507,18.9
+council:The Hills,The Hills,2019-Q3,712,75.1
+council:The Hills,The Hills,2019-Q4,767,89.6
+council:The Hills,The Hills,2020-Q1,597,52.5
+council:The Hills,The Hills,2020-Q2,596,7.7
+council:The Hills,The Hills,2020-Q3,897,20.2
+council:The Hills,The Hills,2020-Q4,1069,31.5
+council:The Hills,The Hills,2021-Q1,980,51.1
+council:The Hills,The Hills,2021-Q2,989,46.5
+council:The Hills,The Hills,2021-Q3,874,-11.4
+council:The Hills,The Hills,2021-Q4,847,-24.2
+council:The Hills,The Hills,2022-Q1,596,-36.3
+council:The Hills,The Hills,2022-Q2,576,-31.3
+council:The Hills,The Hills,2022-Q3,579,-23.0
+council:The Hills,The Hills,2022-Q4,542,-29.7
+council:The Hills,The Hills,2023-Q1,542,-0.4
+council:The Hills,The Hills,2023-Q2,747,27.7
+council:The Hills,The Hills,2023-Q3,728,24.1
+council:The Hills,The Hills,2023-Q4,714,28.8
+council:The Hills,The Hills,2024-Q1,669,21.0
+council:The Hills,The Hills,2024-Q2,746,-0.3
+council:The Hills,The Hills,2024-Q3,693,-6.2
+council:The Hills,The Hills,2024-Q4,701,0.3
+council:The Hills,The Hills,2025-Q1,632,1.2
+council:The Hills,The Hills,2025-Q2,779,11.0
+council:The Hills,The Hills,2025-Q3,888,35.3
+council:The Hills,The Hills,2025-Q4,841,18.7
+council:The Hills,The Hills,2026-Q1,585,-10.3
+council:The Hills,The Hills,2026-Q2,556,-29.0
+council:The Hills,The Hills,2026-Q3,482,
+council:Waverley,Waverley,2002-Q1,123,
+council:Waverley,Waverley,2002-Q2,164,
+council:Waverley,Waverley,2002-Q3,151,
+council:Waverley,Waverley,2002-Q4,155,
+council:Waverley,Waverley,2003-Q1,102,
+council:Waverley,Waverley,2003-Q2,159,
+council:Waverley,Waverley,2003-Q3,154,
+council:Waverley,Waverley,2003-Q4,135,-11.3
+council:Waverley,Waverley,2004-Q1,88,-13.8
+council:Waverley,Waverley,2004-Q2,132,-8.3
+council:Waverley,Waverley,2004-Q3,100,-23.7
+council:Waverley,Waverley,2004-Q4,114,-15.7
+council:Waverley,Waverley,2005-Q1,89,5.4
+council:Waverley,Waverley,2005-Q2,119,-13.6
+council:Waverley,Waverley,2005-Q3,125,22.2
+council:Waverley,Waverley,2005-Q4,132,26.7
+council:Waverley,Waverley,2006-Q1,110,37.3
+council:Waverley,Waverley,2006-Q2,152,26.3
+council:Waverley,Waverley,2006-Q3,137,0.9
+council:Waverley,Waverley,2006-Q4,142,8.3
+council:Waverley,Waverley,2007-Q1,142,33.3
+council:Waverley,Waverley,2007-Q2,198,27.5
+council:Waverley,Waverley,2007-Q3,159,11.7
+council:Waverley,Waverley,2007-Q4,171,23.7
+council:Waverley,Waverley,2008-Q1,134,6.5
+council:Waverley,Waverley,2008-Q2,115,-39.2
+council:Waverley,Waverley,2008-Q3,117,-21.0
+council:Waverley,Waverley,2008-Q4,130,-28.1
+council:Waverley,Waverley,2009-Q1,73,-56.5
+council:Waverley,Waverley,2009-Q2,167,48.4
+council:Waverley,Waverley,2009-Q3,135,22.4
+council:Waverley,Waverley,2009-Q4,151,18.1
+council:Waverley,Waverley,2010-Q1,126,70.0
+council:Waverley,Waverley,2010-Q2,165,-6.5
+council:Waverley,Waverley,2010-Q3,139,-3.3
+council:Waverley,Waverley,2010-Q4,169,15.3
+council:Waverley,Waverley,2011-Q1,108,3.5
+council:Waverley,Waverley,2011-Q2,138,-14.0
+council:Waverley,Waverley,2011-Q3,122,-8.6
+council:Waverley,Waverley,2011-Q4,121,-24.5
+council:Waverley,Waverley,2012-Q1,102,-6.8
+council:Waverley,Waverley,2012-Q2,109,-14.4
+council:Waverley,Waverley,2012-Q3,102,-12.3
+council:Waverley,Waverley,2012-Q4,152,20.4
+council:Waverley,Waverley,2013-Q1,116,13.4
+council:Waverley,Waverley,2013-Q2,154,43.2
+council:Waverley,Waverley,2013-Q3,147,44.1
+council:Waverley,Waverley,2013-Q4,172,16.9
+council:Waverley,Waverley,2014-Q1,134,25.8
+council:Waverley,Waverley,2014-Q2,163,3.7
+council:Waverley,Waverley,2014-Q3,150,-9.7
+council:Waverley,Waverley,2014-Q4,168,-15.8
+council:Waverley,Waverley,2015-Q1,152,0.9
+council:Waverley,Waverley,2015-Q2,144,-9.9
+council:Waverley,Waverley,2015-Q3,168,12.4
+council:Waverley,Waverley,2015-Q4,129,-14.1
+council:Waverley,Waverley,2016-Q1,113,-20.3
+council:Waverley,Waverley,2016-Q2,127,-26.0
+council:Waverley,Waverley,2016-Q3,124,-29.4
+council:Waverley,Waverley,2016-Q4,119,-8.2
+council:Waverley,Waverley,2017-Q1,94,-14.9
+council:Waverley,Waverley,2017-Q2,113,-4.3
+council:Waverley,Waverley,2017-Q3,111,-3.1
+council:Waverley,Waverley,2017-Q4,119,-9.9
+council:Waverley,Waverley,2018-Q1,128,22.5
+council:Waverley,Waverley,2018-Q2,99,-7.8
+council:Waverley,Waverley,2018-Q3,109,2.2
+council:Waverley,Waverley,2018-Q4,115,4.4
+council:Waverley,Waverley,2019-Q1,93,-17.3
+council:Waverley,Waverley,2019-Q2,113,21.7
+council:Waverley,Waverley,2019-Q3,103,1.1
+council:Waverley,Waverley,2019-Q4,129,24.2
+council:Waverley,Waverley,2020-Q1,110,16.0
+council:Waverley,Waverley,2020-Q2,117,-3.0
+council:Waverley,Waverley,2020-Q3,154,37.5
+council:Waverley,Waverley,2020-Q4,144,7.6
+council:Waverley,Waverley,2021-Q1,130,12.8
+council:Waverley,Waverley,2021-Q2,157,38.8
+council:Waverley,Waverley,2021-Q3,144,-4.5
+council:Waverley,Waverley,2021-Q4,159,7.1
+council:Waverley,Waverley,2022-Q1,98,-32.1
+council:Waverley,Waverley,2022-Q2,109,-31.6
+council:Waverley,Waverley,2022-Q3,92,-44.4
+council:Waverley,Waverley,2022-Q4,109,-32.4
+council:Waverley,Waverley,2023-Q1,107,29.2
+council:Waverley,Waverley,2023-Q2,94,-21.5
+council:Waverley,Waverley,2023-Q3,133,65.7
+council:Waverley,Waverley,2023-Q4,131,19.6
+council:Waverley,Waverley,2024-Q1,124,-2.2
+council:Waverley,Waverley,2024-Q2,101,16.4
+council:Waverley,Waverley,2024-Q3,122,-15.5
+council:Waverley,Waverley,2024-Q4,98,-23.6
+council:Waverley,Waverley,2025-Q1,111,2.2
+council:Waverley,Waverley,2025-Q2,121,25.9
+council:Waverley,Waverley,2025-Q3,114,-1.0
+council:Waverley,Waverley,2025-Q4,127,19.0
+council:Waverley,Waverley,2026-Q1,111,0.0
+council:Waverley,Waverley,2026-Q2,81,-35.5
+council:Waverley,Waverley,2026-Q3,47,
+council:Willoughby,Willoughby,2002-Q1,177,
+council:Willoughby,Willoughby,2002-Q2,234,
+council:Willoughby,Willoughby,2002-Q3,208,
+council:Willoughby,Willoughby,2002-Q4,202,
+council:Willoughby,Willoughby,2003-Q1,151,
+council:Willoughby,Willoughby,2003-Q2,189,
+council:Willoughby,Willoughby,2003-Q3,214,
+council:Willoughby,Willoughby,2003-Q4,203,-1.2
+council:Willoughby,Willoughby,2004-Q1,144,-7.0
+council:Willoughby,Willoughby,2004-Q2,180,-1.3
+council:Willoughby,Willoughby,2004-Q3,163,-18.4
+council:Willoughby,Willoughby,2004-Q4,170,-22.0
+council:Willoughby,Willoughby,2005-Q1,124,-17.0
+council:Willoughby,Willoughby,2005-Q2,196,11.5
+council:Willoughby,Willoughby,2005-Q3,191,11.3
+council:Willoughby,Willoughby,2005-Q4,184,28.9
+council:Willoughby,Willoughby,2006-Q1,149,26.1
+council:Willoughby,Willoughby,2006-Q2,202,3.6
+council:Willoughby,Willoughby,2006-Q3,162,-14.6
+council:Willoughby,Willoughby,2006-Q4,213,15.2
+council:Willoughby,Willoughby,2007-Q1,186,27.0
+council:Willoughby,Willoughby,2007-Q2,234,12.3
+council:Willoughby,Willoughby,2007-Q3,199,31.9
+council:Willoughby,Willoughby,2007-Q4,200,-5.8
+council:Willoughby,Willoughby,2008-Q1,129,-17.0
+council:Willoughby,Willoughby,2008-Q2,163,-18.8
+council:Willoughby,Willoughby,2008-Q3,140,-30.9
+council:Willoughby,Willoughby,2008-Q4,151,-22.9
+council:Willoughby,Willoughby,2009-Q1,127,-8.5
+council:Willoughby,Willoughby,2009-Q2,188,5.8
+council:Willoughby,Willoughby,2009-Q3,186,30.1
+council:Willoughby,Willoughby,2009-Q4,207,37.7
+council:Willoughby,Willoughby,2010-Q1,161,22.4
+council:Willoughby,Willoughby,2010-Q2,163,-9.7
+council:Willoughby,Willoughby,2010-Q3,145,-22.5
+council:Willoughby,Willoughby,2010-Q4,186,-15.8
+council:Willoughby,Willoughby,2011-Q1,149,-2.3
+council:Willoughby,Willoughby,2011-Q2,156,-5.4
+council:Willoughby,Willoughby,2011-Q3,169,27.4
+council:Willoughby,Willoughby,2011-Q4,158,-12.5
+council:Willoughby,Willoughby,2012-Q1,131,-10.2
+council:Willoughby,Willoughby,2012-Q2,167,5.7
+council:Willoughby,Willoughby,2012-Q3,173,1.9
+council:Willoughby,Willoughby,2012-Q4,212,35.7
+council:Willoughby,Willoughby,2013-Q1,140,7.0
+council:Willoughby,Willoughby,2013-Q2,192,15.4
+council:Willoughby,Willoughby,2013-Q3,222,23.6
+council:Willoughby,Willoughby,2013-Q4,297,41.1
+council:Willoughby,Willoughby,2014-Q1,169,17.9
+council:Willoughby,Willoughby,2014-Q2,202,11.6
+council:Willoughby,Willoughby,2014-Q3,198,-13.1
+council:Willoughby,Willoughby,2014-Q4,269,-7.5
+council:Willoughby,Willoughby,2015-Q1,172,6.9
+council:Willoughby,Willoughby,2015-Q2,188,-13.5
+council:Willoughby,Willoughby,2015-Q3,183,-1.7
+council:Willoughby,Willoughby,2015-Q4,172,-36.7
+council:Willoughby,Willoughby,2016-Q1,127,-27.1
+council:Willoughby,Willoughby,2016-Q2,163,-10.8
+council:Willoughby,Willoughby,2016-Q3,148,-25.3
+council:Willoughby,Willoughby,2016-Q4,188,0.6
+council:Willoughby,Willoughby,2017-Q1,129,1.8
+council:Willoughby,Willoughby,2017-Q2,171,2.0
+council:Willoughby,Willoughby,2017-Q3,128,-6.3
+council:Willoughby,Willoughby,2017-Q4,153,-15.2
+council:Willoughby,Willoughby,2018-Q1,117,-10.4
+council:Willoughby,Willoughby,2018-Q2,146,-18.5
+council:Willoughby,Willoughby,2018-Q3,106,-17.6
+council:Willoughby,Willoughby,2018-Q4,119,-19.4
+council:Willoughby,Willoughby,2019-Q1,91,-24.3
+council:Willoughby,Willoughby,2019-Q2,144,11.4
+council:Willoughby,Willoughby,2019-Q3,131,24.5
+council:Willoughby,Willoughby,2019-Q4,171,41.7
+council:Willoughby,Willoughby,2020-Q1,107,21.8
+council:Willoughby,Willoughby,2020-Q2,104,-28.5
+council:Willoughby,Willoughby,2020-Q3,137,5.7
+council:Willoughby,Willoughby,2020-Q4,194,17.0
+council:Willoughby,Willoughby,2021-Q1,159,49.5
+council:Willoughby,Willoughby,2021-Q2,195,86.7
+council:Willoughby,Willoughby,2021-Q3,143,4.7
+council:Willoughby,Willoughby,2021-Q4,196,1.1
+council:Willoughby,Willoughby,2022-Q1,145,-5.6
+council:Willoughby,Willoughby,2022-Q2,140,-32.2
+council:Willoughby,Willoughby,2022-Q3,130,-12.6
+council:Willoughby,Willoughby,2022-Q4,145,-26.5
+council:Willoughby,Willoughby,2023-Q1,103,-38.8
+council:Willoughby,Willoughby,2023-Q2,124,-7.3
+council:Willoughby,Willoughby,2023-Q3,160,27.1
+council:Willoughby,Willoughby,2023-Q4,161,5.3
+council:Willoughby,Willoughby,2024-Q1,123,28.0
+council:Willoughby,Willoughby,2024-Q2,136,8.7
+council:Willoughby,Willoughby,2024-Q3,165,-2.7
+council:Willoughby,Willoughby,2024-Q4,163,2.1
+council:Willoughby,Willoughby,2025-Q1,131,6.7
+council:Willoughby,Willoughby,2025-Q2,203,45.6
+council:Willoughby,Willoughby,2025-Q3,147,-8.2
+council:Willoughby,Willoughby,2025-Q4,166,7.7
+council:Willoughby,Willoughby,2026-Q1,131,4.5
+council:Willoughby,Willoughby,2026-Q2,112,-45.1
+council:Willoughby,Willoughby,2026-Q3,83,
+council:Wollondilly,Wollondilly,2002-Q1,220,
+council:Wollondilly,Wollondilly,2002-Q2,274,
+council:Wollondilly,Wollondilly,2002-Q3,246,
+council:Wollondilly,Wollondilly,2002-Q4,193,
+council:Wollondilly,Wollondilly,2003-Q1,182,
+council:Wollondilly,Wollondilly,2003-Q2,274,
+council:Wollondilly,Wollondilly,2003-Q3,259,
+council:Wollondilly,Wollondilly,2003-Q4,207,0.0
+council:Wollondilly,Wollondilly,2004-Q1,140,-19.9
+council:Wollondilly,Wollondilly,2004-Q2,172,-33.5
+council:Wollondilly,Wollondilly,2004-Q3,143,-43.6
+council:Wollondilly,Wollondilly,2004-Q4,116,-44.1
+council:Wollondilly,Wollondilly,2005-Q1,110,-23.1
+council:Wollondilly,Wollondilly,2005-Q2,131,-20.1
+council:Wollondilly,Wollondilly,2005-Q3,154,3.1
+council:Wollondilly,Wollondilly,2005-Q4,157,44.0
+council:Wollondilly,Wollondilly,2006-Q1,174,59.1
+council:Wollondilly,Wollondilly,2006-Q2,161,20.2
+council:Wollondilly,Wollondilly,2006-Q3,160,10.6
+council:Wollondilly,Wollondilly,2006-Q4,128,-16.7
+council:Wollondilly,Wollondilly,2007-Q1,132,-18.2
+council:Wollondilly,Wollondilly,2007-Q2,164,4.2
+council:Wollondilly,Wollondilly,2007-Q3,133,-19.2
+council:Wollondilly,Wollondilly,2007-Q4,148,9.2
+council:Wollondilly,Wollondilly,2008-Q1,123,-8.3
+council:Wollondilly,Wollondilly,2008-Q2,140,-14.1
+council:Wollondilly,Wollondilly,2008-Q3,113,-10.2
+council:Wollondilly,Wollondilly,2008-Q4,145,2.3
+council:Wollondilly,Wollondilly,2009-Q1,191,57.7
+council:Wollondilly,Wollondilly,2009-Q2,213,49.2
+council:Wollondilly,Wollondilly,2009-Q3,261,117.9
+council:Wollondilly,Wollondilly,2009-Q4,171,18.7
+council:Wollondilly,Wollondilly,2010-Q1,163,-17.7
+council:Wollondilly,Wollondilly,2010-Q2,149,-28.8
+council:Wollondilly,Wollondilly,2010-Q3,171,-30.3
+council:Wollondilly,Wollondilly,2010-Q4,180,8.8
+council:Wollondilly,Wollondilly,2011-Q1,124,-18.1
+council:Wollondilly,Wollondilly,2011-Q2,153,5.1
+council:Wollondilly,Wollondilly,2011-Q3,168,-1.9
+council:Wollondilly,Wollondilly,2011-Q4,207,13.9
+council:Wollondilly,Wollondilly,2012-Q1,141,8.5
+council:Wollondilly,Wollondilly,2012-Q2,152,-3.5
+council:Wollondilly,Wollondilly,2012-Q3,192,14.6
+council:Wollondilly,Wollondilly,2012-Q4,177,-17.8
+council:Wollondilly,Wollondilly,2013-Q1,181,28.9
+council:Wollondilly,Wollondilly,2013-Q2,209,46.4
+council:Wollondilly,Wollondilly,2013-Q3,205,5.5
+council:Wollondilly,Wollondilly,2013-Q4,202,20.4
+council:Wollondilly,Wollondilly,2014-Q1,209,21.8
+council:Wollondilly,Wollondilly,2014-Q2,235,7.4
+council:Wollondilly,Wollondilly,2014-Q3,236,14.7
+council:Wollondilly,Wollondilly,2014-Q4,256,23.1
+council:Wollondilly,Wollondilly,2015-Q1,218,-5.5
+council:Wollondilly,Wollondilly,2015-Q2,247,1.4
+council:Wollondilly,Wollondilly,2015-Q3,283,15.1
+council:Wollondilly,Wollondilly,2015-Q4,218,-19.6
+council:Wollondilly,Wollondilly,2016-Q1,176,-14.2
+council:Wollondilly,Wollondilly,2016-Q2,240,-0.9
+council:Wollondilly,Wollondilly,2016-Q3,183,-42.1
+council:Wollondilly,Wollondilly,2016-Q4,234,7.8
+council:Wollondilly,Wollondilly,2017-Q1,186,3.7
+council:Wollondilly,Wollondilly,2017-Q2,206,-18.3
+council:Wollondilly,Wollondilly,2017-Q3,219,32.9
+council:Wollondilly,Wollondilly,2017-Q4,215,-13.5
+council:Wollondilly,Wollondilly,2018-Q1,161,-12.4
+council:Wollondilly,Wollondilly,2018-Q2,158,-23.6
+council:Wollondilly,Wollondilly,2018-Q3,165,-20.6
+council:Wollondilly,Wollondilly,2018-Q4,128,-33.9
+council:Wollondilly,Wollondilly,2019-Q1,156,1.4
+council:Wollondilly,Wollondilly,2019-Q2,147,1.5
+council:Wollondilly,Wollondilly,2019-Q3,202,20.8
+council:Wollondilly,Wollondilly,2019-Q4,213,68.1
+council:Wollondilly,Wollondilly,2020-Q1,180,9.3
+council:Wollondilly,Wollondilly,2020-Q2,195,29.7
+council:Wollondilly,Wollondilly,2020-Q3,311,58.1
+council:Wollondilly,Wollondilly,2020-Q4,335,46.5
+council:Wollondilly,Wollondilly,2021-Q1,324,47.6
+council:Wollondilly,Wollondilly,2021-Q2,374,58.7
+council:Wollondilly,Wollondilly,2021-Q3,330,-12.6
+council:Wollondilly,Wollondilly,2021-Q4,333,-12.3
+council:Wollondilly,Wollondilly,2022-Q1,269,-17.4
+council:Wollondilly,Wollondilly,2022-Q2,245,-30.3
+council:Wollondilly,Wollondilly,2022-Q3,237,-19.5
+council:Wollondilly,Wollondilly,2022-Q4,177,-40.5
+council:Wollondilly,Wollondilly,2023-Q1,209,-8.5
+council:Wollondilly,Wollondilly,2023-Q2,230,7.6
+council:Wollondilly,Wollondilly,2023-Q3,232,1.0
+council:Wollondilly,Wollondilly,2023-Q4,226,33.3
+council:Wollondilly,Wollondilly,2024-Q1,245,20.2
+council:Wollondilly,Wollondilly,2024-Q2,279,21.1
+council:Wollondilly,Wollondilly,2024-Q3,257,16.7
+council:Wollondilly,Wollondilly,2024-Q4,316,41.2
+council:Wollondilly,Wollondilly,2025-Q1,274,14.1
+council:Wollondilly,Wollondilly,2025-Q2,323,19.0
+council:Wollondilly,Wollondilly,2025-Q3,397,50.4
+council:Wollondilly,Wollondilly,2025-Q4,379,23.6
+council:Wollondilly,Wollondilly,2026-Q1,330,24.3
+council:Wollondilly,Wollondilly,2026-Q2,267,-16.9
+council:Wollondilly,Wollondilly,2026-Q3,219,
+council:Woollahra,Woollahra,2002-Q1,152,
+council:Woollahra,Woollahra,2002-Q2,221,
+council:Woollahra,Woollahra,2002-Q3,202,
+council:Woollahra,Woollahra,2002-Q4,190,
+council:Woollahra,Woollahra,2003-Q1,108,
+council:Woollahra,Woollahra,2003-Q2,173,
+council:Woollahra,Woollahra,2003-Q3,177,
+council:Woollahra,Woollahra,2003-Q4,147,-18.8
+council:Woollahra,Woollahra,2004-Q1,116,-8.1
+council:Woollahra,Woollahra,2004-Q2,155,-15.4
+council:Woollahra,Woollahra,2004-Q3,119,-35.1
+council:Woollahra,Woollahra,2004-Q4,146,-3.7
+council:Woollahra,Woollahra,2005-Q1,98,-14.7
+council:Woollahra,Woollahra,2005-Q2,151,5.8
+council:Woollahra,Woollahra,2005-Q3,140,36.1
+council:Woollahra,Woollahra,2005-Q4,160,6.7
+council:Woollahra,Woollahra,2006-Q1,119,15.5
+council:Woollahra,Woollahra,2006-Q2,177,10.9
+council:Woollahra,Woollahra,2006-Q3,135,6.1
+council:Woollahra,Woollahra,2006-Q4,180,18.0
+council:Woollahra,Woollahra,2007-Q1,139,32.8
+council:Woollahra,Woollahra,2007-Q2,201,32.0
+council:Woollahra,Woollahra,2007-Q3,179,30.8
+council:Woollahra,Woollahra,2007-Q4,175,2.3
+council:Woollahra,Woollahra,2008-Q1,105,-6.7
+council:Woollahra,Woollahra,2008-Q2,157,-16.8
+council:Woollahra,Woollahra,2008-Q3,100,-42.6
+council:Woollahra,Woollahra,2008-Q4,113,-35.1
+council:Woollahra,Woollahra,2009-Q1,81,-28.9
+council:Woollahra,Woollahra,2009-Q2,168,-0.7
+council:Woollahra,Woollahra,2009-Q3,131,34.6
+council:Woollahra,Woollahra,2009-Q4,184,83.9
+council:Woollahra,Woollahra,2010-Q1,136,66.1
+council:Woollahra,Woollahra,2010-Q2,176,6.8
+council:Woollahra,Woollahra,2010-Q3,119,-16.2
+council:Woollahra,Woollahra,2010-Q4,164,-16.2
+council:Woollahra,Woollahra,2011-Q1,117,-7.1
+council:Woollahra,Woollahra,2011-Q2,130,-24.6
+council:Woollahra,Woollahra,2011-Q3,115,12.5
+council:Woollahra,Woollahra,2011-Q4,134,-13.4
+council:Woollahra,Woollahra,2012-Q1,94,-25.3
+council:Woollahra,Woollahra,2012-Q2,132,-3.7
+council:Woollahra,Woollahra,2012-Q3,132,12.1
+council:Woollahra,Woollahra,2012-Q4,141,-7.8
+council:Woollahra,Woollahra,2013-Q1,129,48.5
+council:Woollahra,Woollahra,2013-Q2,165,37.9
+council:Woollahra,Woollahra,2013-Q3,183,33.3
+council:Woollahra,Woollahra,2013-Q4,200,57.0
+council:Woollahra,Woollahra,2014-Q1,149,24.8
+council:Woollahra,Woollahra,2014-Q2,178,4.2
+council:Woollahra,Woollahra,2014-Q3,166,-0.7
+council:Woollahra,Woollahra,2014-Q4,229,10.7
+council:Woollahra,Woollahra,2015-Q1,168,7.9
+council:Woollahra,Woollahra,2015-Q2,195,7.4
+council:Woollahra,Woollahra,2015-Q3,196,14.3
+council:Woollahra,Woollahra,2015-Q4,181,-21.0
+council:Woollahra,Woollahra,2016-Q1,143,-25.0
+council:Woollahra,Woollahra,2016-Q2,162,-22.0
+council:Woollahra,Woollahra,2016-Q3,141,-35.7
+council:Woollahra,Woollahra,2016-Q4,163,-4.8
+council:Woollahra,Woollahra,2017-Q1,121,-4.9
+council:Woollahra,Woollahra,2017-Q2,142,-12.1
+council:Woollahra,Woollahra,2017-Q3,138,4.6
+council:Woollahra,Woollahra,2017-Q4,127,-30.7
+council:Woollahra,Woollahra,2018-Q1,116,-11.3
+council:Woollahra,Woollahra,2018-Q2,123,-17.4
+council:Woollahra,Woollahra,2018-Q3,125,-7.1
+council:Woollahra,Woollahra,2018-Q4,124,1.0
+council:Woollahra,Woollahra,2019-Q1,93,-4.7
+council:Woollahra,Woollahra,2019-Q2,122,24.4
+council:Woollahra,Woollahra,2019-Q3,132,7.6
+council:Woollahra,Woollahra,2019-Q4,159,35.7
+council:Woollahra,Woollahra,2020-Q1,113,25.6
+council:Woollahra,Woollahra,2020-Q2,130,-2.7
+council:Woollahra,Woollahra,2020-Q3,156,23.9
+council:Woollahra,Woollahra,2020-Q4,168,5.3
+council:Woollahra,Woollahra,2021-Q1,158,14.6
+council:Woollahra,Woollahra,2021-Q2,201,39.4
+council:Woollahra,Woollahra,2021-Q3,161,-11.4
+council:Woollahra,Woollahra,2021-Q4,183,3.6
+council:Woollahra,Woollahra,2022-Q1,102,-32.2
+council:Woollahra,Woollahra,2022-Q2,121,-37.5
+council:Woollahra,Woollahra,2022-Q3,111,-25.0
+council:Woollahra,Woollahra,2022-Q4,115,-37.9
+council:Woollahra,Woollahra,2023-Q1,123,6.2
+council:Woollahra,Woollahra,2023-Q2,140,-5.3
+council:Woollahra,Woollahra,2023-Q3,143,16.1
+council:Woollahra,Woollahra,2023-Q4,140,11.1
+council:Woollahra,Woollahra,2024-Q1,139,18.8
+council:Woollahra,Woollahra,2024-Q2,131,17.8
+council:Woollahra,Woollahra,2024-Q3,110,-15.7
+council:Woollahra,Woollahra,2024-Q4,130,2.0
+council:Woollahra,Woollahra,2025-Q1,136,4.0
+council:Woollahra,Woollahra,2025-Q2,134,-7.5
+council:Woollahra,Woollahra,2025-Q3,144,27.5
+council:Woollahra,Woollahra,2025-Q4,135,2.9
+council:Woollahra,Woollahra,2026-Q1,118,-5.7
+council:Woollahra,Woollahra,2026-Q2,77,-26.5
+council:Woollahra,Woollahra,2026-Q3,67,

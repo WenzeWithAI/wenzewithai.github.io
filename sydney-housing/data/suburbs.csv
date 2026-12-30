@@ -1,0 +1,706 @@
+area_id,area,council,file
+suburb:ABBOTSBURY,Abbotsbury,Fairfield,abbotsbury.csv
+suburb:ABBOTSFORD,Abbotsford,Canada Bay,abbotsford.csv
+suburb:ACACIA GARDENS,Acacia Gardens,Blacktown,acacia-gardens.csv
+suburb:AGNES BANKS,Agnes Banks,Hawkesbury / Penrith,agnes-banks.csv
+suburb:AIRDS,Airds,Campbelltown,airds.csv
+suburb:ALEXANDRIA,Alexandria,City of Sydney,alexandria.csv
+suburb:ALFORDS POINT,Alfords Point,Sutherland,alfords-point.csv
+suburb:ALLAMBIE HEIGHTS,Allambie Heights,Northern Beaches,allambie-heights.csv
+suburb:ALLAWAH,Allawah,Georges River,allawah.csv
+suburb:AMBARVALE,Ambarvale,Campbelltown,ambarvale.csv
+suburb:ANNANDALE,Annandale,Inner West / City of Sydney,annandale.csv
+suburb:ANNANGROVE,Annangrove,The Hills,annangrove.csv
+suburb:APPIN,Appin,Wollondilly,appin.csv
+suburb:ARCADIA,Arcadia,Hornsby,arcadia.csv
+suburb:ARNCLIFFE,Arncliffe,Bayside,arncliffe.csv
+suburb:ARTARMON,Artarmon,Willoughby,artarmon.csv
+suburb:ASHBURY,Ashbury,Canterbury-Bankstown / Inner West,ashbury.csv
+suburb:ASHCROFT,Ashcroft,Liverpool,ashcroft.csv
+suburb:ASHFIELD,Ashfield,Inner West,ashfield.csv
+suburb:ASQUITH,Asquith,Hornsby,asquith.csv
+suburb:AUBURN,Auburn,Cumberland / City of Parramatta,auburn.csv
+suburb:AUSTRAL,Austral,Liverpool,austral.csv
+suburb:AVALON,Avalon,Northern Beaches,avalon.csv
+suburb:AVALON BEACH,Avalon Beach,Northern Beaches,avalon-beach.csv
+suburb:BALGOWLAH,Balgowlah,Northern Beaches,balgowlah.csv
+suburb:BALGOWLAH HEIGHTS,Balgowlah Heights,Northern Beaches,balgowlah-heights.csv
+suburb:BALMAIN,Balmain,Inner West,balmain.csv
+suburb:BALMAIN EAST,Balmain East,Inner West,balmain-east.csv
+suburb:BALMORAL,Balmoral,Mosman,balmoral.csv
+suburb:BANGOR,Bangor,Sutherland,bangor.csv
+suburb:BANKSIA,Banksia,Bayside,banksia.csv
+suburb:BANKSTOWN,Bankstown,Canterbury-Bankstown,bankstown.csv
+suburb:BARDEN RIDGE,Barden Ridge,Sutherland,barden-ridge.csv
+suburb:BARDIA,Bardia,Campbelltown,bardia.csv
+suburb:BARDWELL PARK,Bardwell Park,Bayside,bardwell-park.csv
+suburb:BARDWELL VALLEY,Bardwell Valley,Bayside,bardwell-valley.csv
+suburb:BARGO,Bargo,Wollondilly,bargo.csv
+suburb:BASS HILL,Bass Hill,Canterbury-Bankstown,bass-hill.csv
+suburb:BAULKHAM HILLS,Baulkham Hills,The Hills / City of Parramatta,baulkham-hills.csv
+suburb:BAYVIEW,Bayview,Northern Beaches,bayview.csv
+suburb:BEACON HILL,Beacon Hill,Northern Beaches,beacon-hill.csv
+suburb:BEACONSFIELD,Beaconsfield,City of Sydney,beaconsfield.csv
+suburb:BEAUMONT HILLS,Beaumont Hills,The Hills,beaumont-hills.csv
+suburb:BEECROFT,Beecroft,Hornsby / City of Parramatta,beecroft.csv
+suburb:BELFIELD,Belfield,Canterbury-Bankstown / Strathfield,belfield.csv
+suburb:BELIMBLA PARK,Belimbla Park,Wollondilly,belimbla-park.csv
+suburb:BELLA VISTA,Bella Vista,The Hills / Blacktown,bella-vista.csv
+suburb:BELLEVUE HILL,Bellevue Hill,Woollahra,bellevue-hill.csv
+suburb:BELMORE,Belmore,Canterbury-Bankstown,belmore.csv
+suburb:BELROSE,Belrose,Northern Beaches,belrose.csv
+suburb:BERALA,Berala,Cumberland,berala.csv
+suburb:BERKSHIRE PARK,Berkshire Park,Penrith,berkshire-park.csv
+suburb:BEROWRA,Berowra,Hornsby,berowra.csv
+suburb:BEROWRA CREEK,Berowra Creek,Hornsby,berowra-creek.csv
+suburb:BEROWRA HEIGHTS,Berowra Heights,Hornsby,berowra-heights.csv
+suburb:BEROWRA WATERS,Berowra Waters,Hornsby,berowra-waters.csv
+suburb:BEVERLEY PARK,Beverley Park,Georges River,beverley-park.csv
+suburb:BEVERLY HILLS,Beverly Hills,Georges River / Canterbury-Bankstown,beverly-hills.csv
+suburb:BEXLEY,Bexley,Bayside,bexley.csv
+suburb:BEXLEY NORTH,Bexley North,Bayside,bexley-north.csv
+suburb:BIDWILL,Bidwill,Blacktown,bidwill.csv
+suburb:BILGOLA,Bilgola,Northern Beaches,bilgola.csv
+suburb:BILGOLA BEACH,Bilgola Beach,Northern Beaches,bilgola-beach.csv
+suburb:BILGOLA PLATEAU,Bilgola Plateau,Northern Beaches,bilgola-plateau.csv
+suburb:BILPIN,Bilpin,Hawkesbury,bilpin.csv
+suburb:BIRCHGROVE,Birchgrove,Inner West,birchgrove.csv
+suburb:BIRRONG,Birrong,Canterbury-Bankstown,birrong.csv
+suburb:BLACKETT,Blackett,Blacktown,blackett.csv
+suburb:BLACKHEATH,Blackheath,Blue Mountains,blackheath.csv
+suburb:BLACKTOWN,Blacktown,Blacktown,blacktown.csv
+suburb:BLAIR ATHOL,Blair Athol,Campbelltown,blair-athol.csv
+suburb:BLAIRMOUNT,Blairmount,Campbelltown,blairmount.csv
+suburb:BLAKEHURST,Blakehurst,Georges River,blakehurst.csv
+suburb:BLAXLAND,Blaxland,Blue Mountains,blaxland.csv
+suburb:BLAXLANDS RIDGE,Blaxlands Ridge,Hawkesbury,blaxlands-ridge.csv
+suburb:BLIGH PARK,Bligh Park,Hawkesbury,bligh-park.csv
+suburb:BONDI,Bondi,Waverley,bondi.csv
+suburb:BONDI BEACH,Bondi Beach,Waverley,bondi-beach.csv
+suburb:BONDI JUNCTION,Bondi Junction,Waverley / Woollahra,bondi-junction.csv
+suburb:BONNET BAY,Bonnet Bay,Sutherland,bonnet-bay.csv
+suburb:BONNYRIGG,Bonnyrigg,Fairfield / Liverpool,bonnyrigg.csv
+suburb:BONNYRIGG HEIGHTS,Bonnyrigg Heights,Fairfield,bonnyrigg-heights.csv
+suburb:BOSSLEY PARK,Bossley Park,Fairfield,bossley-park.csv
+suburb:BOTANY,Botany,Bayside,botany.csv
+suburb:BOW BOWING,Bow Bowing,Campbelltown,bow-bowing.csv
+suburb:BOWEN MOUNTAIN,Bowen Mountain,Hawkesbury,bowen-mountain.csv
+suburb:BOX HILL,Box Hill,The Hills,box-hill.csv
+suburb:BRADBURY,Bradbury,Campbelltown,bradbury.csv
+suburb:BREAKFAST POINT,Breakfast Point,Canada Bay,breakfast-point.csv
+suburb:BRIGHTON-LE-SANDS,Brighton-Le-Sands,Bayside,brighton-le-sands.csv
+suburb:BRINGELLY,Bringelly,Liverpool / Camden,bringelly.csv
+suburb:BRONTE,Bronte,Waverley,bronte.csv
+suburb:BROOKLYN,Brooklyn,Hornsby,brooklyn.csv
+suburb:BROOKVALE,Brookvale,Northern Beaches,brookvale.csv
+suburb:BROWNLOW HILL,Brownlow Hill,Wollondilly,brownlow-hill.csv
+suburb:BULLABURRA,Bullaburra,Blue Mountains,bullaburra.csv
+suburb:BUNDEENA,Bundeena,Sutherland,bundeena.csv
+suburb:BUNGARRIBEE,Bungarribee,Blacktown,bungarribee.csv
+suburb:BURRANEER,Burraneer,Sutherland,burraneer.csv
+suburb:BURWOOD,Burwood,Burwood,burwood.csv
+suburb:BURWOOD HEIGHTS,Burwood Heights,Burwood,burwood-heights.csv
+suburb:BUSBY,Busby,Liverpool,busby.csv
+suburb:BUXTON,Buxton,Wollondilly,buxton.csv
+suburb:CABARITA,Cabarita,Canada Bay,cabarita.csv
+suburb:CABRAMATTA,Cabramatta,Fairfield,cabramatta.csv
+suburb:CABRAMATTA WEST,Cabramatta West,Fairfield,cabramatta-west.csv
+suburb:CADDENS,Caddens,Penrith,caddens.csv
+suburb:CAMBRIDGE GARDENS,Cambridge Gardens,Penrith,cambridge-gardens.csv
+suburb:CAMBRIDGE PARK,Cambridge Park,Penrith,cambridge-park.csv
+suburb:CAMDEN,Camden,Camden,camden.csv
+suburb:CAMDEN PARK,Camden Park,Wollondilly,camden-park.csv
+suburb:CAMDEN SOUTH,Camden South,Camden,camden-south.csv
+suburb:CAMMERAY,Cammeray,North Sydney,cammeray.csv
+suburb:CAMPBELLTOWN,Campbelltown,Campbelltown,campbelltown.csv
+suburb:CAMPERDOWN,Camperdown,Inner West / City of Sydney,camperdown.csv
+suburb:CAMPSIE,Campsie,Canterbury-Bankstown,campsie.csv
+suburb:CANADA BAY,Canada Bay,Canada Bay,canada-bay.csv
+suburb:CANLEY HEIGHTS,Canley Heights,Fairfield,canley-heights.csv
+suburb:CANLEY VALE,Canley Vale,Fairfield,canley-vale.csv
+suburb:CANTERBURY,Canterbury,Canterbury-Bankstown / Inner West,canterbury.csv
+suburb:CARINGBAH,Caringbah,Sutherland,caringbah.csv
+suburb:CARINGBAH SOUTH,Caringbah South,Sutherland,caringbah-south.csv
+suburb:CARLINGFORD,Carlingford,City of Parramatta / Hornsby,carlingford.csv
+suburb:CARLTON,Carlton,Georges River / Bayside,carlton.csv
+suburb:CARNES HILL,Carnes Hill,Liverpool,carnes-hill.csv
+suburb:CARRAMAR,Carramar,Fairfield,carramar.csv
+suburb:CARSS PARK,Carss Park,Georges River,carss-park.csv
+suburb:CARTWRIGHT,Cartwright,Liverpool,cartwright.csv
+suburb:CASTLE COVE,Castle Cove,Willoughby,castle-cove.csv
+suburb:CASTLE HILL,Castle Hill,The Hills / Hornsby,castle-hill.csv
+suburb:CASTLECRAG,Castlecrag,Willoughby,castlecrag.csv
+suburb:CASTLEREAGH,Castlereagh,Penrith,castlereagh.csv
+suburb:CASULA,Casula,Liverpool,casula.csv
+suburb:CATHERINE FIELD,Catherine Field,Camden,catherine-field.csv
+suburb:CATTAI,Cattai,The Hills / Hawkesbury,cattai.csv
+suburb:CAWDOR,Cawdor,Wollondilly / Camden,cawdor.csv
+suburb:CECIL HILLS,Cecil Hills,Liverpool,cecil-hills.csv
+suburb:CECIL PARK,Cecil Park,Fairfield,cecil-park.csv
+suburb:CENTENNIAL PARK,Centennial Park,City of Sydney,centennial-park.csv
+suburb:CHATSWOOD,Chatswood,Willoughby / Ryde,chatswood.csv
+suburb:CHATSWOOD WEST,Chatswood West,Willoughby / Ryde,chatswood-west.csv
+suburb:CHELTENHAM,Cheltenham,Hornsby,cheltenham.csv
+suburb:CHERRYBROOK,Cherrybrook,Hornsby,cherrybrook.csv
+suburb:CHESTER HILL,Chester Hill,Canterbury-Bankstown / Cumberland,chester-hill.csv
+suburb:CHIFLEY,Chifley,Randwick,chifley.csv
+suburb:CHIPPENDALE,Chippendale,City of Sydney,chippendale.csv
+suburb:CHIPPING NORTON,Chipping Norton,Liverpool,chipping-norton.csv
+suburb:CHISWICK,Chiswick,Canada Bay,chiswick.csv
+suburb:CHULLORA,Chullora,Canterbury-Bankstown / Strathfield,chullora.csv
+suburb:CHURCH POINT,Church Point,Northern Beaches,church-point.csv
+suburb:CLAREMONT MEADOWS,Claremont Meadows,Penrith,claremont-meadows.csv
+suburb:CLAREVILLE,Clareville,Northern Beaches,clareville.csv
+suburb:CLAYMORE,Claymore,Campbelltown,claymore.csv
+suburb:CLEMTON PARK,Clemton Park,Canterbury-Bankstown,clemton-park.csv
+suburb:CLONTARF,Clontarf,Northern Beaches,clontarf.csv
+suburb:CLOVELLY,Clovelly,Randwick / Waverley,clovelly.csv
+suburb:CLYDE,Clyde,City of Parramatta / Cumberland,clyde.csv
+suburb:COASTERS RETREAT,Coasters Retreat,Northern Beaches,coasters-retreat.csv
+suburb:COBBITTY,Cobbitty,Camden,cobbitty.csv
+suburb:COLEBEE,Colebee,Blacktown,colebee.csv
+suburb:COLLAROY,Collaroy,Northern Beaches,collaroy.csv
+suburb:COLLAROY PLATEAU,Collaroy Plateau,Northern Beaches,collaroy-plateau.csv
+suburb:COLO HEIGHTS,Colo Heights,Hawkesbury,colo-heights.csv
+suburb:COLYTON,Colyton,Penrith / Blacktown,colyton.csv
+suburb:COMO,Como,Sutherland,como.csv
+suburb:CONCORD,Concord,Canada Bay,concord.csv
+suburb:CONCORD WEST,Concord West,Canada Bay,concord-west.csv
+suburb:CONDELL PARK,Condell Park,Canterbury-Bankstown,condell-park.csv
+suburb:CONNELLS POINT,Connells Point,Georges River,connells-point.csv
+suburb:CONSTITUTION HILL,Constitution Hill,City of Parramatta,constitution-hill.csv
+suburb:COOGEE,Coogee,Randwick,coogee.csv
+suburb:COTTAGE POINT,Cottage Point,Northern Beaches,cottage-point.csv
+suburb:COURIDJAH,Couridjah,Wollondilly,couridjah.csv
+suburb:COWAN,Cowan,Hornsby,cowan.csv
+suburb:CRANEBROOK,Cranebrook,Penrith,cranebrook.csv
+suburb:CREMORNE,Cremorne,North Sydney / Mosman,cremorne.csv
+suburb:CREMORNE POINT,Cremorne Point,North Sydney,cremorne-point.csv
+suburb:CROMER,Cromer,Northern Beaches,cromer.csv
+suburb:CRONULLA,Cronulla,Sutherland,cronulla.csv
+suburb:CROWS NEST,Crows Nest,North Sydney / Willoughby,crows-nest.csv
+suburb:CROYDON,Croydon,Burwood / Inner West,croydon.csv
+suburb:CROYDON PARK,Croydon Park,Burwood / Canterbury-Bankstown,croydon-park.csv
+suburb:CUMBERLAND REACH,Cumberland Reach,Hawkesbury,cumberland-reach.csv
+suburb:CURL CURL,Curl Curl,Northern Beaches,curl-curl.csv
+suburb:CURRANS HILL,Currans Hill,Camden,currans-hill.csv
+suburb:DACEYVILLE,Daceyville,Bayside,daceyville.csv
+suburb:DANGAR ISLAND,Dangar Island,Hornsby,dangar-island.csv
+suburb:DARLING POINT,Darling Point,Woollahra,darling-point.csv
+suburb:DARLINGHURST,Darlinghurst,City of Sydney,darlinghurst.csv
+suburb:DARLINGTON,Darlington,City of Sydney,darlington.csv
+suburb:DAVIDSON,Davidson,Northern Beaches,davidson.csv
+suburb:DAWES POINT,Dawes Point,City of Sydney,dawes-point.csv
+suburb:DEAN PARK,Dean Park,Blacktown,dean-park.csv
+suburb:DEE WHY,Dee Why,Northern Beaches,dee-why.csv
+suburb:DENHAM COURT,Denham Court,Campbelltown / Liverpool,denham-court.csv
+suburb:DENISTONE,Denistone,Ryde,denistone.csv
+suburb:DENISTONE EAST,Denistone East,Ryde,denistone-east.csv
+suburb:DENISTONE WEST,Denistone West,Ryde,denistone-west.csv
+suburb:DHARRUK,Dharruk,Blacktown,dharruk.csv
+suburb:DOLANS BAY,Dolans Bay,Sutherland,dolans-bay.csv
+suburb:DOLLS POINT,Dolls Point,Bayside,dolls-point.csv
+suburb:DOONSIDE,Doonside,Blacktown,doonside.csv
+suburb:DOUBLE BAY,Double Bay,Woollahra,double-bay.csv
+suburb:DOUGLAS PARK,Douglas Park,Wollondilly,douglas-park.csv
+suburb:DOVER HEIGHTS,Dover Heights,Waverley,dover-heights.csv
+suburb:DRUMMOYNE,Drummoyne,Canada Bay,drummoyne.csv
+suburb:DUFFYS FOREST,Duffys Forest,Northern Beaches,duffys-forest.csv
+suburb:DULWICH HILL,Dulwich Hill,Inner West,dulwich-hill.csv
+suburb:DUNDAS,Dundas,City of Parramatta,dundas.csv
+suburb:DUNDAS VALLEY,Dundas Valley,City of Parramatta,dundas-valley.csv
+suburb:DURAL,Dural,Hornsby / The Hills,dural.csv
+suburb:EAGLE VALE,Eagle Vale,Campbelltown,eagle-vale.csv
+suburb:EARLWOOD,Earlwood,Canterbury-Bankstown,earlwood.csv
+suburb:EAST HILLS,East Hills,Canterbury-Bankstown,east-hills.csv
+suburb:EAST KILLARA,East Killara,Ku-ring-gai,east-killara.csv
+suburb:EAST KURRAJONG,East Kurrajong,Hawkesbury,east-kurrajong.csv
+suburb:EAST LINDFIELD,East Lindfield,Ku-ring-gai,east-lindfield.csv
+suburb:EAST RYDE,East Ryde,Ryde,east-ryde.csv
+suburb:EASTERN CREEK,Eastern Creek,Blacktown,eastern-creek.csv
+suburb:EASTGARDENS,Eastgardens,Bayside,eastgardens.csv
+suburb:EASTLAKES,Eastlakes,Bayside,eastlakes.csv
+suburb:EASTWOOD,Eastwood,Ryde / City of Parramatta,eastwood.csv
+suburb:EBENEZER,Ebenezer,Hawkesbury,ebenezer.csv
+suburb:EDENSOR PARK,Edensor Park,Fairfield,edensor-park.csv
+suburb:EDGECLIFF,Edgecliff,Woollahra,edgecliff.csv
+suburb:EDMONDSON PARK,Edmondson Park,Liverpool,edmondson-park.csv
+suburb:ELANORA HEIGHTS,Elanora Heights,Northern Beaches,elanora-heights.csv
+suburb:ELDERSLIE,Elderslie,Camden,elderslie.csv
+suburb:ELIZABETH HILLS,Elizabeth Hills,Liverpool,elizabeth-hills.csv
+suburb:ELLIS LANE,Ellis Lane,Camden,ellis-lane.csv
+suburb:ELVINA BAY,Elvina Bay,Northern Beaches,elvina-bay.csv
+suburb:EMERTON,Emerton,Blacktown,emerton.csv
+suburb:EMU HEIGHTS,Emu Heights,Penrith,emu-heights.csv
+suburb:EMU PLAINS,Emu Plains,Penrith,emu-plains.csv
+suburb:ENFIELD,Enfield,Burwood / Strathfield,enfield.csv
+suburb:ENGADINE,Engadine,Sutherland,engadine.csv
+suburb:ENGLORIE PARK,Englorie Park,Campbelltown,englorie-park.csv
+suburb:ENMORE,Enmore,Inner West,enmore.csv
+suburb:EPPING,Epping,City of Parramatta / Hornsby,epping.csv
+suburb:ERMINGTON,Ermington,City of Parramatta / Ryde,ermington.csv
+suburb:ERSKINE PARK,Erskine Park,Penrith,erskine-park.csv
+suburb:ERSKINEVILLE,Erskineville,City of Sydney,erskineville.csv
+suburb:ESCHOL PARK,Eschol Park,Campbelltown,eschol-park.csv
+suburb:FAIRFIELD,Fairfield,Fairfield / Cumberland,fairfield.csv
+suburb:FAIRFIELD EAST,Fairfield East,Fairfield,fairfield-east.csv
+suburb:FAIRFIELD HEIGHTS,Fairfield Heights,Fairfield,fairfield-heights.csv
+suburb:FAIRFIELD WEST,Fairfield West,Fairfield,fairfield-west.csv
+suburb:FAIRLIGHT,Fairlight,Northern Beaches,fairlight.csv
+suburb:FAULCONBRIDGE,Faulconbridge,Blue Mountains,faulconbridge.csv
+suburb:FIDDLETOWN,Fiddletown,Hornsby,fiddletown.csv
+suburb:FIVE DOCK,Five Dock,Canada Bay,five-dock.csv
+suburb:FOREST LODGE,Forest Lodge,City of Sydney,forest-lodge.csv
+suburb:FORESTVILLE,Forestville,Northern Beaches,forestville.csv
+suburb:FREEMANS REACH,Freemans Reach,Hawkesbury,freemans-reach.csv
+suburb:FRENCHS FOREST,Frenchs Forest,Northern Beaches,frenchs-forest.csv
+suburb:FRESHWATER,Freshwater,Northern Beaches,freshwater.csv
+suburb:GABLES,Gables,The Hills,gables.csv
+suburb:GALSTON,Galston,Hornsby,galston.csv
+suburb:GEORGES HALL,Georges Hall,Canterbury-Bankstown,georges-hall.csv
+suburb:GILEAD,Gilead,Campbelltown,gilead.csv
+suburb:GIRRAWEEN,Girraween,Cumberland,girraween.csv
+suburb:GLADESVILLE,Gladesville,Ryde / Hunters Hill,gladesville.csv
+suburb:GLEBE,Glebe,City of Sydney,glebe.csv
+suburb:GLEDSWOOD HILLS,Gledswood Hills,Camden,gledswood-hills.csv
+suburb:GLEN ALPINE,Glen Alpine,Campbelltown,glen-alpine.csv
+suburb:GLENBROOK,Glenbrook,Blue Mountains,glenbrook.csv
+suburb:GLENDENNING,Glendenning,Blacktown,glendenning.csv
+suburb:GLENFIELD,Glenfield,Campbelltown,glenfield.csv
+suburb:GLENHAVEN,Glenhaven,The Hills / Hornsby,glenhaven.csv
+suburb:GLENMORE PARK,Glenmore Park,Penrith,glenmore-park.csv
+suburb:GLENORIE,Glenorie,The Hills / Hornsby,glenorie.csv
+suburb:GLENWOOD,Glenwood,Blacktown,glenwood.csv
+suburb:GLOSSODIA,Glossodia,Hawkesbury,glossodia.csv
+suburb:GORDON,Gordon,Ku-ring-gai,gordon.csv
+suburb:GRANTHAM FARM,Grantham Farm,Blacktown,grantham-farm.csv
+suburb:GRANVILLE,Granville,Cumberland / City of Parramatta,granville.csv
+suburb:GRASMERE,Grasmere,Camden,grasmere.csv
+suburb:GRAYS POINT,Grays Point,Sutherland,grays-point.csv
+suburb:GREAT MACKEREL BEACH,Great Mackerel Beach,Northern Beaches,great-mackerel-beach.csv
+suburb:GREEN VALLEY,Green Valley,Liverpool / Fairfield,green-valley.csv
+suburb:GREENACRE,Greenacre,Canterbury-Bankstown / Strathfield,greenacre.csv
+suburb:GREENFIELD PARK,Greenfield Park,Fairfield,greenfield-park.csv
+suburb:GREENHILLS BEACH,Greenhills Beach,Sutherland,greenhills-beach.csv
+suburb:GREENWICH,Greenwich,Lane Cove,greenwich.csv
+suburb:GREGORY HILLS,Gregory Hills,Camden,gregory-hills.csv
+suburb:GREYSTANES,Greystanes,Cumberland,greystanes.csv
+suburb:GROSE VALE,Grose Vale,Hawkesbury,grose-vale.csv
+suburb:GROSE WOLD,Grose Wold,Hawkesbury,grose-wold.csv
+suburb:GUILDFORD,Guildford,Cumberland / Fairfield,guildford.csv
+suburb:GUILDFORD WEST,Guildford West,Cumberland,guildford-west.csv
+suburb:GYMEA,Gymea,Sutherland,gymea.csv
+suburb:GYMEA BAY,Gymea Bay,Sutherland,gymea-bay.csv
+suburb:HABERFIELD,Haberfield,Inner West,haberfield.csv
+suburb:HAMMONDVILLE,Hammondville,Liverpool,hammondville.csv
+suburb:HARBORD,Harbord,Northern Beaches,harbord.csv
+suburb:HARRINGTON PARK,Harrington Park,Camden,harrington-park.csv
+suburb:HARRIS PARK,Harris Park,City of Parramatta,harris-park.csv
+suburb:HASSALL GROVE,Hassall Grove,Blacktown,hassall-grove.csv
+suburb:HAWKESBURY HEIGHTS,Hawkesbury Heights,Blue Mountains,hawkesbury-heights.csv
+suburb:HAZELBROOK,Hazelbrook,Blue Mountains,hazelbrook.csv
+suburb:HEATHCOTE,Heathcote,Sutherland,heathcote.csv
+suburb:HEBERSHAM,Hebersham,Blacktown,hebersham.csv
+suburb:HECKENBERG,Heckenberg,Liverpool,heckenberg.csv
+suburb:HENLEY,Henley,Hunters Hill,henley.csv
+suburb:HILLSDALE,Hillsdale,Bayside,hillsdale.csv
+suburb:HINCHINBROOK,Hinchinbrook,Liverpool,hinchinbrook.csv
+suburb:HOBARTVILLE,Hobartville,Hawkesbury,hobartville.csv
+suburb:HOLROYD,Holroyd,Cumberland,holroyd.csv
+suburb:HOLSWORTHY,Holsworthy,Liverpool,holsworthy.csv
+suburb:HOMEBUSH,Homebush,Strathfield / Canada Bay,homebush.csv
+suburb:HOMEBUSH WEST,Homebush West,Strathfield,homebush-west.csv
+suburb:HORNINGSEA PARK,Horningsea Park,Liverpool,horningsea-park.csv
+suburb:HORNSBY,Hornsby,Hornsby,hornsby.csv
+suburb:HORNSBY HEIGHTS,Hornsby Heights,Hornsby,hornsby-heights.csv
+suburb:HORSLEY PARK,Horsley Park,Fairfield,horsley-park.csv
+suburb:HOXTON PARK,Hoxton Park,Liverpool,hoxton-park.csv
+suburb:HUNTERS HILL,Hunters Hill,Hunters Hill / Ryde,hunters-hill.csv
+suburb:HURLSTONE PARK,Hurlstone Park,Canterbury-Bankstown / Inner West,hurlstone-park.csv
+suburb:HURSTVILLE,Hurstville,Georges River / Bayside,hurstville.csv
+suburb:HURSTVILLE GROVE,Hurstville Grove,Georges River,hurstville-grove.csv
+suburb:HURSTVILLE SOUTH,Hurstville South,Georges River,hurstville-south.csv
+suburb:ILLAWONG,Illawong,Sutherland,illawong.csv
+suburb:INGLEBURN,Ingleburn,Campbelltown / Liverpool,ingleburn.csv
+suburb:INGLESIDE,Ingleside,Northern Beaches,ingleside.csv
+suburb:JAMISONTOWN,Jamisontown,Penrith,jamisontown.csv
+suburb:JANNALI,Jannali,Sutherland,jannali.csv
+suburb:JORDAN SPRINGS,Jordan Springs,Penrith,jordan-springs.csv
+suburb:KANGAROO POINT,Kangaroo Point,Sutherland,kangaroo-point.csv
+suburb:KAREELA,Kareela,Sutherland,kareela.csv
+suburb:KATOOMBA,Katoomba,Blue Mountains,katoomba.csv
+suburb:KEARNS,Kearns,Campbelltown,kearns.csv
+suburb:KELLYVILLE,Kellyville,The Hills / Blacktown,kellyville.csv
+suburb:KELLYVILLE RIDGE,Kellyville Ridge,Blacktown,kellyville-ridge.csv
+suburb:KEMPS CREEK,Kemps Creek,Liverpool / Penrith,kemps-creek.csv
+suburb:KENSINGTON,Kensington,Randwick,kensington.csv
+suburb:KENTHURST,Kenthurst,The Hills,kenthurst.csv
+suburb:KENTLYN,Kentlyn,Campbelltown,kentlyn.csv
+suburb:KILLARA,Killara,Ku-ring-gai,killara.csv
+suburb:KILLARNEY HEIGHTS,Killarney Heights,Northern Beaches,killarney-heights.csv
+suburb:KINGS LANGLEY,Kings Langley,Blacktown,kings-langley.csv
+suburb:KINGS PARK,Kings Park,Blacktown,kings-park.csv
+suburb:KINGSFORD,Kingsford,Randwick / Bayside,kingsford.csv
+suburb:KINGSGROVE,Kingsgrove,Canterbury-Bankstown / Georges River,kingsgrove.csv
+suburb:KINGSWOOD,Kingswood,Penrith,kingswood.csv
+suburb:KIRKHAM,Kirkham,Camden,kirkham.csv
+suburb:KIRRAWEE,Kirrawee,Sutherland,kirrawee.csv
+suburb:KIRRIBILLI,Kirribilli,North Sydney,kirribilli.csv
+suburb:KOGARAH,Kogarah,Bayside / Georges River,kogarah.csv
+suburb:KOGARAH BAY,Kogarah Bay,Georges River,kogarah-bay.csv
+suburb:KURMOND,Kurmond,Hawkesbury,kurmond.csv
+suburb:KURNELL,Kurnell,Sutherland,kurnell.csv
+suburb:KURRABA POINT,Kurraba Point,North Sydney,kurraba-point.csv
+suburb:KURRAJONG,Kurrajong,Hawkesbury,kurrajong.csv
+suburb:KURRAJONG HEIGHTS,Kurrajong Heights,Hawkesbury,kurrajong-heights.csv
+suburb:KURRAJONG HILLS,Kurrajong Hills,Hawkesbury,kurrajong-hills.csv
+suburb:KYEEMAGH,Kyeemagh,Bayside,kyeemagh.csv
+suburb:KYLE BAY,Kyle Bay,Georges River,kyle-bay.csv
+suburb:LA PEROUSE,La Perouse,Randwick,la-perouse.csv
+suburb:LAKEMBA,Lakemba,Canterbury-Bankstown,lakemba.csv
+suburb:LAKESLAND,Lakesland,Wollondilly,lakesland.csv
+suburb:LALOR PARK,Lalor Park,Blacktown,lalor-park.csv
+suburb:LANE COVE,Lane Cove,Lane Cove / Willoughby,lane-cove.csv
+suburb:LANE COVE NORTH,Lane Cove North,Lane Cove / Willoughby,lane-cove-north.csv
+suburb:LANE COVE WEST,Lane Cove West,Lane Cove / Willoughby,lane-cove-west.csv
+suburb:LANSVALE,Lansvale,Fairfield,lansvale.csv
+suburb:LAPSTONE,Lapstone,Blue Mountains,lapstone.csv
+suburb:LAVENDER BAY,Lavender Bay,North Sydney,lavender-bay.csv
+suburb:LAWSON,Lawson,Blue Mountains,lawson.csv
+suburb:LEICHHARDT,Leichhardt,Inner West,leichhardt.csv
+suburb:LEONAY,Leonay,Penrith,leonay.csv
+suburb:LEPPINGTON,Leppington,Camden / Liverpool,leppington.csv
+suburb:LETHBRIDGE PARK,Lethbridge Park,Blacktown,lethbridge-park.csv
+suburb:LEUMEAH,Leumeah,Campbelltown,leumeah.csv
+suburb:LEURA,Leura,Blue Mountains,leura.csv
+suburb:LEWISHAM,Lewisham,Inner West,lewisham.csv
+suburb:LIBERTY GROVE,Liberty Grove,Canada Bay,liberty-grove.csv
+suburb:LIDCOMBE,Lidcombe,Cumberland / City of Parramatta,lidcombe.csv
+suburb:LILLI PILLI,Lilli Pilli,Sutherland,lilli-pilli.csv
+suburb:LILYFIELD,Lilyfield,Inner West,lilyfield.csv
+suburb:LINDEN,Linden,Blue Mountains,linden.csv
+suburb:LINDFIELD,Lindfield,Ku-ring-gai,lindfield.csv
+suburb:LINLEY POINT,Linley Point,Lane Cove,linley-point.csv
+suburb:LITTLE BAY,Little Bay,Randwick,little-bay.csv
+suburb:LIVERPOOL,Liverpool,Liverpool,liverpool.csv
+suburb:LLANDILO,Llandilo,Penrith,llandilo.csv
+suburb:LOFTUS,Loftus,Sutherland,loftus.csv
+suburb:LONDONDERRY,Londonderry,Penrith,londonderry.csv
+suburb:LONGUEVILLE,Longueville,Lane Cove,longueville.csv
+suburb:LOVETT BAY,Lovett Bay,Northern Beaches,lovett-bay.csv
+suburb:LOWER MACDONALD,Lower Macdonald,Hawkesbury,lower-macdonald.csv
+suburb:LOWER PORTLAND,Lower Portland,Hawkesbury / The Hills,lower-portland.csv
+suburb:LUDDENHAM,Luddenham,Penrith / Liverpool,luddenham.csv
+suburb:LUGARNO,Lugarno,Georges River,lugarno.csv
+suburb:LURNEA,Lurnea,Liverpool,lurnea.csv
+suburb:MACQUARIE FIELDS,Macquarie Fields,Campbelltown,macquarie-fields.csv
+suburb:MACQUARIE LINKS,Macquarie Links,Campbelltown,macquarie-links.csv
+suburb:MAIANBAR,Maianbar,Sutherland,maianbar.csv
+suburb:MALABAR,Malabar,Randwick,malabar.csv
+suburb:MANLY,Manly,Northern Beaches,manly.csv
+suburb:MANLY VALE,Manly Vale,Northern Beaches,manly-vale.csv
+suburb:MARAYLYA,Maraylya,Hawkesbury / The Hills,maraylya.csv
+suburb:MARAYONG,Marayong,Blacktown,marayong.csv
+suburb:MAROOTA,Maroota,The Hills / Hornsby,maroota.csv
+suburb:MAROUBRA,Maroubra,Randwick,maroubra.csv
+suburb:MARRICKVILLE,Marrickville,Inner West,marrickville.csv
+suburb:MARSDEN PARK,Marsden Park,Blacktown,marsden-park.csv
+suburb:MARSFIELD,Marsfield,Ryde,marsfield.csv
+suburb:MASCOT,Mascot,Bayside,mascot.csv
+suburb:MATRAVILLE,Matraville,Randwick / Bayside,matraville.csv
+suburb:MAYS HILL,Mays Hill,Cumberland / City of Parramatta,mays-hill.csv
+suburb:MCGRATHS HILL,Mcgraths Hill,Hawkesbury,mcgraths-hill.csv
+suburb:MCMAHONS POINT,Mcmahons Point,North Sydney,mcmahons-point.csv
+suburb:MEADOWBANK,Meadowbank,Ryde,meadowbank.csv
+suburb:MEDLOW BATH,Medlow Bath,Blue Mountains,medlow-bath.csv
+suburb:MELONBA,Melonba,Blacktown,melonba.csv
+suburb:MELROSE PARK,Melrose Park,Ryde,melrose-park.csv
+suburb:MENAI,Menai,Sutherland,menai.csv
+suburb:MENANGLE,Menangle,Wollondilly,menangle.csv
+suburb:MENANGLE PARK,Menangle Park,Campbelltown,menangle-park.csv
+suburb:MERRYLANDS,Merrylands,Cumberland,merrylands.csv
+suburb:MERRYLANDS WEST,Merrylands West,Cumberland,merrylands-west.csv
+suburb:MIDDLE COVE,Middle Cove,Willoughby,middle-cove.csv
+suburb:MIDDLE DURAL,Middle Dural,The Hills / Hornsby,middle-dural.csv
+suburb:MIDDLETON GRANGE,Middleton Grange,Liverpool,middleton-grange.csv
+suburb:MILLER,Miller,Liverpool,miller.csv
+suburb:MILLERS POINT,Millers Point,City of Sydney,millers-point.csv
+suburb:MILPERRA,Milperra,Canterbury-Bankstown,milperra.csv
+suburb:MILSONS PASSAGE,Milsons Passage,Hornsby,milsons-passage.csv
+suburb:MINCHINBURY,Minchinbury,Blacktown,minchinbury.csv
+suburb:MINTO,Minto,Campbelltown,minto.csv
+suburb:MINTO HEIGHTS,Minto Heights,Campbelltown,minto-heights.csv
+suburb:MIRANDA,Miranda,Sutherland,miranda.csv
+suburb:MONA VALE,Mona Vale,Northern Beaches,mona-vale.csv
+suburb:MONTEREY,Monterey,Bayside,monterey.csv
+suburb:MOOREBANK,Moorebank,Liverpool,moorebank.csv
+suburb:MORTDALE,Mortdale,Georges River,mortdale.csv
+suburb:MORTLAKE,Mortlake,Canada Bay,mortlake.csv
+suburb:MOSMAN,Mosman,Mosman,mosman.csv
+suburb:MOUNT ANNAN,Mount Annan,Camden,mount-annan.csv
+suburb:MOUNT COLAH,Mount Colah,Hornsby,mount-colah.csv
+suburb:MOUNT DRUITT,Mount Druitt,Blacktown,mount-druitt.csv
+suburb:MOUNT HUNTER,Mount Hunter,Wollondilly,mount-hunter.csv
+suburb:MOUNT KURING-GAI,Mount Kuring-Gai,Hornsby,mount-kuring-gai.csv
+suburb:MOUNT LEWIS,Mount Lewis,Canterbury-Bankstown,mount-lewis.csv
+suburb:MOUNT PRITCHARD,Mount Pritchard,Fairfield / Liverpool,mount-pritchard.csv
+suburb:MOUNT RIVERVIEW,Mount Riverview,Blue Mountains,mount-riverview.csv
+suburb:MOUNT VERNON,Mount Vernon,Penrith,mount-vernon.csv
+suburb:MOUNT VICTORIA,Mount Victoria,Blue Mountains,mount-victoria.csv
+suburb:MOUNT WILSON,Mount Wilson,Blue Mountains,mount-wilson.csv
+suburb:MT COLAH,Mt Colah,Hornsby,mt-colah.csv
+suburb:MULGOA,Mulgoa,Penrith,mulgoa.csv
+suburb:NARELLAN,Narellan,Camden,narellan.csv
+suburb:NARELLAN VALE,Narellan Vale,Camden,narellan-vale.csv
+suburb:NAREMBURN,Naremburn,Willoughby / North Sydney,naremburn.csv
+suburb:NARRABEEN,Narrabeen,Northern Beaches,narrabeen.csv
+suburb:NARRAWEENA,Narraweena,Northern Beaches,narraweena.csv
+suburb:NARWEE,Narwee,Canterbury-Bankstown / Georges River,narwee.csv
+suburb:NELSON,Nelson,The Hills,nelson.csv
+suburb:NEUTRAL BAY,Neutral Bay,North Sydney,neutral-bay.csv
+suburb:NEWINGTON,Newington,City of Parramatta,newington.csv
+suburb:NEWPORT,Newport,Northern Beaches,newport.csv
+suburb:NEWTOWN,Newtown,Inner West / City of Sydney,newtown.csv
+suburb:NIRIMBA FIELDS,Nirimba Fields,Blacktown,nirimba-fields.csv
+suburb:NORMANHURST,Normanhurst,Hornsby,normanhurst.csv
+suburb:NORTH BALGOWLAH,North Balgowlah,Northern Beaches,north-balgowlah.csv
+suburb:NORTH BONDI,North Bondi,Waverley,north-bondi.csv
+suburb:NORTH CURL CURL,North Curl Curl,Northern Beaches,north-curl-curl.csv
+suburb:NORTH EPPING,North Epping,Hornsby,north-epping.csv
+suburb:NORTH KELLYVILLE,North Kellyville,The Hills,north-kellyville.csv
+suburb:NORTH MANLY,North Manly,Northern Beaches,north-manly.csv
+suburb:NORTH NARRABEEN,North Narrabeen,Northern Beaches,north-narrabeen.csv
+suburb:NORTH PARRAMATTA,North Parramatta,City of Parramatta,north-parramatta.csv
+suburb:NORTH RICHMOND,North Richmond,Hawkesbury,north-richmond.csv
+suburb:NORTH ROCKS,North Rocks,City of Parramatta / The Hills,north-rocks.csv
+suburb:NORTH RYDE,North Ryde,Ryde,north-ryde.csv
+suburb:NORTH ST MARYS,North St Marys,Penrith,north-st-marys.csv
+suburb:NORTH STRATHFIELD,North Strathfield,Canada Bay,north-strathfield.csv
+suburb:NORTH SYDNEY,North Sydney,North Sydney,north-sydney.csv
+suburb:NORTH TURRAMURRA,North Turramurra,Ku-ring-gai,north-turramurra.csv
+suburb:NORTH WAHROONGA,North Wahroonga,Ku-ring-gai,north-wahroonga.csv
+suburb:NORTH WILLOUGHBY,North Willoughby,Willoughby,north-willoughby.csv
+suburb:NORTHBRIDGE,Northbridge,Willoughby,northbridge.csv
+suburb:NORTHMEAD,Northmead,City of Parramatta,northmead.csv
+suburb:NORTHWOOD,Northwood,Lane Cove,northwood.csv
+suburb:NORWEST,Norwest,The Hills,norwest.csv
+suburb:OAKDALE,Oakdale,Wollondilly,oakdale.csv
+suburb:OAKHURST,Oakhurst,Blacktown,oakhurst.csv
+suburb:OAKVILLE,Oakville,Hawkesbury,oakville.csv
+suburb:OATLANDS,Oatlands,City of Parramatta,oatlands.csv
+suburb:OATLEY,Oatley,Georges River,oatley.csv
+suburb:OLD GUILDFORD,Old Guildford,Fairfield,old-guildford.csv
+suburb:OLD TOONGABBIE,Old Toongabbie,City of Parramatta,old-toongabbie.csv
+suburb:ORAN PARK,Oran Park,Camden,oran-park.csv
+suburb:ORANGEVILLE,Orangeville,Wollondilly,orangeville.csv
+suburb:ORCHARD HILLS,Orchard Hills,Penrith,orchard-hills.csv
+suburb:OXFORD FALLS,Oxford Falls,Northern Beaches,oxford-falls.csv
+suburb:OXLEY PARK,Oxley Park,Penrith,oxley-park.csv
+suburb:OYSTER BAY,Oyster Bay,Sutherland,oyster-bay.csv
+suburb:PADDINGTON,Paddington,Woollahra / City of Sydney,paddington.csv
+suburb:PADSTOW,Padstow,Canterbury-Bankstown,padstow.csv
+suburb:PADSTOW HEIGHTS,Padstow Heights,Canterbury-Bankstown,padstow-heights.csv
+suburb:PAGEWOOD,Pagewood,Bayside,pagewood.csv
+suburb:PALM BEACH,Palm Beach,Northern Beaches,palm-beach.csv
+suburb:PANANIA,Panania,Canterbury-Bankstown,panania.csv
+suburb:PARKLEA,Parklea,Blacktown,parklea.csv
+suburb:PARRAMATTA,Parramatta,City of Parramatta / Cumberland,parramatta.csv
+suburb:PEAKHURST,Peakhurst,Georges River,peakhurst.csv
+suburb:PEAKHURST HEIGHTS,Peakhurst Heights,Georges River,peakhurst-heights.csv
+suburb:PEMULWUY,Pemulwuy,Cumberland,pemulwuy.csv
+suburb:PENDLE HILL,Pendle Hill,Cumberland / City of Parramatta,pendle-hill.csv
+suburb:PENNANT HILLS,Pennant Hills,Hornsby / The Hills,pennant-hills.csv
+suburb:PENRITH,Penrith,Penrith,penrith.csv
+suburb:PENSHURST,Penshurst,Georges River,penshurst.csv
+suburb:PETERSHAM,Petersham,Inner West,petersham.csv
+suburb:PHEASANTS NEST,Pheasants Nest,Wollondilly,pheasants-nest.csv
+suburb:PHILLIP BAY,Phillip Bay,Randwick,phillip-bay.csv
+suburb:PICNIC POINT,Picnic Point,Canterbury-Bankstown,picnic-point.csv
+suburb:PICTON,Picton,Wollondilly,picton.csv
+suburb:PITT TOWN,Pitt Town,Hawkesbury,pitt-town.csv
+suburb:PLEASURE POINT,Pleasure Point,Liverpool,pleasure-point.csv
+suburb:PLUMPTON,Plumpton,Blacktown,plumpton.csv
+suburb:POINT PIPER,Point Piper,Woollahra,point-piper.csv
+suburb:PORT HACKING,Port Hacking,Sutherland,port-hacking.csv
+suburb:POTTS HILL,Potts Hill,Canterbury-Bankstown,potts-hill.csv
+suburb:POTTS POINT,Potts Point,City of Sydney,potts-point.csv
+suburb:PRAIRIEWOOD,Prairiewood,Fairfield,prairiewood.csv
+suburb:PRESTONS,Prestons,Liverpool,prestons.csv
+suburb:PROSPECT,Prospect,Blacktown / Cumberland,prospect.csv
+suburb:PUNCHBOWL,Punchbowl,Canterbury-Bankstown,punchbowl.csv
+suburb:PUTNEY,Putney,Ryde,putney.csv
+suburb:PYMBLE,Pymble,Ku-ring-gai,pymble.csv
+suburb:PYRMONT,Pyrmont,City of Sydney,pyrmont.csv
+suburb:QUAKERS HILL,Quakers Hill,Blacktown,quakers-hill.csv
+suburb:QUEENS PARK,Queens Park,Waverley,queens-park.csv
+suburb:QUEENSCLIFF,Queenscliff,Northern Beaches,queenscliff.csv
+suburb:RABY,Raby,Campbelltown,raby.csv
+suburb:RAMSGATE,Ramsgate,Bayside / Georges River,ramsgate.csv
+suburb:RAMSGATE BEACH,Ramsgate Beach,Bayside,ramsgate-beach.csv
+suburb:RANDWICK,Randwick,Randwick,randwick.csv
+suburb:RAZORBACK,Razorback,Wollondilly,razorback.csv
+suburb:REDFERN,Redfern,City of Sydney,redfern.csv
+suburb:REGENTS PARK,Regents Park,Cumberland / Canterbury-Bankstown,regents-park.csv
+suburb:REGENTVILLE,Regentville,Penrith,regentville.csv
+suburb:REVESBY,Revesby,Canterbury-Bankstown,revesby.csv
+suburb:REVESBY HEIGHTS,Revesby Heights,Canterbury-Bankstown,revesby-heights.csv
+suburb:RHODES,Rhodes,Canada Bay,rhodes.csv
+suburb:RICHMOND,Richmond,Hawkesbury,richmond.csv
+suburb:RIVERSTONE,Riverstone,Blacktown,riverstone.csv
+suburb:RIVERVIEW,Riverview,Lane Cove,riverview.csv
+suburb:RIVERWOOD,Riverwood,Georges River / Canterbury-Bankstown,riverwood.csv
+suburb:ROCKDALE,Rockdale,Bayside,rockdale.csv
+suburb:RODD POINT,Rodd Point,Canada Bay,rodd-point.csv
+suburb:ROOTY HILL,Rooty Hill,Blacktown,rooty-hill.csv
+suburb:ROPES CROSSING,Ropes Crossing,Blacktown,ropes-crossing.csv
+suburb:ROSE BAY,Rose Bay,Woollahra / Waverley,rose-bay.csv
+suburb:ROSEBERY,Rosebery,City of Sydney / Bayside,rosebery.csv
+suburb:ROSEHILL,Rosehill,City of Parramatta,rosehill.csv
+suburb:ROSELANDS,Roselands,Canterbury-Bankstown,roselands.csv
+suburb:ROSEMEADOW,Rosemeadow,Campbelltown,rosemeadow.csv
+suburb:ROSEVILLE,Roseville,Ku-ring-gai / Willoughby,roseville.csv
+suburb:ROSEVILLE CHASE,Roseville Chase,Ku-ring-gai,roseville-chase.csv
+suburb:ROSSMORE,Rossmore,Liverpool / Camden,rossmore.csv
+suburb:ROUSE HILL,Rouse Hill,The Hills / Blacktown,rouse-hill.csv
+suburb:ROZELLE,Rozelle,Inner West,rozelle.csv
+suburb:RUSE,Ruse,Campbelltown,ruse.csv
+suburb:RUSSELL LEA,Russell Lea,Canada Bay,russell-lea.csv
+suburb:RYDALMERE,Rydalmere,City of Parramatta,rydalmere.csv
+suburb:RYDE,Ryde,Ryde,ryde.csv
+suburb:SACKVILLE,Sackville,Hawkesbury,sackville.csv
+suburb:SACKVILLE NORTH,Sackville North,The Hills / Hawkesbury,sackville-north.csv
+suburb:SADLEIR,Sadleir,Liverpool,sadleir.csv
+suburb:SANDRINGHAM,Sandringham,Bayside,sandringham.csv
+suburb:SANDY POINT,Sandy Point,Sutherland,sandy-point.csv
+suburb:SANS SOUCI,Sans Souci,Bayside / Georges River,sans-souci.csv
+suburb:SCHOFIELDS,Schofields,Blacktown,schofields.csv
+suburb:SCOTLAND ISLAND,Scotland Island,Northern Beaches,scotland-island.csv
+suburb:SEAFORTH,Seaforth,Northern Beaches,seaforth.csv
+suburb:SEFTON,Sefton,Canterbury-Bankstown / Cumberland,sefton.csv
+suburb:SEVEN HILLS,Seven Hills,Blacktown,seven-hills.csv
+suburb:SHALVEY,Shalvey,Blacktown,shalvey.csv
+suburb:SHANES PARK,Shanes Park,Blacktown,shanes-park.csv
+suburb:SILVERDALE,Silverdale,Wollondilly,silverdale.csv
+suburb:SILVERWATER,Silverwater,City of Parramatta,silverwater.csv
+suburb:SMITHFIELD,Smithfield,Fairfield / Cumberland,smithfield.csv
+suburb:SOUTH COOGEE,South Coogee,Randwick,south-coogee.csv
+suburb:SOUTH GRANVILLE,South Granville,Cumberland,south-granville.csv
+suburb:SOUTH HURSTVILLE,South Hurstville,Georges River,south-hurstville.csv
+suburb:SOUTH MAROOTA,South Maroota,The Hills,south-maroota.csv
+suburb:SOUTH PENRITH,South Penrith,Penrith,south-penrith.csv
+suburb:SOUTH TURRAMURRA,South Turramurra,Ku-ring-gai,south-turramurra.csv
+suburb:SOUTH WENTWORTHVILLE,South Wentworthville,Cumberland,south-wentworthville.csv
+suburb:SOUTH WINDSOR,South Windsor,Hawkesbury,south-windsor.csv
+suburb:SPRING FARM,Spring Farm,Camden,spring-farm.csv
+suburb:SPRINGWOOD,Springwood,Blue Mountains,springwood.csv
+suburb:ST ALBANS,St Albans,Hawkesbury,st-albans.csv
+suburb:ST ANDREWS,St Andrews,Campbelltown,st-andrews.csv
+suburb:ST CLAIR,St Clair,Penrith,st-clair.csv
+suburb:ST HELENS PARK,St Helens Park,Campbelltown,st-helens-park.csv
+suburb:ST IVES,St Ives,Ku-ring-gai,st-ives.csv
+suburb:ST IVES CHASE,St Ives Chase,Ku-ring-gai,st-ives-chase.csv
+suburb:ST JOHNS PARK,St Johns Park,Fairfield,st-johns-park.csv
+suburb:ST LEONARDS,St Leonards,Lane Cove / Willoughby,st-leonards.csv
+suburb:ST MARYS,St Marys,Penrith,st-marys.csv
+suburb:ST PETERS,St Peters,Inner West / City of Sydney,st-peters.csv
+suburb:STANHOPE GARDENS,Stanhope Gardens,Blacktown,stanhope-gardens.csv
+suburb:STANMORE,Stanmore,Inner West,stanmore.csv
+suburb:STRATHFIELD,Strathfield,Strathfield / Burwood,strathfield.csv
+suburb:STRATHFIELD SOUTH,Strathfield South,Strathfield,strathfield-south.csv
+suburb:SUMMER HILL,Summer Hill,Inner West,summer-hill.csv
+suburb:SUN VALLEY,Sun Valley,Blue Mountains,sun-valley.csv
+suburb:SURRY HILLS,Surry Hills,City of Sydney,surry-hills.csv
+suburb:SUTHERLAND,Sutherland,Sutherland,sutherland.csv
+suburb:SYDENHAM,Sydenham,Inner West,sydenham.csv
+suburb:SYDNEY,Sydney,City of Sydney,sydney.csv
+suburb:SYLVANIA,Sylvania,Sutherland,sylvania.csv
+suburb:SYLVANIA WATERS,Sylvania Waters,Sutherland,sylvania-waters.csv
+suburb:TAHMOOR,Tahmoor,Wollondilly,tahmoor.csv
+suburb:TALLAWONG,Tallawong,Blacktown,tallawong.csv
+suburb:TAMARAMA,Tamarama,Waverley,tamarama.csv
+suburb:TAREN POINT,Taren Point,Sutherland,taren-point.csv
+suburb:TELOPEA,Telopea,City of Parramatta,telopea.csv
+suburb:TEMPE,Tempe,Inner West,tempe.csv
+suburb:TENNYSON,Tennyson,Hawkesbury,tennyson.csv
+suburb:TENNYSON POINT,Tennyson Point,Ryde,tennyson-point.csv
+suburb:TERREY HILLS,Terrey Hills,Northern Beaches,terrey-hills.csv
+suburb:THE OAKS,The Oaks,Wollondilly,the-oaks.csv
+suburb:THE PONDS,The Ponds,Blacktown,the-ponds.csv
+suburb:THE SLOPES,The Slopes,Hawkesbury,the-slopes.csv
+suburb:THERESA PARK,Theresa Park,Wollondilly,theresa-park.csv
+suburb:THIRLMERE,Thirlmere,Wollondilly,thirlmere.csv
+suburb:THORNLEIGH,Thornleigh,Hornsby,thornleigh.csv
+suburb:TOONGABBIE,Toongabbie,City of Parramatta / Blacktown,toongabbie.csv
+suburb:TREGEAR,Tregear,Blacktown,tregear.csv
+suburb:TURRAMURRA,Turramurra,Ku-ring-gai,turramurra.csv
+suburb:TURRELLA,Turrella,Bayside,turrella.csv
+suburb:ULTIMO,Ultimo,City of Sydney,ultimo.csv
+suburb:VALLEY HEIGHTS,Valley Heights,Blue Mountains,valley-heights.csv
+suburb:VAUCLUSE,Vaucluse,Woollahra / Waverley,vaucluse.csv
+suburb:VILLAWOOD,Villawood,Canterbury-Bankstown / Fairfield,villawood.csv
+suburb:VINEYARD,Vineyard,Hawkesbury / Blacktown,vineyard.csv
+suburb:VOYAGER POINT,Voyager Point,Liverpool,voyager-point.csv
+suburb:WAHROONGA,Wahroonga,Ku-ring-gai / Hornsby,wahroonga.csv
+suburb:WAITARA,Waitara,Hornsby,waitara.csv
+suburb:WAKELEY,Wakeley,Fairfield,wakeley.csv
+suburb:WALLACIA,Wallacia,Penrith / Wollondilly,wallacia.csv
+suburb:WAREEMBA,Wareemba,Canada Bay,wareemba.csv
+suburb:WARRAGAMBA,Warragamba,Wollondilly,warragamba.csv
+suburb:WARRAWEE,Warrawee,Ku-ring-gai,warrawee.csv
+suburb:WARRIEWOOD,Warriewood,Northern Beaches,warriewood.csv
+suburb:WARRIMOO,Warrimoo,Blue Mountains,warrimoo.csv
+suburb:WARWICK FARM,Warwick Farm,Liverpool,warwick-farm.csv
+suburb:WATERFALL,Waterfall,Sutherland,waterfall.csv
+suburb:WATERLOO,Waterloo,City of Sydney,waterloo.csv
+suburb:WATSONS BAY,Watsons Bay,Woollahra,watsons-bay.csv
+suburb:WATTLE GROVE,Wattle Grove,Liverpool,wattle-grove.csv
+suburb:WAVERLEY,Waverley,Waverley,waverley.csv
+suburb:WAVERTON,Waverton,North Sydney,waverton.csv
+suburb:WEDDERBURN,Wedderburn,Campbelltown,wedderburn.csv
+suburb:WENTWORTH FALLS,Wentworth Falls,Blue Mountains,wentworth-falls.csv
+suburb:WENTWORTHVILLE,Wentworthville,Cumberland / City of Parramatta,wentworthville.csv
+suburb:WEROMBI,Werombi,Wollondilly,werombi.csv
+suburb:WERRINGTON,Werrington,Penrith,werrington.csv
+suburb:WERRINGTON COUNTY,Werrington County,Penrith,werrington-county.csv
+suburb:WERRINGTON DOWNS,Werrington Downs,Penrith,werrington-downs.csv
+suburb:WEST HOXTON,West Hoxton,Liverpool,west-hoxton.csv
+suburb:WEST PENNANT HILLS,West Pennant Hills,The Hills / Hornsby,west-pennant-hills.csv
+suburb:WEST PYMBLE,West Pymble,Ku-ring-gai,west-pymble.csv
+suburb:WEST RYDE,West Ryde,Ryde / City of Parramatta,west-ryde.csv
+suburb:WESTLEIGH,Westleigh,Hornsby,westleigh.csv
+suburb:WESTMEAD,Westmead,Cumberland / City of Parramatta,westmead.csv
+suburb:WETHERILL PARK,Wetherill Park,Fairfield,wetherill-park.csv
+suburb:WHALAN,Whalan,Blacktown,whalan.csv
+suburb:WHALE BEACH,Whale Beach,Northern Beaches,whale-beach.csv
+suburb:WHEELER HEIGHTS,Wheeler Heights,Northern Beaches,wheeler-heights.csv
+suburb:WILBERFORCE,Wilberforce,Hawkesbury,wilberforce.csv
+suburb:WILEY PARK,Wiley Park,Canterbury-Bankstown,wiley-park.csv
+suburb:WILLMOT,Willmot,Blacktown,willmot.csv
+suburb:WILLOUGHBY,Willoughby,Willoughby,willoughby.csv
+suburb:WILLOUGHBY EAST,Willoughby East,Willoughby,willoughby-east.csv
+suburb:WILTON,Wilton,Wollondilly,wilton.csv
+suburb:WINDSOR,Windsor,Hawkesbury,windsor.csv
+suburb:WINDSOR DOWNS,Windsor Downs,Hawkesbury,windsor-downs.csv
+suburb:WINMALEE,Winmalee,Blue Mountains,winmalee.csv
+suburb:WINSTON HILLS,Winston Hills,City of Parramatta,winston-hills.csv
+suburb:WISEMANS FERRY,Wisemans Ferry,Hawkesbury / Hornsby,wisemans-ferry.csv
+suburb:WOLLI CREEK,Wolli Creek,Bayside,wolli-creek.csv
+suburb:WOLLSTONECRAFT,Wollstonecraft,North Sydney / Lane Cove,wollstonecraft.csv
+suburb:WOODBINE,Woodbine,Campbelltown,woodbine.csv
+suburb:WOODCROFT,Woodcroft,Blacktown,woodcroft.csv
+suburb:WOODFORD,Woodford,Blue Mountains,woodford.csv
+suburb:WOODPARK,Woodpark,Cumberland,woodpark.csv
+suburb:WOOLLAHRA,Woollahra,Woollahra / Waverley,woollahra.csv
+suburb:WOOLLOOMOOLOO,Woolloomooloo,City of Sydney,woolloomooloo.csv
+suburb:WOOLOOWARE,Woolooware,Sutherland,woolooware.csv
+suburb:WOOLWICH,Woolwich,Hunters Hill,woolwich.csv
+suburb:WORONORA,Woronora,Sutherland,woronora.csv
+suburb:WORONORA HEIGHTS,Woronora Heights,Sutherland,woronora-heights.csv
+suburb:YAGOONA,Yagoona,Canterbury-Bankstown,yagoona.csv
+suburb:YANDERRA,Yanderra,Wollondilly,yanderra.csv
+suburb:YARRAMUNDI,Yarramundi,Hawkesbury,yarramundi.csv
+suburb:YARRAWARRAH,Yarrawarrah,Sutherland,yarrawarrah.csv
+suburb:YELLOW ROCK,Yellow Rock,Blue Mountains,yellow-rock.csv
+suburb:YENNORA,Yennora,Fairfield / Cumberland,yennora.csv
+suburb:YOWIE BAY,Yowie Bay,Sutherland,yowie-bay.csv
+suburb:ZETLAND,Zetland,City of Sydney,zetland.csv

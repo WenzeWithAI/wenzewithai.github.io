@@ -1,0 +1,267 @@
+area_id,level,area,council,lot_band,year,sales,median_price,p25,p75,median_land_m2
+suburb:FAIRFIELD,suburb,Fairfield,Fairfield / Cumberland,all,2001,370,240000,208250,275000,582
+suburb:FAIRFIELD,suburb,Fairfield,Fairfield / Cumberland,all,2002,369,295500,255000,354000,569
+suburb:FAIRFIELD,suburb,Fairfield,Fairfield / Cumberland,all,2003,260,365000,320105,432000,569
+suburb:FAIRFIELD,suburb,Fairfield,Fairfield / Cumberland,all,2004,185,399000,350000,460000,563
+suburb:FAIRFIELD,suburb,Fairfield,Fairfield / Cumberland,all,2005,160,345000,315000,412750,588
+suburb:FAIRFIELD,suburb,Fairfield,Fairfield / Cumberland,all,2006,182,335250,300000,380000,594
+suburb:FAIRFIELD,suburb,Fairfield,Fairfield / Cumberland,all,2007,188,328000,292875,370250,617
+suburb:FAIRFIELD,suburb,Fairfield,Fairfield / Cumberland,all,2008,204,330000,285000,360700,569
+suburb:FAIRFIELD,suburb,Fairfield,Fairfield / Cumberland,all,2009,173,371000,333000,420000,601
+suburb:FAIRFIELD,suburb,Fairfield,Fairfield / Cumberland,all,2010,122,410000,353500,480000,591
+suburb:FAIRFIELD,suburb,Fairfield,Fairfield / Cumberland,all,2011,136,413500,380000,485000,563
+suburb:FAIRFIELD,suburb,Fairfield,Fairfield / Cumberland,all,2012,105,435000,398000,530000,563
+suburb:FAIRFIELD,suburb,Fairfield,Fairfield / Cumberland,all,2013,130,520000,451250,612375,569
+suburb:FAIRFIELD,suburb,Fairfield,Fairfield / Cumberland,all,2014,154,615000,517750,707500,591
+suburb:FAIRFIELD,suburb,Fairfield,Fairfield / Cumberland,all,2015,145,730000,625000,870000,569
+suburb:FAIRFIELD,suburb,Fairfield,Fairfield / Cumberland,all,2016,99,750000,672500,862500,575
+suburb:FAIRFIELD,suburb,Fairfield,Fairfield / Cumberland,all,2017,107,820000,700250,951500,582
+suburb:FAIRFIELD,suburb,Fairfield,Fairfield / Cumberland,all,2018,79,750000,666500,880000,569
+suburb:FAIRFIELD,suburb,Fairfield,Fairfield / Cumberland,all,2019,95,705000,635000,830000,569
+suburb:FAIRFIELD,suburb,Fairfield,Fairfield / Cumberland,all,2020,83,770000,701000,860000,531
+suburb:FAIRFIELD,suburb,Fairfield,Fairfield / Cumberland,all,2021,126,908250,800000,1063750,569
+suburb:FAIRFIELD,suburb,Fairfield,Fairfield / Cumberland,all,2022,119,1020000,860000,1250000,607
+suburb:FAIRFIELD,suburb,Fairfield,Fairfield / Cumberland,all,2023,120,956000,823750,1200000,557
+suburb:FAIRFIELD,suburb,Fairfield,Fairfield / Cumberland,all,2024,131,1182000,1012500,1350500,563
+suburb:FAIRFIELD,suburb,Fairfield,Fairfield / Cumberland,all,2025,158,1275000,1111250,1523750,531
+suburb:FAIRFIELD,suburb,Fairfield,Fairfield / Cumberland,all,2026,63,1375000,1080000,1552500,556
+suburb:FAIRFIELD,suburb,Fairfield,Fairfield / Cumberland,<250,2001,13,257500,240000,270000,222
+suburb:FAIRFIELD,suburb,Fairfield,Fairfield / Cumberland,<250,2002,10,294900,272500,314625,224
+suburb:FAIRFIELD,suburb,Fairfield,Fairfield / Cumberland,<250,2003,6,376000,373500,383000,225
+suburb:FAIRFIELD,suburb,Fairfield,Fairfield / Cumberland,<250,2004,6,374000,362000,410000,211
+suburb:FAIRFIELD,suburb,Fairfield,Fairfield / Cumberland,<250,2005,2,,,,
+suburb:FAIRFIELD,suburb,Fairfield,Fairfield / Cumberland,<250,2006,8,340900,326000,351250,210
+suburb:FAIRFIELD,suburb,Fairfield,Fairfield / Cumberland,<250,2007,10,334000,318250,345250,225
+suburb:FAIRFIELD,suburb,Fairfield,Fairfield / Cumberland,<250,2008,17,345000,340000,354000,224
+suburb:FAIRFIELD,suburb,Fairfield,Fairfield / Cumberland,<250,2009,12,371250,341500,400000,225
+suburb:FAIRFIELD,suburb,Fairfield,Fairfield / Cumberland,<250,2010,15,406000,372500,412500,224
+suburb:FAIRFIELD,suburb,Fairfield,Fairfield / Cumberland,<250,2011,10,425000,391250,438000,225
+suburb:FAIRFIELD,suburb,Fairfield,Fairfield / Cumberland,<250,2012,8,431250,418750,439375,224
+suburb:FAIRFIELD,suburb,Fairfield,Fairfield / Cumberland,<250,2013,8,472500,453500,494500,225
+suburb:FAIRFIELD,suburb,Fairfield,Fairfield / Cumberland,<250,2014,7,520000,471000,527500,224
+suburb:FAIRFIELD,suburb,Fairfield,Fairfield / Cumberland,<250,2015,14,623500,598125,712250,225
+suburb:FAIRFIELD,suburb,Fairfield,Fairfield / Cumberland,<250,2016,7,670000,659000,758500,224
+suburb:FAIRFIELD,suburb,Fairfield,Fairfield / Cumberland,<250,2017,8,700000,679500,781250,224
+suburb:FAIRFIELD,suburb,Fairfield,Fairfield / Cumberland,<250,2018,9,786000,722000,830000,224
+suburb:FAIRFIELD,suburb,Fairfield,Fairfield / Cumberland,<250,2019,12,700000,637250,820500,224
+suburb:FAIRFIELD,suburb,Fairfield,Fairfield / Cumberland,<250,2020,9,772000,700000,778000,224
+suburb:FAIRFIELD,suburb,Fairfield,Fairfield / Cumberland,<250,2021,8,700500,657500,732000,196
+suburb:FAIRFIELD,suburb,Fairfield,Fairfield / Cumberland,<250,2022,2,,,,
+suburb:FAIRFIELD,suburb,Fairfield,Fairfield / Cumberland,<250,2023,19,860000,803500,966000,224
+suburb:FAIRFIELD,suburb,Fairfield,Fairfield / Cumberland,<250,2024,14,1032500,908750,1177500,224
+suburb:FAIRFIELD,suburb,Fairfield,Fairfield / Cumberland,<250,2025,18,1207500,938750,1292000,224
+suburb:FAIRFIELD,suburb,Fairfield,Fairfield / Cumberland,<250,2026,9,1060000,980000,1185000,224
+suburb:FAIRFIELD,suburb,Fairfield,Fairfield / Cumberland,250-449,2001,15,242500,207500,258500,286
+suburb:FAIRFIELD,suburb,Fairfield,Fairfield / Cumberland,250-449,2002,19,275000,241000,316000,360
+suburb:FAIRFIELD,suburb,Fairfield,Fairfield / Cumberland,250-449,2003,28,369000,333750,394375,335
+suburb:FAIRFIELD,suburb,Fairfield,Fairfield / Cumberland,250-449,2004,10,362500,267125,381750,313
+suburb:FAIRFIELD,suburb,Fairfield,Fairfield / Cumberland,250-449,2005,12,334000,322500,365625,268
+suburb:FAIRFIELD,suburb,Fairfield,Fairfield / Cumberland,250-449,2006,14,321500,260750,356375,391
+suburb:FAIRFIELD,suburb,Fairfield,Fairfield / Cumberland,250-449,2007,18,332500,290000,353750,288
+suburb:FAIRFIELD,suburb,Fairfield,Fairfield / Cumberland,250-449,2008,25,320000,287000,380000,348
+suburb:FAIRFIELD,suburb,Fairfield,Fairfield / Cumberland,250-449,2009,30,354750,320500,377750,388
+suburb:FAIRFIELD,suburb,Fairfield,Fairfield / Cumberland,250-449,2010,17,418000,377000,495000,308
+suburb:FAIRFIELD,suburb,Fairfield,Fairfield / Cumberland,250-449,2011,18,400000,372500,467500,402
+suburb:FAIRFIELD,suburb,Fairfield,Fairfield / Cumberland,250-449,2012,23,435000,412500,515000,409
+suburb:FAIRFIELD,suburb,Fairfield,Fairfield / Cumberland,250-449,2013,20,462500,407500,529750,413
+suburb:FAIRFIELD,suburb,Fairfield,Fairfield / Cumberland,250-449,2014,21,520000,480000,620000,383
+suburb:FAIRFIELD,suburb,Fairfield,Fairfield / Cumberland,250-449,2015,27,675000,600000,760000,355
+suburb:FAIRFIELD,suburb,Fairfield,Fairfield / Cumberland,250-449,2016,18,713250,625000,742875,397
+suburb:FAIRFIELD,suburb,Fairfield,Fairfield / Cumberland,250-449,2017,23,705000,659500,770250,335
+suburb:FAIRFIELD,suburb,Fairfield,Fairfield / Cumberland,250-449,2018,14,662500,617500,725000,371
+suburb:FAIRFIELD,suburb,Fairfield,Fairfield / Cumberland,250-449,2019,11,670000,620500,715000,291
+suburb:FAIRFIELD,suburb,Fairfield,Fairfield / Cumberland,250-449,2020,19,750000,733000,855000,284
+suburb:FAIRFIELD,suburb,Fairfield,Fairfield / Cumberland,250-449,2021,22,847500,760000,923750,275
+suburb:FAIRFIELD,suburb,Fairfield,Fairfield / Cumberland,250-449,2022,31,950000,866000,1180000,284
+suburb:FAIRFIELD,suburb,Fairfield,Fairfield / Cumberland,250-449,2023,18,1037500,834000,1100000,294
+suburb:FAIRFIELD,suburb,Fairfield,Fairfield / Cumberland,250-449,2024,31,1165000,975000,1368000,285
+suburb:FAIRFIELD,suburb,Fairfield,Fairfield / Cumberland,250-449,2025,45,1260000,1140000,1500000,284
+suburb:FAIRFIELD,suburb,Fairfield,Fairfield / Cumberland,250-449,2026,12,1482500,1393750,1551250,284
+suburb:FAIRFIELD,suburb,Fairfield,Fairfield / Cumberland,450-699,2001,132,234500,200000,261500,563
+suburb:FAIRFIELD,suburb,Fairfield,Fairfield / Cumberland,450-699,2002,130,291500,252442,340000,563
+suburb:FAIRFIELD,suburb,Fairfield,Fairfield / Cumberland,450-699,2003,99,342000,305500,399500,569
+suburb:FAIRFIELD,suburb,Fairfield,Fairfield / Cumberland,450-699,2004,75,380000,338500,420000,556
+suburb:FAIRFIELD,suburb,Fairfield,Fairfield / Cumberland,450-699,2005,79,340000,302500,410000,569
+suburb:FAIRFIELD,suburb,Fairfield,Fairfield / Cumberland,450-699,2006,84,327500,291500,360000,575
+suburb:FAIRFIELD,suburb,Fairfield,Fairfield / Cumberland,450-699,2007,72,308000,283750,337250,569
+suburb:FAIRFIELD,suburb,Fairfield,Fairfield / Cumberland,450-699,2008,115,314000,278000,351750,569
+suburb:FAIRFIELD,suburb,Fairfield,Fairfield / Cumberland,450-699,2009,74,361500,310500,399500,569
+suburb:FAIRFIELD,suburb,Fairfield,Fairfield / Cumberland,450-699,2010,53,375000,340000,430000,575
+suburb:FAIRFIELD,suburb,Fairfield,Fairfield / Cumberland,450-699,2011,68,394500,365000,430500,556
+suburb:FAIRFIELD,suburb,Fairfield,Fairfield / Cumberland,450-699,2012,49,422000,385000,485500,577
+suburb:FAIRFIELD,suburb,Fairfield,Fairfield / Cumberland,450-699,2013,61,507000,437000,555000,563
+suburb:FAIRFIELD,suburb,Fairfield,Fairfield / Cumberland,450-699,2014,74,580600,521250,650000,569
+suburb:FAIRFIELD,suburb,Fairfield,Fairfield / Cumberland,450-699,2015,68,733050,647500,852500,569
+suburb:FAIRFIELD,suburb,Fairfield,Fairfield / Cumberland,450-699,2016,45,750000,675000,850000,569
+suburb:FAIRFIELD,suburb,Fairfield,Fairfield / Cumberland,450-699,2017,44,847500,733750,964750,577
+suburb:FAIRFIELD,suburb,Fairfield,Fairfield / Cumberland,450-699,2018,29,720000,657000,800000,569
+suburb:FAIRFIELD,suburb,Fairfield,Fairfield / Cumberland,450-699,2019,45,670000,610000,736000,563
+suburb:FAIRFIELD,suburb,Fairfield,Fairfield / Cumberland,450-699,2020,41,730000,650000,800000,562
+suburb:FAIRFIELD,suburb,Fairfield,Fairfield / Cumberland,450-699,2021,61,910000,830000,1030000,569
+suburb:FAIRFIELD,suburb,Fairfield,Fairfield / Cumberland,450-699,2022,45,903000,840000,1030000,588
+suburb:FAIRFIELD,suburb,Fairfield,Fairfield / Cumberland,450-699,2023,55,910000,813500,1105000,569
+suburb:FAIRFIELD,suburb,Fairfield,Fairfield / Cumberland,450-699,2024,54,1167500,1023750,1300000,569
+suburb:FAIRFIELD,suburb,Fairfield,Fairfield / Cumberland,450-699,2025,61,1200000,1100000,1328000,569
+suburb:FAIRFIELD,suburb,Fairfield,Fairfield / Cumberland,450-699,2026,27,1200000,945000,1437500,563
+suburb:FAIRFIELD,suburb,Fairfield,Fairfield / Cumberland,700-999,2001,40,237750,215000,275750,838
+suburb:FAIRFIELD,suburb,Fairfield,Fairfield / Cumberland,700-999,2002,38,333000,292750,416375,822
+suburb:FAIRFIELD,suburb,Fairfield,Fairfield / Cumberland,700-999,2003,24,419500,337500,462500,849
+suburb:FAIRFIELD,suburb,Fairfield,Fairfield / Cumberland,700-999,2004,21,411000,367000,499800,813
+suburb:FAIRFIELD,suburb,Fairfield,Fairfield / Cumberland,700-999,2005,28,403750,357500,473025,794
+suburb:FAIRFIELD,suburb,Fairfield,Fairfield / Cumberland,700-999,2006,27,375000,342500,425000,778
+suburb:FAIRFIELD,suburb,Fairfield,Fairfield / Cumberland,700-999,2007,50,353000,311250,399500,796
+suburb:FAIRFIELD,suburb,Fairfield,Fairfield / Cumberland,700-999,2008,34,330000,292500,371500,783
+suburb:FAIRFIELD,suburb,Fairfield,Fairfield / Cumberland,700-999,2009,43,400000,360000,470000,813
+suburb:FAIRFIELD,suburb,Fairfield,Fairfield / Cumberland,700-999,2010,23,485000,392500,579000,822
+suburb:FAIRFIELD,suburb,Fairfield,Fairfield / Cumberland,700-999,2011,26,462500,412750,495000,814
+suburb:FAIRFIELD,suburb,Fairfield,Fairfield / Cumberland,700-999,2012,19,470000,406000,579500,790
+suburb:FAIRFIELD,suburb,Fairfield,Fairfield / Cumberland,700-999,2013,23,620000,545125,675000,803
+suburb:FAIRFIELD,suburb,Fairfield,Fairfield / Cumberland,700-999,2014,33,660000,600000,771500,813
+suburb:FAIRFIELD,suburb,Fairfield,Fairfield / Cumberland,700-999,2015,23,855000,729500,957500,790
+suburb:FAIRFIELD,suburb,Fairfield,Fairfield / Cumberland,700-999,2016,23,790000,721500,875000,790
+suburb:FAIRFIELD,suburb,Fairfield,Fairfield / Cumberland,700-999,2017,19,890000,775000,1175000,778
+suburb:FAIRFIELD,suburb,Fairfield,Fairfield / Cumberland,700-999,2018,14,900000,728750,1580175,803
+suburb:FAIRFIELD,suburb,Fairfield,Fairfield / Cumberland,700-999,2019,17,940000,800000,1195000,847
+suburb:FAIRFIELD,suburb,Fairfield,Fairfield / Cumberland,700-999,2020,8,872500,800625,1060000,812
+suburb:FAIRFIELD,suburb,Fairfield,Fairfield / Cumberland,700-999,2021,24,1020000,895000,1377500,847
+suburb:FAIRFIELD,suburb,Fairfield,Fairfield / Cumberland,700-999,2022,32,1235000,1057500,1423220,819
+suburb:FAIRFIELD,suburb,Fairfield,Fairfield / Cumberland,700-999,2023,17,1300000,1010000,1547000,841
+suburb:FAIRFIELD,suburb,Fairfield,Fairfield / Cumberland,700-999,2024,24,1295000,1103750,1517500,825
+suburb:FAIRFIELD,suburb,Fairfield,Fairfield / Cumberland,700-999,2025,18,1393125,1262500,1710250,866
+suburb:FAIRFIELD,suburb,Fairfield,Fairfield / Cumberland,700-999,2026,11,1650000,1425000,1770500,885
+suburb:FAIRFIELD,suburb,Fairfield,Fairfield / Cumberland,1000-3999,2001,17,322000,250000,410000,1303
+suburb:FAIRFIELD,suburb,Fairfield,Fairfield / Cumberland,1000-3999,2002,16,349500,291250,422250,1224
+suburb:FAIRFIELD,suburb,Fairfield,Fairfield / Cumberland,1000-3999,2003,12,520000,441250,612500,1099
+suburb:FAIRFIELD,suburb,Fairfield,Fairfield / Cumberland,1000-3999,2004,9,415000,382500,500000,1110
+suburb:FAIRFIELD,suburb,Fairfield,Fairfield / Cumberland,1000-3999,2005,2,,,,
+suburb:FAIRFIELD,suburb,Fairfield,Fairfield / Cumberland,1000-3999,2006,12,373750,337500,542000,1126
+suburb:FAIRFIELD,suburb,Fairfield,Fairfield / Cumberland,1000-3999,2007,14,462500,392500,531250,1078
+suburb:FAIRFIELD,suburb,Fairfield,Fairfield / Cumberland,1000-3999,2008,8,364000,327500,401250,1097
+suburb:FAIRFIELD,suburb,Fairfield,Fairfield / Cumberland,1000-3999,2009,14,485000,412500,610000,1104
+suburb:FAIRFIELD,suburb,Fairfield,Fairfield / Cumberland,1000-3999,2010,13,495000,455000,1010000,1094
+suburb:FAIRFIELD,suburb,Fairfield,Fairfield / Cumberland,1000-3999,2011,14,525500,462250,610250,1031
+suburb:FAIRFIELD,suburb,Fairfield,Fairfield / Cumberland,1000-3999,2012,6,551500,534500,555000,1062
+suburb:FAIRFIELD,suburb,Fairfield,Fairfield / Cumberland,1000-3999,2013,18,621000,521000,716500,1105
+suburb:FAIRFIELD,suburb,Fairfield,Fairfield / Cumberland,1000-3999,2014,19,775000,675000,1018500,1037
+suburb:FAIRFIELD,suburb,Fairfield,Fairfield / Cumberland,1000-3999,2015,13,900000,775000,1127500,1094
+suburb:FAIRFIELD,suburb,Fairfield,Fairfield / Cumberland,1000-3999,2016,6,1096500,906000,1313250,1015
+suburb:FAIRFIELD,suburb,Fairfield,Fairfield / Cumberland,1000-3999,2017,13,950000,911000,1050000,1030
+suburb:FAIRFIELD,suburb,Fairfield,Fairfield / Cumberland,1000-3999,2018,13,958000,835000,1101000,1107
+suburb:FAIRFIELD,suburb,Fairfield,Fairfield / Cumberland,1000-3999,2019,10,920000,776250,1276250,1214
+suburb:FAIRFIELD,suburb,Fairfield,Fairfield / Cumberland,1000-3999,2020,6,1020000,851250,1233750,1122
+suburb:FAIRFIELD,suburb,Fairfield,Fairfield / Cumberland,1000-3999,2021,11,1130000,855000,1460000,1132
+suburb:FAIRFIELD,suburb,Fairfield,Fairfield / Cumberland,1000-3999,2022,8,1600000,1248750,1876250,1024
+suburb:FAIRFIELD,suburb,Fairfield,Fairfield / Cumberland,1000-3999,2023,11,1200000,1065000,1345000,1018
+suburb:FAIRFIELD,suburb,Fairfield,Fairfield / Cumberland,1000-3999,2024,8,1390000,1316250,1575000,1012
+suburb:FAIRFIELD,suburb,Fairfield,Fairfield / Cumberland,1000-3999,2025,15,1850000,1690000,3275000,1031
+suburb:FAIRFIELD,suburb,Fairfield,Fairfield / Cumberland,1000-3999,2026,4,,,,
+suburb:FAIRFIELD,suburb,Fairfield,Fairfield / Cumberland,4000+,2001,1,,,,
+suburb:FAIRFIELD,suburb,Fairfield,Fairfield / Cumberland,4000+,2002,1,,,,
+suburb:FAIRFIELD,suburb,Fairfield,Fairfield / Cumberland,4000+,2010,1,,,,
+suburb:FAIRFIELD,suburb,Fairfield,Fairfield / Cumberland,4000+,2022,1,,,,
+suburb:FAIRFIELD,suburb,Fairfield,Fairfield / Cumberland,4000+,2025,1,,,,
+
+area_id,quarter,index_nominal,index_real,lo95,hi95,pairs
+suburb:FAIRFIELD,2001-Q1,100.0,100.0,100.0,100.0,17
+suburb:FAIRFIELD,2001-Q2,113.8,112.9,105.4,121.6,33
+suburb:FAIRFIELD,2001-Q3,119.0,117.8,111.6,128.6,40
+suburb:FAIRFIELD,2001-Q4,127.2,124.8,117.7,137.7,37
+suburb:FAIRFIELD,2002-Q1,131.7,127.9,123.3,141.4,34
+suburb:FAIRFIELD,2002-Q2,144.4,139.4,133.2,153.3,34
+suburb:FAIRFIELD,2002-Q3,149.6,143.7,139.4,161.5,30
+suburb:FAIRFIELD,2002-Q4,162.9,155.4,153.4,172.6,31
+suburb:FAIRFIELD,2003-Q1,173.5,163.5,158.4,193.2,15
+suburb:FAIRFIELD,2003-Q2,175.3,165.2,162.7,186.0,29
+suburb:FAIRFIELD,2003-Q3,185.4,174.4,175.0,198.5,51
+suburb:FAIRFIELD,2003-Q4,200.5,187.1,186.9,215.2,36
+suburb:FAIRFIELD,2004-Q1,188.3,174.0,174.9,204.5,23
+suburb:FAIRFIELD,2004-Q2,193.3,178.0,182.0,205.1,45
+suburb:FAIRFIELD,2004-Q3,185.6,170.1,169.3,200.6,28
+suburb:FAIRFIELD,2004-Q4,182.9,166.3,166.9,197.9,17
+suburb:FAIRFIELD,2005-Q1,184.0,166.4,169.2,200.2,13
+suburb:FAIRFIELD,2005-Q2,181.5,163.2,165.8,198.8,17
+suburb:FAIRFIELD,2005-Q3,173.5,154.5,162.3,189.0,35
+suburb:FAIRFIELD,2005-Q4,171.4,152.1,156.8,183.9,24
+suburb:FAIRFIELD,2006-Q1,167.1,147.1,147.6,183.5,20
+suburb:FAIRFIELD,2006-Q2,175.3,151.8,163.2,187.9,33
+suburb:FAIRFIELD,2006-Q3,172.3,147.8,161.0,183.7,40
+suburb:FAIRFIELD,2006-Q4,165.6,142.4,152.9,179.4,16
+suburb:FAIRFIELD,2007-Q1,161.3,138.9,152.8,170.4,30
+suburb:FAIRFIELD,2007-Q2,162.1,138.0,150.5,172.9,29
+suburb:FAIRFIELD,2007-Q3,163.9,138.8,147.8,177.5,23
+suburb:FAIRFIELD,2007-Q4,161.6,135.7,148.6,173.4,32
+suburb:FAIRFIELD,2008-Q1,156.9,130.1,144.0,170.8,19
+suburb:FAIRFIELD,2008-Q2,148.1,120.9,134.9,164.1,22
+suburb:FAIRFIELD,2008-Q3,164.8,133.1,149.2,180.4,26
+suburb:FAIRFIELD,2008-Q4,167.5,135.6,155.3,179.8,36
+suburb:FAIRFIELD,2009-Q1,179.9,145.6,166.4,195.9,23
+suburb:FAIRFIELD,2009-Q2,178.7,144.0,165.1,191.8,42
+suburb:FAIRFIELD,2009-Q3,182.9,145.8,170.3,193.7,38
+suburb:FAIRFIELD,2009-Q4,177.0,140.2,161.9,195.1,20
+suburb:FAIRFIELD,2010-Q1,199.7,156.9,187.7,211.2,26
+suburb:FAIRFIELD,2010-Q2,194.8,152.5,180.7,212.8,26
+suburb:FAIRFIELD,2010-Q3,208.9,162.2,194.1,229.7,19
+suburb:FAIRFIELD,2010-Q4,194.6,150.6,181.8,210.9,19
+suburb:FAIRFIELD,2011-Q1,216.1,164.6,200.2,231.6,15
+suburb:FAIRFIELD,2011-Q2,205.9,155.4,190.6,221.3,16
+suburb:FAIRFIELD,2011-Q3,216.1,161.9,197.5,234.2,21
+suburb:FAIRFIELD,2011-Q4,209.2,156.8,194.6,225.6,37
+suburb:FAIRFIELD,2012-Q1,220.1,164.9,201.8,240.8,19
+suburb:FAIRFIELD,2012-Q2,206.2,153.6,187.0,227.9,18
+suburb:FAIRFIELD,2012-Q3,215.4,157.7,198.5,233.3,31
+suburb:FAIRFIELD,2012-Q4,218.5,159.8,191.5,240.2,10
+suburb:FAIRFIELD,2013-Q1,207.8,151.4,188.7,231.5,12
+suburb:FAIRFIELD,2013-Q2,237.5,172.3,218.0,252.8,29
+suburb:FAIRFIELD,2013-Q3,255.9,183.5,236.6,277.3,20
+suburb:FAIRFIELD,2013-Q4,264.7,188.7,246.8,283.8,29
+suburb:FAIRFIELD,2014-Q1,260.6,184.6,239.4,285.2,33
+suburb:FAIRFIELD,2014-Q2,261.4,184.5,241.3,290.3,31
+suburb:FAIRFIELD,2014-Q3,299.3,210.0,279.8,324.9,35
+suburb:FAIRFIELD,2014-Q4,307.2,215.2,279.4,334.0,19
+suburb:FAIRFIELD,2015-Q1,315.5,219.9,291.8,342.6,22
+suburb:FAIRFIELD,2015-Q2,357.6,246.9,336.0,385.6,23
+suburb:FAIRFIELD,2015-Q3,355.1,244.6,329.5,384.5,30
+suburb:FAIRFIELD,2015-Q4,334.4,229.8,301.7,366.6,20
+suburb:FAIRFIELD,2016-Q1,377.7,260.1,338.9,407.0,12
+suburb:FAIRFIELD,2016-Q2,344.3,235.8,314.9,381.7,12
+suburb:FAIRFIELD,2016-Q3,348.3,236.1,318.0,392.1,22
+suburb:FAIRFIELD,2016-Q4,372.7,251.4,346.5,397.7,18
+suburb:FAIRFIELD,2017-Q1,359.0,241.2,333.2,389.1,14
+suburb:FAIRFIELD,2017-Q2,399.9,268.0,369.4,430.0,23
+suburb:FAIRFIELD,2017-Q3,423.5,281.6,386.1,468.0,19
+suburb:FAIRFIELD,2017-Q4,401.4,265.1,363.5,437.6,20
+suburb:FAIRFIELD,2018-Q1,374.7,246.8,345.3,408.8,11
+suburb:FAIRFIELD,2018-Q2,377.4,247.6,326.0,437.1,11
+suburb:FAIRFIELD,2018-Q3,374.4,244.3,324.7,438.9,8
+suburb:FAIRFIELD,2018-Q4,330.6,214.6,289.4,375.7,10
+suburb:FAIRFIELD,2019-Q1,350.8,227.9,292.5,388.8,6
+suburb:FAIRFIELD,2019-Q2,337.0,217.5,307.7,361.1,25
+suburb:FAIRFIELD,2019-Q3,361.4,232.1,330.4,390.8,7
+suburb:FAIRFIELD,2019-Q4,356.4,227.7,314.8,403.4,13
+suburb:FAIRFIELD,2020-Q1,350.0,223.0,295.1,445.3,9
+suburb:FAIRFIELD,2020-Q2,388.1,253.3,350.3,436.6,4
+suburb:FAIRFIELD,2020-Q3,355.4,227.7,328.0,383.1,17
+suburb:FAIRFIELD,2020-Q4,400.9,254.1,354.5,442.0,10
+suburb:FAIRFIELD,2021-Q1,406.1,256.3,374.3,440.4,15
+suburb:FAIRFIELD,2021-Q2,435.5,273.0,394.6,469.9,29
+suburb:FAIRFIELD,2021-Q3,414.9,258.2,380.3,460.2,15
+suburb:FAIRFIELD,2021-Q4,476.8,293.4,437.5,513.4,24
+suburb:FAIRFIELD,2022-Q1,486.8,294.5,441.2,529.6,17
+suburb:FAIRFIELD,2022-Q2,468.9,279.1,429.3,519.6,22
+suburb:FAIRFIELD,2022-Q3,454.3,264.2,390.8,526.5,9
+suburb:FAIRFIELD,2022-Q4,452.8,258.8,402.4,503.7,15
+suburb:FAIRFIELD,2023-Q1,433.0,244.0,395.2,470.8,9
+suburb:FAIRFIELD,2023-Q2,447.7,250.1,404.1,491.9,16
+suburb:FAIRFIELD,2023-Q3,458.2,252.4,414.0,503.9,23
+suburb:FAIRFIELD,2023-Q4,521.1,285.9,460.5,595.3,9
+suburb:FAIRFIELD,2024-Q1,475.7,258.5,437.0,514.3,7
+suburb:FAIRFIELD,2024-Q2,536.6,288.5,481.1,586.1,14
+suburb:FAIRFIELD,2024-Q3,547.2,292.8,498.7,594.4,24
+suburb:FAIRFIELD,2024-Q4,596.8,319.6,543.4,652.5,12
+suburb:FAIRFIELD,2025-Q1,571.3,303.5,506.4,645.0,13
+suburb:FAIRFIELD,2025-Q2,603.8,318.6,554.4,668.3,14
+suburb:FAIRFIELD,2025-Q3,585.4,304.4,529.6,646.0,21
+suburb:FAIRFIELD,2025-Q4,609.8,315.6,542.0,693.2,12
+suburb:FAIRFIELD,2026-Q1,563.0,287.3,507.5,610.3,11
+suburb:FAIRFIELD,2026-Q2,661.6,335.4,588.6,741.6,13
+suburb:FAIRFIELD,2026-Q3,589.1,295.1,531.5,652.6,5

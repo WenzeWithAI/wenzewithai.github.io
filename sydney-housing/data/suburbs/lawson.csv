@@ -1,0 +1,244 @@
+area_id,level,area,council,lot_band,year,sales,median_price,p25,p75,median_land_m2
+suburb:LAWSON,suburb,Lawson,Blue Mountains,all,2001,74,195000,175000,227875,936
+suburb:LAWSON,suburb,Lawson,Blue Mountains,all,2002,94,246000,215750,319000,1081
+suburb:LAWSON,suburb,Lawson,Blue Mountains,all,2003,82,297000,260000,335750,924
+suburb:LAWSON,suburb,Lawson,Blue Mountains,all,2004,45,303000,288000,327000,993
+suburb:LAWSON,suburb,Lawson,Blue Mountains,all,2005,57,302000,270000,342500,920
+suburb:LAWSON,suburb,Lawson,Blue Mountains,all,2006,52,275750,250750,342781,926
+suburb:LAWSON,suburb,Lawson,Blue Mountains,all,2007,61,291500,260000,388500,909
+suburb:LAWSON,suburb,Lawson,Blue Mountains,all,2008,48,287500,235750,341750,920
+suburb:LAWSON,suburb,Lawson,Blue Mountains,all,2009,57,298000,262000,345000,929
+suburb:LAWSON,suburb,Lawson,Blue Mountains,all,2010,38,327500,282625,400000,945
+suburb:LAWSON,suburb,Lawson,Blue Mountains,all,2011,47,320000,300000,348750,894
+suburb:LAWSON,suburb,Lawson,Blue Mountains,all,2012,35,320000,281500,412500,892
+suburb:LAWSON,suburb,Lawson,Blue Mountains,all,2013,66,342500,305750,402500,941
+suburb:LAWSON,suburb,Lawson,Blue Mountains,all,2014,59,365000,325000,453500,854
+suburb:LAWSON,suburb,Lawson,Blue Mountains,all,2015,75,470000,400500,557500,968
+suburb:LAWSON,suburb,Lawson,Blue Mountains,all,2016,55,515000,470500,571000,879
+suburb:LAWSON,suburb,Lawson,Blue Mountains,all,2017,54,590000,525000,675000,923
+suburb:LAWSON,suburb,Lawson,Blue Mountains,all,2018,44,562500,517500,634988,870
+suburb:LAWSON,suburb,Lawson,Blue Mountains,all,2019,46,565000,500000,661250,921
+suburb:LAWSON,suburb,Lawson,Blue Mountains,all,2020,57,590000,525000,743500,868
+suburb:LAWSON,suburb,Lawson,Blue Mountains,all,2021,85,760000,656613,900000,957
+suburb:LAWSON,suburb,Lawson,Blue Mountains,all,2022,57,800000,700000,950000,929
+suburb:LAWSON,suburb,Lawson,Blue Mountains,all,2023,49,800000,680000,885000,923
+suburb:LAWSON,suburb,Lawson,Blue Mountains,all,2024,54,865000,774375,950750,964
+suburb:LAWSON,suburb,Lawson,Blue Mountains,all,2025,62,876250,780000,965576,929
+suburb:LAWSON,suburb,Lawson,Blue Mountains,all,2026,32,895000,798750,1100000,971
+suburb:LAWSON,suburb,Lawson,Blue Mountains,<250,2002,1,,,,
+suburb:LAWSON,suburb,Lawson,Blue Mountains,<250,2007,1,,,,
+suburb:LAWSON,suburb,Lawson,Blue Mountains,250-449,2001,1,,,,
+suburb:LAWSON,suburb,Lawson,Blue Mountains,250-449,2003,1,,,,
+suburb:LAWSON,suburb,Lawson,Blue Mountains,250-449,2005,2,,,,
+suburb:LAWSON,suburb,Lawson,Blue Mountains,250-449,2006,1,,,,
+suburb:LAWSON,suburb,Lawson,Blue Mountains,250-449,2007,2,,,,
+suburb:LAWSON,suburb,Lawson,Blue Mountains,250-449,2009,1,,,,
+suburb:LAWSON,suburb,Lawson,Blue Mountains,250-449,2013,1,,,,
+suburb:LAWSON,suburb,Lawson,Blue Mountains,250-449,2016,2,,,,
+suburb:LAWSON,suburb,Lawson,Blue Mountains,250-449,2017,1,,,,
+suburb:LAWSON,suburb,Lawson,Blue Mountains,250-449,2020,1,,,,
+suburb:LAWSON,suburb,Lawson,Blue Mountains,250-449,2021,2,,,,
+suburb:LAWSON,suburb,Lawson,Blue Mountains,450-699,2001,7,182000,178000,205500,538
+suburb:LAWSON,suburb,Lawson,Blue Mountains,450-699,2002,8,240500,226250,291250,610
+suburb:LAWSON,suburb,Lawson,Blue Mountains,450-699,2003,6,278500,263750,306375,575
+suburb:LAWSON,suburb,Lawson,Blue Mountains,450-699,2004,5,300000,285000,316000,493
+suburb:LAWSON,suburb,Lawson,Blue Mountains,450-699,2005,8,312250,265000,371250,613
+suburb:LAWSON,suburb,Lawson,Blue Mountains,450-699,2006,6,282500,242500,292500,509
+suburb:LAWSON,suburb,Lawson,Blue Mountains,450-699,2007,13,260000,239000,291500,620
+suburb:LAWSON,suburb,Lawson,Blue Mountains,450-699,2008,7,220000,212500,278500,536
+suburb:LAWSON,suburb,Lawson,Blue Mountains,450-699,2009,7,262000,249500,286500,578
+suburb:LAWSON,suburb,Lawson,Blue Mountains,450-699,2010,10,289750,257500,325750,572
+suburb:LAWSON,suburb,Lawson,Blue Mountains,450-699,2011,6,317500,309000,320000,620
+suburb:LAWSON,suburb,Lawson,Blue Mountains,450-699,2012,10,314750,279750,360250,676
+suburb:LAWSON,suburb,Lawson,Blue Mountains,450-699,2013,12,303000,282500,350000,579
+suburb:LAWSON,suburb,Lawson,Blue Mountains,450-699,2014,18,342500,307500,391250,565
+suburb:LAWSON,suburb,Lawson,Blue Mountains,450-699,2015,10,440000,367500,483125,591
+suburb:LAWSON,suburb,Lawson,Blue Mountains,450-699,2016,8,461500,433750,508750,544
+suburb:LAWSON,suburb,Lawson,Blue Mountains,450-699,2017,9,565000,530000,675000,623
+suburb:LAWSON,suburb,Lawson,Blue Mountains,450-699,2018,8,550000,525250,569375,560
+suburb:LAWSON,suburb,Lawson,Blue Mountains,450-699,2019,10,547500,497500,603875,548
+suburb:LAWSON,suburb,Lawson,Blue Mountains,450-699,2020,13,535000,505000,592000,610
+suburb:LAWSON,suburb,Lawson,Blue Mountains,450-699,2021,9,680000,650000,768250,620
+suburb:LAWSON,suburb,Lawson,Blue Mountains,450-699,2022,12,740000,686875,833750,622
+suburb:LAWSON,suburb,Lawson,Blue Mountains,450-699,2023,7,703000,667500,737500,575
+suburb:LAWSON,suburb,Lawson,Blue Mountains,450-699,2024,5,865000,780000,880500,620
+suburb:LAWSON,suburb,Lawson,Blue Mountains,450-699,2025,6,835500,670000,867125,623
+suburb:LAWSON,suburb,Lawson,Blue Mountains,450-699,2026,7,870000,805000,932500,626
+suburb:LAWSON,suburb,Lawson,Blue Mountains,700-999,2001,16,203500,183750,219750,850
+suburb:LAWSON,suburb,Lawson,Blue Mountains,700-999,2002,18,237725,222500,259625,891
+suburb:LAWSON,suburb,Lawson,Blue Mountains,700-999,2003,17,290000,265000,340000,854
+suburb:LAWSON,suburb,Lawson,Blue Mountains,700-999,2004,10,289000,277550,311250,898
+suburb:LAWSON,suburb,Lawson,Blue Mountains,700-999,2005,18,296500,268750,317500,847
+suburb:LAWSON,suburb,Lawson,Blue Mountains,700-999,2006,21,280000,258000,310000,858
+suburb:LAWSON,suburb,Lawson,Blue Mountains,700-999,2007,15,330000,264500,391000,885
+suburb:LAWSON,suburb,Lawson,Blue Mountains,700-999,2008,17,280000,250000,340000,794
+suburb:LAWSON,suburb,Lawson,Blue Mountains,700-999,2009,27,300000,265500,343500,834
+suburb:LAWSON,suburb,Lawson,Blue Mountains,700-999,2010,14,325500,289250,384750,926
+suburb:LAWSON,suburb,Lawson,Blue Mountains,700-999,2011,28,318750,299500,355625,820
+suburb:LAWSON,suburb,Lawson,Blue Mountains,700-999,2012,11,315000,281000,366500,885
+suburb:LAWSON,suburb,Lawson,Blue Mountains,700-999,2013,27,340000,310250,377500,837
+suburb:LAWSON,suburb,Lawson,Blue Mountains,700-999,2014,23,365000,330000,472500,854
+suburb:LAWSON,suburb,Lawson,Blue Mountains,700-999,2015,28,432500,392625,486750,884
+suburb:LAWSON,suburb,Lawson,Blue Mountains,700-999,2016,28,512500,471500,592500,844
+suburb:LAWSON,suburb,Lawson,Blue Mountains,700-999,2017,23,590000,526550,620000,847
+suburb:LAWSON,suburb,Lawson,Blue Mountains,700-999,2018,22,569250,512500,644962,838
+suburb:LAWSON,suburb,Lawson,Blue Mountains,700-999,2019,21,560000,510000,650000,812
+suburb:LAWSON,suburb,Lawson,Blue Mountains,700-999,2020,24,545000,539750,666747,832
+suburb:LAWSON,suburb,Lawson,Blue Mountains,700-999,2021,34,732500,651653,790025,802
+suburb:LAWSON,suburb,Lawson,Blue Mountains,700-999,2022,18,765500,676250,939584,830
+suburb:LAWSON,suburb,Lawson,Blue Mountains,700-999,2023,19,760000,667500,870000,766
+suburb:LAWSON,suburb,Lawson,Blue Mountains,700-999,2024,24,807500,691000,882500,883
+suburb:LAWSON,suburb,Lawson,Blue Mountains,700-999,2025,30,855000,751250,918750,885
+suburb:LAWSON,suburb,Lawson,Blue Mountains,700-999,2026,10,885258,748500,974000,832
+suburb:LAWSON,suburb,Lawson,Blue Mountains,1000-3999,2001,15,179000,150000,237500,1558
+suburb:LAWSON,suburb,Lawson,Blue Mountains,1000-3999,2002,33,277500,220000,330000,1248
+suburb:LAWSON,suburb,Lawson,Blue Mountains,1000-3999,2003,15,309000,265000,390000,1277
+suburb:LAWSON,suburb,Lawson,Blue Mountains,1000-3999,2004,14,344000,302750,431650,1795
+suburb:LAWSON,suburb,Lawson,Blue Mountains,1000-3999,2005,17,316000,308000,460000,1263
+suburb:LAWSON,suburb,Lawson,Blue Mountains,1000-3999,2006,14,273000,242500,445000,1944
+suburb:LAWSON,suburb,Lawson,Blue Mountains,1000-3999,2007,18,318250,274500,458750,1237
+suburb:LAWSON,suburb,Lawson,Blue Mountains,1000-3999,2008,17,295000,238000,405000,1214
+suburb:LAWSON,suburb,Lawson,Blue Mountains,1000-3999,2009,20,319000,285625,367500,1226
+suburb:LAWSON,suburb,Lawson,Blue Mountains,1000-3999,2010,14,405000,319500,483750,1226
+suburb:LAWSON,suburb,Lawson,Blue Mountains,1000-3999,2011,12,316000,298125,353250,1480
+suburb:LAWSON,suburb,Lawson,Blue Mountains,1000-3999,2012,13,322500,286000,472000,1429
+suburb:LAWSON,suburb,Lawson,Blue Mountains,1000-3999,2013,23,395000,327500,469500,1233
+suburb:LAWSON,suburb,Lawson,Blue Mountains,1000-3999,2014,16,390000,342625,482250,1227
+suburb:LAWSON,suburb,Lawson,Blue Mountains,1000-3999,2015,34,510000,443750,580000,1224
+suburb:LAWSON,suburb,Lawson,Blue Mountains,1000-3999,2016,15,550000,507500,617500,1467
+suburb:LAWSON,suburb,Lawson,Blue Mountains,1000-3999,2017,17,615000,500000,700000,1213
+suburb:LAWSON,suburb,Lawson,Blue Mountains,1000-3999,2018,14,562500,517500,700000,1669
+suburb:LAWSON,suburb,Lawson,Blue Mountains,1000-3999,2019,15,610000,490000,749784,1227
+suburb:LAWSON,suburb,Lawson,Blue Mountains,1000-3999,2020,16,750000,645000,792500,1304
+suburb:LAWSON,suburb,Lawson,Blue Mountains,1000-3999,2021,34,882500,703750,1036750,1300
+suburb:LAWSON,suburb,Lawson,Blue Mountains,1000-3999,2022,23,902500,767500,1037500,1328
+suburb:LAWSON,suburb,Lawson,Blue Mountains,1000-3999,2023,21,855000,820000,920000,1226
+suburb:LAWSON,suburb,Lawson,Blue Mountains,1000-3999,2024,22,897500,818750,993750,1226
+suburb:LAWSON,suburb,Lawson,Blue Mountains,1000-3999,2025,24,912500,830000,1102500,1274
+suburb:LAWSON,suburb,Lawson,Blue Mountains,1000-3999,2026,13,970000,835000,1100000,1350
+suburb:LAWSON,suburb,Lawson,Blue Mountains,4000+,2001,3,,,,
+suburb:LAWSON,suburb,Lawson,Blue Mountains,4000+,2002,3,,,,
+suburb:LAWSON,suburb,Lawson,Blue Mountains,4000+,2003,1,,,,
+suburb:LAWSON,suburb,Lawson,Blue Mountains,4000+,2005,1,,,,
+suburb:LAWSON,suburb,Lawson,Blue Mountains,4000+,2006,2,,,,
+suburb:LAWSON,suburb,Lawson,Blue Mountains,4000+,2007,1,,,,
+suburb:LAWSON,suburb,Lawson,Blue Mountains,4000+,2009,2,,,,
+suburb:LAWSON,suburb,Lawson,Blue Mountains,4000+,2011,1,,,,
+suburb:LAWSON,suburb,Lawson,Blue Mountains,4000+,2012,1,,,,
+suburb:LAWSON,suburb,Lawson,Blue Mountains,4000+,2013,3,,,,
+suburb:LAWSON,suburb,Lawson,Blue Mountains,4000+,2014,2,,,,
+suburb:LAWSON,suburb,Lawson,Blue Mountains,4000+,2015,3,,,,
+suburb:LAWSON,suburb,Lawson,Blue Mountains,4000+,2016,2,,,,
+suburb:LAWSON,suburb,Lawson,Blue Mountains,4000+,2017,4,,,,
+suburb:LAWSON,suburb,Lawson,Blue Mountains,4000+,2020,3,,,,
+suburb:LAWSON,suburb,Lawson,Blue Mountains,4000+,2021,6,848572,838393,1067143,8537
+suburb:LAWSON,suburb,Lawson,Blue Mountains,4000+,2022,4,,,,
+suburb:LAWSON,suburb,Lawson,Blue Mountains,4000+,2023,2,,,,
+suburb:LAWSON,suburb,Lawson,Blue Mountains,4000+,2024,3,,,,
+suburb:LAWSON,suburb,Lawson,Blue Mountains,4000+,2025,2,,,,
+suburb:LAWSON,suburb,Lawson,Blue Mountains,4000+,2026,2,,,,
+
+area_id,quarter,index_nominal,index_real,lo95,hi95,pairs
+suburb:LAWSON,2001-Q1,100.0,100.0,100.0,100.0,3
+suburb:LAWSON,2001-Q2,113.9,113.0,98.3,123.7,18
+suburb:LAWSON,2001-Q3,125.8,124.5,109.1,140.9,11
+suburb:LAWSON,2001-Q4,126.6,124.1,110.6,135.9,14
+suburb:LAWSON,2002-Q1,128.1,124.5,111.1,138.7,20
+suburb:LAWSON,2002-Q2,142.7,137.7,126.1,156.2,21
+suburb:LAWSON,2002-Q3,148.6,142.7,129.1,154.9,16
+suburb:LAWSON,2002-Q4,154.7,147.6,131.3,170.8,9
+suburb:LAWSON,2003-Q1,157.5,148.5,137.9,170.6,13
+suburb:LAWSON,2003-Q2,167.8,158.1,146.5,181.0,14
+suburb:LAWSON,2003-Q3,176.0,165.6,155.6,195.3,22
+suburb:LAWSON,2003-Q4,193.8,180.9,164.2,211.3,14
+suburb:LAWSON,2004-Q1,186.5,172.4,160.9,254.5,4
+suburb:LAWSON,2004-Q2,196.5,181.0,170.6,218.4,11
+suburb:LAWSON,2004-Q3,189.3,173.4,165.6,205.8,13
+suburb:LAWSON,2004-Q4,180.3,163.9,159.8,196.0,10
+suburb:LAWSON,2005-Q1,174.5,157.8,147.1,236.6,4
+suburb:LAWSON,2005-Q2,182.3,163.9,157.1,200.1,10
+suburb:LAWSON,2005-Q3,170.6,151.9,145.9,188.2,11
+suburb:LAWSON,2005-Q4,172.0,152.6,148.7,186.7,13
+suburb:LAWSON,2006-Q1,170.7,150.3,152.0,185.0,6
+suburb:LAWSON,2006-Q2,166.3,144.1,143.8,186.2,17
+suburb:LAWSON,2006-Q3,160.8,138.0,132.3,182.2,6
+suburb:LAWSON,2006-Q4,176.0,151.3,155.7,213.3,8
+suburb:LAWSON,2007-Q1,176.3,151.8,147.5,202.6,14
+suburb:LAWSON,2007-Q2,170.1,144.8,149.7,184.4,17
+suburb:LAWSON,2007-Q3,182.3,154.4,150.3,204.8,12
+suburb:LAWSON,2007-Q4,167.9,141.0,146.4,184.3,13
+suburb:LAWSON,2008-Q1,172.3,142.8,145.6,190.8,13
+suburb:LAWSON,2008-Q2,184.0,150.2,162.3,202.3,13
+suburb:LAWSON,2008-Q3,165.7,133.8,138.9,189.3,11
+suburb:LAWSON,2008-Q4,160.2,129.7,136.9,182.8,11
+suburb:LAWSON,2009-Q1,162.5,131.5,142.5,179.1,16
+suburb:LAWSON,2009-Q2,184.6,148.8,158.7,209.0,8
+suburb:LAWSON,2009-Q3,189.8,151.3,167.4,205.7,15
+suburb:LAWSON,2009-Q4,189.9,150.5,167.3,205.5,18
+suburb:LAWSON,2010-Q1,175.6,138.0,149.3,199.3,11
+suburb:LAWSON,2010-Q2,207.0,162.0,180.4,229.1,4
+suburb:LAWSON,2010-Q3,204.8,159.1,178.0,219.7,11
+suburb:LAWSON,2010-Q4,194.4,150.5,171.0,218.6,12
+suburb:LAWSON,2011-Q1,196.8,149.9,167.9,218.6,6
+suburb:LAWSON,2011-Q2,194.9,147.0,165.1,222.4,11
+suburb:LAWSON,2011-Q3,193.5,144.9,163.0,214.4,8
+suburb:LAWSON,2011-Q4,212.8,159.6,183.3,232.8,12
+suburb:LAWSON,2012-Q1,192.3,144.0,162.1,219.3,7
+suburb:LAWSON,2012-Q2,201.4,150.0,174.8,228.6,11
+suburb:LAWSON,2012-Q3,187.5,137.3,157.4,202.7,9
+suburb:LAWSON,2012-Q4,193.8,141.7,171.6,215.8,8
+suburb:LAWSON,2013-Q1,198.3,144.5,174.7,217.6,12
+suburb:LAWSON,2013-Q2,209.1,151.7,178.4,232.5,15
+suburb:LAWSON,2013-Q3,198.3,142.2,173.1,214.8,18
+suburb:LAWSON,2013-Q4,204.3,145.6,175.4,222.8,13
+suburb:LAWSON,2014-Q1,234.4,166.1,203.5,258.1,15
+suburb:LAWSON,2014-Q2,212.7,150.1,182.8,230.7,15
+suburb:LAWSON,2014-Q3,234.1,164.2,205.6,258.8,15
+suburb:LAWSON,2014-Q4,227.7,159.5,202.1,245.0,12
+suburb:LAWSON,2015-Q1,225.3,157.1,206.1,255.8,20
+suburb:LAWSON,2015-Q2,248.9,171.9,217.9,269.0,18
+suburb:LAWSON,2015-Q3,278.0,191.5,241.3,307.7,20
+suburb:LAWSON,2015-Q4,269.3,185.1,236.2,299.7,16
+suburb:LAWSON,2016-Q1,319.2,219.8,277.4,351.1,10
+suburb:LAWSON,2016-Q2,303.3,207.7,265.3,325.6,17
+suburb:LAWSON,2016-Q3,311.6,211.2,273.8,340.5,16
+suburb:LAWSON,2016-Q4,321.5,216.8,281.0,347.6,8
+suburb:LAWSON,2017-Q1,338.5,227.4,295.3,371.7,7
+suburb:LAWSON,2017-Q2,342.0,229.2,290.2,391.4,4
+suburb:LAWSON,2017-Q3,358.7,238.5,311.7,394.0,18
+suburb:LAWSON,2017-Q4,324.4,214.2,292.9,355.9,13
+suburb:LAWSON,2018-Q1,336.2,221.5,298.8,364.9,20
+suburb:LAWSON,2018-Q2,403.2,264.6,352.5,444.7,8
+suburb:LAWSON,2018-Q3,325.0,212.0,277.1,358.9,4
+suburb:LAWSON,2018-Q4,314.7,204.3,261.0,361.0,4
+suburb:LAWSON,2019-Q1,314.6,204.4,257.5,352.9,10
+suburb:LAWSON,2019-Q2,300.0,193.7,254.1,332.0,7
+suburb:LAWSON,2019-Q3,334.1,214.5,294.7,370.6,8
+suburb:LAWSON,2019-Q4,319.7,204.2,276.6,357.7,15
+suburb:LAWSON,2020-Q1,340.9,217.2,301.5,391.8,8
+suburb:LAWSON,2020-Q2,336.7,219.7,286.9,374.2,7
+suburb:LAWSON,2020-Q3,355.0,227.5,308.7,388.9,14
+suburb:LAWSON,2020-Q4,344.4,218.3,299.9,379.7,11
+suburb:LAWSON,2021-Q1,384.5,242.7,340.6,429.5,22
+suburb:LAWSON,2021-Q2,436.5,273.6,382.8,476.9,10
+suburb:LAWSON,2021-Q3,471.0,293.2,412.3,520.1,11
+suburb:LAWSON,2021-Q4,490.9,302.0,438.5,536.6,12
+suburb:LAWSON,2022-Q1,522.0,315.8,457.3,578.2,11
+suburb:LAWSON,2022-Q2,509.7,303.4,438.9,580.8,9
+suburb:LAWSON,2022-Q3,452.7,263.3,375.2,531.1,7
+suburb:LAWSON,2022-Q4,495.8,283.4,419.3,573.3,6
+suburb:LAWSON,2023-Q1,468.5,264.0,404.2,510.9,9
+suburb:LAWSON,2023-Q2,457.8,255.7,352.0,580.0,5
+suburb:LAWSON,2023-Q3,476.3,262.4,405.3,528.6,6
+suburb:LAWSON,2023-Q4,492.1,269.9,420.5,577.4,9
+suburb:LAWSON,2024-Q1,477.0,259.2,427.9,519.9,9
+suburb:LAWSON,2024-Q2,455.3,244.8,396.2,495.7,7
+suburb:LAWSON,2024-Q3,454.9,243.4,408.0,504.5,7
+suburb:LAWSON,2024-Q4,490.5,262.7,412.8,554.0,7
+suburb:LAWSON,2025-Q1,511.2,271.5,447.9,572.8,10
+suburb:LAWSON,2025-Q2,565.4,298.3,475.2,653.2,6
+suburb:LAWSON,2025-Q3,514.6,267.6,446.9,563.5,16
+suburb:LAWSON,2025-Q4,653.9,338.5,569.8,722.6,7
+suburb:LAWSON,2026-Q1,566.3,289.0,446.9,690.4,3
+suburb:LAWSON,2026-Q2,483.8,245.3,407.9,563.3,4
+suburb:LAWSON,2026-Q3,519.1,260.1,350.2,619.7,4

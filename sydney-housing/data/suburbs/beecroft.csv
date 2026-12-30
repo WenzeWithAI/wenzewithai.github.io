@@ -1,0 +1,250 @@
+area_id,level,area,council,lot_band,year,sales,median_price,p25,p75,median_land_m2
+suburb:BEECROFT,suburb,Beecroft,Hornsby / City of Parramatta,all,2001,144,575000,487875,704500,919
+suburb:BEECROFT,suburb,Beecroft,Hornsby / City of Parramatta,all,2002,144,720000,608750,852500,965
+suburb:BEECROFT,suburb,Beecroft,Hornsby / City of Parramatta,all,2003,142,806000,638750,947500,942
+suburb:BEECROFT,suburb,Beecroft,Hornsby / City of Parramatta,all,2004,98,785000,700000,927500,930
+suburb:BEECROFT,suburb,Beecroft,Hornsby / City of Parramatta,all,2005,101,798000,678000,980000,923
+suburb:BEECROFT,suburb,Beecroft,Hornsby / City of Parramatta,all,2006,99,745000,643500,960000,910
+suburb:BEECROFT,suburb,Beecroft,Hornsby / City of Parramatta,all,2007,128,800000,700000,970000,920
+suburb:BEECROFT,suburb,Beecroft,Hornsby / City of Parramatta,all,2008,94,850000,750000,1125000,922
+suburb:BEECROFT,suburb,Beecroft,Hornsby / City of Parramatta,all,2009,127,820000,693000,1002000,920
+suburb:BEECROFT,suburb,Beecroft,Hornsby / City of Parramatta,all,2010,120,933000,807500,1232500,898
+suburb:BEECROFT,suburb,Beecroft,Hornsby / City of Parramatta,all,2011,111,1000000,867500,1257500,923
+suburb:BEECROFT,suburb,Beecroft,Hornsby / City of Parramatta,all,2012,105,970000,840000,1215000,879
+suburb:BEECROFT,suburb,Beecroft,Hornsby / City of Parramatta,all,2013,197,1080000,918000,1335000,917
+suburb:BEECROFT,suburb,Beecroft,Hornsby / City of Parramatta,all,2014,160,1309000,1149375,1586689,923
+suburb:BEECROFT,suburb,Beecroft,Hornsby / City of Parramatta,all,2015,143,1502000,1300000,1762500,923
+suburb:BEECROFT,suburb,Beecroft,Hornsby / City of Parramatta,all,2016,104,1667000,1411250,1821250,934
+suburb:BEECROFT,suburb,Beecroft,Hornsby / City of Parramatta,all,2017,99,1810000,1587500,2272500,930
+suburb:BEECROFT,suburb,Beecroft,Hornsby / City of Parramatta,all,2018,98,1677500,1450000,2018750,912
+suburb:BEECROFT,suburb,Beecroft,Hornsby / City of Parramatta,all,2019,117,1655000,1350000,1910000,936
+suburb:BEECROFT,suburb,Beecroft,Hornsby / City of Parramatta,all,2020,115,1715000,1520000,2120000,920
+suburb:BEECROFT,suburb,Beecroft,Hornsby / City of Parramatta,all,2021,138,2225000,1921250,2603750,920
+suburb:BEECROFT,suburb,Beecroft,Hornsby / City of Parramatta,all,2022,91,2200000,1820500,2735000,910
+suburb:BEECROFT,suburb,Beecroft,Hornsby / City of Parramatta,all,2023,122,2407500,2154000,2886250,930
+suburb:BEECROFT,suburb,Beecroft,Hornsby / City of Parramatta,all,2024,110,2527500,2200000,3046250,918
+suburb:BEECROFT,suburb,Beecroft,Hornsby / City of Parramatta,all,2025,118,2606000,2302222,2950000,910
+suburb:BEECROFT,suburb,Beecroft,Hornsby / City of Parramatta,all,2026,59,2590000,2246500,2917500,917
+suburb:BEECROFT,suburb,Beecroft,Hornsby / City of Parramatta,<250,2007,1,,,,
+suburb:BEECROFT,suburb,Beecroft,Hornsby / City of Parramatta,<250,2012,1,,,,
+suburb:BEECROFT,suburb,Beecroft,Hornsby / City of Parramatta,<250,2014,1,,,,
+suburb:BEECROFT,suburb,Beecroft,Hornsby / City of Parramatta,<250,2018,3,,,,
+suburb:BEECROFT,suburb,Beecroft,Hornsby / City of Parramatta,<250,2020,3,,,,
+suburb:BEECROFT,suburb,Beecroft,Hornsby / City of Parramatta,<250,2021,4,,,,
+suburb:BEECROFT,suburb,Beecroft,Hornsby / City of Parramatta,<250,2023,1,,,,
+suburb:BEECROFT,suburb,Beecroft,Hornsby / City of Parramatta,250-449,2001,1,,,,
+suburb:BEECROFT,suburb,Beecroft,Hornsby / City of Parramatta,250-449,2002,1,,,,
+suburb:BEECROFT,suburb,Beecroft,Hornsby / City of Parramatta,250-449,2003,5,540000,521000,545000,278
+suburb:BEECROFT,suburb,Beecroft,Hornsby / City of Parramatta,250-449,2004,4,,,,
+suburb:BEECROFT,suburb,Beecroft,Hornsby / City of Parramatta,250-449,2006,4,,,,
+suburb:BEECROFT,suburb,Beecroft,Hornsby / City of Parramatta,250-449,2007,4,,,,
+suburb:BEECROFT,suburb,Beecroft,Hornsby / City of Parramatta,250-449,2009,3,,,,
+suburb:BEECROFT,suburb,Beecroft,Hornsby / City of Parramatta,250-449,2010,3,,,,
+suburb:BEECROFT,suburb,Beecroft,Hornsby / City of Parramatta,250-449,2011,2,,,,
+suburb:BEECROFT,suburb,Beecroft,Hornsby / City of Parramatta,250-449,2012,1,,,,
+suburb:BEECROFT,suburb,Beecroft,Hornsby / City of Parramatta,250-449,2013,4,,,,
+suburb:BEECROFT,suburb,Beecroft,Hornsby / City of Parramatta,250-449,2014,5,925000,810000,1588755,386
+suburb:BEECROFT,suburb,Beecroft,Hornsby / City of Parramatta,250-449,2015,5,1135000,1120000,1175000,377
+suburb:BEECROFT,suburb,Beecroft,Hornsby / City of Parramatta,250-449,2017,4,,,,
+suburb:BEECROFT,suburb,Beecroft,Hornsby / City of Parramatta,250-449,2018,2,,,,
+suburb:BEECROFT,suburb,Beecroft,Hornsby / City of Parramatta,250-449,2019,3,,,,
+suburb:BEECROFT,suburb,Beecroft,Hornsby / City of Parramatta,250-449,2021,1,,,,
+suburb:BEECROFT,suburb,Beecroft,Hornsby / City of Parramatta,250-449,2022,4,,,,
+suburb:BEECROFT,suburb,Beecroft,Hornsby / City of Parramatta,250-449,2023,4,,,,
+suburb:BEECROFT,suburb,Beecroft,Hornsby / City of Parramatta,250-449,2024,3,,,,
+suburb:BEECROFT,suburb,Beecroft,Hornsby / City of Parramatta,250-449,2025,3,,,,
+suburb:BEECROFT,suburb,Beecroft,Hornsby / City of Parramatta,250-449,2026,2,,,,
+suburb:BEECROFT,suburb,Beecroft,Hornsby / City of Parramatta,450-699,2001,12,470500,433250,581250,633
+suburb:BEECROFT,suburb,Beecroft,Hornsby / City of Parramatta,450-699,2002,12,510000,479750,595750,616
+suburb:BEECROFT,suburb,Beecroft,Hornsby / City of Parramatta,450-699,2003,12,613500,524375,753000,645
+suburb:BEECROFT,suburb,Beecroft,Hornsby / City of Parramatta,450-699,2004,7,720000,637628,764000,561
+suburb:BEECROFT,suburb,Beecroft,Hornsby / City of Parramatta,450-699,2005,12,747500,659750,896250,630
+suburb:BEECROFT,suburb,Beecroft,Hornsby / City of Parramatta,450-699,2006,13,765000,745000,970000,601
+suburb:BEECROFT,suburb,Beecroft,Hornsby / City of Parramatta,450-699,2007,14,730000,600750,772250,609
+suburb:BEECROFT,suburb,Beecroft,Hornsby / City of Parramatta,450-699,2008,13,655000,610000,850000,600
+suburb:BEECROFT,suburb,Beecroft,Hornsby / City of Parramatta,450-699,2009,17,640000,570000,724000,602
+suburb:BEECROFT,suburb,Beecroft,Hornsby / City of Parramatta,450-699,2010,16,808000,739500,917500,600
+suburb:BEECROFT,suburb,Beecroft,Hornsby / City of Parramatta,450-699,2011,9,765000,710000,800000,651
+suburb:BEECROFT,suburb,Beecroft,Hornsby / City of Parramatta,450-699,2012,15,990000,840000,1141500,645
+suburb:BEECROFT,suburb,Beecroft,Hornsby / City of Parramatta,450-699,2013,17,970000,925000,1080000,559
+suburb:BEECROFT,suburb,Beecroft,Hornsby / City of Parramatta,450-699,2014,13,1206800,965000,1410000,506
+suburb:BEECROFT,suburb,Beecroft,Hornsby / City of Parramatta,450-699,2015,19,1385000,1152500,1505000,610
+suburb:BEECROFT,suburb,Beecroft,Hornsby / City of Parramatta,450-699,2016,12,1407500,1187500,1812375,666
+suburb:BEECROFT,suburb,Beecroft,Hornsby / City of Parramatta,450-699,2017,14,1655000,1513750,1842500,636
+suburb:BEECROFT,suburb,Beecroft,Hornsby / City of Parramatta,450-699,2018,13,1500000,1180000,1800000,650
+suburb:BEECROFT,suburb,Beecroft,Hornsby / City of Parramatta,450-699,2019,6,1535000,1260000,1660000,624
+suburb:BEECROFT,suburb,Beecroft,Hornsby / City of Parramatta,450-699,2020,8,1670000,1511250,1755000,602
+suburb:BEECROFT,suburb,Beecroft,Hornsby / City of Parramatta,450-699,2021,17,1800000,1536000,1960000,648
+suburb:BEECROFT,suburb,Beecroft,Hornsby / City of Parramatta,450-699,2022,12,2135000,1865000,2271250,600
+suburb:BEECROFT,suburb,Beecroft,Hornsby / City of Parramatta,450-699,2023,16,2175000,1997200,2415000,648
+suburb:BEECROFT,suburb,Beecroft,Hornsby / City of Parramatta,450-699,2024,13,2220000,1880000,2830000,667
+suburb:BEECROFT,suburb,Beecroft,Hornsby / City of Parramatta,450-699,2025,19,2428000,1850000,2637500,644
+suburb:BEECROFT,suburb,Beecroft,Hornsby / City of Parramatta,450-699,2026,8,2310000,1815000,2674375,607
+suburb:BEECROFT,suburb,Beecroft,Hornsby / City of Parramatta,700-999,2001,75,560000,488750,671000,820
+suburb:BEECROFT,suburb,Beecroft,Hornsby / City of Parramatta,700-999,2002,61,660000,610000,756000,854
+suburb:BEECROFT,suburb,Beecroft,Hornsby / City of Parramatta,700-999,2003,62,717250,608750,823750,889
+suburb:BEECROFT,suburb,Beecroft,Hornsby / City of Parramatta,700-999,2004,49,730000,675000,815000,860
+suburb:BEECROFT,suburb,Beecroft,Hornsby / City of Parramatta,700-999,2005,54,757500,677250,862000,892
+suburb:BEECROFT,suburb,Beecroft,Hornsby / City of Parramatta,700-999,2006,42,672500,620000,796250,874
+suburb:BEECROFT,suburb,Beecroft,Hornsby / City of Parramatta,700-999,2007,67,767700,682500,880500,879
+suburb:BEECROFT,suburb,Beecroft,Hornsby / City of Parramatta,700-999,2008,45,845000,750000,982693,847
+suburb:BEECROFT,suburb,Beecroft,Hornsby / City of Parramatta,700-999,2009,67,801000,710000,875000,879
+suburb:BEECROFT,suburb,Beecroft,Hornsby / City of Parramatta,700-999,2010,65,885000,800000,1090000,860
+suburb:BEECROFT,suburb,Beecroft,Hornsby / City of Parramatta,700-999,2011,63,980000,882500,1147500,885
+suburb:BEECROFT,suburb,Beecroft,Hornsby / City of Parramatta,700-999,2012,60,898056,814750,1112500,860
+suburb:BEECROFT,suburb,Beecroft,Hornsby / City of Parramatta,700-999,2013,112,1000525,871250,1189500,857
+suburb:BEECROFT,suburb,Beecroft,Hornsby / City of Parramatta,700-999,2014,82,1250000,1130625,1407500,870
+suburb:BEECROFT,suburb,Beecroft,Hornsby / City of Parramatta,700-999,2015,68,1504500,1349000,1688875,868
+suburb:BEECROFT,suburb,Beecroft,Hornsby / City of Parramatta,700-999,2016,50,1650000,1431250,1773750,882
+suburb:BEECROFT,suburb,Beecroft,Hornsby / City of Parramatta,700-999,2017,44,1675000,1572500,1920000,910
+suburb:BEECROFT,suburb,Beecroft,Hornsby / City of Parramatta,700-999,2018,48,1629000,1390000,1815000,848
+suburb:BEECROFT,suburb,Beecroft,Hornsby / City of Parramatta,700-999,2019,61,1608000,1355000,1800000,885
+suburb:BEECROFT,suburb,Beecroft,Hornsby / City of Parramatta,700-999,2020,66,1645000,1505238,1845000,865
+suburb:BEECROFT,suburb,Beecroft,Hornsby / City of Parramatta,700-999,2021,70,2264000,2066250,2558750,882
+suburb:BEECROFT,suburb,Beecroft,Hornsby / City of Parramatta,700-999,2022,46,2115000,1804000,2425250,851
+suburb:BEECROFT,suburb,Beecroft,Hornsby / City of Parramatta,700-999,2023,51,2350000,2138500,2612500,885
+suburb:BEECROFT,suburb,Beecroft,Hornsby / City of Parramatta,700-999,2024,59,2410000,2161500,2854800,873
+suburb:BEECROFT,suburb,Beecroft,Hornsby / City of Parramatta,700-999,2025,63,2630000,2315000,2890000,866
+suburb:BEECROFT,suburb,Beecroft,Hornsby / City of Parramatta,700-999,2026,31,2670000,2306000,2917500,873
+suburb:BEECROFT,suburb,Beecroft,Hornsby / City of Parramatta,1000-3999,2001,43,680000,520000,798000,1287
+suburb:BEECROFT,suburb,Beecroft,Hornsby / City of Parramatta,1000-3999,2002,61,770000,665000,1000000,1341
+suburb:BEECROFT,suburb,Beecroft,Hornsby / City of Parramatta,1000-3999,2003,61,955000,841000,1145000,1239
+suburb:BEECROFT,suburb,Beecroft,Hornsby / City of Parramatta,1000-3999,2004,36,877000,787500,1185000,1285
+suburb:BEECROFT,suburb,Beecroft,Hornsby / City of Parramatta,1000-3999,2005,30,926500,758750,1252000,1300
+suburb:BEECROFT,suburb,Beecroft,Hornsby / City of Parramatta,1000-3999,2006,35,830000,687000,1012500,1201
+suburb:BEECROFT,suburb,Beecroft,Hornsby / City of Parramatta,1000-3999,2007,40,982500,800000,1351250,1198
+suburb:BEECROFT,suburb,Beecroft,Hornsby / City of Parramatta,1000-3999,2008,34,947500,841000,1378750,1111
+suburb:BEECROFT,suburb,Beecroft,Hornsby / City of Parramatta,1000-3999,2009,39,1070000,840500,1300000,1265
+suburb:BEECROFT,suburb,Beecroft,Hornsby / City of Parramatta,1000-3999,2010,35,1285000,965000,1637500,1305
+suburb:BEECROFT,suburb,Beecroft,Hornsby / City of Parramatta,1000-3999,2011,37,1250000,955000,1510000,1309
+suburb:BEECROFT,suburb,Beecroft,Hornsby / City of Parramatta,1000-3999,2012,28,1182500,1000000,1470000,1332
+suburb:BEECROFT,suburb,Beecroft,Hornsby / City of Parramatta,1000-3999,2013,64,1369000,1108250,1620000,1310
+suburb:BEECROFT,suburb,Beecroft,Hornsby / City of Parramatta,1000-3999,2014,59,1480000,1210000,1940000,1195
+suburb:BEECROFT,suburb,Beecroft,Hornsby / City of Parramatta,1000-3999,2015,49,1690000,1400000,2175000,1261
+suburb:BEECROFT,suburb,Beecroft,Hornsby / City of Parramatta,1000-3999,2016,41,1760000,1455000,1950000,1195
+suburb:BEECROFT,suburb,Beecroft,Hornsby / City of Parramatta,1000-3999,2017,37,2180000,1700000,2885000,1378
+suburb:BEECROFT,suburb,Beecroft,Hornsby / City of Parramatta,1000-3999,2018,32,2040000,1655000,3268222,1249
+suburb:BEECROFT,suburb,Beecroft,Hornsby / City of Parramatta,1000-3999,2019,47,1752800,1420500,2265000,1208
+suburb:BEECROFT,suburb,Beecroft,Hornsby / City of Parramatta,1000-3999,2020,37,2050000,1590000,2420000,1252
+suburb:BEECROFT,suburb,Beecroft,Hornsby / City of Parramatta,1000-3999,2021,46,2515000,2157500,2947500,1224
+suburb:BEECROFT,suburb,Beecroft,Hornsby / City of Parramatta,1000-3999,2022,29,2750000,2380000,3150000,1144
+suburb:BEECROFT,suburb,Beecroft,Hornsby / City of Parramatta,1000-3999,2023,50,2722500,2366250,3300000,1182
+suburb:BEECROFT,suburb,Beecroft,Hornsby / City of Parramatta,1000-3999,2024,35,2850000,2467500,3597600,1296
+suburb:BEECROFT,suburb,Beecroft,Hornsby / City of Parramatta,1000-3999,2025,31,2800000,2352500,3375000,1322
+suburb:BEECROFT,suburb,Beecroft,Hornsby / City of Parramatta,1000-3999,2026,17,2600000,2425000,2958889,1138
+suburb:BEECROFT,suburb,Beecroft,Hornsby / City of Parramatta,4000+,2001,3,,,,
+suburb:BEECROFT,suburb,Beecroft,Hornsby / City of Parramatta,4000+,2002,3,,,,
+suburb:BEECROFT,suburb,Beecroft,Hornsby / City of Parramatta,4000+,2003,1,,,,
+suburb:BEECROFT,suburb,Beecroft,Hornsby / City of Parramatta,4000+,2006,1,,,,
+suburb:BEECROFT,suburb,Beecroft,Hornsby / City of Parramatta,4000+,2007,1,,,,
+suburb:BEECROFT,suburb,Beecroft,Hornsby / City of Parramatta,4000+,2009,1,,,,
+suburb:BEECROFT,suburb,Beecroft,Hornsby / City of Parramatta,4000+,2010,1,,,,
+suburb:BEECROFT,suburb,Beecroft,Hornsby / City of Parramatta,4000+,2015,2,,,,
+suburb:BEECROFT,suburb,Beecroft,Hornsby / City of Parramatta,4000+,2020,1,,,,
+suburb:BEECROFT,suburb,Beecroft,Hornsby / City of Parramatta,4000+,2025,2,,,,
+suburb:BEECROFT,suburb,Beecroft,Hornsby / City of Parramatta,4000+,2026,1,,,,
+
+area_id,quarter,index_nominal,index_real,lo95,hi95,pairs
+suburb:BEECROFT,2001-Q1,100.0,100.0,100.0,100.0,14
+suburb:BEECROFT,2001-Q2,108.6,107.7,96.1,119.1,21
+suburb:BEECROFT,2001-Q3,119.5,118.3,105.7,129.9,23
+suburb:BEECROFT,2001-Q4,114.9,112.7,100.7,129.3,20
+suburb:BEECROFT,2002-Q1,120.9,117.5,105.8,132.6,27
+suburb:BEECROFT,2002-Q2,133.1,128.5,119.9,144.9,28
+suburb:BEECROFT,2002-Q3,138.0,132.5,120.5,152.3,23
+suburb:BEECROFT,2002-Q4,132.0,126.0,117.3,144.0,19
+suburb:BEECROFT,2003-Q1,142.7,134.5,127.8,155.6,29
+suburb:BEECROFT,2003-Q2,150.7,142.1,134.5,165.5,17
+suburb:BEECROFT,2003-Q3,150.3,141.4,131.5,162.8,23
+suburb:BEECROFT,2003-Q4,154.5,144.2,137.3,171.3,17
+suburb:BEECROFT,2004-Q1,147.9,136.7,131.6,161.8,20
+suburb:BEECROFT,2004-Q2,150.0,138.1,132.1,167.2,19
+suburb:BEECROFT,2004-Q3,149.7,137.2,133.4,160.1,23
+suburb:BEECROFT,2004-Q4,144.1,131.0,125.1,164.9,12
+suburb:BEECROFT,2005-Q1,158.3,143.2,141.4,174.4,17
+suburb:BEECROFT,2005-Q2,144.1,129.6,126.7,158.5,20
+suburb:BEECROFT,2005-Q3,144.9,129.1,125.5,157.3,17
+suburb:BEECROFT,2005-Q4,151.9,134.8,130.5,171.5,16
+suburb:BEECROFT,2006-Q1,150.4,132.4,131.1,166.4,12
+suburb:BEECROFT,2006-Q2,152.9,132.4,135.4,167.7,11
+suburb:BEECROFT,2006-Q3,160.6,137.8,140.6,176.4,25
+suburb:BEECROFT,2006-Q4,143.4,123.3,123.3,158.1,12
+suburb:BEECROFT,2007-Q1,158.7,136.6,140.5,175.0,18
+suburb:BEECROFT,2007-Q2,157.9,134.5,138.7,173.8,24
+suburb:BEECROFT,2007-Q3,167.2,141.6,149.6,180.3,27
+suburb:BEECROFT,2007-Q4,166.2,139.6,146.7,180.5,27
+suburb:BEECROFT,2008-Q1,173.5,143.8,152.7,192.2,13
+suburb:BEECROFT,2008-Q2,174.7,142.6,154.4,189.6,14
+suburb:BEECROFT,2008-Q3,162.2,131.0,141.7,181.5,13
+suburb:BEECROFT,2008-Q4,160.4,129.8,141.7,176.6,12
+suburb:BEECROFT,2009-Q1,158.6,128.3,139.8,173.2,19
+suburb:BEECROFT,2009-Q2,155.7,125.4,138.3,167.6,19
+suburb:BEECROFT,2009-Q3,163.2,130.1,144.8,179.3,23
+suburb:BEECROFT,2009-Q4,173.3,137.3,152.2,187.2,31
+suburb:BEECROFT,2010-Q1,177.5,139.5,157.1,194.2,18
+suburb:BEECROFT,2010-Q2,191.1,149.6,168.3,207.2,31
+suburb:BEECROFT,2010-Q3,185.8,144.3,160.7,204.4,18
+suburb:BEECROFT,2010-Q4,176.9,136.9,155.7,193.7,14
+suburb:BEECROFT,2011-Q1,188.3,143.4,167.1,206.3,17
+suburb:BEECROFT,2011-Q2,183.4,138.4,162.5,203.7,24
+suburb:BEECROFT,2011-Q3,177.3,132.9,156.0,195.0,16
+suburb:BEECROFT,2011-Q4,202.1,151.5,178.2,220.8,16
+suburb:BEECROFT,2012-Q1,196.9,147.5,172.8,218.5,15
+suburb:BEECROFT,2012-Q2,180.8,134.6,155.8,200.3,16
+suburb:BEECROFT,2012-Q3,186.4,136.5,164.0,208.2,17
+suburb:BEECROFT,2012-Q4,189.0,138.2,167.8,205.6,15
+suburb:BEECROFT,2013-Q1,197.2,143.7,174.6,214.4,30
+suburb:BEECROFT,2013-Q2,207.0,150.2,185.5,224.2,32
+suburb:BEECROFT,2013-Q3,221.3,158.7,198.8,251.0,17
+suburb:BEECROFT,2013-Q4,224.1,159.8,200.1,241.8,44
+suburb:BEECROFT,2014-Q1,228.8,162.1,205.1,253.2,21
+suburb:BEECROFT,2014-Q2,229.9,162.2,202.1,252.9,28
+suburb:BEECROFT,2014-Q3,248.2,174.1,213.5,275.0,22
+suburb:BEECROFT,2014-Q4,252.6,177.0,225.5,272.3,36
+suburb:BEECROFT,2015-Q1,269.8,188.0,226.3,302.3,15
+suburb:BEECROFT,2015-Q2,301.0,207.8,269.2,325.4,26
+suburb:BEECROFT,2015-Q3,320.6,220.8,282.5,350.2,23
+suburb:BEECROFT,2015-Q4,283.4,194.7,252.8,308.9,17
+suburb:BEECROFT,2016-Q1,268.6,184.9,242.2,301.7,11
+suburb:BEECROFT,2016-Q2,293.1,200.7,259.2,321.1,14
+suburb:BEECROFT,2016-Q3,322.2,218.4,286.9,354.5,19
+suburb:BEECROFT,2016-Q4,347.6,234.4,308.1,383.3,10
+suburb:BEECROFT,2017-Q1,313.0,210.3,276.0,340.8,10
+suburb:BEECROFT,2017-Q2,360.9,241.9,320.8,399.2,14
+suburb:BEECROFT,2017-Q3,360.2,239.5,324.9,389.7,19
+suburb:BEECROFT,2017-Q4,335.1,221.3,300.8,370.6,17
+suburb:BEECROFT,2018-Q1,332.0,218.7,292.5,367.3,15
+suburb:BEECROFT,2018-Q2,323.6,212.3,285.5,358.8,16
+suburb:BEECROFT,2018-Q3,292.9,191.1,253.4,322.1,11
+suburb:BEECROFT,2018-Q4,289.0,187.6,255.0,323.2,15
+suburb:BEECROFT,2019-Q1,291.5,189.4,253.5,326.1,14
+suburb:BEECROFT,2019-Q2,297.4,192.0,263.0,329.3,17
+suburb:BEECROFT,2019-Q3,317.4,203.8,283.2,344.9,24
+suburb:BEECROFT,2019-Q4,362.8,231.8,323.3,391.7,17
+suburb:BEECROFT,2020-Q1,316.9,201.9,280.8,343.9,16
+suburb:BEECROFT,2020-Q2,335.3,218.8,295.1,361.7,12
+suburb:BEECROFT,2020-Q3,328.6,210.6,285.7,366.0,11
+suburb:BEECROFT,2020-Q4,355.9,225.6,318.6,389.7,19
+suburb:BEECROFT,2021-Q1,382.4,241.3,330.8,423.9,18
+suburb:BEECROFT,2021-Q2,430.1,269.6,385.3,474.7,22
+suburb:BEECROFT,2021-Q3,453.9,282.5,390.3,507.7,15
+suburb:BEECROFT,2021-Q4,482.7,297.0,437.4,522.4,26
+suburb:BEECROFT,2022-Q1,486.9,294.6,424.2,537.8,15
+suburb:BEECROFT,2022-Q2,472.8,281.4,410.3,545.5,12
+suburb:BEECROFT,2022-Q3,426.1,247.8,374.7,488.2,11
+suburb:BEECROFT,2022-Q4,426.1,243.5,374.4,475.1,11
+suburb:BEECROFT,2023-Q1,438.0,246.9,381.2,475.6,9
+suburb:BEECROFT,2023-Q2,495.8,276.9,433.6,546.1,14
+suburb:BEECROFT,2023-Q3,491.1,270.5,424.3,540.6,10
+suburb:BEECROFT,2023-Q4,477.3,261.8,422.4,527.4,24
+suburb:BEECROFT,2024-Q1,507.8,276.0,434.8,558.8,11
+suburb:BEECROFT,2024-Q2,520.4,279.8,467.4,569.8,16
+suburb:BEECROFT,2024-Q3,497.9,266.4,416.1,582.1,9
+suburb:BEECROFT,2024-Q4,492.9,264.0,435.2,559.5,16
+suburb:BEECROFT,2025-Q1,484.5,257.4,423.4,543.8,14
+suburb:BEECROFT,2025-Q2,496.8,262.1,429.6,545.4,18
+suburb:BEECROFT,2025-Q3,508.2,264.3,440.2,571.8,14
+suburb:BEECROFT,2025-Q4,538.3,278.6,477.0,589.0,21
+suburb:BEECROFT,2026-Q1,539.2,275.2,474.6,625.1,16
+suburb:BEECROFT,2026-Q2,482.9,244.8,422.1,535.9,10
+suburb:BEECROFT,2026-Q3,510.2,255.6,436.2,606.2,4

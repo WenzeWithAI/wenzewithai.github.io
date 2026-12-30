@@ -1,0 +1,151 @@
+area_id,level,area,council,lot_band,year,sales,median_price,p25,p75,median_land_m2
+suburb:MARSDEN PARK,suburb,Marsden Park,Blacktown,all,2001,9,455000,430000,545000,12960
+suburb:MARSDEN PARK,suburb,Marsden Park,Blacktown,all,2002,8,877500,657500,1335975,21050
+suburb:MARSDEN PARK,suburb,Marsden Park,Blacktown,all,2003,4,,,,
+suburb:MARSDEN PARK,suburb,Marsden Park,Blacktown,all,2004,5,1075000,548730,1350000,21804
+suburb:MARSDEN PARK,suburb,Marsden Park,Blacktown,all,2005,2,,,,
+suburb:MARSDEN PARK,suburb,Marsden Park,Blacktown,all,2006,7,1350000,1045000,5755908,16410
+suburb:MARSDEN PARK,suburb,Marsden Park,Blacktown,all,2007,3,,,,
+suburb:MARSDEN PARK,suburb,Marsden Park,Blacktown,all,2008,3,,,,
+suburb:MARSDEN PARK,suburb,Marsden Park,Blacktown,all,2009,4,,,,
+suburb:MARSDEN PARK,suburb,Marsden Park,Blacktown,all,2010,3,,,,
+suburb:MARSDEN PARK,suburb,Marsden Park,Blacktown,all,2011,4,,,,
+suburb:MARSDEN PARK,suburb,Marsden Park,Blacktown,all,2012,4,,,,
+suburb:MARSDEN PARK,suburb,Marsden Park,Blacktown,all,2013,4,,,,
+suburb:MARSDEN PARK,suburb,Marsden Park,Blacktown,all,2014,20,350000,316500,2627495,456
+suburb:MARSDEN PARK,suburb,Marsden Park,Blacktown,all,2015,97,655000,539000,809990,300
+suburb:MARSDEN PARK,suburb,Marsden Park,Blacktown,all,2016,237,639000,536000,755000,279
+suburb:MARSDEN PARK,suburb,Marsden Park,Blacktown,all,2017,335,655000,431460,836750,350
+suburb:MARSDEN PARK,suburb,Marsden Park,Blacktown,all,2018,245,760000,487900,839000,324
+suburb:MARSDEN PARK,suburb,Marsden Park,Blacktown,all,2019,438,649945,451875,785000,312
+suburb:MARSDEN PARK,suburb,Marsden Park,Blacktown,all,2020,677,721000,490000,829941,328
+suburb:MARSDEN PARK,suburb,Marsden Park,Blacktown,all,2021,603,933500,785000,1102500,322
+suburb:MARSDEN PARK,suburb,Marsden Park,Blacktown,all,2022,355,1125000,927500,1260000,323
+suburb:MARSDEN PARK,suburb,Marsden Park,Blacktown,all,2023,315,1100000,960000,1252000,320
+suburb:MARSDEN PARK,suburb,Marsden Park,Blacktown,all,2024,390,1132500,981250,1300000,311
+suburb:MARSDEN PARK,suburb,Marsden Park,Blacktown,all,2025,407,1201000,1090000,1345000,312
+suburb:MARSDEN PARK,suburb,Marsden Park,Blacktown,all,2026,233,1225000,1135000,1375000,300
+suburb:MARSDEN PARK,suburb,Marsden Park,Blacktown,<250,2015,35,630000,599000,649000,185
+suburb:MARSDEN PARK,suburb,Marsden Park,Blacktown,<250,2016,90,630500,540250,643500,189
+suburb:MARSDEN PARK,suburb,Marsden Park,Blacktown,<250,2017,19,670500,655000,689000,225
+suburb:MARSDEN PARK,suburb,Marsden Park,Blacktown,<250,2018,18,659500,655000,671500,226
+suburb:MARSDEN PARK,suburb,Marsden Park,Blacktown,<250,2019,62,572250,557800,635000,188
+suburb:MARSDEN PARK,suburb,Marsden Park,Blacktown,<250,2020,64,620000,577375,650000,193
+suburb:MARSDEN PARK,suburb,Marsden Park,Blacktown,<250,2021,40,635000,443000,692500,213
+suburb:MARSDEN PARK,suburb,Marsden Park,Blacktown,<250,2022,45,735000,710000,770000,156
+suburb:MARSDEN PARK,suburb,Marsden Park,Blacktown,<250,2023,27,870000,743950,995000,225
+suburb:MARSDEN PARK,suburb,Marsden Park,Blacktown,<250,2024,50,893500,776250,1017500,225
+suburb:MARSDEN PARK,suburb,Marsden Park,Blacktown,<250,2025,51,1025000,911250,1179500,226
+suburb:MARSDEN PARK,suburb,Marsden Park,Blacktown,<250,2026,36,1027750,847500,1199000,226
+suburb:MARSDEN PARK,suburb,Marsden Park,Blacktown,250-449,2014,8,314000,296500,320250,375
+suburb:MARSDEN PARK,suburb,Marsden Park,Blacktown,250-449,2015,35,645000,380950,789995,350
+suburb:MARSDEN PARK,suburb,Marsden Park,Blacktown,250-449,2016,103,722000,449500,815000,350
+suburb:MARSDEN PARK,suburb,Marsden Park,Blacktown,250-449,2017,253,482300,420000,830000,350
+suburb:MARSDEN PARK,suburb,Marsden Park,Blacktown,250-449,2018,197,760000,475000,830000,324
+suburb:MARSDEN PARK,suburb,Marsden Park,Blacktown,250-449,2019,283,710000,440000,797000,319
+suburb:MARSDEN PARK,suburb,Marsden Park,Blacktown,250-449,2020,547,750000,470000,833450,328
+suburb:MARSDEN PARK,suburb,Marsden Park,Blacktown,250-449,2021,483,949000,834500,1100000,314
+suburb:MARSDEN PARK,suburb,Marsden Park,Blacktown,250-449,2022,254,1149900,1016250,1255000,325
+suburb:MARSDEN PARK,suburb,Marsden Park,Blacktown,250-449,2023,240,1122500,1018125,1241250,317
+suburb:MARSDEN PARK,suburb,Marsden Park,Blacktown,250-449,2024,304,1150000,1024500,1297625,312
+suburb:MARSDEN PARK,suburb,Marsden Park,Blacktown,250-449,2025,306,1210000,1111250,1330000,320
+suburb:MARSDEN PARK,suburb,Marsden Park,Blacktown,250-449,2026,176,1240000,1169250,1371250,305
+suburb:MARSDEN PARK,suburb,Marsden Park,Blacktown,450-699,2014,3,,,,
+suburb:MARSDEN PARK,suburb,Marsden Park,Blacktown,450-699,2015,15,815000,784990,864990,450
+suburb:MARSDEN PARK,suburb,Marsden Park,Blacktown,450-699,2016,15,898000,477500,1020000,450
+suburb:MARSDEN PARK,suburb,Marsden Park,Blacktown,450-699,2017,17,895275,514200,999000,457
+suburb:MARSDEN PARK,suburb,Marsden Park,Blacktown,450-699,2018,15,859000,716750,990000,460
+suburb:MARSDEN PARK,suburb,Marsden Park,Blacktown,450-699,2019,40,744000,505500,922362,476
+suburb:MARSDEN PARK,suburb,Marsden Park,Blacktown,450-699,2020,64,650000,577000,950000,474
+suburb:MARSDEN PARK,suburb,Marsden Park,Blacktown,450-699,2021,58,971875,651625,1267500,477
+suburb:MARSDEN PARK,suburb,Marsden Park,Blacktown,450-699,2022,35,1360000,1255000,1500000,462
+suburb:MARSDEN PARK,suburb,Marsden Park,Blacktown,450-699,2023,20,1465000,1309000,1588750,467
+suburb:MARSDEN PARK,suburb,Marsden Park,Blacktown,450-699,2024,28,1455000,1318000,1560000,464
+suburb:MARSDEN PARK,suburb,Marsden Park,Blacktown,450-699,2025,32,1490000,1376250,1755000,467
+suburb:MARSDEN PARK,suburb,Marsden Park,Blacktown,450-699,2026,18,1561250,1226250,1710250,483
+suburb:MARSDEN PARK,suburb,Marsden Park,Blacktown,700-999,2014,1,,,,
+suburb:MARSDEN PARK,suburb,Marsden Park,Blacktown,700-999,2021,1,,,,
+suburb:MARSDEN PARK,suburb,Marsden Park,Blacktown,700-999,2023,1,,,,
+suburb:MARSDEN PARK,suburb,Marsden Park,Blacktown,700-999,2024,1,,,,
+suburb:MARSDEN PARK,suburb,Marsden Park,Blacktown,1000-3999,2001,1,,,,
+suburb:MARSDEN PARK,suburb,Marsden Park,Blacktown,1000-3999,2009,1,,,,
+suburb:MARSDEN PARK,suburb,Marsden Park,Blacktown,1000-3999,2010,1,,,,
+suburb:MARSDEN PARK,suburb,Marsden Park,Blacktown,1000-3999,2021,1,,,,
+suburb:MARSDEN PARK,suburb,Marsden Park,Blacktown,1000-3999,2023,1,,,,
+suburb:MARSDEN PARK,suburb,Marsden Park,Blacktown,1000-3999,2026,1,,,,
+suburb:MARSDEN PARK,suburb,Marsden Park,Blacktown,4000+,2001,7,455000,437500,511250,15000
+suburb:MARSDEN PARK,suburb,Marsden Park,Blacktown,4000+,2002,8,877500,657500,1335975,21050
+suburb:MARSDEN PARK,suburb,Marsden Park,Blacktown,4000+,2003,4,,,,
+suburb:MARSDEN PARK,suburb,Marsden Park,Blacktown,4000+,2004,4,,,,
+suburb:MARSDEN PARK,suburb,Marsden Park,Blacktown,4000+,2005,2,,,,
+suburb:MARSDEN PARK,suburb,Marsden Park,Blacktown,4000+,2006,7,1350000,1045000,5755908,16410
+suburb:MARSDEN PARK,suburb,Marsden Park,Blacktown,4000+,2007,3,,,,
+suburb:MARSDEN PARK,suburb,Marsden Park,Blacktown,4000+,2008,3,,,,
+suburb:MARSDEN PARK,suburb,Marsden Park,Blacktown,4000+,2009,3,,,,
+suburb:MARSDEN PARK,suburb,Marsden Park,Blacktown,4000+,2010,2,,,,
+suburb:MARSDEN PARK,suburb,Marsden Park,Blacktown,4000+,2011,4,,,,
+suburb:MARSDEN PARK,suburb,Marsden Park,Blacktown,4000+,2012,4,,,,
+suburb:MARSDEN PARK,suburb,Marsden Park,Blacktown,4000+,2013,4,,,,
+suburb:MARSDEN PARK,suburb,Marsden Park,Blacktown,4000+,2014,8,2976500,2295495,3647000,10456
+suburb:MARSDEN PARK,suburb,Marsden Park,Blacktown,4000+,2015,12,4525000,3450000,6599500,13190
+suburb:MARSDEN PARK,suburb,Marsden Park,Blacktown,4000+,2016,11,7977200,5057500,20800000,26480
+suburb:MARSDEN PARK,suburb,Marsden Park,Blacktown,4000+,2017,13,4725000,4050000,5111000,10930
+suburb:MARSDEN PARK,suburb,Marsden Park,Blacktown,4000+,2018,6,7216250,6437500,10858125,17625
+suburb:MARSDEN PARK,suburb,Marsden Park,Blacktown,4000+,2019,3,,,,
+suburb:MARSDEN PARK,suburb,Marsden Park,Blacktown,4000+,2020,1,,,,
+suburb:MARSDEN PARK,suburb,Marsden Park,Blacktown,4000+,2021,10,4466666,3833333,21625000,10965
+suburb:MARSDEN PARK,suburb,Marsden Park,Blacktown,4000+,2022,5,7000000,6600000,8000000,10930
+suburb:MARSDEN PARK,suburb,Marsden Park,Blacktown,4000+,2023,6,6050000,4587500,7512500,12735
+suburb:MARSDEN PARK,suburb,Marsden Park,Blacktown,4000+,2024,7,3600000,3500000,5412500,11000
+suburb:MARSDEN PARK,suburb,Marsden Park,Blacktown,4000+,2025,9,4400000,1880000,6435000,10920
+suburb:MARSDEN PARK,suburb,Marsden Park,Blacktown,4000+,2026,2,,,,
+
+area_id,quarter,index_nominal,index_real,lo95,hi95,pairs
+suburb:MARSDEN PARK,2001-Q1,100.0,100.0,100.0,100.0,1
+suburb:MARSDEN PARK,2015-Q1,209.5,146.0,184.1,223.2,3
+suburb:MARSDEN PARK,2015-Q2,200.9,138.8,174.6,219.3,6
+suburb:MARSDEN PARK,2015-Q3,228.3,157.2,207.0,243.8,11
+suburb:MARSDEN PARK,2015-Q4,220.2,151.3,208.2,229.7,20
+suburb:MARSDEN PARK,2016-Q1,228.3,157.2,213.8,239.8,7
+suburb:MARSDEN PARK,2016-Q2,230.2,157.6,214.9,248.2,8
+suburb:MARSDEN PARK,2016-Q3,228.7,155.0,215.2,239.1,32
+suburb:MARSDEN PARK,2016-Q4,235.0,158.5,225.4,245.5,35
+suburb:MARSDEN PARK,2017-Q1,236.1,158.6,218.1,250.0,21
+suburb:MARSDEN PARK,2017-Q2,224.2,150.2,203.7,246.1,12
+suburb:MARSDEN PARK,2017-Q3,242.3,161.1,230.9,254.7,22
+suburb:MARSDEN PARK,2017-Q4,243.7,161.0,230.3,255.2,17
+suburb:MARSDEN PARK,2018-Q1,245.1,161.5,231.1,262.2,13
+suburb:MARSDEN PARK,2018-Q2,245.1,160.8,230.0,257.1,12
+suburb:MARSDEN PARK,2018-Q3,234.2,152.8,217.6,246.6,17
+suburb:MARSDEN PARK,2018-Q4,224.0,145.4,205.2,242.5,13
+suburb:MARSDEN PARK,2019-Q1,223.8,145.4,206.7,237.8,16
+suburb:MARSDEN PARK,2019-Q2,232.6,150.2,213.2,248.5,12
+suburb:MARSDEN PARK,2019-Q3,228.8,146.9,214.7,242.8,29
+suburb:MARSDEN PARK,2019-Q4,234.2,149.6,223.7,245.5,35
+suburb:MARSDEN PARK,2020-Q1,242.2,154.3,228.7,253.0,25
+suburb:MARSDEN PARK,2020-Q2,237.9,155.3,218.9,251.0,16
+suburb:MARSDEN PARK,2020-Q3,244.7,156.8,232.2,254.5,30
+suburb:MARSDEN PARK,2020-Q4,246.4,156.2,231.9,258.0,28
+suburb:MARSDEN PARK,2021-Q1,262.9,165.9,250.3,274.0,31
+suburb:MARSDEN PARK,2021-Q2,282.3,176.9,268.8,293.8,41
+suburb:MARSDEN PARK,2021-Q3,301.2,187.5,286.1,314.1,35
+suburb:MARSDEN PARK,2021-Q4,317.7,195.5,303.1,331.1,42
+suburb:MARSDEN PARK,2022-Q1,338.8,205.0,319.1,353.3,33
+suburb:MARSDEN PARK,2022-Q2,328.1,195.3,311.2,344.5,31
+suburb:MARSDEN PARK,2022-Q3,323.2,188.0,307.5,339.2,24
+suburb:MARSDEN PARK,2022-Q4,311.0,177.8,288.5,326.0,23
+suburb:MARSDEN PARK,2023-Q1,317.3,178.8,299.6,333.9,20
+suburb:MARSDEN PARK,2023-Q2,324.9,181.4,306.4,340.7,27
+suburb:MARSDEN PARK,2023-Q3,326.2,179.7,311.3,341.9,28
+suburb:MARSDEN PARK,2023-Q4,331.6,181.9,311.5,345.3,19
+suburb:MARSDEN PARK,2024-Q1,332.2,180.5,317.8,345.8,29
+suburb:MARSDEN PARK,2024-Q2,341.0,183.3,324.2,354.7,25
+suburb:MARSDEN PARK,2024-Q3,337.6,180.7,317.7,351.6,31
+suburb:MARSDEN PARK,2024-Q4,337.5,180.7,322.5,352.5,24
+suburb:MARSDEN PARK,2025-Q1,338.3,179.7,317.8,356.2,30
+suburb:MARSDEN PARK,2025-Q2,338.3,178.5,320.9,351.5,21
+suburb:MARSDEN PARK,2025-Q3,366.6,190.7,345.6,384.5,41
+suburb:MARSDEN PARK,2025-Q4,366.3,189.6,366.3,366.3,29
+suburb:MARSDEN PARK,2026-Q1,359.2,183.3,339.8,374.4,30
+suburb:MARSDEN PARK,2026-Q2,373.0,189.1,346.2,416.0,18
+suburb:MARSDEN PARK,2026-Q3,347.2,174.0,327.8,370.5,21

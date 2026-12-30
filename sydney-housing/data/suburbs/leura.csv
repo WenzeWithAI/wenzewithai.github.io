@@ -1,0 +1,262 @@
+area_id,level,area,council,lot_band,year,sales,median_price,p25,p75,median_land_m2
+suburb:LEURA,suburb,Leura,Blue Mountains,all,2001,155,305000,235500,420000,1082
+suburb:LEURA,suburb,Leura,Blue Mountains,all,2002,158,341000,272000,445000,1097
+suburb:LEURA,suburb,Leura,Blue Mountains,all,2003,176,402500,320000,500000,1100
+suburb:LEURA,suburb,Leura,Blue Mountains,all,2004,99,425000,344000,560000,1128
+suburb:LEURA,suburb,Leura,Blue Mountains,all,2005,97,458000,348000,645000,1128
+suburb:LEURA,suburb,Leura,Blue Mountains,all,2006,119,430000,327500,587500,1024
+suburb:LEURA,suburb,Leura,Blue Mountains,all,2007,119,452000,350000,557500,1037
+suburb:LEURA,suburb,Leura,Blue Mountains,all,2008,97,430000,325000,555000,1226
+suburb:LEURA,suburb,Leura,Blue Mountains,all,2009,123,430000,320000,592500,1143
+suburb:LEURA,suburb,Leura,Blue Mountains,all,2010,118,451250,360500,607500,1188
+suburb:LEURA,suburb,Leura,Blue Mountains,all,2011,118,453750,359750,593750,1104
+suburb:LEURA,suburb,Leura,Blue Mountains,all,2012,108,461000,401875,596000,1106
+suburb:LEURA,suburb,Leura,Blue Mountains,all,2013,136,483500,395000,596000,1053
+suburb:LEURA,suburb,Leura,Blue Mountains,all,2014,144,577500,450000,703750,1070
+suburb:LEURA,suburb,Leura,Blue Mountains,all,2015,166,615000,454375,785000,1150
+suburb:LEURA,suburb,Leura,Blue Mountains,all,2016,128,685000,570000,836250,1091
+suburb:LEURA,suburb,Leura,Blue Mountains,all,2017,105,767500,640000,920000,1176
+suburb:LEURA,suburb,Leura,Blue Mountains,all,2018,90,842500,700000,1118750,1093
+suburb:LEURA,suburb,Leura,Blue Mountains,all,2019,113,800000,646000,980000,1202
+suburb:LEURA,suburb,Leura,Blue Mountains,all,2020,105,880000,675000,1110000,1005
+suburb:LEURA,suburb,Leura,Blue Mountains,all,2021,146,1120000,850000,1517500,1164
+suburb:LEURA,suburb,Leura,Blue Mountains,all,2022,95,1180000,882500,1598500,1170
+suburb:LEURA,suburb,Leura,Blue Mountains,all,2023,86,1012500,832500,1400000,1002
+suburb:LEURA,suburb,Leura,Blue Mountains,all,2024,82,1182500,892500,1350000,1043
+suburb:LEURA,suburb,Leura,Blue Mountains,all,2025,132,1227500,970000,1500000,1173
+suburb:LEURA,suburb,Leura,Blue Mountains,all,2026,54,1140000,980000,1405000,1049
+suburb:LEURA,suburb,Leura,Blue Mountains,<250,2004,1,,,,
+suburb:LEURA,suburb,Leura,Blue Mountains,<250,2005,1,,,,
+suburb:LEURA,suburb,Leura,Blue Mountains,<250,2006,1,,,,
+suburb:LEURA,suburb,Leura,Blue Mountains,<250,2012,1,,,,
+suburb:LEURA,suburb,Leura,Blue Mountains,<250,2022,1,,,,
+suburb:LEURA,suburb,Leura,Blue Mountains,250-449,2001,1,,,,
+suburb:LEURA,suburb,Leura,Blue Mountains,250-449,2002,1,,,,
+suburb:LEURA,suburb,Leura,Blue Mountains,250-449,2003,2,,,,
+suburb:LEURA,suburb,Leura,Blue Mountains,250-449,2005,3,,,,
+suburb:LEURA,suburb,Leura,Blue Mountains,250-449,2006,1,,,,
+suburb:LEURA,suburb,Leura,Blue Mountains,250-449,2008,1,,,,
+suburb:LEURA,suburb,Leura,Blue Mountains,250-449,2009,1,,,,
+suburb:LEURA,suburb,Leura,Blue Mountains,250-449,2010,1,,,,
+suburb:LEURA,suburb,Leura,Blue Mountains,250-449,2011,3,,,,
+suburb:LEURA,suburb,Leura,Blue Mountains,250-449,2012,1,,,,
+suburb:LEURA,suburb,Leura,Blue Mountains,250-449,2013,1,,,,
+suburb:LEURA,suburb,Leura,Blue Mountains,250-449,2014,2,,,,
+suburb:LEURA,suburb,Leura,Blue Mountains,250-449,2015,1,,,,
+suburb:LEURA,suburb,Leura,Blue Mountains,250-449,2016,2,,,,
+suburb:LEURA,suburb,Leura,Blue Mountains,250-449,2017,1,,,,
+suburb:LEURA,suburb,Leura,Blue Mountains,250-449,2018,1,,,,
+suburb:LEURA,suburb,Leura,Blue Mountains,250-449,2019,2,,,,
+suburb:LEURA,suburb,Leura,Blue Mountains,250-449,2022,2,,,,
+suburb:LEURA,suburb,Leura,Blue Mountains,250-449,2023,2,,,,
+suburb:LEURA,suburb,Leura,Blue Mountains,250-449,2024,1,,,,
+suburb:LEURA,suburb,Leura,Blue Mountains,250-449,2025,1,,,,
+suburb:LEURA,suburb,Leura,Blue Mountains,250-449,2026,1,,,,
+suburb:LEURA,suburb,Leura,Blue Mountains,450-699,2001,12,236500,197500,361500,598
+suburb:LEURA,suburb,Leura,Blue Mountains,450-699,2002,7,285000,273000,362500,620
+suburb:LEURA,suburb,Leura,Blue Mountains,450-699,2003,12,393000,301875,446750,569
+suburb:LEURA,suburb,Leura,Blue Mountains,450-699,2004,5,335000,325000,390000,563
+suburb:LEURA,suburb,Leura,Blue Mountains,450-699,2005,4,,,,
+suburb:LEURA,suburb,Leura,Blue Mountains,450-699,2006,13,312000,217000,370000,569
+suburb:LEURA,suburb,Leura,Blue Mountains,450-699,2007,19,450000,361000,513500,603
+suburb:LEURA,suburb,Leura,Blue Mountains,450-699,2008,7,352000,334250,414750,627
+suburb:LEURA,suburb,Leura,Blue Mountains,450-699,2009,10,364000,278750,424750,609
+suburb:LEURA,suburb,Leura,Blue Mountains,450-699,2010,15,362000,322000,440000,613
+suburb:LEURA,suburb,Leura,Blue Mountains,450-699,2011,11,455000,325000,542000,651
+suburb:LEURA,suburb,Leura,Blue Mountains,450-699,2012,4,,,,
+suburb:LEURA,suburb,Leura,Blue Mountains,450-699,2013,22,420000,346500,477250,590
+suburb:LEURA,suburb,Leura,Blue Mountains,450-699,2014,16,481250,407500,565000,610
+suburb:LEURA,suburb,Leura,Blue Mountains,450-699,2015,16,433500,397000,560000,575
+suburb:LEURA,suburb,Leura,Blue Mountains,450-699,2016,11,676200,483975,740000,658
+suburb:LEURA,suburb,Leura,Blue Mountains,450-699,2017,14,675000,567500,791250,617
+suburb:LEURA,suburb,Leura,Blue Mountains,450-699,2018,10,705000,633125,731250,569
+suburb:LEURA,suburb,Leura,Blue Mountains,450-699,2019,13,750000,515000,890000,588
+suburb:LEURA,suburb,Leura,Blue Mountains,450-699,2020,23,810000,639500,930000,622
+suburb:LEURA,suburb,Leura,Blue Mountains,450-699,2021,18,929500,845000,1437500,582
+suburb:LEURA,suburb,Leura,Blue Mountains,450-699,2022,5,880000,770000,1070000,627
+suburb:LEURA,suburb,Leura,Blue Mountains,450-699,2023,11,920000,830000,1020000,613
+suburb:LEURA,suburb,Leura,Blue Mountains,450-699,2024,5,782500,770000,885000,607
+suburb:LEURA,suburb,Leura,Blue Mountains,450-699,2025,13,940000,855000,1190000,569
+suburb:LEURA,suburb,Leura,Blue Mountains,450-699,2026,10,1186000,957500,1322500,660
+suburb:LEURA,suburb,Leura,Blue Mountains,700-999,2001,27,250000,225500,360000,809
+suburb:LEURA,suburb,Leura,Blue Mountains,700-999,2002,40,314000,270750,392500,809
+suburb:LEURA,suburb,Leura,Blue Mountains,700-999,2003,43,380000,305000,444000,797
+suburb:LEURA,suburb,Leura,Blue Mountains,700-999,2004,24,401000,354500,437500,831
+suburb:LEURA,suburb,Leura,Blue Mountains,700-999,2005,22,381250,335500,443750,828
+suburb:LEURA,suburb,Leura,Blue Mountains,700-999,2006,34,396000,321250,504000,839
+suburb:LEURA,suburb,Leura,Blue Mountains,700-999,2007,31,470000,353750,521000,808
+suburb:LEURA,suburb,Leura,Blue Mountains,700-999,2008,22,404250,318500,474500,828
+suburb:LEURA,suburb,Leura,Blue Mountains,700-999,2009,38,369700,300000,468750,852
+suburb:LEURA,suburb,Leura,Blue Mountains,700-999,2010,33,415000,350000,590000,841
+suburb:LEURA,suburb,Leura,Blue Mountains,700-999,2011,36,421250,375000,546250,840
+suburb:LEURA,suburb,Leura,Blue Mountains,700-999,2012,39,470000,405250,550000,854
+suburb:LEURA,suburb,Leura,Blue Mountains,700-999,2013,40,463500,398750,552500,869
+suburb:LEURA,suburb,Leura,Blue Mountains,700-999,2014,48,499500,424250,632650,851
+suburb:LEURA,suburb,Leura,Blue Mountains,700-999,2015,49,588000,435000,705500,828
+suburb:LEURA,suburb,Leura,Blue Mountains,700-999,2016,38,652500,572000,800000,828
+suburb:LEURA,suburb,Leura,Blue Mountains,700-999,2017,30,715000,583750,836250,806
+suburb:LEURA,suburb,Leura,Blue Mountains,700-999,2018,28,750000,660000,854500,800
+suburb:LEURA,suburb,Leura,Blue Mountains,700-999,2019,31,760000,613000,857500,822
+suburb:LEURA,suburb,Leura,Blue Mountains,700-999,2020,29,895000,750000,1085000,835
+suburb:LEURA,suburb,Leura,Blue Mountains,700-999,2021,43,925000,745000,1155000,822
+suburb:LEURA,suburb,Leura,Blue Mountains,700-999,2022,31,995000,902500,1308500,847
+suburb:LEURA,suburb,Leura,Blue Mountains,700-999,2023,30,865000,768750,1256250,822
+suburb:LEURA,suburb,Leura,Blue Mountains,700-999,2024,34,1150000,913750,1275000,816
+suburb:LEURA,suburb,Leura,Blue Mountains,700-999,2025,40,1190000,973750,1431250,813
+suburb:LEURA,suburb,Leura,Blue Mountains,700-999,2026,14,1047500,983750,1311250,838
+suburb:LEURA,suburb,Leura,Blue Mountains,1000-3999,2001,47,380000,277500,506000,1473
+suburb:LEURA,suburb,Leura,Blue Mountains,1000-3999,2002,48,394500,272500,538750,1492
+suburb:LEURA,suburb,Leura,Blue Mountains,1000-3999,2003,62,447500,330250,641500,1512
+suburb:LEURA,suburb,Leura,Blue Mountains,1000-3999,2004,34,513500,417500,685000,1422
+suburb:LEURA,suburb,Leura,Blue Mountains,1000-3999,2005,51,562000,375000,720000,1385
+suburb:LEURA,suburb,Leura,Blue Mountains,1000-3999,2006,47,500000,375000,700000,1486
+suburb:LEURA,suburb,Leura,Blue Mountains,1000-3999,2007,46,471250,375000,623750,1369
+suburb:LEURA,suburb,Leura,Blue Mountains,1000-3999,2008,54,440000,332500,608750,1555
+suburb:LEURA,suburb,Leura,Blue Mountains,1000-3999,2009,65,505000,375000,670000,1454
+suburb:LEURA,suburb,Leura,Blue Mountains,1000-3999,2010,60,470500,378000,601125,1419
+suburb:LEURA,suburb,Leura,Blue Mountains,1000-3999,2011,62,442500,347750,595000,1336
+suburb:LEURA,suburb,Leura,Blue Mountains,1000-3999,2012,59,450000,402500,607500,1395
+suburb:LEURA,suburb,Leura,Blue Mountains,1000-3999,2013,69,530000,430000,681000,1475
+suburb:LEURA,suburb,Leura,Blue Mountains,1000-3999,2014,68,618500,493250,750000,1565
+suburb:LEURA,suburb,Leura,Blue Mountains,1000-3999,2015,91,660000,497500,816482,1473
+suburb:LEURA,suburb,Leura,Blue Mountains,1000-3999,2016,71,712500,597500,852500,1423
+suburb:LEURA,suburb,Leura,Blue Mountains,1000-3999,2017,55,795000,677500,980000,1635
+suburb:LEURA,suburb,Leura,Blue Mountains,1000-3999,2018,46,963750,775625,1271250,1521
+suburb:LEURA,suburb,Leura,Blue Mountains,1000-3999,2019,63,860000,653000,1147500,1574
+suburb:LEURA,suburb,Leura,Blue Mountains,1000-3999,2020,48,895000,657500,1255000,1546
+suburb:LEURA,suburb,Leura,Blue Mountains,1000-3999,2021,76,1322500,921250,1692500,1429
+suburb:LEURA,suburb,Leura,Blue Mountains,1000-3999,2022,51,1347500,880000,1650000,1492
+suburb:LEURA,suburb,Leura,Blue Mountains,1000-3999,2023,41,1240000,930000,1550000,1486
+suburb:LEURA,suburb,Leura,Blue Mountains,1000-3999,2024,40,1287500,1015500,1675000,1530
+suburb:LEURA,suburb,Leura,Blue Mountains,1000-3999,2025,72,1255000,988875,1505000,1396
+suburb:LEURA,suburb,Leura,Blue Mountains,1000-3999,2026,27,1130000,975000,1577500,1467
+suburb:LEURA,suburb,Leura,Blue Mountains,4000+,2001,5,511000,450000,530000,5877
+suburb:LEURA,suburb,Leura,Blue Mountains,4000+,2002,12,650000,375250,767500,5086
+suburb:LEURA,suburb,Leura,Blue Mountains,4000+,2003,12,452500,348000,864250,6010
+suburb:LEURA,suburb,Leura,Blue Mountains,4000+,2004,4,,,,
+suburb:LEURA,suburb,Leura,Blue Mountains,4000+,2006,8,660000,467500,1387500,5938
+suburb:LEURA,suburb,Leura,Blue Mountains,4000+,2007,7,825000,541250,1070000,4850
+suburb:LEURA,suburb,Leura,Blue Mountains,4000+,2008,3,,,,
+suburb:LEURA,suburb,Leura,Blue Mountains,4000+,2009,9,465000,430000,930000,6368
+suburb:LEURA,suburb,Leura,Blue Mountains,4000+,2010,9,860000,680000,1550000,5599
+suburb:LEURA,suburb,Leura,Blue Mountains,4000+,2011,6,645000,605250,821250,6541
+suburb:LEURA,suburb,Leura,Blue Mountains,4000+,2012,4,,,,
+suburb:LEURA,suburb,Leura,Blue Mountains,4000+,2013,4,,,,
+suburb:LEURA,suburb,Leura,Blue Mountains,4000+,2014,10,1134000,835750,1425000,5261
+suburb:LEURA,suburb,Leura,Blue Mountains,4000+,2015,9,960000,820000,1280000,9600
+suburb:LEURA,suburb,Leura,Blue Mountains,4000+,2016,6,915500,578000,1457750,5141
+suburb:LEURA,suburb,Leura,Blue Mountains,4000+,2017,5,1780000,1405000,1850000,9882
+suburb:LEURA,suburb,Leura,Blue Mountains,4000+,2018,5,1370000,925000,1630000,5267
+suburb:LEURA,suburb,Leura,Blue Mountains,4000+,2019,4,,,,
+suburb:LEURA,suburb,Leura,Blue Mountains,4000+,2020,5,1035500,845000,1185000,5324
+suburb:LEURA,suburb,Leura,Blue Mountains,4000+,2021,9,1500000,850000,2400000,6683
+suburb:LEURA,suburb,Leura,Blue Mountains,4000+,2022,5,2300000,1850000,2600000,4900
+suburb:LEURA,suburb,Leura,Blue Mountains,4000+,2023,2,,,,
+suburb:LEURA,suburb,Leura,Blue Mountains,4000+,2024,2,,,,
+suburb:LEURA,suburb,Leura,Blue Mountains,4000+,2025,6,1935000,1587500,2380000,5473
+suburb:LEURA,suburb,Leura,Blue Mountains,4000+,2026,2,,,,
+
+area_id,quarter,index_nominal,index_real,lo95,hi95,pairs
+suburb:LEURA,2001-Q1,100.0,100.0,100.0,100.0,23
+suburb:LEURA,2001-Q2,105.7,104.9,95.8,117.0,28
+suburb:LEURA,2001-Q3,112.0,110.9,97.5,125.0,30
+suburb:LEURA,2001-Q4,116.9,114.7,105.9,128.9,30
+suburb:LEURA,2002-Q1,125.1,121.6,113.0,137.9,29
+suburb:LEURA,2002-Q2,127.7,123.2,114.1,143.3,25
+suburb:LEURA,2002-Q3,140.7,135.1,127.2,158.7,28
+suburb:LEURA,2002-Q4,145.2,138.5,129.4,159.9,27
+suburb:LEURA,2003-Q1,145.5,137.2,131.5,159.8,36
+suburb:LEURA,2003-Q2,152.1,143.3,137.4,168.2,42
+suburb:LEURA,2003-Q3,162.4,152.7,148.5,176.8,44
+suburb:LEURA,2003-Q4,168.4,157.2,150.9,188.9,17
+suburb:LEURA,2004-Q1,163.6,151.2,146.8,183.9,18
+suburb:LEURA,2004-Q2,167.3,154.1,149.3,183.9,31
+suburb:LEURA,2004-Q3,155.7,142.7,138.4,175.9,21
+suburb:LEURA,2004-Q4,155.5,141.4,138.2,175.8,12
+suburb:LEURA,2005-Q1,165.5,149.6,145.5,185.9,17
+suburb:LEURA,2005-Q2,160.2,144.1,145.0,179.2,22
+suburb:LEURA,2005-Q3,169.5,151.0,151.7,189.8,24
+suburb:LEURA,2005-Q4,168.4,149.4,151.4,188.3,23
+suburb:LEURA,2006-Q1,158.9,139.9,141.4,178.7,23
+suburb:LEURA,2006-Q2,163.5,141.6,148.8,180.5,29
+suburb:LEURA,2006-Q3,166.3,142.7,149.1,188.3,25
+suburb:LEURA,2006-Q4,166.9,143.5,151.8,185.2,34
+suburb:LEURA,2007-Q1,169.1,145.6,137.3,197.3,9
+suburb:LEURA,2007-Q2,153.4,130.6,138.3,172.4,23
+suburb:LEURA,2007-Q3,178.4,151.1,160.6,197.3,40
+suburb:LEURA,2007-Q4,161.4,135.6,146.5,177.0,29
+suburb:LEURA,2008-Q1,178.3,147.8,161.6,196.6,19
+suburb:LEURA,2008-Q2,152.6,124.6,132.1,175.4,14
+suburb:LEURA,2008-Q3,164.7,133.0,147.0,184.3,24
+suburb:LEURA,2008-Q4,155.5,125.8,139.8,173.7,27
+suburb:LEURA,2009-Q1,152.1,123.1,135.2,173.1,20
+suburb:LEURA,2009-Q2,163.5,131.8,147.5,181.1,31
+suburb:LEURA,2009-Q3,162.5,129.5,147.9,180.8,41
+suburb:LEURA,2009-Q4,173.9,137.7,157.3,192.0,27
+suburb:LEURA,2010-Q1,177.4,139.4,156.6,198.2,22
+suburb:LEURA,2010-Q2,175.0,137.0,159.6,195.1,37
+suburb:LEURA,2010-Q3,183.4,142.4,164.8,204.2,30
+suburb:LEURA,2010-Q4,172.0,133.1,155.6,189.0,25
+suburb:LEURA,2011-Q1,182.0,138.6,161.5,202.4,30
+suburb:LEURA,2011-Q2,177.0,133.5,161.6,196.9,22
+suburb:LEURA,2011-Q3,183.5,137.5,167.9,201.3,30
+suburb:LEURA,2011-Q4,182.1,136.5,165.3,202.4,31
+suburb:LEURA,2012-Q1,174.0,130.4,156.1,193.9,25
+suburb:LEURA,2012-Q2,176.6,131.5,160.3,197.3,25
+suburb:LEURA,2012-Q3,177.4,129.9,160.4,196.2,28
+suburb:LEURA,2012-Q4,186.0,136.0,170.6,206.6,31
+suburb:LEURA,2013-Q1,198.1,144.4,177.9,217.9,19
+suburb:LEURA,2013-Q2,188.2,136.5,171.4,206.5,37
+suburb:LEURA,2013-Q3,197.4,141.6,178.9,215.6,31
+suburb:LEURA,2013-Q4,193.4,137.9,174.6,216.0,27
+suburb:LEURA,2014-Q1,205.6,145.7,185.7,230.4,32
+suburb:LEURA,2014-Q2,212.2,149.8,190.0,242.4,30
+suburb:LEURA,2014-Q3,203.2,142.6,183.6,224.1,38
+suburb:LEURA,2014-Q4,210.7,147.6,190.8,231.5,44
+suburb:LEURA,2015-Q1,217.7,151.8,197.7,239.5,33
+suburb:LEURA,2015-Q2,231.7,160.0,210.3,254.7,53
+suburb:LEURA,2015-Q3,247.6,170.5,222.3,280.0,21
+suburb:LEURA,2015-Q4,235.2,161.6,211.0,261.2,42
+suburb:LEURA,2016-Q1,264.0,181.7,243.2,287.3,32
+suburb:LEURA,2016-Q2,251.2,172.0,223.4,278.6,32
+suburb:LEURA,2016-Q3,269.6,182.8,244.2,299.0,24
+suburb:LEURA,2016-Q4,295.2,199.0,267.0,323.2,37
+suburb:LEURA,2017-Q1,291.9,196.1,261.7,324.4,24
+suburb:LEURA,2017-Q2,297.8,199.5,267.7,332.4,32
+suburb:LEURA,2017-Q3,308.8,205.3,272.7,342.7,29
+suburb:LEURA,2017-Q4,313.6,207.1,271.1,358.9,11
+suburb:LEURA,2018-Q1,307.0,202.2,267.8,354.1,18
+suburb:LEURA,2018-Q2,301.6,197.9,272.4,337.7,28
+suburb:LEURA,2018-Q3,302.4,197.3,271.5,341.6,24
+suburb:LEURA,2018-Q4,286.1,185.7,259.0,317.4,19
+suburb:LEURA,2019-Q1,268.6,174.5,245.2,297.2,17
+suburb:LEURA,2019-Q2,274.2,177.0,248.2,305.6,20
+suburb:LEURA,2019-Q3,291.3,187.1,258.6,323.2,23
+suburb:LEURA,2019-Q4,295.6,188.8,260.4,339.9,25
+suburb:LEURA,2020-Q1,302.9,193.0,262.8,344.5,11
+suburb:LEURA,2020-Q2,304.1,198.4,270.1,336.0,14
+suburb:LEURA,2020-Q3,319.8,204.9,286.3,358.2,24
+suburb:LEURA,2020-Q4,342.9,217.4,309.8,384.1,31
+suburb:LEURA,2021-Q1,362.7,228.9,315.2,407.9,21
+suburb:LEURA,2021-Q2,380.9,238.7,347.1,429.6,32
+suburb:LEURA,2021-Q3,423.4,263.6,371.3,500.4,19
+suburb:LEURA,2021-Q4,460.4,283.3,415.8,504.2,43
+suburb:LEURA,2022-Q1,467.5,282.8,414.6,530.5,18
+suburb:LEURA,2022-Q2,420.0,250.0,371.0,480.7,18
+suburb:LEURA,2022-Q3,452.6,263.3,406.9,504.8,19
+suburb:LEURA,2022-Q4,432.0,246.9,383.0,481.9,13
+suburb:LEURA,2023-Q1,412.2,232.3,360.8,476.5,11
+suburb:LEURA,2023-Q2,428.7,239.4,366.1,507.9,18
+suburb:LEURA,2023-Q3,425.6,234.4,350.9,500.9,12
+suburb:LEURA,2023-Q4,427.1,234.3,373.7,476.4,15
+suburb:LEURA,2024-Q1,418.8,227.6,374.5,470.9,12
+suburb:LEURA,2024-Q2,445.2,239.4,398.9,513.6,11
+suburb:LEURA,2024-Q3,433.1,231.7,376.1,508.3,16
+suburb:LEURA,2024-Q4,428.8,229.6,365.6,512.1,13
+suburb:LEURA,2025-Q1,430.8,228.8,374.7,489.3,18
+suburb:LEURA,2025-Q2,445.7,235.2,396.3,510.6,13
+suburb:LEURA,2025-Q3,434.4,225.9,390.6,491.7,22
+suburb:LEURA,2025-Q4,456.1,236.1,412.6,503.5,28
+suburb:LEURA,2026-Q1,475.8,242.9,398.6,561.2,12
+suburb:LEURA,2026-Q2,429.6,217.8,366.2,490.0,13
+suburb:LEURA,2026-Q3,435.2,218.1,374.5,491.8,11

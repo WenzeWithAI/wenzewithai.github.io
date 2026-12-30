@@ -1,0 +1,13 @@
+area_id,level,area,council,lot_band,year,sales,median_price,p25,p75,median_land_m2
+suburb:HURSTVILLE SOUTH,suburb,Hurstville South,Georges River,all,2001,86,544000,400000,655000,569
+suburb:HURSTVILLE SOUTH,suburb,Hurstville South,Georges River,all,2002,71,520000,460250,756500,563
+suburb:HURSTVILLE SOUTH,suburb,Hurstville South,Georges River,250-449,2001,1,,,,
+suburb:HURSTVILLE SOUTH,suburb,Hurstville South,Georges River,250-449,2002,3,,,,
+suburb:HURSTVILLE SOUTH,suburb,Hurstville South,Georges River,450-699,2001,20,614000,496250,661250,550
+suburb:HURSTVILLE SOUTH,suburb,Hurstville South,Georges River,450-699,2002,14,597500,550000,777500,519
+suburb:HURSTVILLE SOUTH,suburb,Hurstville South,Georges River,700-999,2001,7,790000,650650,930500,777
+suburb:HURSTVILLE SOUTH,suburb,Hurstville South,Georges River,700-999,2002,7,748000,635000,1062500,885
+suburb:HURSTVILLE SOUTH,suburb,Hurstville South,Georges River,1000-3999,2001,4,,,,
+suburb:HURSTVILLE SOUTH,suburb,Hurstville South,Georges River,1000-3999,2002,2,,,,
+
+area_id,quarter,index_nominal,index_real,lo95,hi95,pairs

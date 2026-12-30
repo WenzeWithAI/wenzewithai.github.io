@@ -1,0 +1,240 @@
+area_id,level,area,council,lot_band,year,sales,median_price,p25,p75,median_land_m2
+suburb:KINGSFORD,suburb,Kingsford,Randwick / Bayside,all,2001,115,647000,539000,782000,316
+suburb:KINGSFORD,suburb,Kingsford,Randwick / Bayside,all,2002,118,791000,688500,1024000,307
+suburb:KINGSFORD,suburb,Kingsford,Randwick / Bayside,all,2003,104,855000,733125,1150000,335
+suburb:KINGSFORD,suburb,Kingsford,Randwick / Bayside,all,2004,91,755000,677500,927500,316
+suburb:KINGSFORD,suburb,Kingsford,Randwick / Bayside,all,2005,88,753750,700000,1063500,400
+suburb:KINGSFORD,suburb,Kingsford,Randwick / Bayside,all,2006,95,870000,738750,1083000,390
+suburb:KINGSFORD,suburb,Kingsford,Randwick / Bayside,all,2007,117,915000,819000,1150000,392
+suburb:KINGSFORD,suburb,Kingsford,Randwick / Bayside,all,2008,79,930000,767500,1197500,379
+suburb:KINGSFORD,suburb,Kingsford,Randwick / Bayside,all,2009,107,1123000,852500,1300000,405
+suburb:KINGSFORD,suburb,Kingsford,Randwick / Bayside,all,2010,98,1208000,1007500,1460000,406
+suburb:KINGSFORD,suburb,Kingsford,Randwick / Bayside,all,2011,70,1100000,922500,1355625,389
+suburb:KINGSFORD,suburb,Kingsford,Randwick / Bayside,all,2012,68,1155000,985000,1348750,371
+suburb:KINGSFORD,suburb,Kingsford,Randwick / Bayside,all,2013,98,1292500,1126250,1493750,394
+suburb:KINGSFORD,suburb,Kingsford,Randwick / Bayside,all,2014,82,1520000,1372500,1898250,373
+suburb:KINGSFORD,suburb,Kingsford,Randwick / Bayside,all,2015,99,1848000,1600000,2125500,411
+suburb:KINGSFORD,suburb,Kingsford,Randwick / Bayside,all,2016,77,2047000,1815000,2500000,443
+suburb:KINGSFORD,suburb,Kingsford,Randwick / Bayside,all,2017,59,2250000,1800000,2537500,367
+suburb:KINGSFORD,suburb,Kingsford,Randwick / Bayside,all,2018,62,2050000,1701875,2500000,402
+suburb:KINGSFORD,suburb,Kingsford,Randwick / Bayside,all,2019,87,2100000,1685000,2460000,409
+suburb:KINGSFORD,suburb,Kingsford,Randwick / Bayside,all,2020,74,2020000,1650000,2318750,360
+suburb:KINGSFORD,suburb,Kingsford,Randwick / Bayside,all,2021,99,2650000,2107500,3332500,405
+suburb:KINGSFORD,suburb,Kingsford,Randwick / Bayside,all,2022,69,2631000,2300000,3180000,386
+suburb:KINGSFORD,suburb,Kingsford,Randwick / Bayside,all,2023,83,2375000,2031000,3175000,381
+suburb:KINGSFORD,suburb,Kingsford,Randwick / Bayside,all,2024,88,2780250,2437500,3402500,382
+suburb:KINGSFORD,suburb,Kingsford,Randwick / Bayside,all,2025,96,2975000,2425000,3668700,410
+suburb:KINGSFORD,suburb,Kingsford,Randwick / Bayside,all,2026,64,2840000,2372500,3488750,405
+suburb:KINGSFORD,suburb,Kingsford,Randwick / Bayside,<250,2001,3,,,,
+suburb:KINGSFORD,suburb,Kingsford,Randwick / Bayside,<250,2002,10,660000,616250,731250,231
+suburb:KINGSFORD,suburb,Kingsford,Randwick / Bayside,<250,2003,4,,,,
+suburb:KINGSFORD,suburb,Kingsford,Randwick / Bayside,<250,2004,5,695000,662500,725000,232
+suburb:KINGSFORD,suburb,Kingsford,Randwick / Bayside,<250,2005,4,,,,
+suburb:KINGSFORD,suburb,Kingsford,Randwick / Bayside,<250,2006,7,605000,545000,715000,240
+suburb:KINGSFORD,suburb,Kingsford,Randwick / Bayside,<250,2007,7,685000,608750,740250,229
+suburb:KINGSFORD,suburb,Kingsford,Randwick / Bayside,<250,2008,9,750000,720000,775000,232
+suburb:KINGSFORD,suburb,Kingsford,Randwick / Bayside,<250,2009,9,731000,710000,800000,240
+suburb:KINGSFORD,suburb,Kingsford,Randwick / Bayside,<250,2010,8,862550,830000,1185000,223
+suburb:KINGSFORD,suburb,Kingsford,Randwick / Bayside,<250,2011,4,,,,
+suburb:KINGSFORD,suburb,Kingsford,Randwick / Bayside,<250,2012,6,877500,775625,1082500,224
+suburb:KINGSFORD,suburb,Kingsford,Randwick / Bayside,<250,2013,3,,,,
+suburb:KINGSFORD,suburb,Kingsford,Randwick / Bayside,<250,2014,3,,,,
+suburb:KINGSFORD,suburb,Kingsford,Randwick / Bayside,<250,2015,2,,,,
+suburb:KINGSFORD,suburb,Kingsford,Randwick / Bayside,<250,2016,5,1600000,1330000,1625000,221
+suburb:KINGSFORD,suburb,Kingsford,Randwick / Bayside,<250,2017,8,1590809,1495000,1635000,209
+suburb:KINGSFORD,suburb,Kingsford,Randwick / Bayside,<250,2018,8,1650000,1537500,1700000,190
+suburb:KINGSFORD,suburb,Kingsford,Randwick / Bayside,<250,2019,6,1425000,1225000,1692500,236
+suburb:KINGSFORD,suburb,Kingsford,Randwick / Bayside,<250,2020,9,1490000,1420000,1572000,240
+suburb:KINGSFORD,suburb,Kingsford,Randwick / Bayside,<250,2021,12,1975000,1735000,2236250,225
+suburb:KINGSFORD,suburb,Kingsford,Randwick / Bayside,<250,2022,2,,,,
+suburb:KINGSFORD,suburb,Kingsford,Randwick / Bayside,<250,2023,11,1825000,1687500,1965000,221
+suburb:KINGSFORD,suburb,Kingsford,Randwick / Bayside,<250,2024,9,2060000,1950000,2290000,221
+suburb:KINGSFORD,suburb,Kingsford,Randwick / Bayside,<250,2025,6,2075000,1731666,2201250,220
+suburb:KINGSFORD,suburb,Kingsford,Randwick / Bayside,<250,2026,6,1850000,1635000,2260000,232
+suburb:KINGSFORD,suburb,Kingsford,Randwick / Bayside,250-449,2001,40,600000,518750,707375,308
+suburb:KINGSFORD,suburb,Kingsford,Randwick / Bayside,250-449,2002,37,739000,670000,835000,307
+suburb:KINGSFORD,suburb,Kingsford,Randwick / Bayside,250-449,2003,31,760000,698000,836500,304
+suburb:KINGSFORD,suburb,Kingsford,Randwick / Bayside,250-449,2004,38,726500,685000,819350,304
+suburb:KINGSFORD,suburb,Kingsford,Randwick / Bayside,250-449,2005,40,734500,703750,1020250,366
+suburb:KINGSFORD,suburb,Kingsford,Randwick / Bayside,250-449,2006,56,789000,703750,951250,341
+suburb:KINGSFORD,suburb,Kingsford,Randwick / Bayside,250-449,2007,73,870050,800000,1000000,365
+suburb:KINGSFORD,suburb,Kingsford,Randwick / Bayside,250-449,2008,45,880000,760000,1080000,335
+suburb:KINGSFORD,suburb,Kingsford,Randwick / Bayside,250-449,2009,60,1003500,831125,1172500,363
+suburb:KINGSFORD,suburb,Kingsford,Randwick / Bayside,250-449,2010,58,1156500,946250,1297500,367
+suburb:KINGSFORD,suburb,Kingsford,Randwick / Bayside,250-449,2011,46,1070000,896750,1180000,359
+suburb:KINGSFORD,suburb,Kingsford,Randwick / Bayside,250-449,2012,43,1080000,969000,1270000,341
+suburb:KINGSFORD,suburb,Kingsford,Randwick / Bayside,250-449,2013,67,1250000,1095000,1400000,358
+suburb:KINGSFORD,suburb,Kingsford,Randwick / Bayside,250-449,2014,55,1460000,1321500,1582500,342
+suburb:KINGSFORD,suburb,Kingsford,Randwick / Bayside,250-449,2015,62,1753000,1573250,2001500,368
+suburb:KINGSFORD,suburb,Kingsford,Randwick / Bayside,250-449,2016,38,2000000,1837750,2241250,370
+suburb:KINGSFORD,suburb,Kingsford,Randwick / Bayside,250-449,2017,37,2250000,2000000,2450000,360
+suburb:KINGSFORD,suburb,Kingsford,Randwick / Bayside,250-449,2018,34,2016250,1730625,2253750,368
+suburb:KINGSFORD,suburb,Kingsford,Randwick / Bayside,250-449,2019,55,1970000,1660000,2320000,368
+suburb:KINGSFORD,suburb,Kingsford,Randwick / Bayside,250-449,2020,53,2130000,1725000,2300000,357
+suburb:KINGSFORD,suburb,Kingsford,Randwick / Bayside,250-449,2021,53,2420000,2005000,2825000,348
+suburb:KINGSFORD,suburb,Kingsford,Randwick / Bayside,250-449,2022,49,2460000,2125000,2900000,360
+suburb:KINGSFORD,suburb,Kingsford,Randwick / Bayside,250-449,2023,52,2313000,2057375,2685000,367
+suburb:KINGSFORD,suburb,Kingsford,Randwick / Bayside,250-449,2024,57,2700000,2450000,3030000,365
+suburb:KINGSFORD,suburb,Kingsford,Randwick / Bayside,250-449,2025,57,2875000,2425000,3200000,341
+suburb:KINGSFORD,suburb,Kingsford,Randwick / Bayside,250-449,2026,37,2621000,2300000,3200000,361
+suburb:KINGSFORD,suburb,Kingsford,Randwick / Bayside,450-699,2001,8,900000,795500,911750,522
+suburb:KINGSFORD,suburb,Kingsford,Randwick / Bayside,450-699,2002,8,1220000,1159500,1340000,522
+suburb:KINGSFORD,suburb,Kingsford,Randwick / Bayside,450-699,2003,12,1071750,818750,1342750,541
+suburb:KINGSFORD,suburb,Kingsford,Randwick / Bayside,450-699,2004,11,975000,893000,1562500,506
+suburb:KINGSFORD,suburb,Kingsford,Randwick / Bayside,450-699,2005,17,1048000,980000,1300000,506
+suburb:KINGSFORD,suburb,Kingsford,Randwick / Bayside,450-699,2006,30,1152500,917250,1347500,510
+suburb:KINGSFORD,suburb,Kingsford,Randwick / Bayside,450-699,2007,36,1115500,995600,1333750,521
+suburb:KINGSFORD,suburb,Kingsford,Randwick / Bayside,450-699,2008,22,1192500,977500,1331250,490
+suburb:KINGSFORD,suburb,Kingsford,Randwick / Bayside,450-699,2009,31,1300000,1170000,1415000,514
+suburb:KINGSFORD,suburb,Kingsford,Randwick / Bayside,450-699,2010,30,1465000,1212500,1700000,508
+suburb:KINGSFORD,suburb,Kingsford,Randwick / Bayside,450-699,2011,18,1375000,1272500,1447500,522
+suburb:KINGSFORD,suburb,Kingsford,Randwick / Bayside,450-699,2012,19,1471500,1250500,1785000,512
+suburb:KINGSFORD,suburb,Kingsford,Randwick / Bayside,450-699,2013,26,1475000,1271000,1699000,534
+suburb:KINGSFORD,suburb,Kingsford,Randwick / Bayside,450-699,2014,21,1925000,1700000,2100000,504
+suburb:KINGSFORD,suburb,Kingsford,Randwick / Bayside,450-699,2015,34,2049500,1830000,2325000,527
+suburb:KINGSFORD,suburb,Kingsford,Randwick / Bayside,450-699,2016,30,2325000,1850000,2845000,498
+suburb:KINGSFORD,suburb,Kingsford,Randwick / Bayside,450-699,2017,13,2760000,1925000,2805000,531
+suburb:KINGSFORD,suburb,Kingsford,Randwick / Bayside,450-699,2018,18,2525000,2056250,3317500,521
+suburb:KINGSFORD,suburb,Kingsford,Randwick / Bayside,450-699,2019,23,2350000,2055000,2655000,506
+suburb:KINGSFORD,suburb,Kingsford,Randwick / Bayside,450-699,2020,12,2365000,2025000,2986250,508
+suburb:KINGSFORD,suburb,Kingsford,Randwick / Bayside,450-699,2021,25,3462000,2950000,3900000,537
+suburb:KINGSFORD,suburb,Kingsford,Randwick / Bayside,450-699,2022,18,3263000,2865000,3700000,547
+suburb:KINGSFORD,suburb,Kingsford,Randwick / Bayside,450-699,2023,17,3300000,3200000,4160000,493
+suburb:KINGSFORD,suburb,Kingsford,Randwick / Bayside,450-699,2024,19,3660000,3247500,4127500,487
+suburb:KINGSFORD,suburb,Kingsford,Randwick / Bayside,450-699,2025,26,3670800,2812500,4088750,525
+suburb:KINGSFORD,suburb,Kingsford,Randwick / Bayside,450-699,2026,20,3400000,2828750,4812500,545
+suburb:KINGSFORD,suburb,Kingsford,Randwick / Bayside,700-999,2001,1,,,,
+suburb:KINGSFORD,suburb,Kingsford,Randwick / Bayside,700-999,2002,1,,,,
+suburb:KINGSFORD,suburb,Kingsford,Randwick / Bayside,700-999,2003,1,,,,
+suburb:KINGSFORD,suburb,Kingsford,Randwick / Bayside,700-999,2005,2,,,,
+suburb:KINGSFORD,suburb,Kingsford,Randwick / Bayside,700-999,2006,1,,,,
+suburb:KINGSFORD,suburb,Kingsford,Randwick / Bayside,700-999,2007,1,,,,
+suburb:KINGSFORD,suburb,Kingsford,Randwick / Bayside,700-999,2008,3,,,,
+suburb:KINGSFORD,suburb,Kingsford,Randwick / Bayside,700-999,2009,6,1677500,1501250,1737500,758
+suburb:KINGSFORD,suburb,Kingsford,Randwick / Bayside,700-999,2010,2,,,,
+suburb:KINGSFORD,suburb,Kingsford,Randwick / Bayside,700-999,2011,1,,,,
+suburb:KINGSFORD,suburb,Kingsford,Randwick / Bayside,700-999,2013,2,,,,
+suburb:KINGSFORD,suburb,Kingsford,Randwick / Bayside,700-999,2014,2,,,,
+suburb:KINGSFORD,suburb,Kingsford,Randwick / Bayside,700-999,2015,1,,,,
+suburb:KINGSFORD,suburb,Kingsford,Randwick / Bayside,700-999,2016,4,,,,
+suburb:KINGSFORD,suburb,Kingsford,Randwick / Bayside,700-999,2017,1,,,,
+suburb:KINGSFORD,suburb,Kingsford,Randwick / Bayside,700-999,2018,2,,,,
+suburb:KINGSFORD,suburb,Kingsford,Randwick / Bayside,700-999,2019,3,,,,
+suburb:KINGSFORD,suburb,Kingsford,Randwick / Bayside,700-999,2021,8,3412500,3187500,3631250,758
+suburb:KINGSFORD,suburb,Kingsford,Randwick / Bayside,700-999,2023,2,,,,
+suburb:KINGSFORD,suburb,Kingsford,Randwick / Bayside,700-999,2024,3,,,,
+suburb:KINGSFORD,suburb,Kingsford,Randwick / Bayside,700-999,2025,7,4650000,4000000,6150000,758
+suburb:KINGSFORD,suburb,Kingsford,Randwick / Bayside,1000-3999,2002,1,,,,
+suburb:KINGSFORD,suburb,Kingsford,Randwick / Bayside,1000-3999,2003,2,,,,
+suburb:KINGSFORD,suburb,Kingsford,Randwick / Bayside,1000-3999,2006,1,,,,
+suburb:KINGSFORD,suburb,Kingsford,Randwick / Bayside,1000-3999,2009,1,,,,
+suburb:KINGSFORD,suburb,Kingsford,Randwick / Bayside,1000-3999,2011,1,,,,
+suburb:KINGSFORD,suburb,Kingsford,Randwick / Bayside,1000-3999,2014,1,,,,
+suburb:KINGSFORD,suburb,Kingsford,Randwick / Bayside,1000-3999,2021,1,,,,
+suburb:KINGSFORD,suburb,Kingsford,Randwick / Bayside,1000-3999,2023,1,,,,
+suburb:KINGSFORD,suburb,Kingsford,Randwick / Bayside,1000-3999,2026,1,,,,
+
+area_id,quarter,index_nominal,index_real,lo95,hi95,pairs
+suburb:KINGSFORD,2001-Q1,100.0,100.0,100.0,100.0,9
+suburb:KINGSFORD,2001-Q2,120.0,119.0,110.4,130.6,23
+suburb:KINGSFORD,2001-Q3,134.4,133.0,118.7,153.0,9
+suburb:KINGSFORD,2001-Q4,123.7,121.3,110.6,139.0,13
+suburb:KINGSFORD,2002-Q1,127.1,123.6,114.7,139.1,11
+suburb:KINGSFORD,2002-Q2,151.1,145.9,138.8,163.0,20
+suburb:KINGSFORD,2002-Q3,164.5,157.9,148.0,178.5,19
+suburb:KINGSFORD,2002-Q4,155.2,148.1,139.3,171.6,14
+suburb:KINGSFORD,2003-Q1,153.6,144.8,135.3,168.3,16
+suburb:KINGSFORD,2003-Q2,161.9,152.5,142.7,181.2,17
+suburb:KINGSFORD,2003-Q3,181.4,170.6,164.8,196.3,15
+suburb:KINGSFORD,2003-Q4,172.1,160.6,150.7,191.4,9
+suburb:KINGSFORD,2004-Q1,162.7,150.3,144.9,178.0,15
+suburb:KINGSFORD,2004-Q2,160.5,147.9,142.2,176.9,16
+suburb:KINGSFORD,2004-Q3,162.1,148.5,145.2,184.2,10
+suburb:KINGSFORD,2004-Q4,153.6,139.6,140.8,165.2,12
+suburb:KINGSFORD,2005-Q1,156.2,141.2,139.1,171.9,11
+suburb:KINGSFORD,2005-Q2,160.0,143.9,143.6,174.9,8
+suburb:KINGSFORD,2005-Q3,158.9,141.5,138.0,173.7,13
+suburb:KINGSFORD,2005-Q4,157.1,139.4,140.9,172.6,19
+suburb:KINGSFORD,2006-Q1,150.2,132.2,139.1,163.1,15
+suburb:KINGSFORD,2006-Q2,166.5,144.2,149.3,181.9,16
+suburb:KINGSFORD,2006-Q3,157.1,134.8,141.2,174.8,15
+suburb:KINGSFORD,2006-Q4,163.0,140.2,145.2,178.5,21
+suburb:KINGSFORD,2007-Q1,160.4,138.1,142.7,176.9,9
+suburb:KINGSFORD,2007-Q2,182.8,155.7,167.7,196.3,19
+suburb:KINGSFORD,2007-Q3,178.7,151.4,162.5,191.2,18
+suburb:KINGSFORD,2007-Q4,176.1,148.0,155.7,189.3,18
+suburb:KINGSFORD,2008-Q1,182.2,151.0,163.6,200.5,15
+suburb:KINGSFORD,2008-Q2,170.9,139.5,146.7,193.9,13
+suburb:KINGSFORD,2008-Q3,160.4,129.5,140.9,178.8,7
+suburb:KINGSFORD,2008-Q4,192.4,155.8,163.6,223.0,10
+suburb:KINGSFORD,2009-Q1,183.7,148.6,164.8,195.8,11
+suburb:KINGSFORD,2009-Q2,191.6,154.4,177.6,210.0,21
+suburb:KINGSFORD,2009-Q3,215.5,171.8,195.2,233.1,20
+suburb:KINGSFORD,2009-Q4,214.9,170.3,197.8,231.1,28
+suburb:KINGSFORD,2010-Q1,216.4,170.0,186.9,241.2,15
+suburb:KINGSFORD,2010-Q2,232.0,181.7,204.5,260.2,21
+suburb:KINGSFORD,2010-Q3,229.2,178.0,208.1,254.0,22
+suburb:KINGSFORD,2010-Q4,241.2,186.7,205.9,268.4,12
+suburb:KINGSFORD,2011-Q1,224.1,170.7,195.1,248.0,9
+suburb:KINGSFORD,2011-Q2,227.6,171.7,207.0,245.2,21
+suburb:KINGSFORD,2011-Q3,229.8,172.2,194.9,258.1,8
+suburb:KINGSFORD,2011-Q4,213.0,159.7,189.6,247.4,8
+suburb:KINGSFORD,2012-Q1,213.4,159.9,183.6,242.1,9
+suburb:KINGSFORD,2012-Q2,229.5,170.9,199.2,257.2,10
+suburb:KINGSFORD,2012-Q3,227.8,166.8,168.9,264.3,4
+suburb:KINGSFORD,2012-Q4,207.7,151.9,183.1,239.0,11
+suburb:KINGSFORD,2013-Q1,230.4,167.9,203.5,247.8,12
+suburb:KINGSFORD,2013-Q2,227.4,165.0,206.9,249.2,23
+suburb:KINGSFORD,2013-Q3,248.2,177.9,224.4,269.7,15
+suburb:KINGSFORD,2013-Q4,272.2,194.0,243.6,298.4,24
+suburb:KINGSFORD,2014-Q1,298.6,211.5,260.1,329.0,9
+suburb:KINGSFORD,2014-Q2,274.8,193.9,254.9,299.6,25
+suburb:KINGSFORD,2014-Q3,286.8,201.3,257.7,311.4,17
+suburb:KINGSFORD,2014-Q4,303.0,212.3,245.4,350.6,11
+suburb:KINGSFORD,2015-Q1,321.0,223.8,282.7,356.1,13
+suburb:KINGSFORD,2015-Q2,352.6,243.5,316.3,381.1,16
+suburb:KINGSFORD,2015-Q3,338.9,233.4,308.1,375.8,15
+suburb:KINGSFORD,2015-Q4,341.3,234.4,312.4,366.6,17
+suburb:KINGSFORD,2016-Q1,338.7,233.2,302.2,372.2,7
+suburb:KINGSFORD,2016-Q2,342.0,234.2,304.0,369.9,14
+suburb:KINGSFORD,2016-Q3,350.2,237.4,303.9,388.4,13
+suburb:KINGSFORD,2016-Q4,382.7,258.1,349.1,414.3,17
+suburb:KINGSFORD,2017-Q1,423.3,284.5,364.3,457.2,8
+suburb:KINGSFORD,2017-Q2,388.2,260.2,356.3,417.2,11
+suburb:KINGSFORD,2017-Q3,415.7,276.4,378.1,468.6,8
+suburb:KINGSFORD,2017-Q4,399.5,263.8,352.1,441.9,12
+suburb:KINGSFORD,2018-Q1,441.0,290.4,391.4,497.9,13
+suburb:KINGSFORD,2018-Q2,419.8,275.4,379.1,466.5,9
+suburb:KINGSFORD,2018-Q3,405.9,264.8,359.5,443.8,14
+suburb:KINGSFORD,2018-Q4,369.1,239.6,300.9,434.5,7
+suburb:KINGSFORD,2019-Q1,363.5,236.2,321.8,408.2,11
+suburb:KINGSFORD,2019-Q2,377.9,244.0,342.7,409.2,12
+suburb:KINGSFORD,2019-Q3,397.8,255.5,354.8,444.0,15
+suburb:KINGSFORD,2019-Q4,417.5,266.7,368.3,458.5,19
+suburb:KINGSFORD,2020-Q1,448.5,285.8,387.0,522.1,7
+suburb:KINGSFORD,2020-Q2,400.3,261.2,355.0,453.3,12
+suburb:KINGSFORD,2020-Q3,425.4,272.6,372.7,476.7,12
+suburb:KINGSFORD,2020-Q4,422.9,268.1,373.0,458.8,18
+suburb:KINGSFORD,2021-Q1,475.1,299.9,435.8,511.8,19
+suburb:KINGSFORD,2021-Q2,503.9,315.9,443.2,555.8,12
+suburb:KINGSFORD,2021-Q3,526.7,327.8,468.0,585.5,12
+suburb:KINGSFORD,2021-Q4,510.4,314.1,448.3,573.1,10
+suburb:KINGSFORD,2022-Q1,548.9,332.1,496.4,603.7,21
+suburb:KINGSFORD,2022-Q2,527.6,314.0,461.3,588.7,11
+suburb:KINGSFORD,2022-Q3,461.1,268.2,408.9,547.4,5
+suburb:KINGSFORD,2022-Q4,535.1,305.8,482.7,588.8,2
+suburb:KINGSFORD,2023-Q1,500.0,281.8,454.7,539.2,11
+suburb:KINGSFORD,2023-Q2,528.9,295.4,482.3,574.7,8
+suburb:KINGSFORD,2023-Q3,623.8,343.6,542.4,725.0,11
+suburb:KINGSFORD,2023-Q4,541.6,297.1,476.5,601.0,13
+suburb:KINGSFORD,2024-Q1,595.6,323.7,476.3,823.7,5
+suburb:KINGSFORD,2024-Q2,568.2,305.5,482.3,671.8,11
+suburb:KINGSFORD,2024-Q3,595.4,318.6,531.9,667.9,14
+suburb:KINGSFORD,2024-Q4,555.0,297.2,450.7,645.2,7
+suburb:KINGSFORD,2025-Q1,646.5,343.4,565.1,729.8,11
+suburb:KINGSFORD,2025-Q2,578.6,305.3,502.2,651.2,11
+suburb:KINGSFORD,2025-Q3,634.0,329.7,547.4,715.4,12
+suburb:KINGSFORD,2025-Q4,629.3,325.8,526.6,737.8,9
+suburb:KINGSFORD,2026-Q1,583.8,298.0,514.3,644.4,11
+suburb:KINGSFORD,2026-Q2,567.1,287.5,493.5,646.4,8
+suburb:KINGSFORD,2026-Q3,638.3,319.8,521.1,754.7,5

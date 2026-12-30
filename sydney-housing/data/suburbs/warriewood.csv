@@ -1,0 +1,267 @@
+area_id,level,area,council,lot_band,year,sales,median_price,p25,p75,median_land_m2
+suburb:WARRIEWOOD,suburb,Warriewood,Northern Beaches,all,2001,99,570000,519000,643500,632
+suburb:WARRIEWOOD,suburb,Warriewood,Northern Beaches,all,2002,77,673500,602000,1005000,651
+suburb:WARRIEWOOD,suburb,Warriewood,Northern Beaches,all,2003,81,765000,632000,860000,594
+suburb:WARRIEWOOD,suburb,Warriewood,Northern Beaches,all,2004,110,754438,637625,850000,528
+suburb:WARRIEWOOD,suburb,Warriewood,Northern Beaches,all,2005,103,772500,679500,862500,518
+suburb:WARRIEWOOD,suburb,Warriewood,Northern Beaches,all,2006,119,750000,680000,826000,422
+suburb:WARRIEWOOD,suburb,Warriewood,Northern Beaches,all,2007,118,789500,725000,860000,428
+suburb:WARRIEWOOD,suburb,Warriewood,Northern Beaches,all,2008,48,882500,783750,942500,544
+suburb:WARRIEWOOD,suburb,Warriewood,Northern Beaches,all,2009,88,820500,740000,971250,500
+suburb:WARRIEWOOD,suburb,Warriewood,Northern Beaches,all,2010,73,960000,820000,1100000,585
+suburb:WARRIEWOOD,suburb,Warriewood,Northern Beaches,all,2011,70,920000,827250,1086250,625
+suburb:WARRIEWOOD,suburb,Warriewood,Northern Beaches,all,2012,88,865000,793750,975000,516
+suburb:WARRIEWOOD,suburb,Warriewood,Northern Beaches,all,2013,90,952500,878250,1073750,435
+suburb:WARRIEWOOD,suburb,Warriewood,Northern Beaches,all,2014,114,1142500,996250,1254250,523
+suburb:WARRIEWOOD,suburb,Warriewood,Northern Beaches,all,2015,69,1340000,1212500,1500000,457
+suburb:WARRIEWOOD,suburb,Warriewood,Northern Beaches,all,2016,131,1395000,1244000,1604250,450
+suburb:WARRIEWOOD,suburb,Warriewood,Northern Beaches,all,2017,104,1475000,1272500,1750000,449
+suburb:WARRIEWOOD,suburb,Warriewood,Northern Beaches,all,2018,92,1495000,1316250,1681250,508
+suburb:WARRIEWOOD,suburb,Warriewood,Northern Beaches,all,2019,100,1450500,1262500,1622750,420
+suburb:WARRIEWOOD,suburb,Warriewood,Northern Beaches,all,2020,88,1617500,1260000,1838500,391
+suburb:WARRIEWOOD,suburb,Warriewood,Northern Beaches,all,2021,130,2300000,2005000,2600000,384
+suburb:WARRIEWOOD,suburb,Warriewood,Northern Beaches,all,2022,63,2190000,1955000,2540000,448
+suburb:WARRIEWOOD,suburb,Warriewood,Northern Beaches,all,2023,82,2207500,1989500,2473468,471
+suburb:WARRIEWOOD,suburb,Warriewood,Northern Beaches,all,2024,91,2350000,2062500,2672500,462
+suburb:WARRIEWOOD,suburb,Warriewood,Northern Beaches,all,2025,83,2375000,2132500,2652500,400
+suburb:WARRIEWOOD,suburb,Warriewood,Northern Beaches,all,2026,58,2391500,2100000,2698750,414
+suburb:WARRIEWOOD,suburb,Warriewood,Northern Beaches,<250,2005,6,690000,686250,690000,236
+suburb:WARRIEWOOD,suburb,Warriewood,Northern Beaches,<250,2006,11,695000,658000,720500,233
+suburb:WARRIEWOOD,suburb,Warriewood,Northern Beaches,<250,2007,3,,,,
+suburb:WARRIEWOOD,suburb,Warriewood,Northern Beaches,<250,2009,2,,,,
+suburb:WARRIEWOOD,suburb,Warriewood,Northern Beaches,<250,2011,1,,,,
+suburb:WARRIEWOOD,suburb,Warriewood,Northern Beaches,<250,2012,3,,,,
+suburb:WARRIEWOOD,suburb,Warriewood,Northern Beaches,<250,2013,16,860000,850000,955000,208
+suburb:WARRIEWOOD,suburb,Warriewood,Northern Beaches,<250,2014,7,950200,696500,975000,236
+suburb:WARRIEWOOD,suburb,Warriewood,Northern Beaches,<250,2015,1,,,,
+suburb:WARRIEWOOD,suburb,Warriewood,Northern Beaches,<250,2016,15,1200000,1155000,1267500,173
+suburb:WARRIEWOOD,suburb,Warriewood,Northern Beaches,<250,2017,22,1285000,1265000,1375000,205
+suburb:WARRIEWOOD,suburb,Warriewood,Northern Beaches,<250,2018,12,1250000,1176795,1297500,212
+suburb:WARRIEWOOD,suburb,Warriewood,Northern Beaches,<250,2019,23,1275000,1205000,1312500,186
+suburb:WARRIEWOOD,suburb,Warriewood,Northern Beaches,<250,2020,8,1420000,1291500,1457750,178
+suburb:WARRIEWOOD,suburb,Warriewood,Northern Beaches,<250,2021,29,1975000,1850000,2095000,176
+suburb:WARRIEWOOD,suburb,Warriewood,Northern Beaches,<250,2022,7,1780000,1735000,2055000,171
+suburb:WARRIEWOOD,suburb,Warriewood,Northern Beaches,<250,2023,11,1825000,1760000,1878100,205
+suburb:WARRIEWOOD,suburb,Warriewood,Northern Beaches,<250,2024,18,1877500,1858750,1956250,178
+suburb:WARRIEWOOD,suburb,Warriewood,Northern Beaches,<250,2025,12,2060000,2000000,2136250,180
+suburb:WARRIEWOOD,suburb,Warriewood,Northern Beaches,<250,2026,9,2300000,2095000,2350000,190
+suburb:WARRIEWOOD,suburb,Warriewood,Northern Beaches,250-449,2001,15,530000,509500,541500,416
+suburb:WARRIEWOOD,suburb,Warriewood,Northern Beaches,250-449,2002,9,594000,585000,603000,389
+suburb:WARRIEWOOD,suburb,Warriewood,Northern Beaches,250-449,2003,6,672650,630250,708075,320
+suburb:WARRIEWOOD,suburb,Warriewood,Northern Beaches,250-449,2004,14,722938,663800,803750,362
+suburb:WARRIEWOOD,suburb,Warriewood,Northern Beaches,250-449,2005,28,722000,646625,780625,340
+suburb:WARRIEWOOD,suburb,Warriewood,Northern Beaches,250-449,2006,54,744000,686000,777750,325
+suburb:WARRIEWOOD,suburb,Warriewood,Northern Beaches,250-449,2007,61,750000,720000,807500,307
+suburb:WARRIEWOOD,suburb,Warriewood,Northern Beaches,250-449,2008,18,795000,757500,873750,373
+suburb:WARRIEWOOD,suburb,Warriewood,Northern Beaches,250-449,2009,25,770000,725000,795000,304
+suburb:WARRIEWOOD,suburb,Warriewood,Northern Beaches,250-449,2010,21,800000,765000,875000,321
+suburb:WARRIEWOOD,suburb,Warriewood,Northern Beaches,250-449,2011,11,820000,792685,843750,357
+suburb:WARRIEWOOD,suburb,Warriewood,Northern Beaches,250-449,2012,31,820000,770500,870000,312
+suburb:WARRIEWOOD,suburb,Warriewood,Northern Beaches,250-449,2013,33,912000,860000,950000,337
+suburb:WARRIEWOOD,suburb,Warriewood,Northern Beaches,250-449,2014,32,1075000,1009530,1170000,314
+suburb:WARRIEWOOD,suburb,Warriewood,Northern Beaches,250-449,2015,30,1213750,1171250,1255250,312
+suburb:WARRIEWOOD,suburb,Warriewood,Northern Beaches,250-449,2016,33,1425000,1315000,1550000,369
+suburb:WARRIEWOOD,suburb,Warriewood,Northern Beaches,250-449,2017,23,1510000,1415500,1703000,340
+suburb:WARRIEWOOD,suburb,Warriewood,Northern Beaches,250-449,2018,21,1367000,1285000,1515000,332
+suburb:WARRIEWOOD,suburb,Warriewood,Northern Beaches,250-449,2019,30,1467500,1319750,1573750,323
+suburb:WARRIEWOOD,suburb,Warriewood,Northern Beaches,250-449,2020,42,1350000,1165000,1648000,332
+suburb:WARRIEWOOD,suburb,Warriewood,Northern Beaches,250-449,2021,40,2186250,1902750,2362500,313
+suburb:WARRIEWOOD,suburb,Warriewood,Northern Beaches,250-449,2022,25,2125000,1960000,2323000,342
+suburb:WARRIEWOOD,suburb,Warriewood,Northern Beaches,250-449,2023,27,2200000,1990000,2350000,324
+suburb:WARRIEWOOD,suburb,Warriewood,Northern Beaches,250-449,2024,23,2290000,2110000,2415500,324
+suburb:WARRIEWOOD,suburb,Warriewood,Northern Beaches,250-449,2025,38,2355000,2160000,2542000,341
+suburb:WARRIEWOOD,suburb,Warriewood,Northern Beaches,250-449,2026,23,2225000,2020000,2505750,329
+suburb:WARRIEWOOD,suburb,Warriewood,Northern Beaches,450-699,2001,48,567500,501250,621250,582
+suburb:WARRIEWOOD,suburb,Warriewood,Northern Beaches,450-699,2002,39,648000,577000,733750,587
+suburb:WARRIEWOOD,suburb,Warriewood,Northern Beaches,450-699,2003,43,815000,682500,862500,563
+suburb:WARRIEWOOD,suburb,Warriewood,Northern Beaches,450-699,2004,43,830000,707500,918500,530
+suburb:WARRIEWOOD,suburb,Warriewood,Northern Beaches,450-699,2005,33,840000,780000,900000,582
+suburb:WARRIEWOOD,suburb,Warriewood,Northern Beaches,450-699,2006,39,810000,684500,897500,562
+suburb:WARRIEWOOD,suburb,Warriewood,Northern Beaches,450-699,2007,40,857500,752500,937125,562
+suburb:WARRIEWOOD,suburb,Warriewood,Northern Beaches,450-699,2008,21,920000,795000,1005000,594
+suburb:WARRIEWOOD,suburb,Warriewood,Northern Beaches,450-699,2009,44,920000,800531,981875,534
+suburb:WARRIEWOOD,suburb,Warriewood,Northern Beaches,450-699,2010,33,995000,950000,1100000,594
+suburb:WARRIEWOOD,suburb,Warriewood,Northern Beaches,450-699,2011,43,1010000,865000,1110000,620
+suburb:WARRIEWOOD,suburb,Warriewood,Northern Beaches,450-699,2012,38,958000,851750,1080750,598
+suburb:WARRIEWOOD,suburb,Warriewood,Northern Beaches,450-699,2013,31,1075000,982500,1122500,582
+suburb:WARRIEWOOD,suburb,Warriewood,Northern Beaches,450-699,2014,55,1180000,1002500,1260000,562
+suburb:WARRIEWOOD,suburb,Warriewood,Northern Beaches,450-699,2015,27,1480000,1391000,1555000,586
+suburb:WARRIEWOOD,suburb,Warriewood,Northern Beaches,450-699,2016,33,1606500,1530000,1740000,550
+suburb:WARRIEWOOD,suburb,Warriewood,Northern Beaches,450-699,2017,28,1737500,1537500,1900250,587
+suburb:WARRIEWOOD,suburb,Warriewood,Northern Beaches,450-699,2018,39,1630000,1495000,1802500,588
+suburb:WARRIEWOOD,suburb,Warriewood,Northern Beaches,450-699,2019,33,1600000,1520000,1750000,577
+suburb:WARRIEWOOD,suburb,Warriewood,Northern Beaches,450-699,2020,27,1833000,1697500,2076250,632
+suburb:WARRIEWOOD,suburb,Warriewood,Northern Beaches,450-699,2021,40,2600000,2322500,2762500,567
+suburb:WARRIEWOOD,suburb,Warriewood,Northern Beaches,450-699,2022,19,2400000,2117500,2540000,537
+suburb:WARRIEWOOD,suburb,Warriewood,Northern Beaches,450-699,2023,29,2375000,2200000,2650000,545
+suburb:WARRIEWOOD,suburb,Warriewood,Northern Beaches,450-699,2024,39,2560000,2365000,2715750,600
+suburb:WARRIEWOOD,suburb,Warriewood,Northern Beaches,450-699,2025,21,2467000,2350000,2700000,545
+suburb:WARRIEWOOD,suburb,Warriewood,Northern Beaches,450-699,2026,12,2512500,2275000,2673750,636
+suburb:WARRIEWOOD,suburb,Warriewood,Northern Beaches,700-999,2001,20,595000,502500,628750,799
+suburb:WARRIEWOOD,suburb,Warriewood,Northern Beaches,700-999,2002,14,750000,652500,1113750,781
+suburb:WARRIEWOOD,suburb,Warriewood,Northern Beaches,700-999,2003,8,1090750,691250,1565000,797
+suburb:WARRIEWOOD,suburb,Warriewood,Northern Beaches,700-999,2004,6,1000000,820000,1022500,763
+suburb:WARRIEWOOD,suburb,Warriewood,Northern Beaches,700-999,2005,14,852500,762000,981250,802
+suburb:WARRIEWOOD,suburb,Warriewood,Northern Beaches,700-999,2006,12,815000,713750,1015000,797
+suburb:WARRIEWOOD,suburb,Warriewood,Northern Beaches,700-999,2007,10,820000,707500,1000000,752
+suburb:WARRIEWOOD,suburb,Warriewood,Northern Beaches,700-999,2008,7,922500,802500,1182500,803
+suburb:WARRIEWOOD,suburb,Warriewood,Northern Beaches,700-999,2009,14,810000,773925,925000,752
+suburb:WARRIEWOOD,suburb,Warriewood,Northern Beaches,700-999,2010,16,1082500,862750,1408750,776
+suburb:WARRIEWOOD,suburb,Warriewood,Northern Beaches,700-999,2011,12,891750,858750,911250,730
+suburb:WARRIEWOOD,suburb,Warriewood,Northern Beaches,700-999,2012,14,864500,751250,926250,790
+suburb:WARRIEWOOD,suburb,Warriewood,Northern Beaches,700-999,2013,9,1080000,1050000,1285000,727
+suburb:WARRIEWOOD,suburb,Warriewood,Northern Beaches,700-999,2014,17,1280000,1125000,1367000,787
+suburb:WARRIEWOOD,suburb,Warriewood,Northern Beaches,700-999,2015,8,1411000,1296250,1752500,759
+suburb:WARRIEWOOD,suburb,Warriewood,Northern Beaches,700-999,2016,14,1400000,1312500,1787875,869
+suburb:WARRIEWOOD,suburb,Warriewood,Northern Beaches,700-999,2017,12,1642500,1540000,1905000,746
+suburb:WARRIEWOOD,suburb,Warriewood,Northern Beaches,700-999,2018,9,1600000,1500000,1665000,765
+suburb:WARRIEWOOD,suburb,Warriewood,Northern Beaches,700-999,2019,11,1600000,1267500,1850000,797
+suburb:WARRIEWOOD,suburb,Warriewood,Northern Beaches,700-999,2020,11,2050000,1722500,2337500,778
+suburb:WARRIEWOOD,suburb,Warriewood,Northern Beaches,700-999,2021,14,2337250,2080500,2767500,732
+suburb:WARRIEWOOD,suburb,Warriewood,Northern Beaches,700-999,2022,7,2190000,1900000,2687500,835
+suburb:WARRIEWOOD,suburb,Warriewood,Northern Beaches,700-999,2023,14,2240000,2157500,2542500,749
+suburb:WARRIEWOOD,suburb,Warriewood,Northern Beaches,700-999,2024,11,2750000,2482500,3037500,740
+suburb:WARRIEWOOD,suburb,Warriewood,Northern Beaches,700-999,2025,9,2740000,2400000,3100000,771
+suburb:WARRIEWOOD,suburb,Warriewood,Northern Beaches,700-999,2026,12,2887500,2645000,3590000,810
+suburb:WARRIEWOOD,suburb,Warriewood,Northern Beaches,1000-3999,2001,1,,,,
+suburb:WARRIEWOOD,suburb,Warriewood,Northern Beaches,1000-3999,2002,1,,,,
+suburb:WARRIEWOOD,suburb,Warriewood,Northern Beaches,1000-3999,2003,1,,,,
+suburb:WARRIEWOOD,suburb,Warriewood,Northern Beaches,1000-3999,2004,2,,,,
+suburb:WARRIEWOOD,suburb,Warriewood,Northern Beaches,1000-3999,2007,1,,,,
+suburb:WARRIEWOOD,suburb,Warriewood,Northern Beaches,1000-3999,2010,1,,,,
+suburb:WARRIEWOOD,suburb,Warriewood,Northern Beaches,1000-3999,2011,2,,,,
+suburb:WARRIEWOOD,suburb,Warriewood,Northern Beaches,1000-3999,2012,2,,,,
+suburb:WARRIEWOOD,suburb,Warriewood,Northern Beaches,1000-3999,2013,1,,,,
+suburb:WARRIEWOOD,suburb,Warriewood,Northern Beaches,1000-3999,2014,3,,,,
+suburb:WARRIEWOOD,suburb,Warriewood,Northern Beaches,1000-3999,2016,4,,,,
+suburb:WARRIEWOOD,suburb,Warriewood,Northern Beaches,1000-3999,2017,2,,,,
+suburb:WARRIEWOOD,suburb,Warriewood,Northern Beaches,1000-3999,2018,2,,,,
+suburb:WARRIEWOOD,suburb,Warriewood,Northern Beaches,1000-3999,2019,1,,,,
+suburb:WARRIEWOOD,suburb,Warriewood,Northern Beaches,1000-3999,2021,3,,,,
+suburb:WARRIEWOOD,suburb,Warriewood,Northern Beaches,1000-3999,2022,2,,,,
+suburb:WARRIEWOOD,suburb,Warriewood,Northern Beaches,1000-3999,2023,1,,,,
+suburb:WARRIEWOOD,suburb,Warriewood,Northern Beaches,1000-3999,2025,1,,,,
+suburb:WARRIEWOOD,suburb,Warriewood,Northern Beaches,1000-3999,2026,2,,,,
+suburb:WARRIEWOOD,suburb,Warriewood,Northern Beaches,4000+,2001,9,1889910,944955,2834865,8498
+suburb:WARRIEWOOD,suburb,Warriewood,Northern Beaches,4000+,2002,11,3200000,2043298,3787500,13320
+suburb:WARRIEWOOD,suburb,Warriewood,Northern Beaches,4000+,2003,3,,,,
+suburb:WARRIEWOOD,suburb,Warriewood,Northern Beaches,4000+,2004,4,,,,
+suburb:WARRIEWOOD,suburb,Warriewood,Northern Beaches,4000+,2005,2,,,,
+suburb:WARRIEWOOD,suburb,Warriewood,Northern Beaches,4000+,2006,2,,,,
+suburb:WARRIEWOOD,suburb,Warriewood,Northern Beaches,4000+,2007,3,,,,
+suburb:WARRIEWOOD,suburb,Warriewood,Northern Beaches,4000+,2008,2,,,,
+suburb:WARRIEWOOD,suburb,Warriewood,Northern Beaches,4000+,2009,3,,,,
+suburb:WARRIEWOOD,suburb,Warriewood,Northern Beaches,4000+,2010,2,,,,
+suburb:WARRIEWOOD,suburb,Warriewood,Northern Beaches,4000+,2011,1,,,,
+suburb:WARRIEWOOD,suburb,Warriewood,Northern Beaches,4000+,2015,3,,,,
+suburb:WARRIEWOOD,suburb,Warriewood,Northern Beaches,4000+,2016,4,,,,
+suburb:WARRIEWOOD,suburb,Warriewood,Northern Beaches,4000+,2017,1,,,,
+suburb:WARRIEWOOD,suburb,Warriewood,Northern Beaches,4000+,2018,2,,,,
+suburb:WARRIEWOOD,suburb,Warriewood,Northern Beaches,4000+,2021,4,,,,
+suburb:WARRIEWOOD,suburb,Warriewood,Northern Beaches,4000+,2022,3,,,,
+suburb:WARRIEWOOD,suburb,Warriewood,Northern Beaches,4000+,2025,2,,,,
+
+area_id,quarter,index_nominal,index_real,lo95,hi95,pairs
+suburb:WARRIEWOOD,2001-Q1,100.0,100.0,100.0,100.0,10
+suburb:WARRIEWOOD,2001-Q2,99.2,98.4,89.9,108.7,17
+suburb:WARRIEWOOD,2001-Q3,107.3,106.2,97.5,118.7,14
+suburb:WARRIEWOOD,2001-Q4,108.1,106.0,99.0,120.8,11
+suburb:WARRIEWOOD,2002-Q1,112.9,109.7,100.5,124.7,18
+suburb:WARRIEWOOD,2002-Q2,121.2,117.0,108.2,137.2,13
+suburb:WARRIEWOOD,2002-Q3,120.3,115.5,102.9,135.6,13
+suburb:WARRIEWOOD,2002-Q4,142.1,135.6,126.9,155.3,3
+suburb:WARRIEWOOD,2003-Q1,139.1,131.2,127.8,159.7,7
+suburb:WARRIEWOOD,2003-Q2,134.9,127.1,118.6,150.1,10
+suburb:WARRIEWOOD,2003-Q3,142.6,134.1,121.9,160.1,15
+suburb:WARRIEWOOD,2003-Q4,144.0,134.4,131.5,157.6,26
+suburb:WARRIEWOOD,2004-Q1,147.8,136.6,133.1,165.4,12
+suburb:WARRIEWOOD,2004-Q2,146.8,135.2,132.9,164.2,16
+suburb:WARRIEWOOD,2004-Q3,149.6,137.1,134.8,163.5,16
+suburb:WARRIEWOOD,2004-Q4,144.0,130.9,131.0,157.3,28
+suburb:WARRIEWOOD,2005-Q1,138.1,124.9,124.7,152.0,14
+suburb:WARRIEWOOD,2005-Q2,141.1,126.9,129.2,155.4,22
+suburb:WARRIEWOOD,2005-Q3,143.9,128.2,131.9,159.5,18
+suburb:WARRIEWOOD,2005-Q4,151.3,134.3,138.1,165.0,23
+suburb:WARRIEWOOD,2006-Q1,139.9,123.1,124.1,156.4,15
+suburb:WARRIEWOOD,2006-Q2,149.1,129.2,136.1,163.4,24
+suburb:WARRIEWOOD,2006-Q3,145.1,124.5,134.2,157.5,31
+suburb:WARRIEWOOD,2006-Q4,146.6,126.0,131.9,162.8,19
+suburb:WARRIEWOOD,2007-Q1,152.1,130.9,140.4,164.1,17
+suburb:WARRIEWOOD,2007-Q2,150.7,128.3,139.4,163.3,37
+suburb:WARRIEWOOD,2007-Q3,159.0,134.7,145.9,173.3,14
+suburb:WARRIEWOOD,2007-Q4,158.0,132.8,143.5,171.5,17
+suburb:WARRIEWOOD,2008-Q1,165.5,137.2,149.5,182.1,6
+suburb:WARRIEWOOD,2008-Q2,166.0,135.5,152.1,181.7,21
+suburb:WARRIEWOOD,2008-Q3,167.0,134.9,150.0,185.6,10
+suburb:WARRIEWOOD,2008-Q4,147.5,119.4,127.5,168.7,6
+suburb:WARRIEWOOD,2009-Q1,158.3,128.0,143.3,176.1,8
+suburb:WARRIEWOOD,2009-Q2,161.6,130.2,146.7,179.8,18
+suburb:WARRIEWOOD,2009-Q3,162.1,129.2,149.6,176.1,19
+suburb:WARRIEWOOD,2009-Q4,168.3,133.3,153.7,182.4,24
+suburb:WARRIEWOOD,2010-Q1,172.8,135.8,158.3,187.0,22
+suburb:WARRIEWOOD,2010-Q2,178.6,139.8,163.7,195.9,20
+suburb:WARRIEWOOD,2010-Q3,164.2,127.5,150.5,180.2,19
+suburb:WARRIEWOOD,2010-Q4,183.0,141.6,159.6,201.2,11
+suburb:WARRIEWOOD,2011-Q1,178.8,136.2,159.8,196.6,15
+suburb:WARRIEWOOD,2011-Q2,178.4,134.6,162.5,194.8,23
+suburb:WARRIEWOOD,2011-Q3,178.0,133.4,164.5,195.6,12
+suburb:WARRIEWOOD,2011-Q4,178.5,133.8,163.9,198.5,15
+suburb:WARRIEWOOD,2012-Q1,174.9,131.0,160.0,190.5,24
+suburb:WARRIEWOOD,2012-Q2,165.3,123.1,152.4,180.4,27
+suburb:WARRIEWOOD,2012-Q3,162.4,118.9,148.0,179.1,20
+suburb:WARRIEWOOD,2012-Q4,169.0,123.6,153.4,182.2,18
+suburb:WARRIEWOOD,2013-Q1,168.6,122.9,152.4,183.9,11
+suburb:WARRIEWOOD,2013-Q2,179.3,130.1,165.4,193.9,23
+suburb:WARRIEWOOD,2013-Q3,189.7,136.0,174.8,206.3,20
+suburb:WARRIEWOOD,2013-Q4,196.5,140.1,181.5,213.8,24
+suburb:WARRIEWOOD,2014-Q1,196.6,139.2,179.5,211.0,39
+suburb:WARRIEWOOD,2014-Q2,207.4,146.4,191.0,225.1,28
+suburb:WARRIEWOOD,2014-Q3,205.2,144.0,187.9,227.5,19
+suburb:WARRIEWOOD,2014-Q4,223.0,156.2,201.9,240.4,29
+suburb:WARRIEWOOD,2015-Q1,232.4,162.0,213.4,251.1,14
+suburb:WARRIEWOOD,2015-Q2,237.9,164.3,213.7,257.5,18
+suburb:WARRIEWOOD,2015-Q3,252.8,174.2,232.1,276.0,14
+suburb:WARRIEWOOD,2015-Q4,249.8,171.6,223.8,272.8,17
+suburb:WARRIEWOOD,2016-Q1,241.7,166.4,213.4,274.9,17
+suburb:WARRIEWOOD,2016-Q2,281.9,193.0,258.5,304.7,25
+suburb:WARRIEWOOD,2016-Q3,286.5,194.2,260.9,312.6,22
+suburb:WARRIEWOOD,2016-Q4,276.2,186.2,251.8,299.1,41
+suburb:WARRIEWOOD,2017-Q1,290.2,195.0,263.5,315.7,20
+suburb:WARRIEWOOD,2017-Q2,316.6,212.2,290.3,348.4,20
+suburb:WARRIEWOOD,2017-Q3,316.4,210.4,288.1,345.4,11
+suburb:WARRIEWOOD,2017-Q4,330.6,218.4,301.5,362.1,19
+suburb:WARRIEWOOD,2018-Q1,312.2,205.6,282.3,348.6,22
+suburb:WARRIEWOOD,2018-Q2,296.0,194.2,268.8,320.6,18
+suburb:WARRIEWOOD,2018-Q3,298.4,194.7,271.9,327.8,17
+suburb:WARRIEWOOD,2018-Q4,291.6,189.3,268.4,320.8,24
+suburb:WARRIEWOOD,2019-Q1,283.1,183.9,256.0,309.1,16
+suburb:WARRIEWOOD,2019-Q2,278.4,179.8,254.3,306.0,12
+suburb:WARRIEWOOD,2019-Q3,312.8,200.9,289.2,344.2,23
+suburb:WARRIEWOOD,2019-Q4,308.3,196.9,282.4,335.3,23
+suburb:WARRIEWOOD,2020-Q1,313.4,199.7,260.2,365.2,7
+suburb:WARRIEWOOD,2020-Q2,328.0,214.0,293.4,365.3,13
+suburb:WARRIEWOOD,2020-Q3,343.1,219.8,304.8,381.9,17
+suburb:WARRIEWOOD,2020-Q4,340.9,216.1,308.5,369.8,21
+suburb:WARRIEWOOD,2021-Q1,395.2,249.4,356.5,434.4,23
+suburb:WARRIEWOOD,2021-Q2,443.9,278.2,406.0,485.5,25
+suburb:WARRIEWOOD,2021-Q3,442.4,275.4,404.0,482.7,33
+suburb:WARRIEWOOD,2021-Q4,470.0,289.2,432.9,506.6,17
+suburb:WARRIEWOOD,2022-Q1,488.5,295.6,431.6,558.9,7
+suburb:WARRIEWOOD,2022-Q2,437.7,260.5,389.8,485.4,12
+suburb:WARRIEWOOD,2022-Q3,426.3,247.9,379.6,479.7,14
+suburb:WARRIEWOOD,2022-Q4,421.8,241.0,364.8,487.8,7
+suburb:WARRIEWOOD,2023-Q1,411.5,232.0,374.0,460.4,16
+suburb:WARRIEWOOD,2023-Q2,419.2,234.2,382.5,456.7,15
+suburb:WARRIEWOOD,2023-Q3,446.0,245.7,407.9,490.6,14
+suburb:WARRIEWOOD,2023-Q4,444.2,243.6,399.0,487.5,15
+suburb:WARRIEWOOD,2024-Q1,471.4,256.2,420.3,527.0,15
+suburb:WARRIEWOOD,2024-Q2,458.6,246.6,420.4,492.4,11
+suburb:WARRIEWOOD,2024-Q3,459.1,245.7,421.2,501.4,19
+suburb:WARRIEWOOD,2024-Q4,468.7,251.0,416.2,515.8,14
+suburb:WARRIEWOOD,2025-Q1,477.4,253.6,428.9,524.5,16
+suburb:WARRIEWOOD,2025-Q2,453.9,239.5,417.1,490.9,10
+suburb:WARRIEWOOD,2025-Q3,500.0,260.0,454.7,557.4,14
+suburb:WARRIEWOOD,2025-Q4,472.0,244.3,433.1,528.7,19
+suburb:WARRIEWOOD,2026-Q1,512.2,261.4,461.4,558.0,15
+suburb:WARRIEWOOD,2026-Q2,498.9,252.9,445.3,558.8,7
+suburb:WARRIEWOOD,2026-Q3,417.7,209.3,365.4,479.2,8

@@ -1,0 +1,238 @@
+area_id,level,area,council,lot_band,year,sales,median_price,p25,p75,median_land_m2
+suburb:NARRAWEENA,suburb,Narraweena,Northern Beaches,all,2001,46,472500,441375,547750,556
+suburb:NARRAWEENA,suburb,Narraweena,Northern Beaches,all,2002,47,555000,515750,628250,575
+suburb:NARRAWEENA,suburb,Narraweena,Northern Beaches,all,2003,54,679100,631477,729250,575
+suburb:NARRAWEENA,suburb,Narraweena,Northern Beaches,all,2004,42,682732,640625,760000,588
+suburb:NARRAWEENA,suburb,Narraweena,Northern Beaches,all,2005,44,655000,624375,691812,563
+suburb:NARRAWEENA,suburb,Narraweena,Northern Beaches,all,2006,53,665000,615000,717500,569
+suburb:NARRAWEENA,suburb,Narraweena,Northern Beaches,all,2007,69,720000,640000,785000,572
+suburb:NARRAWEENA,suburb,Narraweena,Northern Beaches,all,2008,59,740000,674250,782500,582
+suburb:NARRAWEENA,suburb,Narraweena,Northern Beaches,all,2009,77,735000,685000,820000,624
+suburb:NARRAWEENA,suburb,Narraweena,Northern Beaches,all,2010,80,814250,765050,883833,594
+suburb:NARRAWEENA,suburb,Narraweena,Northern Beaches,all,2011,51,820000,732686,882000,594
+suburb:NARRAWEENA,suburb,Narraweena,Northern Beaches,all,2012,64,801250,733000,871249,566
+suburb:NARRAWEENA,suburb,Narraweena,Northern Beaches,all,2013,65,890000,830000,962000,588
+suburb:NARRAWEENA,suburb,Narraweena,Northern Beaches,all,2014,77,1000000,910000,1198000,613
+suburb:NARRAWEENA,suburb,Narraweena,Northern Beaches,all,2015,58,1283500,1177750,1429250,628
+suburb:NARRAWEENA,suburb,Narraweena,Northern Beaches,all,2016,48,1405500,1324000,1563750,604
+suburb:NARRAWEENA,suburb,Narraweena,Northern Beaches,all,2017,71,1560000,1405000,1719000,582
+suburb:NARRAWEENA,suburb,Narraweena,Northern Beaches,all,2018,49,1400000,1280000,1582500,582
+suburb:NARRAWEENA,suburb,Narraweena,Northern Beaches,all,2019,69,1400000,1220000,1585000,582
+suburb:NARRAWEENA,suburb,Narraweena,Northern Beaches,all,2020,47,1600000,1447500,1877500,604
+suburb:NARRAWEENA,suburb,Narraweena,Northern Beaches,all,2021,62,2302500,2000000,2565000,569
+suburb:NARRAWEENA,suburb,Narraweena,Northern Beaches,all,2022,47,2050000,1752500,2437500,582
+suburb:NARRAWEENA,suburb,Narraweena,Northern Beaches,all,2023,38,2101000,1867500,2385500,558
+suburb:NARRAWEENA,suburb,Narraweena,Northern Beaches,all,2024,43,2205000,1982500,2500000,564
+suburb:NARRAWEENA,suburb,Narraweena,Northern Beaches,all,2025,46,2517500,2300000,2850000,591
+suburb:NARRAWEENA,suburb,Narraweena,Northern Beaches,all,2026,34,2147500,1831250,2600000,566
+suburb:NARRAWEENA,suburb,Narraweena,Northern Beaches,<250,2002,3,,,,
+suburb:NARRAWEENA,suburb,Narraweena,Northern Beaches,<250,2009,2,,,,
+suburb:NARRAWEENA,suburb,Narraweena,Northern Beaches,<250,2010,2,,,,
+suburb:NARRAWEENA,suburb,Narraweena,Northern Beaches,<250,2012,1,,,,
+suburb:NARRAWEENA,suburb,Narraweena,Northern Beaches,<250,2016,1,,,,
+suburb:NARRAWEENA,suburb,Narraweena,Northern Beaches,<250,2017,1,,,,
+suburb:NARRAWEENA,suburb,Narraweena,Northern Beaches,<250,2023,1,,,,
+suburb:NARRAWEENA,suburb,Narraweena,Northern Beaches,<250,2024,1,,,,
+suburb:NARRAWEENA,suburb,Narraweena,Northern Beaches,250-449,2001,5,464550,432500,555000,360
+suburb:NARRAWEENA,suburb,Narraweena,Northern Beaches,250-449,2002,4,,,,
+suburb:NARRAWEENA,suburb,Narraweena,Northern Beaches,250-449,2003,6,589500,559750,599375,323
+suburb:NARRAWEENA,suburb,Narraweena,Northern Beaches,250-449,2004,2,,,,
+suburb:NARRAWEENA,suburb,Narraweena,Northern Beaches,250-449,2005,3,,,,
+suburb:NARRAWEENA,suburb,Narraweena,Northern Beaches,250-449,2006,2,,,,
+suburb:NARRAWEENA,suburb,Narraweena,Northern Beaches,250-449,2007,5,605000,599000,645000,364
+suburb:NARRAWEENA,suburb,Narraweena,Northern Beaches,250-449,2008,7,653000,644000,752500,315
+suburb:NARRAWEENA,suburb,Narraweena,Northern Beaches,250-449,2009,3,,,,
+suburb:NARRAWEENA,suburb,Narraweena,Northern Beaches,250-449,2010,7,770000,757534,862500,364
+suburb:NARRAWEENA,suburb,Narraweena,Northern Beaches,250-449,2011,3,,,,
+suburb:NARRAWEENA,suburb,Narraweena,Northern Beaches,250-449,2012,11,775000,696900,837500,402
+suburb:NARRAWEENA,suburb,Narraweena,Northern Beaches,250-449,2013,4,,,,
+suburb:NARRAWEENA,suburb,Narraweena,Northern Beaches,250-449,2014,6,927500,892500,996250,405
+suburb:NARRAWEENA,suburb,Narraweena,Northern Beaches,250-449,2015,4,,,,
+suburb:NARRAWEENA,suburb,Narraweena,Northern Beaches,250-449,2016,3,,,,
+suburb:NARRAWEENA,suburb,Narraweena,Northern Beaches,250-449,2017,6,1400000,1332500,1696250,377
+suburb:NARRAWEENA,suburb,Narraweena,Northern Beaches,250-449,2018,4,,,,
+suburb:NARRAWEENA,suburb,Narraweena,Northern Beaches,250-449,2019,7,1330000,1230000,1362500,379
+suburb:NARRAWEENA,suburb,Narraweena,Northern Beaches,250-449,2020,3,,,,
+suburb:NARRAWEENA,suburb,Narraweena,Northern Beaches,250-449,2021,9,1900000,1795000,2000000,318
+suburb:NARRAWEENA,suburb,Narraweena,Northern Beaches,250-449,2022,3,,,,
+suburb:NARRAWEENA,suburb,Narraweena,Northern Beaches,250-449,2023,3,,,,
+suburb:NARRAWEENA,suburb,Narraweena,Northern Beaches,250-449,2024,3,,,,
+suburb:NARRAWEENA,suburb,Narraweena,Northern Beaches,250-449,2025,2,,,,
+suburb:NARRAWEENA,suburb,Narraweena,Northern Beaches,250-449,2026,4,,,,
+suburb:NARRAWEENA,suburb,Narraweena,Northern Beaches,450-699,2001,22,465000,419500,495000,556
+suburb:NARRAWEENA,suburb,Narraweena,Northern Beaches,450-699,2002,12,545000,524250,671250,587
+suburb:NARRAWEENA,suburb,Narraweena,Northern Beaches,450-699,2003,21,678200,635000,708000,569
+suburb:NARRAWEENA,suburb,Narraweena,Northern Beaches,450-699,2004,20,646250,624250,706000,585
+suburb:NARRAWEENA,suburb,Narraweena,Northern Beaches,450-699,2005,27,650000,623750,670500,563
+suburb:NARRAWEENA,suburb,Narraweena,Northern Beaches,450-699,2006,45,665000,615000,697000,563
+suburb:NARRAWEENA,suburb,Narraweena,Northern Beaches,450-699,2007,48,720000,647500,781250,558
+suburb:NARRAWEENA,suburb,Narraweena,Northern Beaches,450-699,2008,40,727500,675625,757500,575
+suburb:NARRAWEENA,suburb,Narraweena,Northern Beaches,450-699,2009,47,725000,682500,817500,575
+suburb:NARRAWEENA,suburb,Narraweena,Northern Beaches,450-699,2010,56,805000,758625,877412,587
+suburb:NARRAWEENA,suburb,Narraweena,Northern Beaches,450-699,2011,45,820000,740000,880000,594
+suburb:NARRAWEENA,suburb,Narraweena,Northern Beaches,450-699,2012,45,815000,750000,875000,569
+suburb:NARRAWEENA,suburb,Narraweena,Northern Beaches,450-699,2013,51,900050,827878,955000,575
+suburb:NARRAWEENA,suburb,Narraweena,Northern Beaches,450-699,2014,53,1055000,924000,1205000,592
+suburb:NARRAWEENA,suburb,Narraweena,Northern Beaches,450-699,2015,40,1301000,1200000,1406750,588
+suburb:NARRAWEENA,suburb,Narraweena,Northern Beaches,450-699,2016,35,1411000,1332500,1555000,575
+suburb:NARRAWEENA,suburb,Narraweena,Northern Beaches,450-699,2017,54,1542500,1414250,1707500,581
+suburb:NARRAWEENA,suburb,Narraweena,Northern Beaches,450-699,2018,36,1365000,1273750,1586875,572
+suburb:NARRAWEENA,suburb,Narraweena,Northern Beaches,450-699,2019,52,1417500,1217500,1588750,578
+suburb:NARRAWEENA,suburb,Narraweena,Northern Beaches,450-699,2020,34,1609400,1488750,1897500,585
+suburb:NARRAWEENA,suburb,Narraweena,Northern Beaches,450-699,2021,46,2332500,2100000,2565000,572
+suburb:NARRAWEENA,suburb,Narraweena,Northern Beaches,450-699,2022,37,2120000,1825000,2460000,569
+suburb:NARRAWEENA,suburb,Narraweena,Northern Beaches,450-699,2023,30,2175000,1875825,2472500,558
+suburb:NARRAWEENA,suburb,Narraweena,Northern Beaches,450-699,2024,32,2205000,1986250,2506750,563
+suburb:NARRAWEENA,suburb,Narraweena,Northern Beaches,450-699,2025,36,2507500,2295250,2860000,575
+suburb:NARRAWEENA,suburb,Narraweena,Northern Beaches,450-699,2026,21,2145000,1800000,2600000,558
+suburb:NARRAWEENA,suburb,Narraweena,Northern Beaches,700-999,2001,3,,,,
+suburb:NARRAWEENA,suburb,Narraweena,Northern Beaches,700-999,2002,4,,,,
+suburb:NARRAWEENA,suburb,Narraweena,Northern Beaches,700-999,2003,7,758000,650000,845000,854
+suburb:NARRAWEENA,suburb,Narraweena,Northern Beaches,700-999,2004,4,,,,
+suburb:NARRAWEENA,suburb,Narraweena,Northern Beaches,700-999,2005,3,,,,
+suburb:NARRAWEENA,suburb,Narraweena,Northern Beaches,700-999,2006,5,772500,565000,800000,778
+suburb:NARRAWEENA,suburb,Narraweena,Northern Beaches,700-999,2007,10,752000,681250,818000,793
+suburb:NARRAWEENA,suburb,Narraweena,Northern Beaches,700-999,2008,8,762500,751750,905000,749
+suburb:NARRAWEENA,suburb,Narraweena,Northern Beaches,700-999,2009,21,755129,731000,806000,780
+suburb:NARRAWEENA,suburb,Narraweena,Northern Beaches,700-999,2010,10,892500,833750,950000,794
+suburb:NARRAWEENA,suburb,Narraweena,Northern Beaches,700-999,2011,3,,,,
+suburb:NARRAWEENA,suburb,Narraweena,Northern Beaches,700-999,2012,7,833500,752000,883750,836
+suburb:NARRAWEENA,suburb,Narraweena,Northern Beaches,700-999,2013,9,905000,885000,1006000,777
+suburb:NARRAWEENA,suburb,Narraweena,Northern Beaches,700-999,2014,17,960000,929000,1120000,759
+suburb:NARRAWEENA,suburb,Narraweena,Northern Beaches,700-999,2015,13,1335000,1200000,1455000,771
+suburb:NARRAWEENA,suburb,Narraweena,Northern Beaches,700-999,2016,8,1450500,1347250,1641000,762
+suburb:NARRAWEENA,suburb,Narraweena,Northern Beaches,700-999,2017,8,1677500,1601250,1746250,773
+suburb:NARRAWEENA,suburb,Narraweena,Northern Beaches,700-999,2018,6,1367500,1258750,1720000,773
+suburb:NARRAWEENA,suburb,Narraweena,Northern Beaches,700-999,2019,9,1420000,1290000,1635000,771
+suburb:NARRAWEENA,suburb,Narraweena,Northern Beaches,700-999,2020,8,1750000,1373062,1862500,765
+suburb:NARRAWEENA,suburb,Narraweena,Northern Beaches,700-999,2021,6,2560000,2232500,2692500,840
+suburb:NARRAWEENA,suburb,Narraweena,Northern Beaches,700-999,2022,5,1840000,1705000,2860000,740
+suburb:NARRAWEENA,suburb,Narraweena,Northern Beaches,700-999,2023,4,,,,
+suburb:NARRAWEENA,suburb,Narraweena,Northern Beaches,700-999,2024,6,2357500,2225000,2845416,775
+suburb:NARRAWEENA,suburb,Narraweena,Northern Beaches,700-999,2025,7,2650000,2411000,2775000,819
+suburb:NARRAWEENA,suburb,Narraweena,Northern Beaches,700-999,2026,8,2475870,2185250,2812500,717
+suburb:NARRAWEENA,suburb,Narraweena,Northern Beaches,1000-3999,2001,2,,,,
+suburb:NARRAWEENA,suburb,Narraweena,Northern Beaches,1000-3999,2003,5,900000,900000,1000000,1511
+suburb:NARRAWEENA,suburb,Narraweena,Northern Beaches,1000-3999,2005,1,,,,
+suburb:NARRAWEENA,suburb,Narraweena,Northern Beaches,1000-3999,2006,1,,,,
+suburb:NARRAWEENA,suburb,Narraweena,Northern Beaches,1000-3999,2007,4,,,,
+suburb:NARRAWEENA,suburb,Narraweena,Northern Beaches,1000-3999,2008,2,,,,
+suburb:NARRAWEENA,suburb,Narraweena,Northern Beaches,1000-3999,2009,1,,,,
+suburb:NARRAWEENA,suburb,Narraweena,Northern Beaches,1000-3999,2010,2,,,,
+suburb:NARRAWEENA,suburb,Narraweena,Northern Beaches,1000-3999,2013,1,,,,
+suburb:NARRAWEENA,suburb,Narraweena,Northern Beaches,1000-3999,2015,1,,,,
+suburb:NARRAWEENA,suburb,Narraweena,Northern Beaches,1000-3999,2016,1,,,,
+suburb:NARRAWEENA,suburb,Narraweena,Northern Beaches,1000-3999,2017,2,,,,
+suburb:NARRAWEENA,suburb,Narraweena,Northern Beaches,1000-3999,2018,3,,,,
+suburb:NARRAWEENA,suburb,Narraweena,Northern Beaches,1000-3999,2019,1,,,,
+suburb:NARRAWEENA,suburb,Narraweena,Northern Beaches,1000-3999,2020,1,,,,
+suburb:NARRAWEENA,suburb,Narraweena,Northern Beaches,1000-3999,2021,1,,,,
+suburb:NARRAWEENA,suburb,Narraweena,Northern Beaches,1000-3999,2022,2,,,,
+suburb:NARRAWEENA,suburb,Narraweena,Northern Beaches,1000-3999,2024,1,,,,
+suburb:NARRAWEENA,suburb,Narraweena,Northern Beaches,1000-3999,2025,1,,,,
+suburb:NARRAWEENA,suburb,Narraweena,Northern Beaches,1000-3999,2026,1,,,,
+
+area_id,quarter,index_nominal,index_real,lo95,hi95,pairs
+suburb:NARRAWEENA,2001-Q1,100.0,100.0,100.0,100.0,4
+suburb:NARRAWEENA,2001-Q2,117.6,116.7,98.4,145.2,8
+suburb:NARRAWEENA,2001-Q3,118.6,117.3,98.3,145.5,13
+suburb:NARRAWEENA,2001-Q4,124.5,122.1,103.5,155.3,10
+suburb:NARRAWEENA,2002-Q1,125.9,122.4,104.0,153.9,16
+suburb:NARRAWEENA,2002-Q2,131.2,126.7,110.1,164.4,13
+suburb:NARRAWEENA,2002-Q3,142.6,136.9,118.6,172.6,4
+suburb:NARRAWEENA,2002-Q4,154.3,147.2,124.7,191.7,6
+suburb:NARRAWEENA,2003-Q1,149.0,140.4,123.2,182.8,11
+suburb:NARRAWEENA,2003-Q2,162.3,152.9,129.8,202.6,13
+suburb:NARRAWEENA,2003-Q3,167.6,157.6,143.0,207.6,13
+suburb:NARRAWEENA,2003-Q4,158.5,147.9,128.8,200.2,7
+suburb:NARRAWEENA,2004-Q1,170.5,157.6,138.5,206.0,12
+suburb:NARRAWEENA,2004-Q2,144.7,133.3,118.3,181.4,12
+suburb:NARRAWEENA,2004-Q3,164.5,150.7,137.9,204.6,8
+suburb:NARRAWEENA,2004-Q4,153.0,139.1,126.6,185.6,10
+suburb:NARRAWEENA,2005-Q1,157.4,142.3,134.7,203.2,11
+suburb:NARRAWEENA,2005-Q2,169.3,152.2,143.4,205.1,10
+suburb:NARRAWEENA,2005-Q3,150.2,133.8,124.3,184.1,7
+suburb:NARRAWEENA,2005-Q4,149.4,132.5,126.2,187.8,9
+suburb:NARRAWEENA,2006-Q1,154.9,136.4,128.0,188.3,12
+suburb:NARRAWEENA,2006-Q2,158.1,136.9,130.6,199.0,14
+suburb:NARRAWEENA,2006-Q3,164.1,140.8,136.9,203.8,10
+suburb:NARRAWEENA,2006-Q4,153.4,131.9,124.4,193.7,8
+suburb:NARRAWEENA,2007-Q1,157.7,135.8,132.2,193.2,11
+suburb:NARRAWEENA,2007-Q2,167.1,142.3,141.4,207.9,20
+suburb:NARRAWEENA,2007-Q3,174.7,148.0,146.6,218.5,7
+suburb:NARRAWEENA,2007-Q4,182.6,153.4,155.0,221.8,20
+suburb:NARRAWEENA,2008-Q1,160.8,133.3,130.5,201.8,6
+suburb:NARRAWEENA,2008-Q2,178.1,145.4,150.5,221.0,26
+suburb:NARRAWEENA,2008-Q3,173.3,139.9,146.2,217.6,15
+suburb:NARRAWEENA,2008-Q4,186.4,150.9,147.1,249.2,4
+suburb:NARRAWEENA,2009-Q1,165.8,134.1,129.8,201.0,9
+suburb:NARRAWEENA,2009-Q2,181.3,146.1,150.2,221.6,10
+suburb:NARRAWEENA,2009-Q3,187.2,149.2,156.5,228.0,13
+suburb:NARRAWEENA,2009-Q4,182.4,144.5,155.6,226.6,16
+suburb:NARRAWEENA,2010-Q1,202.8,159.4,171.4,246.7,18
+suburb:NARRAWEENA,2010-Q2,188.8,147.8,156.0,235.6,12
+suburb:NARRAWEENA,2010-Q3,206.1,160.0,171.4,255.5,17
+suburb:NARRAWEENA,2010-Q4,205.3,158.9,170.5,255.2,17
+suburb:NARRAWEENA,2011-Q1,208.5,158.8,176.2,266.6,7
+suburb:NARRAWEENA,2011-Q2,196.5,148.2,166.4,237.6,7
+suburb:NARRAWEENA,2011-Q3,205.8,154.2,176.2,252.7,7
+suburb:NARRAWEENA,2011-Q4,203.3,152.4,171.3,249.7,8
+suburb:NARRAWEENA,2012-Q1,191.5,143.4,158.2,236.7,14
+suburb:NARRAWEENA,2012-Q2,192.2,143.1,161.5,247.2,7
+suburb:NARRAWEENA,2012-Q3,191.4,140.1,161.0,233.5,18
+suburb:NARRAWEENA,2012-Q4,194.7,142.4,164.2,238.6,14
+suburb:NARRAWEENA,2013-Q1,202.9,147.8,164.8,250.2,11
+suburb:NARRAWEENA,2013-Q2,213.0,154.5,174.2,265.7,6
+suburb:NARRAWEENA,2013-Q3,216.0,154.9,179.4,261.2,9
+suburb:NARRAWEENA,2013-Q4,225.7,160.9,188.1,274.5,21
+suburb:NARRAWEENA,2014-Q1,236.2,167.3,194.3,287.8,13
+suburb:NARRAWEENA,2014-Q2,247.8,174.8,207.4,314.4,16
+suburb:NARRAWEENA,2014-Q3,252.6,177.2,201.7,321.9,11
+suburb:NARRAWEENA,2014-Q4,257.2,180.2,216.3,321.0,16
+suburb:NARRAWEENA,2015-Q1,286.7,199.8,240.6,351.9,14
+suburb:NARRAWEENA,2015-Q2,315.4,217.8,265.8,383.5,11
+suburb:NARRAWEENA,2015-Q3,336.5,231.8,278.1,413.1,12
+suburb:NARRAWEENA,2015-Q4,294.8,202.5,235.1,372.7,5
+suburb:NARRAWEENA,2016-Q1,335.0,230.6,266.7,434.5,3
+suburb:NARRAWEENA,2016-Q2,321.2,220.0,243.1,398.5,5
+suburb:NARRAWEENA,2016-Q3,333.4,226.0,274.4,410.2,6
+suburb:NARRAWEENA,2016-Q4,334.3,225.4,275.2,419.0,11
+suburb:NARRAWEENA,2017-Q1,361.1,242.6,303.1,442.9,20
+suburb:NARRAWEENA,2017-Q2,375.7,251.7,313.9,463.0,14
+suburb:NARRAWEENA,2017-Q3,361.3,240.2,291.1,458.1,13
+suburb:NARRAWEENA,2017-Q4,358.1,236.5,299.9,454.0,12
+suburb:NARRAWEENA,2018-Q1,366.0,241.0,276.9,469.1,7
+suburb:NARRAWEENA,2018-Q2,364.0,238.8,300.3,454.3,11
+suburb:NARRAWEENA,2018-Q3,339.6,221.6,284.1,413.3,9
+suburb:NARRAWEENA,2018-Q4,323.5,210.0,270.4,405.4,7
+suburb:NARRAWEENA,2019-Q1,327.6,212.9,248.5,408.2,8
+suburb:NARRAWEENA,2019-Q2,314.5,203.0,263.6,391.5,15
+suburb:NARRAWEENA,2019-Q3,350.5,225.1,292.5,429.2,11
+suburb:NARRAWEENA,2019-Q4,393.5,251.3,333.0,504.3,13
+suburb:NARRAWEENA,2020-Q1,440.3,280.6,346.8,541.1,8
+suburb:NARRAWEENA,2020-Q2,404.3,263.8,288.5,536.0,2
+suburb:NARRAWEENA,2020-Q3,354.9,227.4,276.1,447.3,7
+suburb:NARRAWEENA,2020-Q4,409.0,259.3,319.2,506.1,13
+suburb:NARRAWEENA,2021-Q1,473.7,298.9,394.4,589.2,11
+suburb:NARRAWEENA,2021-Q2,502.6,315.1,412.4,613.2,9
+suburb:NARRAWEENA,2021-Q3,537.8,334.7,451.4,665.3,14
+suburb:NARRAWEENA,2021-Q4,588.2,361.9,479.7,744.4,7
+suburb:NARRAWEENA,2022-Q1,544.1,329.2,441.5,668.3,8
+suburb:NARRAWEENA,2022-Q2,499.6,297.4,419.8,606.1,8
+suburb:NARRAWEENA,2022-Q3,461.7,268.6,382.9,584.2,6
+suburb:NARRAWEENA,2022-Q4,467.0,266.9,381.5,591.4,9
+suburb:NARRAWEENA,2023-Q1,510.6,287.8,401.5,629.6,11
+suburb:NARRAWEENA,2023-Q2,498.2,278.3,394.3,638.5,4
+suburb:NARRAWEENA,2023-Q3,426.9,235.2,345.5,534.4,2
+suburb:NARRAWEENA,2023-Q4,509.9,279.7,423.2,621.2,10
+suburb:NARRAWEENA,2024-Q1,540.1,293.5,422.6,683.6,4
+suburb:NARRAWEENA,2024-Q2,520.3,279.8,397.6,660.0,7
+suburb:NARRAWEENA,2024-Q3,590.3,315.9,488.2,728.7,7
+suburb:NARRAWEENA,2024-Q4,543.0,290.8,433.9,677.9,5
+suburb:NARRAWEENA,2025-Q1,573.8,304.8,383.3,898.7,3
+suburb:NARRAWEENA,2025-Q2,560.7,295.9,469.2,721.9,11
+suburb:NARRAWEENA,2025-Q3,556.5,289.4,459.3,699.8,5
+suburb:NARRAWEENA,2025-Q4,690.7,357.5,564.0,858.2,7
+suburb:NARRAWEENA,2026-Q1,581.4,296.7,457.9,732.7,3
+suburb:NARRAWEENA,2026-Q2,588.2,298.2,463.2,724.8,8
+suburb:NARRAWEENA,2026-Q3,525.2,263.1,416.4,657.3,5

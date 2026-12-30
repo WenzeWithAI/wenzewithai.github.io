@@ -1,0 +1,247 @@
+area_id,level,area,council,lot_band,year,sales,median_price,p25,p75,median_land_m2
+suburb:BELLA VISTA,suburb,Bella Vista,The Hills / Blacktown,all,2001,48,463000,332250,565375,700
+suburb:BELLA VISTA,suburb,Bella Vista,The Hills / Blacktown,all,2002,84,561000,488666,666000,708
+suburb:BELLA VISTA,suburb,Bella Vista,The Hills / Blacktown,all,2003,129,617600,535000,750000,704
+suburb:BELLA VISTA,suburb,Bella Vista,The Hills / Blacktown,all,2004,91,745000,630000,907500,714
+suburb:BELLA VISTA,suburb,Bella Vista,The Hills / Blacktown,all,2005,87,740000,612500,935000,709
+suburb:BELLA VISTA,suburb,Bella Vista,The Hills / Blacktown,all,2006,97,695000,623000,860000,700
+suburb:BELLA VISTA,suburb,Bella Vista,The Hills / Blacktown,all,2007,128,676500,625000,880000,700
+suburb:BELLA VISTA,suburb,Bella Vista,The Hills / Blacktown,all,2008,94,755000,629250,1050625,702
+suburb:BELLA VISTA,suburb,Bella Vista,The Hills / Blacktown,all,2009,117,780000,640000,988000,704
+suburb:BELLA VISTA,suburb,Bella Vista,The Hills / Blacktown,all,2010,118,879000,740000,1036750,700
+suburb:BELLA VISTA,suburb,Bella Vista,The Hills / Blacktown,all,2011,88,852000,743750,1050000,702
+suburb:BELLA VISTA,suburb,Bella Vista,The Hills / Blacktown,all,2012,103,899000,770000,1115000,715
+suburb:BELLA VISTA,suburb,Bella Vista,The Hills / Blacktown,all,2013,121,999000,805000,1215000,715
+suburb:BELLA VISTA,suburb,Bella Vista,The Hills / Blacktown,all,2014,140,1200000,999975,1461250,701
+suburb:BELLA VISTA,suburb,Bella Vista,The Hills / Blacktown,all,2015,102,1362000,1202500,1782500,710
+suburb:BELLA VISTA,suburb,Bella Vista,The Hills / Blacktown,all,2016,82,1485000,1262500,1782500,709
+suburb:BELLA VISTA,suburb,Bella Vista,The Hills / Blacktown,all,2017,78,1750000,1485000,2230000,706
+suburb:BELLA VISTA,suburb,Bella Vista,The Hills / Blacktown,all,2018,52,1540000,1348750,2240000,738
+suburb:BELLA VISTA,suburb,Bella Vista,The Hills / Blacktown,all,2019,83,1620000,1317500,2067500,716
+suburb:BELLA VISTA,suburb,Bella Vista,The Hills / Blacktown,all,2020,117,1560000,1445000,1855000,701
+suburb:BELLA VISTA,suburb,Bella Vista,The Hills / Blacktown,all,2021,145,2062250,1780000,2500000,711
+suburb:BELLA VISTA,suburb,Bella Vista,The Hills / Blacktown,all,2022,99,2202222,1701250,3150000,701
+suburb:BELLA VISTA,suburb,Bella Vista,The Hills / Blacktown,all,2023,106,2397500,1760000,2750000,702
+suburb:BELLA VISTA,suburb,Bella Vista,The Hills / Blacktown,all,2024,73,2450000,1950000,2990000,701
+suburb:BELLA VISTA,suburb,Bella Vista,The Hills / Blacktown,all,2025,82,2705000,2363166,3215000,723
+suburb:BELLA VISTA,suburb,Bella Vista,The Hills / Blacktown,all,2026,51,2510000,2200500,2850000,715
+suburb:BELLA VISTA,suburb,Bella Vista,The Hills / Blacktown,<250,2006,3,,,,
+suburb:BELLA VISTA,suburb,Bella Vista,The Hills / Blacktown,<250,2007,14,644500,640250,657500,233
+suburb:BELLA VISTA,suburb,Bella Vista,The Hills / Blacktown,<250,2008,9,640000,629000,645000,224
+suburb:BELLA VISTA,suburb,Bella Vista,The Hills / Blacktown,<250,2009,5,630000,627000,639000,220
+suburb:BELLA VISTA,suburb,Bella Vista,The Hills / Blacktown,<250,2010,3,,,,
+suburb:BELLA VISTA,suburb,Bella Vista,The Hills / Blacktown,<250,2013,1,,,,
+suburb:BELLA VISTA,suburb,Bella Vista,The Hills / Blacktown,<250,2014,3,,,,
+suburb:BELLA VISTA,suburb,Bella Vista,The Hills / Blacktown,<250,2015,3,,,,
+suburb:BELLA VISTA,suburb,Bella Vista,The Hills / Blacktown,<250,2016,2,,,,
+suburb:BELLA VISTA,suburb,Bella Vista,The Hills / Blacktown,<250,2017,4,,,,
+suburb:BELLA VISTA,suburb,Bella Vista,The Hills / Blacktown,<250,2018,1,,,,
+suburb:BELLA VISTA,suburb,Bella Vista,The Hills / Blacktown,<250,2019,2,,,,
+suburb:BELLA VISTA,suburb,Bella Vista,The Hills / Blacktown,<250,2020,9,1515000,1445000,1530500,246
+suburb:BELLA VISTA,suburb,Bella Vista,The Hills / Blacktown,<250,2021,8,1601750,1580000,1654250,241
+suburb:BELLA VISTA,suburb,Bella Vista,The Hills / Blacktown,<250,2022,4,,,,
+suburb:BELLA VISTA,suburb,Bella Vista,The Hills / Blacktown,<250,2023,8,1715000,1637500,2411250,230
+suburb:BELLA VISTA,suburb,Bella Vista,The Hills / Blacktown,<250,2024,7,2200000,1925000,2510000,240
+suburb:BELLA VISTA,suburb,Bella Vista,The Hills / Blacktown,<250,2025,5,2420000,2330000,2450000,240
+suburb:BELLA VISTA,suburb,Bella Vista,The Hills / Blacktown,<250,2026,2,,,,
+suburb:BELLA VISTA,suburb,Bella Vista,The Hills / Blacktown,250-449,2001,11,445000,439500,456000,348
+suburb:BELLA VISTA,suburb,Bella Vista,The Hills / Blacktown,250-449,2002,14,502500,490750,514000,319
+suburb:BELLA VISTA,suburb,Bella Vista,The Hills / Blacktown,250-449,2003,35,590000,531500,612500,336
+suburb:BELLA VISTA,suburb,Bella Vista,The Hills / Blacktown,250-449,2004,10,586500,572500,652500,335
+suburb:BELLA VISTA,suburb,Bella Vista,The Hills / Blacktown,250-449,2005,14,581250,560000,625625,297
+suburb:BELLA VISTA,suburb,Bella Vista,The Hills / Blacktown,250-449,2006,31,635000,600000,650500,319
+suburb:BELLA VISTA,suburb,Bella Vista,The Hills / Blacktown,250-449,2007,29,575000,530000,650000,319
+suburb:BELLA VISTA,suburb,Bella Vista,The Hills / Blacktown,250-449,2008,13,565000,522500,650000,321
+suburb:BELLA VISTA,suburb,Bella Vista,The Hills / Blacktown,250-449,2009,26,668500,580000,777500,339
+suburb:BELLA VISTA,suburb,Bella Vista,The Hills / Blacktown,250-449,2010,25,655000,620000,740000,316
+suburb:BELLA VISTA,suburb,Bella Vista,The Hills / Blacktown,250-449,2011,25,720000,638000,770000,329
+suburb:BELLA VISTA,suburb,Bella Vista,The Hills / Blacktown,250-449,2012,17,742000,710000,770000,338
+suburb:BELLA VISTA,suburb,Bella Vista,The Hills / Blacktown,250-449,2013,26,750000,725938,783712,319
+suburb:BELLA VISTA,suburb,Bella Vista,The Hills / Blacktown,250-449,2014,31,905000,872000,994450,319
+suburb:BELLA VISTA,suburb,Bella Vista,The Hills / Blacktown,250-449,2015,21,1150000,1060000,1245000,316
+suburb:BELLA VISTA,suburb,Bella Vista,The Hills / Blacktown,250-449,2016,18,1195000,1146875,1280250,340
+suburb:BELLA VISTA,suburb,Bella Vista,The Hills / Blacktown,250-449,2017,6,1345000,1322500,1727500,370
+suburb:BELLA VISTA,suburb,Bella Vista,The Hills / Blacktown,250-449,2018,8,1262500,1165000,1317500,315
+suburb:BELLA VISTA,suburb,Bella Vista,The Hills / Blacktown,250-449,2019,7,1250000,1204444,1285000,307
+suburb:BELLA VISTA,suburb,Bella Vista,The Hills / Blacktown,250-449,2020,29,1360000,1271000,1510000,292
+suburb:BELLA VISTA,suburb,Bella Vista,The Hills / Blacktown,250-449,2021,22,1597500,1432625,1895438,327
+suburb:BELLA VISTA,suburb,Bella Vista,The Hills / Blacktown,250-449,2022,30,1649000,1502500,1742500,315
+suburb:BELLA VISTA,suburb,Bella Vista,The Hills / Blacktown,250-449,2023,28,1708500,1657500,1772500,316
+suburb:BELLA VISTA,suburb,Bella Vista,The Hills / Blacktown,250-449,2024,19,1800000,1700000,1905000,314
+suburb:BELLA VISTA,suburb,Bella Vista,The Hills / Blacktown,250-449,2025,11,1879000,1845000,2195000,355
+suburb:BELLA VISTA,suburb,Bella Vista,The Hills / Blacktown,250-449,2026,8,1710000,1589941,1893750,328
+suburb:BELLA VISTA,suburb,Bella Vista,The Hills / Blacktown,450-699,2001,3,,,,
+suburb:BELLA VISTA,suburb,Bella Vista,The Hills / Blacktown,450-699,2002,6,546000,444000,683250,527
+suburb:BELLA VISTA,suburb,Bella Vista,The Hills / Blacktown,450-699,2003,8,504500,488000,578250,626
+suburb:BELLA VISTA,suburb,Bella Vista,The Hills / Blacktown,450-699,2004,9,1050000,627000,1100000,651
+suburb:BELLA VISTA,suburb,Bella Vista,The Hills / Blacktown,450-699,2005,16,962500,614375,1076250,655
+suburb:BELLA VISTA,suburb,Bella Vista,The Hills / Blacktown,450-699,2006,8,1080000,948750,1188750,646
+suburb:BELLA VISTA,suburb,Bella Vista,The Hills / Blacktown,450-699,2007,13,990000,795000,1090000,641
+suburb:BELLA VISTA,suburb,Bella Vista,The Hills / Blacktown,450-699,2008,14,925000,849250,1155000,634
+suburb:BELLA VISTA,suburb,Bella Vista,The Hills / Blacktown,450-699,2009,11,875000,800500,960000,596
+suburb:BELLA VISTA,suburb,Bella Vista,The Hills / Blacktown,450-699,2010,17,999000,950000,1060000,615
+suburb:BELLA VISTA,suburb,Bella Vista,The Hills / Blacktown,450-699,2011,10,918000,801250,1031500,621
+suburb:BELLA VISTA,suburb,Bella Vista,The Hills / Blacktown,450-699,2012,13,1170000,1060000,1300000,617
+suburb:BELLA VISTA,suburb,Bella Vista,The Hills / Blacktown,450-699,2013,12,1215000,1096238,1358750,632
+suburb:BELLA VISTA,suburb,Bella Vista,The Hills / Blacktown,450-699,2014,15,1420000,1168750,1587500,604
+suburb:BELLA VISTA,suburb,Bella Vista,The Hills / Blacktown,450-699,2015,8,1352500,1192500,1957500,656
+suburb:BELLA VISTA,suburb,Bella Vista,The Hills / Blacktown,450-699,2016,6,1582500,1501250,1622500,566
+suburb:BELLA VISTA,suburb,Bella Vista,The Hills / Blacktown,450-699,2017,7,2230000,1897500,2345000,638
+suburb:BELLA VISTA,suburb,Bella Vista,The Hills / Blacktown,450-699,2018,5,1850000,1540000,2300000,662
+suburb:BELLA VISTA,suburb,Bella Vista,The Hills / Blacktown,450-699,2019,9,2180000,1685000,2388000,602
+suburb:BELLA VISTA,suburb,Bella Vista,The Hills / Blacktown,450-699,2020,12,1935000,1576250,2097000,602
+suburb:BELLA VISTA,suburb,Bella Vista,The Hills / Blacktown,450-699,2021,12,1962500,1822500,2657500,593
+suburb:BELLA VISTA,suburb,Bella Vista,The Hills / Blacktown,450-699,2022,7,3460000,3300000,3687500,642
+suburb:BELLA VISTA,suburb,Bella Vista,The Hills / Blacktown,450-699,2023,6,2692500,2395000,3181250,596
+suburb:BELLA VISTA,suburb,Bella Vista,The Hills / Blacktown,450-699,2024,6,3265000,2645000,3363750,612
+suburb:BELLA VISTA,suburb,Bella Vista,The Hills / Blacktown,450-699,2025,3,,,,
+suburb:BELLA VISTA,suburb,Bella Vista,The Hills / Blacktown,450-699,2026,2,,,,
+suburb:BELLA VISTA,suburb,Bella Vista,The Hills / Blacktown,700-999,2001,26,530000,309000,639625,713
+suburb:BELLA VISTA,suburb,Bella Vista,The Hills / Blacktown,700-999,2002,44,635000,578750,722750,731
+suburb:BELLA VISTA,suburb,Bella Vista,The Hills / Blacktown,700-999,2003,80,700000,591250,815625,735
+suburb:BELLA VISTA,suburb,Bella Vista,The Hills / Blacktown,700-999,2004,64,759000,677750,915500,738
+suburb:BELLA VISTA,suburb,Bella Vista,The Hills / Blacktown,700-999,2005,56,797500,693750,892500,742
+suburb:BELLA VISTA,suburb,Bella Vista,The Hills / Blacktown,700-999,2006,53,785000,685000,955000,727
+suburb:BELLA VISTA,suburb,Bella Vista,The Hills / Blacktown,700-999,2007,68,792500,672200,942500,728
+suburb:BELLA VISTA,suburb,Bella Vista,The Hills / Blacktown,700-999,2008,54,817500,700000,1058750,731
+suburb:BELLA VISTA,suburb,Bella Vista,The Hills / Blacktown,700-999,2009,74,820000,716250,1039250,728
+suburb:BELLA VISTA,suburb,Bella Vista,The Hills / Blacktown,700-999,2010,71,900000,839500,1150000,725
+suburb:BELLA VISTA,suburb,Bella Vista,The Hills / Blacktown,700-999,2011,52,926750,820000,1222222,724
+suburb:BELLA VISTA,suburb,Bella Vista,The Hills / Blacktown,700-999,2012,73,906000,840000,1125000,745
+suburb:BELLA VISTA,suburb,Bella Vista,The Hills / Blacktown,700-999,2013,82,1067500,926250,1245000,738
+suburb:BELLA VISTA,suburb,Bella Vista,The Hills / Blacktown,700-999,2014,90,1280000,1154000,1553750,728
+suburb:BELLA VISTA,suburb,Bella Vista,The Hills / Blacktown,700-999,2015,69,1485000,1320000,1850000,734
+suburb:BELLA VISTA,suburb,Bella Vista,The Hills / Blacktown,700-999,2016,53,1620000,1410000,1875000,736
+suburb:BELLA VISTA,suburb,Bella Vista,The Hills / Blacktown,700-999,2017,60,1750000,1517500,2222500,722
+suburb:BELLA VISTA,suburb,Bella Vista,The Hills / Blacktown,700-999,2018,37,1610000,1500000,2300000,753
+suburb:BELLA VISTA,suburb,Bella Vista,The Hills / Blacktown,700-999,2019,62,1622500,1390000,1982500,728
+suburb:BELLA VISTA,suburb,Bella Vista,The Hills / Blacktown,700-999,2020,64,1700000,1530000,2106255,734
+suburb:BELLA VISTA,suburb,Bella Vista,The Hills / Blacktown,700-999,2021,93,2300000,2000000,2730000,738
+suburb:BELLA VISTA,suburb,Bella Vista,The Hills / Blacktown,700-999,2022,58,2422500,2176250,3408750,729
+suburb:BELLA VISTA,suburb,Bella Vista,The Hills / Blacktown,700-999,2023,64,2551500,2275000,3106250,733
+suburb:BELLA VISTA,suburb,Bella Vista,The Hills / Blacktown,700-999,2024,40,2615000,2407500,3508755,741
+suburb:BELLA VISTA,suburb,Bella Vista,The Hills / Blacktown,700-999,2025,63,2900000,2517500,3350000,746
+suburb:BELLA VISTA,suburb,Bella Vista,The Hills / Blacktown,700-999,2026,39,2650000,2300000,3645000,732
+suburb:BELLA VISTA,suburb,Bella Vista,The Hills / Blacktown,1000-3999,2004,2,,,,
+suburb:BELLA VISTA,suburb,Bella Vista,The Hills / Blacktown,1000-3999,2005,1,,,,
+suburb:BELLA VISTA,suburb,Bella Vista,The Hills / Blacktown,1000-3999,2007,1,,,,
+suburb:BELLA VISTA,suburb,Bella Vista,The Hills / Blacktown,1000-3999,2008,3,,,,
+suburb:BELLA VISTA,suburb,Bella Vista,The Hills / Blacktown,1000-3999,2009,1,,,,
+suburb:BELLA VISTA,suburb,Bella Vista,The Hills / Blacktown,1000-3999,2010,2,,,,
+suburb:BELLA VISTA,suburb,Bella Vista,The Hills / Blacktown,1000-3999,2011,1,,,,
+suburb:BELLA VISTA,suburb,Bella Vista,The Hills / Blacktown,1000-3999,2014,1,,,,
+suburb:BELLA VISTA,suburb,Bella Vista,The Hills / Blacktown,1000-3999,2016,1,,,,
+suburb:BELLA VISTA,suburb,Bella Vista,The Hills / Blacktown,1000-3999,2017,1,,,,
+suburb:BELLA VISTA,suburb,Bella Vista,The Hills / Blacktown,1000-3999,2018,1,,,,
+suburb:BELLA VISTA,suburb,Bella Vista,The Hills / Blacktown,1000-3999,2019,3,,,,
+suburb:BELLA VISTA,suburb,Bella Vista,The Hills / Blacktown,1000-3999,2020,2,,,,
+suburb:BELLA VISTA,suburb,Bella Vista,The Hills / Blacktown,1000-3999,2021,1,,,,
+suburb:BELLA VISTA,suburb,Bella Vista,The Hills / Blacktown,4000+,2002,1,,,,
+suburb:BELLA VISTA,suburb,Bella Vista,The Hills / Blacktown,4000+,2003,1,,,,
+suburb:BELLA VISTA,suburb,Bella Vista,The Hills / Blacktown,4000+,2015,1,,,,
+suburb:BELLA VISTA,suburb,Bella Vista,The Hills / Blacktown,4000+,2024,1,,,,
+
+area_id,quarter,index_nominal,index_real,lo95,hi95,pairs
+suburb:BELLA VISTA,2001-Q1,100.0,100.0,100.0,100.0,13
+suburb:BELLA VISTA,2001-Q2,102.1,101.3,95.4,109.5,16
+suburb:BELLA VISTA,2001-Q3,104.4,103.3,97.9,110.8,13
+suburb:BELLA VISTA,2001-Q4,113.0,110.8,103.6,121.4,10
+suburb:BELLA VISTA,2002-Q1,112.1,108.9,105.0,119.9,19
+suburb:BELLA VISTA,2002-Q2,121.1,116.9,113.5,129.8,19
+suburb:BELLA VISTA,2002-Q3,123.0,118.1,113.6,131.0,10
+suburb:BELLA VISTA,2002-Q4,122.1,116.4,115.6,129.3,19
+suburb:BELLA VISTA,2003-Q1,124.9,117.7,117.5,132.4,24
+suburb:BELLA VISTA,2003-Q2,131.3,123.7,122.2,138.6,15
+suburb:BELLA VISTA,2003-Q3,132.4,124.5,125.2,140.4,27
+suburb:BELLA VISTA,2003-Q4,137.3,128.2,129.7,145.5,19
+suburb:BELLA VISTA,2004-Q1,140.2,129.6,133.4,147.3,22
+suburb:BELLA VISTA,2004-Q2,149.3,137.5,139.0,159.3,18
+suburb:BELLA VISTA,2004-Q3,138.1,126.5,125.1,148.7,13
+suburb:BELLA VISTA,2004-Q4,142.5,129.6,134.0,151.9,13
+suburb:BELLA VISTA,2005-Q1,134.7,121.8,124.6,146.9,5
+suburb:BELLA VISTA,2005-Q2,142.1,127.8,130.7,152.2,13
+suburb:BELLA VISTA,2005-Q3,134.0,119.3,124.5,142.4,22
+suburb:BELLA VISTA,2005-Q4,142.3,126.3,134.0,152.6,18
+suburb:BELLA VISTA,2006-Q1,141.8,124.8,132.9,150.9,17
+suburb:BELLA VISTA,2006-Q2,133.4,115.5,122.8,143.0,14
+suburb:BELLA VISTA,2006-Q3,144.9,124.4,137.4,155.1,20
+suburb:BELLA VISTA,2006-Q4,141.7,121.8,132.3,149.5,30
+suburb:BELLA VISTA,2007-Q1,136.3,117.4,126.8,145.6,14
+suburb:BELLA VISTA,2007-Q2,140.7,119.8,131.7,151.5,17
+suburb:BELLA VISTA,2007-Q3,143.7,121.8,135.8,154.8,27
+suburb:BELLA VISTA,2007-Q4,138.5,116.4,131.2,147.1,35
+suburb:BELLA VISTA,2008-Q1,142.4,118.0,135.7,151.4,17
+suburb:BELLA VISTA,2008-Q2,141.6,115.6,132.7,152.7,21
+suburb:BELLA VISTA,2008-Q3,143.8,116.1,130.2,158.4,16
+suburb:BELLA VISTA,2008-Q4,137.8,111.5,126.5,149.1,14
+suburb:BELLA VISTA,2009-Q1,143.4,116.0,135.0,151.9,20
+suburb:BELLA VISTA,2009-Q2,145.8,117.4,137.0,154.8,25
+suburb:BELLA VISTA,2009-Q3,144.1,114.9,136.4,152.3,26
+suburb:BELLA VISTA,2009-Q4,147.5,116.8,137.1,159.8,17
+suburb:BELLA VISTA,2010-Q1,157.3,123.6,147.5,167.2,27
+suburb:BELLA VISTA,2010-Q2,151.6,118.7,143.1,160.2,24
+suburb:BELLA VISTA,2010-Q3,160.2,124.4,151.5,171.7,26
+suburb:BELLA VISTA,2010-Q4,154.5,119.6,142.2,167.0,20
+suburb:BELLA VISTA,2011-Q1,157.6,120.0,149.4,168.2,22
+suburb:BELLA VISTA,2011-Q2,157.5,118.8,146.2,167.5,20
+suburb:BELLA VISTA,2011-Q3,156.6,117.3,145.3,166.7,24
+suburb:BELLA VISTA,2011-Q4,156.4,117.2,142.9,174.6,12
+suburb:BELLA VISTA,2012-Q1,161.5,121.0,146.1,176.4,14
+suburb:BELLA VISTA,2012-Q2,154.6,115.2,144.5,166.1,19
+suburb:BELLA VISTA,2012-Q3,161.9,118.6,152.8,172.4,21
+suburb:BELLA VISTA,2012-Q4,157.8,115.4,146.8,168.7,12
+suburb:BELLA VISTA,2013-Q1,172.2,125.5,159.2,185.1,24
+suburb:BELLA VISTA,2013-Q2,171.2,124.2,162.5,182.0,21
+suburb:BELLA VISTA,2013-Q3,186.2,133.5,172.3,201.4,18
+suburb:BELLA VISTA,2013-Q4,185.1,131.9,176.1,196.1,34
+suburb:BELLA VISTA,2014-Q1,199.4,141.3,185.0,212.4,20
+suburb:BELLA VISTA,2014-Q2,204.6,144.4,194.0,218.3,33
+suburb:BELLA VISTA,2014-Q3,205.0,143.8,192.3,219.3,25
+suburb:BELLA VISTA,2014-Q4,229.9,161.0,216.0,245.8,22
+suburb:BELLA VISTA,2015-Q1,238.5,166.3,222.5,260.2,15
+suburb:BELLA VISTA,2015-Q2,262.0,180.9,246.4,281.1,27
+suburb:BELLA VISTA,2015-Q3,272.5,187.7,251.8,294.7,19
+suburb:BELLA VISTA,2015-Q4,255.0,175.2,239.8,276.3,33
+suburb:BELLA VISTA,2016-Q1,264.4,182.0,248.0,282.0,17
+suburb:BELLA VISTA,2016-Q2,260.5,178.4,239.0,281.4,21
+suburb:BELLA VISTA,2016-Q3,270.7,183.5,246.5,293.0,10
+suburb:BELLA VISTA,2016-Q4,273.2,184.2,257.3,290.9,14
+suburb:BELLA VISTA,2017-Q1,288.2,193.6,271.3,304.9,19
+suburb:BELLA VISTA,2017-Q2,295.0,197.7,270.3,321.8,9
+suburb:BELLA VISTA,2017-Q3,280.4,186.4,245.9,312.1,11
+suburb:BELLA VISTA,2017-Q4,294.0,194.1,272.6,311.4,15
+suburb:BELLA VISTA,2018-Q1,274.5,180.8,246.1,305.3,11
+suburb:BELLA VISTA,2018-Q2,292.0,191.6,275.2,313.7,11
+suburb:BELLA VISTA,2018-Q3,271.0,176.8,243.3,305.2,7
+suburb:BELLA VISTA,2018-Q4,278.7,180.9,250.2,318.2,10
+suburb:BELLA VISTA,2019-Q1,263.9,171.5,227.1,301.5,5
+suburb:BELLA VISTA,2019-Q2,261.8,169.0,235.4,289.7,12
+suburb:BELLA VISTA,2019-Q3,275.7,177.1,255.6,293.1,12
+suburb:BELLA VISTA,2019-Q4,294.7,188.2,278.0,311.3,16
+suburb:BELLA VISTA,2020-Q1,302.6,192.8,283.4,323.4,14
+suburb:BELLA VISTA,2020-Q2,283.5,185.0,268.0,303.4,16
+suburb:BELLA VISTA,2020-Q3,313.0,200.5,294.4,335.0,14
+suburb:BELLA VISTA,2020-Q4,304.7,193.1,288.2,322.3,20
+suburb:BELLA VISTA,2021-Q1,335.1,211.5,311.5,359.8,20
+suburb:BELLA VISTA,2021-Q2,358.0,224.4,332.3,387.1,22
+suburb:BELLA VISTA,2021-Q3,370.8,230.8,348.0,394.5,17
+suburb:BELLA VISTA,2021-Q4,395.9,243.6,366.5,421.8,16
+suburb:BELLA VISTA,2022-Q1,432.4,261.6,396.6,480.7,14
+suburb:BELLA VISTA,2022-Q2,414.3,246.6,386.3,444.1,23
+suburb:BELLA VISTA,2022-Q3,387.9,225.6,359.8,417.7,8
+suburb:BELLA VISTA,2022-Q4,404.6,231.2,377.9,431.1,14
+suburb:BELLA VISTA,2023-Q1,403.9,227.6,383.6,431.7,11
+suburb:BELLA VISTA,2023-Q2,411.1,229.6,385.0,447.6,15
+suburb:BELLA VISTA,2023-Q3,440.2,242.5,417.3,461.8,21
+suburb:BELLA VISTA,2023-Q4,448.8,246.2,420.1,483.9,12
+suburb:BELLA VISTA,2024-Q1,457.9,248.9,414.5,497.3,8
+suburb:BELLA VISTA,2024-Q2,449.7,241.8,421.3,478.4,9
+suburb:BELLA VISTA,2024-Q3,464.9,248.8,435.7,499.0,13
+suburb:BELLA VISTA,2024-Q4,446.9,239.3,412.0,486.0,15
+suburb:BELLA VISTA,2025-Q1,496.5,263.7,449.5,547.3,8
+suburb:BELLA VISTA,2025-Q2,484.9,255.9,450.9,538.4,9
+suburb:BELLA VISTA,2025-Q3,488.6,254.1,459.5,521.9,15
+suburb:BELLA VISTA,2025-Q4,451.5,233.7,409.0,506.1,13
+suburb:BELLA VISTA,2026-Q1,443.9,226.5,401.4,496.5,9
+suburb:BELLA VISTA,2026-Q2,457.1,231.7,415.7,499.3,12
+suburb:BELLA VISTA,2026-Q3,445.4,223.1,405.2,484.5,12

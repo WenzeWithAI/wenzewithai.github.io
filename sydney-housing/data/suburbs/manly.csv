@@ -1,0 +1,239 @@
+area_id,level,area,council,lot_band,year,sales,median_price,p25,p75,median_land_m2
+suburb:MANLY,suburb,Manly,Northern Beaches,all,2001,101,790000,645000,1080000,304
+suburb:MANLY,suburb,Manly,Northern Beaches,all,2002,83,1005000,811000,1405000,341
+suburb:MANLY,suburb,Manly,Northern Beaches,all,2003,83,1280000,936250,1675000,344
+suburb:MANLY,suburb,Manly,Northern Beaches,all,2004,79,1150000,840750,1625000,275
+suburb:MANLY,suburb,Manly,Northern Beaches,all,2005,63,1233000,935000,1688500,272
+suburb:MANLY,suburb,Manly,Northern Beaches,all,2006,66,1275000,957750,1636875,276
+suburb:MANLY,suburb,Manly,Northern Beaches,all,2007,97,1400000,1100000,1900000,312
+suburb:MANLY,suburb,Manly,Northern Beaches,all,2008,59,1450000,1120000,2112500,329
+suburb:MANLY,suburb,Manly,Northern Beaches,all,2009,92,1445000,1114375,1915000,312
+suburb:MANLY,suburb,Manly,Northern Beaches,all,2010,75,1475000,1190000,2080000,278
+suburb:MANLY,suburb,Manly,Northern Beaches,all,2011,52,1550000,1235000,2263750,327
+suburb:MANLY,suburb,Manly,Northern Beaches,all,2012,56,1555000,1158750,1961250,303
+suburb:MANLY,suburb,Manly,Northern Beaches,all,2013,77,1620000,1260000,2211000,316
+suburb:MANLY,suburb,Manly,Northern Beaches,all,2014,85,2020000,1577000,2500000,335
+suburb:MANLY,suburb,Manly,Northern Beaches,all,2015,71,2250000,1760000,3000000,331
+suburb:MANLY,suburb,Manly,Northern Beaches,all,2016,57,2950000,2350000,4185000,335
+suburb:MANLY,suburb,Manly,Northern Beaches,all,2017,66,3260000,2762500,3845444,340
+suburb:MANLY,suburb,Manly,Northern Beaches,all,2018,48,3105000,2407500,3706875,334
+suburb:MANLY,suburb,Manly,Northern Beaches,all,2019,70,2963000,2285250,3507625,282
+suburb:MANLY,suburb,Manly,Northern Beaches,all,2020,72,3130000,2642750,4035000,278
+suburb:MANLY,suburb,Manly,Northern Beaches,all,2021,74,4585000,3764000,5237500,339
+suburb:MANLY,suburb,Manly,Northern Beaches,all,2022,51,4200000,3280000,4937500,327
+suburb:MANLY,suburb,Manly,Northern Beaches,all,2023,53,4400000,3500000,5625000,310
+suburb:MANLY,suburb,Manly,Northern Beaches,all,2024,55,4650000,3700000,6412500,341
+suburb:MANLY,suburb,Manly,Northern Beaches,all,2025,65,4860000,3811000,6005000,270
+suburb:MANLY,suburb,Manly,Northern Beaches,all,2026,28,4750000,3761250,6187500,278
+suburb:MANLY,suburb,Manly,Northern Beaches,<250,2001,28,670500,598750,769000,217
+suburb:MANLY,suburb,Manly,Northern Beaches,<250,2002,21,801000,710000,822000,204
+suburb:MANLY,suburb,Manly,Northern Beaches,<250,2003,16,920000,807500,966250,210
+suburb:MANLY,suburb,Manly,Northern Beaches,<250,2004,31,860000,795000,910000,196
+suburb:MANLY,suburb,Manly,Northern Beaches,<250,2005,23,935000,812500,1122500,199
+suburb:MANLY,suburb,Manly,Northern Beaches,<250,2006,25,920000,805000,1015000,190
+suburb:MANLY,suburb,Manly,Northern Beaches,<250,2007,35,1090000,815000,1287500,195
+suburb:MANLY,suburb,Manly,Northern Beaches,<250,2008,16,1120000,990000,1230000,197
+suburb:MANLY,suburb,Manly,Northern Beaches,<250,2009,34,1117500,930000,1347500,191
+suburb:MANLY,suburb,Manly,Northern Beaches,<250,2010,30,1155000,1062500,1424000,203
+suburb:MANLY,suburb,Manly,Northern Beaches,<250,2011,12,1230000,1088750,1562000,224
+suburb:MANLY,suburb,Manly,Northern Beaches,<250,2012,19,1228500,972500,1437500,215
+suburb:MANLY,suburb,Manly,Northern Beaches,<250,2013,25,1260000,1155000,1455000,201
+suburb:MANLY,suburb,Manly,Northern Beaches,<250,2014,25,1565000,1352000,1650000,193
+suburb:MANLY,suburb,Manly,Northern Beaches,<250,2015,20,1757500,1552500,1918750,222
+suburb:MANLY,suburb,Manly,Northern Beaches,<250,2016,10,2160000,1960000,2305000,215
+suburb:MANLY,suburb,Manly,Northern Beaches,<250,2017,15,2250000,2022500,2912500,177
+suburb:MANLY,suburb,Manly,Northern Beaches,<250,2018,17,2460000,2125000,3300000,215
+suburb:MANLY,suburb,Manly,Northern Beaches,<250,2019,26,2397500,1930000,2906250,209
+suburb:MANLY,suburb,Manly,Northern Beaches,<250,2020,27,2500000,2102500,2910000,202
+suburb:MANLY,suburb,Manly,Northern Beaches,<250,2021,14,3207500,2765000,3831500,215
+suburb:MANLY,suburb,Manly,Northern Beaches,<250,2022,17,3775000,2860000,4401000,219
+suburb:MANLY,suburb,Manly,Northern Beaches,<250,2023,18,3546250,3220000,4134375,218
+suburb:MANLY,suburb,Manly,Northern Beaches,<250,2024,11,3400000,2400000,3900000,183
+suburb:MANLY,suburb,Manly,Northern Beaches,<250,2025,27,3920000,2987500,4915092,190
+suburb:MANLY,suburb,Manly,Northern Beaches,<250,2026,11,3250000,2992500,4850000,201
+suburb:MANLY,suburb,Manly,Northern Beaches,250-449,2001,52,960000,742125,1200000,341
+suburb:MANLY,suburb,Manly,Northern Beaches,250-449,2002,43,1100000,908500,1332500,348
+suburb:MANLY,suburb,Manly,Northern Beaches,250-449,2003,41,1350000,1025000,1775000,361
+suburb:MANLY,suburb,Manly,Northern Beaches,250-449,2004,35,1500000,922500,1715000,342
+suburb:MANLY,suburb,Manly,Northern Beaches,250-449,2005,28,1327500,1074500,1981250,338
+suburb:MANLY,suburb,Manly,Northern Beaches,250-449,2006,28,1350000,1193750,1578750,300
+suburb:MANLY,suburb,Manly,Northern Beaches,250-449,2007,46,1562500,1195000,1940000,343
+suburb:MANLY,suburb,Manly,Northern Beaches,250-449,2008,36,1515000,1263750,1951250,346
+suburb:MANLY,suburb,Manly,Northern Beaches,250-449,2009,42,1537500,1250000,2162500,346
+suburb:MANLY,suburb,Manly,Northern Beaches,250-449,2010,33,1680000,1395000,2060000,311
+suburb:MANLY,suburb,Manly,Northern Beaches,250-449,2011,32,1525000,1268750,2000000,346
+suburb:MANLY,suburb,Manly,Northern Beaches,250-449,2012,25,1775000,1430000,1995000,329
+suburb:MANLY,suburb,Manly,Northern Beaches,250-449,2013,33,1855000,1460000,2211000,344
+suburb:MANLY,suburb,Manly,Northern Beaches,250-449,2014,41,2100000,1890000,2550000,358
+suburb:MANLY,suburb,Manly,Northern Beaches,250-449,2015,38,2340000,2012500,3000000,342
+suburb:MANLY,suburb,Manly,Northern Beaches,250-449,2016,33,2742000,2500000,3380000,334
+suburb:MANLY,suburb,Manly,Northern Beaches,250-449,2017,40,3325000,3075751,3740000,348
+suburb:MANLY,suburb,Manly,Northern Beaches,250-449,2018,22,3120500,2537500,3665625,353
+suburb:MANLY,suburb,Manly,Northern Beaches,250-449,2019,36,3247500,2868750,3643333,325
+suburb:MANLY,suburb,Manly,Northern Beaches,250-449,2020,36,3512500,2937500,4237500,338
+suburb:MANLY,suburb,Manly,Northern Beaches,250-449,2021,50,4725000,4202500,5200000,344
+suburb:MANLY,suburb,Manly,Northern Beaches,250-449,2022,27,4252000,3600000,5100000,342
+suburb:MANLY,suburb,Manly,Northern Beaches,250-449,2023,24,5000000,3812500,6061250,339
+suburb:MANLY,suburb,Manly,Northern Beaches,250-449,2024,33,5200000,4250000,6400000,341
+suburb:MANLY,suburb,Manly,Northern Beaches,250-449,2025,32,5302500,4245000,7002500,310
+suburb:MANLY,suburb,Manly,Northern Beaches,250-449,2026,14,5330000,4251250,6781250,336
+suburb:MANLY,suburb,Manly,Northern Beaches,450-699,2001,9,755000,600000,1300000,506
+suburb:MANLY,suburb,Manly,Northern Beaches,450-699,2002,10,1455000,1162500,1656250,508
+suburb:MANLY,suburb,Manly,Northern Beaches,450-699,2003,12,1600000,1256250,2188750,544
+suburb:MANLY,suburb,Manly,Northern Beaches,450-699,2004,9,1650000,1400000,1800500,582
+suburb:MANLY,suburb,Manly,Northern Beaches,450-699,2005,7,1850000,1645000,2137500,557
+suburb:MANLY,suburb,Manly,Northern Beaches,450-699,2006,10,1592500,1300000,1837500,506
+suburb:MANLY,suburb,Manly,Northern Beaches,450-699,2007,14,1917500,1537500,2225000,525
+suburb:MANLY,suburb,Manly,Northern Beaches,450-699,2008,4,,,,
+suburb:MANLY,suburb,Manly,Northern Beaches,450-699,2009,14,1930000,1700000,2287500,511
+suburb:MANLY,suburb,Manly,Northern Beaches,450-699,2010,9,2180000,1635000,2900000,528
+suburb:MANLY,suburb,Manly,Northern Beaches,450-699,2011,3,,,,
+suburb:MANLY,suburb,Manly,Northern Beaches,450-699,2012,12,2077500,1249750,2162500,507
+suburb:MANLY,suburb,Manly,Northern Beaches,450-699,2013,15,1715000,842500,2380000,544
+suburb:MANLY,suburb,Manly,Northern Beaches,450-699,2014,18,2388500,2027500,2997500,528
+suburb:MANLY,suburb,Manly,Northern Beaches,450-699,2015,9,3000000,2650000,3550000,558
+suburb:MANLY,suburb,Manly,Northern Beaches,450-699,2016,12,4612500,3608250,5552500,536
+suburb:MANLY,suburb,Manly,Northern Beaches,450-699,2017,9,4050000,3625000,5700000,528
+suburb:MANLY,suburb,Manly,Northern Beaches,450-699,2018,7,4010000,3447500,5027500,599
+suburb:MANLY,suburb,Manly,Northern Beaches,450-699,2019,7,3550000,2168987,4475000,498
+suburb:MANLY,suburb,Manly,Northern Beaches,450-699,2020,8,5466500,3975000,6300000,503
+suburb:MANLY,suburb,Manly,Northern Beaches,450-699,2021,9,5710000,3800000,7000000,544
+suburb:MANLY,suburb,Manly,Northern Beaches,450-699,2022,6,7462500,5081250,9993750,494
+suburb:MANLY,suburb,Manly,Northern Beaches,450-699,2023,10,5335000,4502500,7216250,522
+suburb:MANLY,suburb,Manly,Northern Beaches,450-699,2024,10,6185000,4567500,7412500,511
+suburb:MANLY,suburb,Manly,Northern Beaches,450-699,2025,4,,,,
+suburb:MANLY,suburb,Manly,Northern Beaches,450-699,2026,2,,,,
+suburb:MANLY,suburb,Manly,Northern Beaches,700-999,2001,2,,,,
+suburb:MANLY,suburb,Manly,Northern Beaches,700-999,2002,4,,,,
+suburb:MANLY,suburb,Manly,Northern Beaches,700-999,2003,2,,,,
+suburb:MANLY,suburb,Manly,Northern Beaches,700-999,2004,1,,,,
+suburb:MANLY,suburb,Manly,Northern Beaches,700-999,2005,2,,,,
+suburb:MANLY,suburb,Manly,Northern Beaches,700-999,2006,2,,,,
+suburb:MANLY,suburb,Manly,Northern Beaches,700-999,2007,1,,,,
+suburb:MANLY,suburb,Manly,Northern Beaches,700-999,2008,3,,,,
+suburb:MANLY,suburb,Manly,Northern Beaches,700-999,2009,2,,,,
+suburb:MANLY,suburb,Manly,Northern Beaches,700-999,2010,3,,,,
+suburb:MANLY,suburb,Manly,Northern Beaches,700-999,2011,4,,,,
+suburb:MANLY,suburb,Manly,Northern Beaches,700-999,2013,4,,,,
+suburb:MANLY,suburb,Manly,Northern Beaches,700-999,2014,1,,,,
+suburb:MANLY,suburb,Manly,Northern Beaches,700-999,2015,4,,,,
+suburb:MANLY,suburb,Manly,Northern Beaches,700-999,2016,2,,,,
+suburb:MANLY,suburb,Manly,Northern Beaches,700-999,2017,2,,,,
+suburb:MANLY,suburb,Manly,Northern Beaches,700-999,2018,2,,,,
+suburb:MANLY,suburb,Manly,Northern Beaches,700-999,2020,1,,,,
+suburb:MANLY,suburb,Manly,Northern Beaches,700-999,2021,1,,,,
+suburb:MANLY,suburb,Manly,Northern Beaches,700-999,2022,1,,,,
+suburb:MANLY,suburb,Manly,Northern Beaches,700-999,2023,1,,,,
+suburb:MANLY,suburb,Manly,Northern Beaches,700-999,2025,1,,,,
+suburb:MANLY,suburb,Manly,Northern Beaches,1000-3999,2006,1,,,,
+suburb:MANLY,suburb,Manly,Northern Beaches,1000-3999,2007,1,,,,
+suburb:MANLY,suburb,Manly,Northern Beaches,1000-3999,2011,1,,,,
+suburb:MANLY,suburb,Manly,Northern Beaches,1000-3999,2019,1,,,,
+suburb:MANLY,suburb,Manly,Northern Beaches,1000-3999,2024,1,,,,
+suburb:MANLY,suburb,Manly,Northern Beaches,1000-3999,2025,1,,,,
+suburb:MANLY,suburb,Manly,Northern Beaches,4000+,2026,1,,,,
+
+area_id,quarter,index_nominal,index_real,lo95,hi95,pairs
+suburb:MANLY,2001-Q1,100.0,100.0,100.0,100.0,5
+suburb:MANLY,2001-Q2,114.4,113.5,93.3,134.7,19
+suburb:MANLY,2001-Q3,114.1,112.9,96.1,136.3,15
+suburb:MANLY,2001-Q4,116.1,113.9,95.7,136.0,19
+suburb:MANLY,2002-Q1,127.9,124.3,107.7,151.9,11
+suburb:MANLY,2002-Q2,144.1,139.1,117.3,173.5,14
+suburb:MANLY,2002-Q3,144.5,138.7,119.4,171.7,8
+suburb:MANLY,2002-Q4,149.1,142.3,123.3,178.8,20
+suburb:MANLY,2003-Q1,148.9,140.3,123.7,174.8,13
+suburb:MANLY,2003-Q2,156.8,147.7,128.5,191.7,21
+suburb:MANLY,2003-Q3,150.7,141.7,128.0,177.4,13
+suburb:MANLY,2003-Q4,175.8,164.0,141.2,202.5,15
+suburb:MANLY,2004-Q1,161.0,148.8,126.6,194.4,10
+suburb:MANLY,2004-Q2,159.4,146.8,133.6,189.0,23
+suburb:MANLY,2004-Q3,177.6,162.8,144.0,210.2,8
+suburb:MANLY,2004-Q4,171.6,156.0,140.2,206.0,17
+suburb:MANLY,2005-Q1,150.9,136.5,124.1,185.2,8
+suburb:MANLY,2005-Q2,168.2,151.2,143.2,203.6,12
+suburb:MANLY,2005-Q3,155.6,138.5,131.1,185.4,11
+suburb:MANLY,2005-Q4,171.1,151.8,138.5,209.7,12
+suburb:MANLY,2006-Q1,168.8,148.6,141.5,199.8,15
+suburb:MANLY,2006-Q2,159.7,138.3,128.9,194.5,8
+suburb:MANLY,2006-Q3,182.6,156.7,148.3,214.8,12
+suburb:MANLY,2006-Q4,184.7,158.8,156.2,220.5,20
+suburb:MANLY,2007-Q1,168.1,144.7,135.2,210.4,12
+suburb:MANLY,2007-Q2,192.9,164.2,157.4,228.7,25
+suburb:MANLY,2007-Q3,209.1,177.2,174.6,248.8,22
+suburb:MANLY,2007-Q4,208.9,175.5,172.6,243.0,15
+suburb:MANLY,2008-Q1,207.5,172.0,167.3,254.8,8
+suburb:MANLY,2008-Q2,187.8,153.3,155.4,222.8,11
+suburb:MANLY,2008-Q3,194.0,156.7,161.0,233.9,14
+suburb:MANLY,2008-Q4,182.3,147.6,150.6,222.0,14
+suburb:MANLY,2009-Q1,195.5,158.2,164.8,227.6,17
+suburb:MANLY,2009-Q2,187.8,151.3,152.4,230.5,12
+suburb:MANLY,2009-Q3,203.9,162.5,172.4,243.0,20
+suburb:MANLY,2009-Q4,201.0,159.2,168.0,235.7,32
+suburb:MANLY,2010-Q1,210.7,165.5,173.9,246.9,19
+suburb:MANLY,2010-Q2,230.1,180.2,192.0,273.1,20
+suburb:MANLY,2010-Q3,209.4,162.6,177.4,245.4,15
+suburb:MANLY,2010-Q4,197.9,153.2,164.4,237.1,20
+suburb:MANLY,2011-Q1,183.7,139.9,155.2,218.6,9
+suburb:MANLY,2011-Q2,221.3,167.0,177.2,266.5,10
+suburb:MANLY,2011-Q3,209.4,156.9,175.4,250.7,14
+suburb:MANLY,2011-Q4,205.4,154.0,169.3,244.1,16
+suburb:MANLY,2012-Q1,203.3,152.3,171.4,239.5,8
+suburb:MANLY,2012-Q2,215.3,160.3,176.4,259.6,13
+suburb:MANLY,2012-Q3,208.9,152.9,177.6,246.2,11
+suburb:MANLY,2012-Q4,211.2,154.5,182.2,258.0,14
+suburb:MANLY,2013-Q1,212.3,154.7,172.0,251.3,15
+suburb:MANLY,2013-Q2,231.5,167.9,195.0,268.7,19
+suburb:MANLY,2013-Q3,247.2,177.2,204.5,294.5,16
+suburb:MANLY,2013-Q4,251.7,179.4,207.4,296.8,15
+suburb:MANLY,2014-Q1,239.8,169.9,196.4,297.2,6
+suburb:MANLY,2014-Q2,250.5,176.8,208.0,294.7,18
+suburb:MANLY,2014-Q3,282.9,198.5,230.5,333.5,20
+suburb:MANLY,2014-Q4,281.0,196.8,237.6,330.9,27
+suburb:MANLY,2015-Q1,270.9,188.8,225.1,332.4,7
+suburb:MANLY,2015-Q2,315.8,218.1,261.4,366.5,11
+suburb:MANLY,2015-Q3,311.4,214.5,257.7,373.7,13
+suburb:MANLY,2015-Q4,340.8,234.2,283.9,398.3,17
+suburb:MANLY,2016-Q1,355.8,245.0,282.5,435.0,10
+suburb:MANLY,2016-Q2,334.1,228.8,278.3,400.0,15
+suburb:MANLY,2016-Q3,395.8,268.3,324.9,458.6,7
+suburb:MANLY,2016-Q4,405.3,273.3,338.1,478.9,13
+suburb:MANLY,2017-Q1,380.9,255.9,310.1,445.8,14
+suburb:MANLY,2017-Q2,384.0,257.3,324.2,459.5,10
+suburb:MANLY,2017-Q3,403.4,268.2,332.5,494.3,16
+suburb:MANLY,2017-Q4,439.2,290.0,361.8,530.8,12
+suburb:MANLY,2018-Q1,381.0,251.0,318.3,468.9,9
+suburb:MANLY,2018-Q2,467.3,306.6,373.3,701.4,2
+suburb:MANLY,2018-Q3,402.4,262.6,332.0,463.5,13
+suburb:MANLY,2018-Q4,400.1,259.7,336.6,484.3,17
+suburb:MANLY,2019-Q1,367.6,238.9,292.4,451.3,9
+suburb:MANLY,2019-Q2,411.4,265.6,337.8,477.1,9
+suburb:MANLY,2019-Q3,424.2,272.4,354.4,508.2,21
+suburb:MANLY,2019-Q4,434.0,277.2,363.1,519.1,10
+suburb:MANLY,2020-Q1,416.7,265.5,347.3,503.2,8
+suburb:MANLY,2020-Q2,451.3,294.5,375.3,533.1,13
+suburb:MANLY,2020-Q3,468.7,300.3,375.4,553.8,16
+suburb:MANLY,2020-Q4,486.6,308.4,399.4,579.7,13
+suburb:MANLY,2021-Q1,521.9,329.4,409.3,660.7,7
+suburb:MANLY,2021-Q2,547.4,343.1,465.8,651.6,23
+suburb:MANLY,2021-Q3,605.7,377.0,497.6,722.5,13
+suburb:MANLY,2021-Q4,650.0,399.9,535.3,779.0,12
+suburb:MANLY,2022-Q1,645.9,390.8,521.8,775.8,13
+suburb:MANLY,2022-Q2,571.3,340.0,461.1,710.3,13
+suburb:MANLY,2022-Q3,508.7,295.9,390.0,610.2,7
+suburb:MANLY,2022-Q4,524.0,299.5,423.4,719.7,3
+suburb:MANLY,2023-Q1,598.3,337.2,489.0,710.8,14
+suburb:MANLY,2023-Q2,620.0,346.3,516.6,741.7,11
+suburb:MANLY,2023-Q3,598.2,329.5,497.8,740.7,8
+suburb:MANLY,2023-Q4,640.7,351.5,529.0,790.6,7
+suburb:MANLY,2024-Q1,602.6,327.5,496.5,713.0,6
+suburb:MANLY,2024-Q2,621.4,334.1,496.5,763.7,6
+suburb:MANLY,2024-Q3,662.1,354.3,529.9,842.3,5
+suburb:MANLY,2024-Q4,609.0,326.1,479.2,758.3,3
+suburb:MANLY,2025-Q1,652.2,346.4,517.5,777.5,12
+suburb:MANLY,2025-Q2,631.1,333.0,507.3,762.2,4
+suburb:MANLY,2025-Q3,690.7,359.2,505.9,874.5,8
+suburb:MANLY,2025-Q4,666.1,344.8,544.1,805.1,10
+suburb:MANLY,2026-Q1,701.7,358.1,557.8,981.3,2
+suburb:MANLY,2026-Q2,679.1,344.3,528.7,827.8,5
+suburb:MANLY,2026-Q3,647.0,324.2,488.3,775.3,7

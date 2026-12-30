@@ -1,0 +1,265 @@
+area_id,level,area,council,lot_band,year,sales,median_price,p25,p75,median_land_m2
+suburb:MONA VALE,suburb,Mona Vale,Northern Beaches,all,2001,134,590000,510250,748750,698
+suburb:MONA VALE,suburb,Mona Vale,Northern Beaches,all,2002,150,740000,638125,950000,702
+suburb:MONA VALE,suburb,Mona Vale,Northern Beaches,all,2003,135,800000,720000,962500,702
+suburb:MONA VALE,suburb,Mona Vale,Northern Beaches,all,2004,94,882500,776250,1175000,734
+suburb:MONA VALE,suburb,Mona Vale,Northern Beaches,all,2005,97,800000,700000,1010000,702
+suburb:MONA VALE,suburb,Mona Vale,Northern Beaches,all,2006,109,890000,748000,1140000,702
+suburb:MONA VALE,suburb,Mona Vale,Northern Beaches,all,2007,133,940000,780900,1360000,733
+suburb:MONA VALE,suburb,Mona Vale,Northern Beaches,all,2008,93,887500,770000,1100000,696
+suburb:MONA VALE,suburb,Mona Vale,Northern Beaches,all,2009,116,862000,758750,1100000,700
+suburb:MONA VALE,suburb,Mona Vale,Northern Beaches,all,2010,118,950000,841250,1237500,705
+suburb:MONA VALE,suburb,Mona Vale,Northern Beaches,all,2011,83,965000,842500,1260000,696
+suburb:MONA VALE,suburb,Mona Vale,Northern Beaches,all,2012,108,965000,847500,1250000,702
+suburb:MONA VALE,suburb,Mona Vale,Northern Beaches,all,2013,136,1158000,925750,1416250,704
+suburb:MONA VALE,suburb,Mona Vale,Northern Beaches,all,2014,123,1200355,1057500,1510000,697
+suburb:MONA VALE,suburb,Mona Vale,Northern Beaches,all,2015,128,1420000,1200000,1708750,702
+suburb:MONA VALE,suburb,Mona Vale,Northern Beaches,all,2016,105,1580000,1365000,1985000,703
+suburb:MONA VALE,suburb,Mona Vale,Northern Beaches,all,2017,97,1805000,1590000,2340000,697
+suburb:MONA VALE,suburb,Mona Vale,Northern Beaches,all,2018,83,1633000,1427750,2105500,708
+suburb:MONA VALE,suburb,Mona Vale,Northern Beaches,all,2019,100,1738750,1477500,2205000,701
+suburb:MONA VALE,suburb,Mona Vale,Northern Beaches,all,2020,93,1900000,1635000,2600000,700
+suburb:MONA VALE,suburb,Mona Vale,Northern Beaches,all,2021,126,2601000,2226250,3200000,702
+suburb:MONA VALE,suburb,Mona Vale,Northern Beaches,all,2022,75,2430000,2032500,2755000,702
+suburb:MONA VALE,suburb,Mona Vale,Northern Beaches,all,2023,108,2487500,2112500,3331250,700
+suburb:MONA VALE,suburb,Mona Vale,Northern Beaches,all,2024,99,2500000,2200000,3055000,702
+suburb:MONA VALE,suburb,Mona Vale,Northern Beaches,all,2025,129,2800000,2300000,3400000,705
+suburb:MONA VALE,suburb,Mona Vale,Northern Beaches,all,2026,50,2695000,2438750,3637500,702
+suburb:MONA VALE,suburb,Mona Vale,Northern Beaches,<250,2001,6,546250,525500,594375,216
+suburb:MONA VALE,suburb,Mona Vale,Northern Beaches,<250,2002,7,620000,460000,670000,222
+suburb:MONA VALE,suburb,Mona Vale,Northern Beaches,<250,2003,4,,,,
+suburb:MONA VALE,suburb,Mona Vale,Northern Beaches,<250,2004,2,,,,
+suburb:MONA VALE,suburb,Mona Vale,Northern Beaches,<250,2005,2,,,,
+suburb:MONA VALE,suburb,Mona Vale,Northern Beaches,<250,2006,4,,,,
+suburb:MONA VALE,suburb,Mona Vale,Northern Beaches,<250,2007,2,,,,
+suburb:MONA VALE,suburb,Mona Vale,Northern Beaches,<250,2008,2,,,,
+suburb:MONA VALE,suburb,Mona Vale,Northern Beaches,<250,2009,5,797000,785000,799000,219
+suburb:MONA VALE,suburb,Mona Vale,Northern Beaches,<250,2010,1,,,,
+suburb:MONA VALE,suburb,Mona Vale,Northern Beaches,<250,2011,2,,,,
+suburb:MONA VALE,suburb,Mona Vale,Northern Beaches,<250,2012,6,881500,822250,907750,220
+suburb:MONA VALE,suburb,Mona Vale,Northern Beaches,<250,2013,3,,,,
+suburb:MONA VALE,suburb,Mona Vale,Northern Beaches,<250,2014,8,1182500,1133750,1262500,229
+suburb:MONA VALE,suburb,Mona Vale,Northern Beaches,<250,2015,4,,,,
+suburb:MONA VALE,suburb,Mona Vale,Northern Beaches,<250,2016,6,1307500,1238750,1361250,213
+suburb:MONA VALE,suburb,Mona Vale,Northern Beaches,<250,2017,3,,,,
+suburb:MONA VALE,suburb,Mona Vale,Northern Beaches,<250,2019,2,,,,
+suburb:MONA VALE,suburb,Mona Vale,Northern Beaches,<250,2020,1,,,,
+suburb:MONA VALE,suburb,Mona Vale,Northern Beaches,<250,2021,3,,,,
+suburb:MONA VALE,suburb,Mona Vale,Northern Beaches,<250,2022,3,,,,
+suburb:MONA VALE,suburb,Mona Vale,Northern Beaches,<250,2023,5,2150000,2100000,2170000,227
+suburb:MONA VALE,suburb,Mona Vale,Northern Beaches,<250,2024,1,,,,
+suburb:MONA VALE,suburb,Mona Vale,Northern Beaches,<250,2025,5,2350000,2200000,2360000,238
+suburb:MONA VALE,suburb,Mona Vale,Northern Beaches,<250,2026,3,,,,
+suburb:MONA VALE,suburb,Mona Vale,Northern Beaches,250-449,2001,6,580000,547750,598375,359
+suburb:MONA VALE,suburb,Mona Vale,Northern Beaches,250-449,2002,1,,,,
+suburb:MONA VALE,suburb,Mona Vale,Northern Beaches,250-449,2003,7,695000,687500,780000,354
+suburb:MONA VALE,suburb,Mona Vale,Northern Beaches,250-449,2004,2,,,,
+suburb:MONA VALE,suburb,Mona Vale,Northern Beaches,250-449,2005,7,660000,630000,712500,348
+suburb:MONA VALE,suburb,Mona Vale,Northern Beaches,250-449,2006,5,733000,625000,840000,340
+suburb:MONA VALE,suburb,Mona Vale,Northern Beaches,250-449,2007,11,718600,665000,752500,374
+suburb:MONA VALE,suburb,Mona Vale,Northern Beaches,250-449,2008,6,735000,655000,811250,344
+suburb:MONA VALE,suburb,Mona Vale,Northern Beaches,250-449,2009,9,700000,650000,815000,338
+suburb:MONA VALE,suburb,Mona Vale,Northern Beaches,250-449,2010,11,895000,860000,987500,327
+suburb:MONA VALE,suburb,Mona Vale,Northern Beaches,250-449,2011,6,859780,825000,947390,372
+suburb:MONA VALE,suburb,Mona Vale,Northern Beaches,250-449,2012,6,755000,742500,816250,370
+suburb:MONA VALE,suburb,Mona Vale,Northern Beaches,250-449,2013,15,860000,780500,1057500,360
+suburb:MONA VALE,suburb,Mona Vale,Northern Beaches,250-449,2014,9,965000,900000,1075000,360
+suburb:MONA VALE,suburb,Mona Vale,Northern Beaches,250-449,2015,9,1130000,985000,1195000,363
+suburb:MONA VALE,suburb,Mona Vale,Northern Beaches,250-449,2016,4,,,,
+suburb:MONA VALE,suburb,Mona Vale,Northern Beaches,250-449,2017,8,1339000,1284375,1426250,361
+suburb:MONA VALE,suburb,Mona Vale,Northern Beaches,250-449,2018,8,1455000,1405000,1495000,369
+suburb:MONA VALE,suburb,Mona Vale,Northern Beaches,250-449,2019,5,1340000,1230000,1360000,317
+suburb:MONA VALE,suburb,Mona Vale,Northern Beaches,250-449,2020,7,1500000,1480000,1645000,378
+suburb:MONA VALE,suburb,Mona Vale,Northern Beaches,250-449,2021,7,2125000,1950000,2375000,386
+suburb:MONA VALE,suburb,Mona Vale,Northern Beaches,250-449,2022,11,1910000,1625000,2150000,344
+suburb:MONA VALE,suburb,Mona Vale,Northern Beaches,250-449,2023,11,2010000,1650000,2132500,353
+suburb:MONA VALE,suburb,Mona Vale,Northern Beaches,250-449,2024,9,2100000,1880000,2175000,353
+suburb:MONA VALE,suburb,Mona Vale,Northern Beaches,250-449,2025,9,2070000,1970000,2475000,340
+suburb:MONA VALE,suburb,Mona Vale,Northern Beaches,250-449,2026,3,,,,
+suburb:MONA VALE,suburb,Mona Vale,Northern Beaches,450-699,2001,47,525000,493750,604000,645
+suburb:MONA VALE,suburb,Mona Vale,Northern Beaches,450-699,2002,46,710000,615000,962500,632
+suburb:MONA VALE,suburb,Mona Vale,Northern Beaches,450-699,2003,45,752000,690000,873000,664
+suburb:MONA VALE,suburb,Mona Vale,Northern Beaches,450-699,2004,27,855000,740000,990000,696
+suburb:MONA VALE,suburb,Mona Vale,Northern Beaches,450-699,2005,33,715000,660000,801000,696
+suburb:MONA VALE,suburb,Mona Vale,Northern Beaches,450-699,2006,42,860000,718750,1127500,642
+suburb:MONA VALE,suburb,Mona Vale,Northern Beaches,450-699,2007,35,825000,730500,992500,683
+suburb:MONA VALE,suburb,Mona Vale,Northern Beaches,450-699,2008,40,887500,763750,1050000,689
+suburb:MONA VALE,suburb,Mona Vale,Northern Beaches,450-699,2009,42,840000,714875,1047500,696
+suburb:MONA VALE,suburb,Mona Vale,Northern Beaches,450-699,2010,42,897500,801250,967500,620
+suburb:MONA VALE,suburb,Mona Vale,Northern Beaches,450-699,2011,37,880000,831700,1100000,689
+suburb:MONA VALE,suburb,Mona Vale,Northern Beaches,450-699,2012,39,915000,797500,1015000,658
+suburb:MONA VALE,suburb,Mona Vale,Northern Beaches,450-699,2013,45,1080000,926000,1275000,651
+suburb:MONA VALE,suburb,Mona Vale,Northern Beaches,450-699,2014,45,1150000,993000,1420000,644
+suburb:MONA VALE,suburb,Mona Vale,Northern Beaches,450-699,2015,47,1325000,1142500,1438750,677
+suburb:MONA VALE,suburb,Mona Vale,Northern Beaches,450-699,2016,38,1425250,1272500,1730000,639
+suburb:MONA VALE,suburb,Mona Vale,Northern Beaches,450-699,2017,38,1733500,1528750,2081500,639
+suburb:MONA VALE,suburb,Mona Vale,Northern Beaches,450-699,2018,28,1510000,1387500,1746250,689
+suburb:MONA VALE,suburb,Mona Vale,Northern Beaches,450-699,2019,41,1710000,1510000,2006000,636
+suburb:MONA VALE,suburb,Mona Vale,Northern Beaches,450-699,2020,37,1820000,1590000,2355250,651
+suburb:MONA VALE,suburb,Mona Vale,Northern Beaches,450-699,2021,48,2613000,2203750,3080000,686
+suburb:MONA VALE,suburb,Mona Vale,Northern Beaches,450-699,2022,22,2315000,2030000,2675000,680
+suburb:MONA VALE,suburb,Mona Vale,Northern Beaches,450-699,2023,36,2340000,2156250,2905000,661
+suburb:MONA VALE,suburb,Mona Vale,Northern Beaches,450-699,2024,39,2352500,2205000,3040000,670
+suburb:MONA VALE,suburb,Mona Vale,Northern Beaches,450-699,2025,42,2501000,2218750,3125000,613
+suburb:MONA VALE,suburb,Mona Vale,Northern Beaches,450-699,2026,18,2505000,2377500,2893750,696
+suburb:MONA VALE,suburb,Mona Vale,Northern Beaches,700-999,2001,52,675000,561250,852250,786
+suburb:MONA VALE,suburb,Mona Vale,Northern Beaches,700-999,2002,55,750000,704250,950000,774
+suburb:MONA VALE,suburb,Mona Vale,Northern Beaches,700-999,2003,45,825000,770000,1000000,752
+suburb:MONA VALE,suburb,Mona Vale,Northern Beaches,700-999,2004,44,882500,798844,1131250,796
+suburb:MONA VALE,suburb,Mona Vale,Northern Beaches,700-999,2005,39,870000,775000,1092500,746
+suburb:MONA VALE,suburb,Mona Vale,Northern Beaches,700-999,2006,45,945000,820000,1170250,778
+suburb:MONA VALE,suburb,Mona Vale,Northern Beaches,700-999,2007,57,1035000,840000,1355000,765
+suburb:MONA VALE,suburb,Mona Vale,Northern Beaches,700-999,2008,37,887500,780000,1300000,778
+suburb:MONA VALE,suburb,Mona Vale,Northern Beaches,700-999,2009,42,907500,840000,1115000,769
+suburb:MONA VALE,suburb,Mona Vale,Northern Beaches,700-999,2010,55,1050000,886500,1397500,765
+suburb:MONA VALE,suburb,Mona Vale,Northern Beaches,700-999,2011,33,1000000,900000,1380000,771
+suburb:MONA VALE,suburb,Mona Vale,Northern Beaches,700-999,2012,42,1078750,937500,1283750,759
+suburb:MONA VALE,suburb,Mona Vale,Northern Beaches,700-999,2013,54,1190000,973250,1443750,783
+suburb:MONA VALE,suburb,Mona Vale,Northern Beaches,700-999,2014,49,1335000,1165000,1520000,809
+suburb:MONA VALE,suburb,Mona Vale,Northern Beaches,700-999,2015,54,1525000,1310000,1792500,766
+suburb:MONA VALE,suburb,Mona Vale,Northern Beaches,700-999,2016,40,1762500,1490000,2000250,749
+suburb:MONA VALE,suburb,Mona Vale,Northern Beaches,700-999,2017,37,1965000,1750000,2400000,816
+suburb:MONA VALE,suburb,Mona Vale,Northern Beaches,700-999,2018,35,1700000,1442500,2065000,734
+suburb:MONA VALE,suburb,Mona Vale,Northern Beaches,700-999,2019,33,1870000,1550000,2385000,790
+suburb:MONA VALE,suburb,Mona Vale,Northern Beaches,700-999,2020,41,1995000,1755000,2750000,725
+suburb:MONA VALE,suburb,Mona Vale,Northern Beaches,700-999,2021,53,2600000,2350000,3200000,765
+suburb:MONA VALE,suburb,Mona Vale,Northern Beaches,700-999,2022,28,2600500,2265000,2712500,782
+suburb:MONA VALE,suburb,Mona Vale,Northern Beaches,700-999,2023,42,2800000,2202500,3562500,770
+suburb:MONA VALE,suburb,Mona Vale,Northern Beaches,700-999,2024,42,2717500,2400000,3187500,822
+suburb:MONA VALE,suburb,Mona Vale,Northern Beaches,700-999,2025,55,3052000,2520000,3500000,775
+suburb:MONA VALE,suburb,Mona Vale,Northern Beaches,700-999,2026,19,2850000,2558750,3775000,734
+suburb:MONA VALE,suburb,Mona Vale,Northern Beaches,1000-3999,2001,5,640000,570000,990000,1136
+suburb:MONA VALE,suburb,Mona Vale,Northern Beaches,1000-3999,2002,14,796000,677500,1032500,1246
+suburb:MONA VALE,suburb,Mona Vale,Northern Beaches,1000-3999,2003,20,942500,851250,1365000,1290
+suburb:MONA VALE,suburb,Mona Vale,Northern Beaches,1000-3999,2004,14,1175000,905550,1550000,1220
+suburb:MONA VALE,suburb,Mona Vale,Northern Beaches,1000-3999,2005,15,1151500,901150,2290800,1182
+suburb:MONA VALE,suburb,Mona Vale,Northern Beaches,1000-3999,2006,13,1100000,870000,1220000,1214
+suburb:MONA VALE,suburb,Mona Vale,Northern Beaches,1000-3999,2007,27,1100000,887500,1812500,1158
+suburb:MONA VALE,suburb,Mona Vale,Northern Beaches,1000-3999,2008,8,1210000,1027500,1351250,1097
+suburb:MONA VALE,suburb,Mona Vale,Northern Beaches,1000-3999,2009,17,950000,805000,1445000,1265
+suburb:MONA VALE,suburb,Mona Vale,Northern Beaches,1000-3999,2010,9,1490000,1210000,1650000,1088
+suburb:MONA VALE,suburb,Mona Vale,Northern Beaches,1000-3999,2011,5,1300000,1150000,1330000,1182
+suburb:MONA VALE,suburb,Mona Vale,Northern Beaches,1000-3999,2012,15,1275000,989500,1695000,1214
+suburb:MONA VALE,suburb,Mona Vale,Northern Beaches,1000-3999,2013,19,1275000,1070000,1720000,1171
+suburb:MONA VALE,suburb,Mona Vale,Northern Beaches,1000-3999,2014,11,1600000,1151000,2700000,1339
+suburb:MONA VALE,suburb,Mona Vale,Northern Beaches,1000-3999,2015,14,2137500,1720625,2702500,1314
+suburb:MONA VALE,suburb,Mona Vale,Northern Beaches,1000-3999,2016,17,2425000,1675000,3500000,1227
+suburb:MONA VALE,suburb,Mona Vale,Northern Beaches,1000-3999,2017,9,2650000,1750000,3100000,1189
+suburb:MONA VALE,suburb,Mona Vale,Northern Beaches,1000-3999,2018,10,2510000,2125000,4113750,1280
+suburb:MONA VALE,suburb,Mona Vale,Northern Beaches,1000-3999,2019,18,1877500,1552500,3063750,1208
+suburb:MONA VALE,suburb,Mona Vale,Northern Beaches,1000-3999,2020,7,2200000,1925000,2792500,1239
+suburb:MONA VALE,suburb,Mona Vale,Northern Beaches,1000-3999,2021,14,2909000,2733750,4115000,1092
+suburb:MONA VALE,suburb,Mona Vale,Northern Beaches,1000-3999,2022,11,3250000,2667500,7155000,1168
+suburb:MONA VALE,suburb,Mona Vale,Northern Beaches,1000-3999,2023,14,3933000,2812500,5402750,1204
+suburb:MONA VALE,suburb,Mona Vale,Northern Beaches,1000-3999,2024,8,3140000,2617500,4971250,1176
+suburb:MONA VALE,suburb,Mona Vale,Northern Beaches,1000-3999,2025,18,3462500,3000000,4828977,1232
+suburb:MONA VALE,suburb,Mona Vale,Northern Beaches,1000-3999,2026,7,5800000,3700000,8845518,1220
+suburb:MONA VALE,suburb,Mona Vale,Northern Beaches,4000+,2001,1,,,,
+suburb:MONA VALE,suburb,Mona Vale,Northern Beaches,4000+,2004,1,,,,
+suburb:MONA VALE,suburb,Mona Vale,Northern Beaches,4000+,2014,1,,,,
+suburb:MONA VALE,suburb,Mona Vale,Northern Beaches,4000+,2017,2,,,,
+
+area_id,quarter,index_nominal,index_real,lo95,hi95,pairs
+suburb:MONA VALE,2001-Q1,100.0,100.0,100.0,100.0,14
+suburb:MONA VALE,2001-Q2,109.0,108.1,97.9,120.6,26
+suburb:MONA VALE,2001-Q3,112.0,110.8,99.9,124.1,20
+suburb:MONA VALE,2001-Q4,117.5,115.3,104.1,128.1,19
+suburb:MONA VALE,2002-Q1,119.6,116.2,111.9,130.6,13
+suburb:MONA VALE,2002-Q2,121.9,117.7,108.9,134.0,23
+suburb:MONA VALE,2002-Q3,125.6,120.6,113.3,140.6,27
+suburb:MONA VALE,2002-Q4,144.0,137.4,129.0,158.9,23
+suburb:MONA VALE,2003-Q1,146.6,138.2,130.3,164.3,14
+suburb:MONA VALE,2003-Q2,144.3,135.9,132.7,158.7,18
+suburb:MONA VALE,2003-Q3,148.1,139.3,133.4,165.1,26
+suburb:MONA VALE,2003-Q4,161.5,150.8,144.4,178.6,17
+suburb:MONA VALE,2004-Q1,156.6,144.7,143.8,171.1,17
+suburb:MONA VALE,2004-Q2,144.2,132.8,127.6,159.9,16
+suburb:MONA VALE,2004-Q3,149.2,136.7,131.0,164.2,12
+suburb:MONA VALE,2004-Q4,151.8,138.0,136.7,165.8,16
+suburb:MONA VALE,2005-Q1,152.8,138.2,137.9,170.3,14
+suburb:MONA VALE,2005-Q2,144.2,129.7,129.9,159.3,18
+suburb:MONA VALE,2005-Q3,150.2,133.8,135.8,170.9,12
+suburb:MONA VALE,2005-Q4,149.4,132.6,134.8,166.3,16
+suburb:MONA VALE,2006-Q1,151.1,133.0,131.8,172.3,16
+suburb:MONA VALE,2006-Q2,158.0,136.9,142.1,174.5,24
+suburb:MONA VALE,2006-Q3,154.1,132.2,135.1,170.7,15
+suburb:MONA VALE,2006-Q4,159.9,137.5,143.5,175.3,25
+suburb:MONA VALE,2007-Q1,167.0,143.8,149.8,184.6,18
+suburb:MONA VALE,2007-Q2,180.3,153.5,162.8,202.0,22
+suburb:MONA VALE,2007-Q3,172.0,145.7,157.4,188.2,21
+suburb:MONA VALE,2007-Q4,172.3,144.8,156.0,187.8,33
+suburb:MONA VALE,2008-Q1,168.7,139.9,151.3,187.3,16
+suburb:MONA VALE,2008-Q2,157.1,128.2,139.1,176.7,16
+suburb:MONA VALE,2008-Q3,159.4,128.8,139.7,177.8,21
+suburb:MONA VALE,2008-Q4,150.3,121.7,135.5,165.4,20
+suburb:MONA VALE,2009-Q1,158.9,128.5,141.3,173.8,15
+suburb:MONA VALE,2009-Q2,164.2,132.3,149.5,181.9,23
+suburb:MONA VALE,2009-Q3,169.7,135.3,155.4,186.0,34
+suburb:MONA VALE,2009-Q4,176.8,140.1,162.5,195.1,23
+suburb:MONA VALE,2010-Q1,170.2,133.8,154.0,187.6,22
+suburb:MONA VALE,2010-Q2,183.6,143.7,163.5,210.0,25
+suburb:MONA VALE,2010-Q3,185.1,143.8,165.3,205.6,25
+suburb:MONA VALE,2010-Q4,179.5,139.0,163.6,198.0,26
+suburb:MONA VALE,2011-Q1,178.7,136.1,161.0,199.5,19
+suburb:MONA VALE,2011-Q2,184.5,139.2,164.6,206.2,8
+suburb:MONA VALE,2011-Q3,169.5,127.0,146.3,198.9,11
+suburb:MONA VALE,2011-Q4,175.1,131.3,160.1,192.2,23
+suburb:MONA VALE,2012-Q1,181.6,136.0,164.8,197.8,24
+suburb:MONA VALE,2012-Q2,180.2,134.2,164.9,200.1,18
+suburb:MONA VALE,2012-Q3,183.5,134.4,167.5,201.7,26
+suburb:MONA VALE,2012-Q4,176.2,128.9,158.8,198.8,19
+suburb:MONA VALE,2013-Q1,162.8,118.6,138.0,184.2,7
+suburb:MONA VALE,2013-Q2,194.6,141.2,178.6,214.6,23
+suburb:MONA VALE,2013-Q3,191.8,137.5,174.8,211.0,31
+suburb:MONA VALE,2013-Q4,196.1,139.8,178.9,212.9,34
+suburb:MONA VALE,2014-Q1,222.3,157.5,194.8,249.3,18
+suburb:MONA VALE,2014-Q2,198.1,139.8,183.9,220.6,20
+suburb:MONA VALE,2014-Q3,225.1,158.0,199.2,253.3,12
+suburb:MONA VALE,2014-Q4,222.9,156.1,202.3,241.3,22
+suburb:MONA VALE,2015-Q1,228.4,159.2,202.4,253.7,22
+suburb:MONA VALE,2015-Q2,246.1,170.0,220.5,271.4,22
+suburb:MONA VALE,2015-Q3,268.4,184.9,236.6,296.5,17
+suburb:MONA VALE,2015-Q4,280.8,192.9,251.7,309.3,15
+suburb:MONA VALE,2016-Q1,271.1,186.7,237.1,307.7,14
+suburb:MONA VALE,2016-Q2,267.5,183.2,240.6,291.8,24
+suburb:MONA VALE,2016-Q3,282.9,191.8,255.5,312.0,18
+suburb:MONA VALE,2016-Q4,322.4,217.4,295.7,352.9,16
+suburb:MONA VALE,2017-Q1,334.9,225.0,303.2,369.9,21
+suburb:MONA VALE,2017-Q2,316.5,212.1,277.4,354.7,16
+suburb:MONA VALE,2017-Q3,340.0,226.1,303.2,372.3,21
+suburb:MONA VALE,2017-Q4,318.0,210.0,288.1,349.5,20
+suburb:MONA VALE,2018-Q1,325.1,214.2,296.5,360.6,13
+suburb:MONA VALE,2018-Q2,320.0,210.0,287.7,359.8,14
+suburb:MONA VALE,2018-Q3,314.4,205.1,288.0,347.1,20
+suburb:MONA VALE,2018-Q4,295.7,191.9,267.4,330.9,19
+suburb:MONA VALE,2019-Q1,280.7,182.4,233.8,339.3,5
+suburb:MONA VALE,2019-Q2,289.8,187.1,264.4,313.2,19
+suburb:MONA VALE,2019-Q3,315.5,202.6,277.1,362.6,12
+suburb:MONA VALE,2019-Q4,314.2,200.7,284.3,345.5,29
+suburb:MONA VALE,2020-Q1,335.3,213.7,303.0,369.4,14
+suburb:MONA VALE,2020-Q2,331.8,216.5,300.0,368.4,16
+suburb:MONA VALE,2020-Q3,351.0,224.9,315.8,379.3,25
+suburb:MONA VALE,2020-Q4,358.0,226.9,322.0,390.9,20
+suburb:MONA VALE,2021-Q1,424.6,268.0,375.5,472.6,17
+suburb:MONA VALE,2021-Q2,481.9,302.1,442.2,533.6,24
+suburb:MONA VALE,2021-Q3,473.3,294.6,433.3,511.1,24
+suburb:MONA VALE,2021-Q4,483.1,297.3,439.6,529.9,25
+suburb:MONA VALE,2022-Q1,480.3,290.6,423.3,544.6,8
+suburb:MONA VALE,2022-Q2,490.5,291.9,436.6,541.8,14
+suburb:MONA VALE,2022-Q3,430.1,250.2,390.4,479.6,19
+suburb:MONA VALE,2022-Q4,408.1,233.3,357.2,484.0,8
+suburb:MONA VALE,2023-Q1,455.8,256.9,407.9,519.2,16
+suburb:MONA VALE,2023-Q2,463.7,259.0,409.4,515.5,19
+suburb:MONA VALE,2023-Q3,491.1,270.5,439.2,540.9,20
+suburb:MONA VALE,2023-Q4,517.2,283.7,446.0,587.1,16
+suburb:MONA VALE,2024-Q1,500.9,272.3,441.9,553.6,16
+suburb:MONA VALE,2024-Q2,492.8,265.0,444.6,540.5,16
+suburb:MONA VALE,2024-Q3,484.2,259.1,429.7,554.9,15
+suburb:MONA VALE,2024-Q4,504.7,270.3,458.0,563.7,13
+suburb:MONA VALE,2025-Q1,501.2,266.2,445.4,570.5,15
+suburb:MONA VALE,2025-Q2,516.1,272.3,462.6,575.2,20
+suburb:MONA VALE,2025-Q3,556.5,289.4,502.4,621.8,17
+suburb:MONA VALE,2025-Q4,502.5,260.1,449.4,566.6,17
+suburb:MONA VALE,2026-Q1,511.5,261.0,464.8,571.4,12
+suburb:MONA VALE,2026-Q2,501.5,254.2,452.9,566.0,10
+suburb:MONA VALE,2026-Q3,505.8,253.4,438.0,569.2,13

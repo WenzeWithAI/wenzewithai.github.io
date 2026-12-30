@@ -1,0 +1,47 @@
+area_id,level,area,council,lot_band,year,sales,median_price,p25,p75,median_land_m2
+suburb:GRANTHAM FARM,suburb,Grantham Farm,Blacktown,all,2017,1,,,,
+suburb:GRANTHAM FARM,suburb,Grantham Farm,Blacktown,all,2019,2,,,,
+suburb:GRANTHAM FARM,suburb,Grantham Farm,Blacktown,all,2020,17,385000,385000,410000,301
+suburb:GRANTHAM FARM,suburb,Grantham Farm,Blacktown,all,2021,62,552500,485000,713500,340
+suburb:GRANTHAM FARM,suburb,Grantham Farm,Blacktown,all,2022,45,1045000,900000,1160000,325
+suburb:GRANTHAM FARM,suburb,Grantham Farm,Blacktown,all,2023,82,1107500,975000,1235000,325
+suburb:GRANTHAM FARM,suburb,Grantham Farm,Blacktown,all,2024,121,1100000,1021500,1205000,311
+suburb:GRANTHAM FARM,suburb,Grantham Farm,Blacktown,all,2025,128,1103000,876750,1212375,322
+suburb:GRANTHAM FARM,suburb,Grantham Farm,Blacktown,all,2026,74,1206500,1067500,1289250,322
+suburb:GRANTHAM FARM,suburb,Grantham Farm,Blacktown,<250,2020,2,,,,
+suburb:GRANTHAM FARM,suburb,Grantham Farm,Blacktown,<250,2021,1,,,,
+suburb:GRANTHAM FARM,suburb,Grantham Farm,Blacktown,<250,2022,6,940000,906250,1015000,239
+suburb:GRANTHAM FARM,suburb,Grantham Farm,Blacktown,<250,2023,4,,,,
+suburb:GRANTHAM FARM,suburb,Grantham Farm,Blacktown,<250,2024,11,1050000,1033750,1065000,236
+suburb:GRANTHAM FARM,suburb,Grantham Farm,Blacktown,<250,2025,12,1015000,884992,1067500,241
+suburb:GRANTHAM FARM,suburb,Grantham Farm,Blacktown,<250,2026,7,1205000,1140000,1221500,243
+suburb:GRANTHAM FARM,suburb,Grantham Farm,Blacktown,250-449,2017,1,,,,
+suburb:GRANTHAM FARM,suburb,Grantham Farm,Blacktown,250-449,2019,2,,,,
+suburb:GRANTHAM FARM,suburb,Grantham Farm,Blacktown,250-449,2020,7,385000,368500,410150,304
+suburb:GRANTHAM FARM,suburb,Grantham Farm,Blacktown,250-449,2021,40,612000,518500,706000,322
+suburb:GRANTHAM FARM,suburb,Grantham Farm,Blacktown,250-449,2022,33,1046000,944500,1160000,328
+suburb:GRANTHAM FARM,suburb,Grantham Farm,Blacktown,250-449,2023,67,1085000,977500,1210000,322
+suburb:GRANTHAM FARM,suburb,Grantham Farm,Blacktown,250-449,2024,99,1117000,1035400,1210000,311
+suburb:GRANTHAM FARM,suburb,Grantham Farm,Blacktown,250-449,2025,105,1135000,769000,1205000,322
+suburb:GRANTHAM FARM,suburb,Grantham Farm,Blacktown,250-449,2026,56,1210000,1093750,1287750,320
+suburb:GRANTHAM FARM,suburb,Grantham Farm,Blacktown,450-699,2021,4,,,,
+suburb:GRANTHAM FARM,suburb,Grantham Farm,Blacktown,450-699,2022,1,,,,
+suburb:GRANTHAM FARM,suburb,Grantham Farm,Blacktown,450-699,2023,7,1250000,1229990,1314995,569
+suburb:GRANTHAM FARM,suburb,Grantham Farm,Blacktown,450-699,2024,6,625500,337750,1032500,501
+suburb:GRANTHAM FARM,suburb,Grantham Farm,Blacktown,450-699,2025,8,1472500,972250,1552500,501
+suburb:GRANTHAM FARM,suburb,Grantham Farm,Blacktown,450-699,2026,7,1032000,520000,1572500,532
+suburb:GRANTHAM FARM,suburb,Grantham Farm,Blacktown,700-999,2021,1,,,,
+suburb:GRANTHAM FARM,suburb,Grantham Farm,Blacktown,700-999,2026,1,,,,
+suburb:GRANTHAM FARM,suburb,Grantham Farm,Blacktown,1000-3999,2021,4,,,,
+suburb:GRANTHAM FARM,suburb,Grantham Farm,Blacktown,1000-3999,2022,2,,,,
+suburb:GRANTHAM FARM,suburb,Grantham Farm,Blacktown,1000-3999,2023,1,,,,
+suburb:GRANTHAM FARM,suburb,Grantham Farm,Blacktown,1000-3999,2024,3,,,,
+suburb:GRANTHAM FARM,suburb,Grantham Farm,Blacktown,1000-3999,2025,3,,,,
+suburb:GRANTHAM FARM,suburb,Grantham Farm,Blacktown,1000-3999,2026,1,,,,
+suburb:GRANTHAM FARM,suburb,Grantham Farm,Blacktown,4000+,2021,1,,,,
+suburb:GRANTHAM FARM,suburb,Grantham Farm,Blacktown,4000+,2022,2,,,,
+suburb:GRANTHAM FARM,suburb,Grantham Farm,Blacktown,4000+,2023,3,,,,
+suburb:GRANTHAM FARM,suburb,Grantham Farm,Blacktown,4000+,2024,2,,,,
+suburb:GRANTHAM FARM,suburb,Grantham Farm,Blacktown,4000+,2026,1,,,,
+
+area_id,quarter,index_nominal,index_real,lo95,hi95,pairs

@@ -1,0 +1,78 @@
+/* 原平台提供的颜色和间距，在这里补上。色系与紫微一致（见 src/app/globals.css），固定为深色 */
+:root {
+  color-scheme: dark;
+  --font-anthropic-sans: "PingFang SC", "Microsoft YaHei", "Hiragino Sans GB", "Segoe UI", Arial, sans-serif;
+
+  --color-bg: #0e0e10;
+  --color-panel: #1a1917;
+  --color-fg: #ece7d8;
+  --color-fg-muted: #b3ab97;
+  --color-border-line: #3d3628;
+  --gold: #d4af6a;
+  --gold-ink: #1a1508;
+
+  /* 图表补充色：铜橙表示下跌，天蓝表示上涨或对照。金色只用于标题和操作，不表示数据 */
+  --dash-blue: #5b9bd5;
+  --dash-orange: #e07b45;
+
+  --cds-text-secondary: var(--color-fg-muted);
+  --cds-border: var(--color-border-line);
+  --cds-surface-popover: var(--color-panel);
+  --cds-shadow-popover: 0 6px 20px rgb(0 0 0 / 0.5);
+  --cds-chart-axis: #6f6858;
+  --cds-chart-grid: #292620;
+  --cds-chart-muted: #857d6b;
+  --cds-chart-reference: #a09781;
+  --cds-radius: 8px;
+  --cds-gap-xs: 6px;
+  --cds-gap-sm: 10px;
+  --cds-gap-md: 16px;
+  --cds-gap-lg: 24px;
+  --cds-pad-sm: 8px;
+  --cds-pad-md: 12px;
+}
+
+*, *::before, *::after { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  padding: 20px clamp(16px, 4vw, 40px) 64px;
+  background: var(--color-bg);
+  color: var(--color-fg);
+  -webkit-text-size-adjust: 100%;
+}
+
+a { color: inherit; text-underline-offset: 0.2em; }
+
+.site-back {
+  display: flex;
+  max-width: 1120px;
+  min-height: 44px;
+  align-items: center;
+  margin-inline: auto;
+  font-family: var(--font-anthropic-sans);
+  font-size: 16px;
+  text-decoration: none;
+}
+body:has(.tk.is-en) .back-zh, body:not(:has(.tk.is-en)) .back-en { display: none; }
+/* 选中的按钮和页面标题用金色；页面自带样式在后面，所以加 body 提高优先级 */
+body .tk h1 { color: var(--gold); }
+body .hx-chip[aria-pressed="true"],
+body .tk-langbtn[aria-pressed="true"] { background: var(--gold); border-color: var(--gold); color: var(--gold-ink); }
+body .hx-chip:focus-visible,
+body .tk-langbtn:focus-visible,
+body .hx-pick .dash-select:focus-visible { outline-color: var(--gold); }
+input[type="checkbox"] { accent-color: var(--gold); }
+
+.site-back:hover { text-decoration: underline; }
+
+.dash-skeleton { border-radius: 8px; background: var(--cds-chart-grid); }
+.tk-credit { font-size: 16px; color: var(--color-fg-muted); line-height: 1.65; }
+
+/* 正在下载所选郊区时，先把上一个地区的图和数字变淡；很快下载完就不会闪 */
+.tk [aria-busy="true"] { opacity: 0.25; pointer-events: none; transition: opacity 0.15s 0.2s; }
+
+/* 页面靠脚本量宽度后才换成窄屏排版；这里提前换好，手机刚打开时不会横向撑开 */
+@media (max-width: 780px) {
+  body .tk-hero { grid-template-columns: minmax(0, 1fr); gap: 28px; }
+}

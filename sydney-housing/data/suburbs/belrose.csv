@@ -1,0 +1,276 @@
+area_id,level,area,council,lot_band,year,sales,median_price,p25,p75,median_land_m2
+suburb:BELROSE,suburb,Belrose,Northern Beaches,all,2001,143,550000,493750,608500,700
+suburb:BELROSE,suburb,Belrose,Northern Beaches,all,2002,134,610000,569250,700000,702
+suburb:BELROSE,suburb,Belrose,Northern Beaches,all,2003,176,732500,650000,802750,696
+suburb:BELROSE,suburb,Belrose,Northern Beaches,all,2004,171,739000,660500,845000,696
+suburb:BELROSE,suburb,Belrose,Northern Beaches,all,2005,166,741250,671250,845375,696
+suburb:BELROSE,suburb,Belrose,Northern Beaches,all,2006,129,758000,690000,830000,696
+suburb:BELROSE,suburb,Belrose,Northern Beaches,all,2007,114,782775,719500,910000,696
+suburb:BELROSE,suburb,Belrose,Northern Beaches,all,2008,93,795000,740000,905000,696
+suburb:BELROSE,suburb,Belrose,Northern Beaches,all,2009,119,840000,765000,905000,696
+suburb:BELROSE,suburb,Belrose,Northern Beaches,all,2010,110,890000,825250,1014050,696
+suburb:BELROSE,suburb,Belrose,Northern Beaches,all,2011,87,900000,839500,997500,696
+suburb:BELROSE,suburb,Belrose,Northern Beaches,all,2012,99,882000,820500,995000,696
+suburb:BELROSE,suburb,Belrose,Northern Beaches,all,2013,137,980000,865000,1120000,696
+suburb:BELROSE,suburb,Belrose,Northern Beaches,all,2014,131,1220000,1049000,1310000,696
+suburb:BELROSE,suburb,Belrose,Northern Beaches,all,2015,101,1340000,1230000,1500000,702
+suburb:BELROSE,suburb,Belrose,Northern Beaches,all,2016,80,1502500,1353750,1627875,702
+suburb:BELROSE,suburb,Belrose,Northern Beaches,all,2017,78,1630000,1522000,1800000,700
+suburb:BELROSE,suburb,Belrose,Northern Beaches,all,2018,67,1527500,1400000,1700000,696
+suburb:BELROSE,suburb,Belrose,Northern Beaches,all,2019,73,1500000,1331000,1755000,696
+suburb:BELROSE,suburb,Belrose,Northern Beaches,all,2020,90,1667250,1519000,1800000,696
+suburb:BELROSE,suburb,Belrose,Northern Beaches,all,2021,123,2310000,2000000,2600000,697
+suburb:BELROSE,suburb,Belrose,Northern Beaches,all,2022,84,2260000,1978750,2581250,700
+suburb:BELROSE,suburb,Belrose,Northern Beaches,all,2023,82,2251500,1995000,2522500,698
+suburb:BELROSE,suburb,Belrose,Northern Beaches,all,2024,99,2410000,2107500,2655000,699
+suburb:BELROSE,suburb,Belrose,Northern Beaches,all,2025,120,2400000,2200375,2600500,698
+suburb:BELROSE,suburb,Belrose,Northern Beaches,all,2026,66,2301000,2063750,2473750,701
+suburb:BELROSE,suburb,Belrose,Northern Beaches,<250,2001,1,,,,
+suburb:BELROSE,suburb,Belrose,Northern Beaches,<250,2002,2,,,,
+suburb:BELROSE,suburb,Belrose,Northern Beaches,<250,2003,1,,,,
+suburb:BELROSE,suburb,Belrose,Northern Beaches,<250,2005,1,,,,
+suburb:BELROSE,suburb,Belrose,Northern Beaches,<250,2009,2,,,,
+suburb:BELROSE,suburb,Belrose,Northern Beaches,<250,2010,1,,,,
+suburb:BELROSE,suburb,Belrose,Northern Beaches,<250,2012,1,,,,
+suburb:BELROSE,suburb,Belrose,Northern Beaches,<250,2014,1,,,,
+suburb:BELROSE,suburb,Belrose,Northern Beaches,<250,2015,1,,,,
+suburb:BELROSE,suburb,Belrose,Northern Beaches,<250,2017,1,,,,
+suburb:BELROSE,suburb,Belrose,Northern Beaches,<250,2018,1,,,,
+suburb:BELROSE,suburb,Belrose,Northern Beaches,<250,2019,1,,,,
+suburb:BELROSE,suburb,Belrose,Northern Beaches,<250,2022,1,,,,
+suburb:BELROSE,suburb,Belrose,Northern Beaches,<250,2025,3,,,,
+suburb:BELROSE,suburb,Belrose,Northern Beaches,<250,2026,1,,,,
+suburb:BELROSE,suburb,Belrose,Northern Beaches,250-449,2001,7,480000,435000,493750,349
+suburb:BELROSE,suburb,Belrose,Northern Beaches,250-449,2002,19,575500,544500,600000,316
+suburb:BELROSE,suburb,Belrose,Northern Beaches,250-449,2003,11,630000,607500,654000,339
+suburb:BELROSE,suburb,Belrose,Northern Beaches,250-449,2004,13,708000,660000,830000,365
+suburb:BELROSE,suburb,Belrose,Northern Beaches,250-449,2005,16,703500,647500,820000,358
+suburb:BELROSE,suburb,Belrose,Northern Beaches,250-449,2006,12,692500,611250,739750,365
+suburb:BELROSE,suburb,Belrose,Northern Beaches,250-449,2007,21,745000,670000,825000,349
+suburb:BELROSE,suburb,Belrose,Northern Beaches,250-449,2008,8,750500,725000,792750,365
+suburb:BELROSE,suburb,Belrose,Northern Beaches,250-449,2009,11,750000,727000,773000,322
+suburb:BELROSE,suburb,Belrose,Northern Beaches,250-449,2010,12,810500,736875,878750,367
+suburb:BELROSE,suburb,Belrose,Northern Beaches,250-449,2011,11,836000,794500,960000,348
+suburb:BELROSE,suburb,Belrose,Northern Beaches,250-449,2012,17,820000,740000,855000,343
+suburb:BELROSE,suburb,Belrose,Northern Beaches,250-449,2013,21,930000,816000,1080000,366
+suburb:BELROSE,suburb,Belrose,Northern Beaches,250-449,2014,12,1249500,1236250,1262500,345
+suburb:BELROSE,suburb,Belrose,Northern Beaches,250-449,2015,9,1275000,1192000,1515000,312
+suburb:BELROSE,suburb,Belrose,Northern Beaches,250-449,2016,2,,,,
+suburb:BELROSE,suburb,Belrose,Northern Beaches,250-449,2017,5,1400000,1400000,1455000,335
+suburb:BELROSE,suburb,Belrose,Northern Beaches,250-449,2018,6,1432500,1277250,1646250,360
+suburb:BELROSE,suburb,Belrose,Northern Beaches,250-449,2019,4,,,,
+suburb:BELROSE,suburb,Belrose,Northern Beaches,250-449,2020,9,1380000,1355000,1445000,348
+suburb:BELROSE,suburb,Belrose,Northern Beaches,250-449,2021,13,1880000,1755000,2090000,347
+suburb:BELROSE,suburb,Belrose,Northern Beaches,250-449,2022,8,2159500,1867750,2208750,354
+suburb:BELROSE,suburb,Belrose,Northern Beaches,250-449,2023,10,2042500,1816250,2096250,323
+suburb:BELROSE,suburb,Belrose,Northern Beaches,250-449,2024,8,2100000,1896875,2187500,370
+suburb:BELROSE,suburb,Belrose,Northern Beaches,250-449,2025,9,2128000,2020000,2260000,353
+suburb:BELROSE,suburb,Belrose,Northern Beaches,250-449,2026,8,1955000,1903750,2131250,331
+suburb:BELROSE,suburb,Belrose,Northern Beaches,450-699,2001,58,553750,502000,599000,696
+suburb:BELROSE,suburb,Belrose,Northern Beaches,450-699,2002,37,665000,591000,770000,696
+suburb:BELROSE,suburb,Belrose,Northern Beaches,450-699,2003,79,740000,670000,787500,696
+suburb:BELROSE,suburb,Belrose,Northern Beaches,450-699,2004,43,735000,670000,822500,696
+suburb:BELROSE,suburb,Belrose,Northern Beaches,450-699,2005,69,827500,717000,874000,696
+suburb:BELROSE,suburb,Belrose,Northern Beaches,450-699,2006,55,758000,701250,835000,696
+suburb:BELROSE,suburb,Belrose,Northern Beaches,450-699,2007,46,785000,736250,834500,696
+suburb:BELROSE,suburb,Belrose,Northern Beaches,450-699,2008,47,780000,736000,852500,696
+suburb:BELROSE,suburb,Belrose,Northern Beaches,450-699,2009,57,845100,782000,900000,696
+suburb:BELROSE,suburb,Belrose,Northern Beaches,450-699,2010,48,901500,828750,986250,696
+suburb:BELROSE,suburb,Belrose,Northern Beaches,450-699,2011,38,919000,852329,982500,696
+suburb:BELROSE,suburb,Belrose,Northern Beaches,450-699,2012,45,900000,830000,1032000,696
+suburb:BELROSE,suburb,Belrose,Northern Beaches,450-699,2013,54,966000,872500,1053525,696
+suburb:BELROSE,suburb,Belrose,Northern Beaches,450-699,2014,61,1185000,1030000,1290000,696
+suburb:BELROSE,suburb,Belrose,Northern Beaches,450-699,2015,37,1350000,1270000,1450000,696
+suburb:BELROSE,suburb,Belrose,Northern Beaches,450-699,2016,36,1510000,1398750,1627875,696
+suburb:BELROSE,suburb,Belrose,Northern Beaches,450-699,2017,32,1625000,1533750,1755000,696
+suburb:BELROSE,suburb,Belrose,Northern Beaches,450-699,2018,31,1520000,1405000,1610000,696
+suburb:BELROSE,suburb,Belrose,Northern Beaches,450-699,2019,39,1520000,1385000,1765000,696
+suburb:BELROSE,suburb,Belrose,Northern Beaches,450-699,2020,44,1685000,1580250,1788750,696
+suburb:BELROSE,suburb,Belrose,Northern Beaches,450-699,2021,49,2250000,2100000,2505000,696
+suburb:BELROSE,suburb,Belrose,Northern Beaches,450-699,2022,32,2147500,1940000,2405000,696
+suburb:BELROSE,suburb,Belrose,Northern Beaches,450-699,2023,32,2295000,2005000,2517500,696
+suburb:BELROSE,suburb,Belrose,Northern Beaches,450-699,2024,42,2458000,2222500,2657500,696
+suburb:BELROSE,suburb,Belrose,Northern Beaches,450-699,2025,48,2410500,2265750,2567500,696
+suburb:BELROSE,suburb,Belrose,Northern Beaches,450-699,2026,24,2330000,2045375,2466250,696
+suburb:BELROSE,suburb,Belrose,Northern Beaches,700-999,2001,56,540500,492125,592500,721
+suburb:BELROSE,suburb,Belrose,Northern Beaches,700-999,2002,65,610000,570000,680000,740
+suburb:BELROSE,suburb,Belrose,Northern Beaches,700-999,2003,52,733500,669750,790125,734
+suburb:BELROSE,suburb,Belrose,Northern Beaches,700-999,2004,43,732500,670000,832500,740
+suburb:BELROSE,suburb,Belrose,Northern Beaches,700-999,2005,49,715000,654500,815000,734
+suburb:BELROSE,suburb,Belrose,Northern Beaches,700-999,2006,52,767500,693750,835000,762
+suburb:BELROSE,suburb,Belrose,Northern Beaches,700-999,2007,37,790000,735000,950000,734
+suburb:BELROSE,suburb,Belrose,Northern Beaches,700-999,2008,30,810000,768125,918750,721
+suburb:BELROSE,suburb,Belrose,Northern Beaches,700-999,2009,45,850000,775000,955000,721
+suburb:BELROSE,suburb,Belrose,Northern Beaches,700-999,2010,43,900000,853250,1092500,727
+suburb:BELROSE,suburb,Belrose,Northern Beaches,700-999,2011,33,888088,850000,1025000,727
+suburb:BELROSE,suburb,Belrose,Northern Beaches,700-999,2012,29,915000,850000,987000,727
+suburb:BELROSE,suburb,Belrose,Northern Beaches,700-999,2013,56,1030000,889500,1150000,714
+suburb:BELROSE,suburb,Belrose,Northern Beaches,700-999,2014,51,1210000,1055000,1307500,727
+suburb:BELROSE,suburb,Belrose,Northern Beaches,700-999,2015,44,1329500,1245000,1515000,724
+suburb:BELROSE,suburb,Belrose,Northern Beaches,700-999,2016,38,1495000,1341750,1613750,746
+suburb:BELROSE,suburb,Belrose,Northern Beaches,700-999,2017,33,1701000,1530000,1805000,727
+suburb:BELROSE,suburb,Belrose,Northern Beaches,700-999,2018,26,1556250,1398750,1847750,752
+suburb:BELROSE,suburb,Belrose,Northern Beaches,700-999,2019,25,1455000,1310000,1670000,759
+suburb:BELROSE,suburb,Belrose,Northern Beaches,700-999,2020,32,1667250,1491250,1960750,721
+suburb:BELROSE,suburb,Belrose,Northern Beaches,700-999,2021,53,2390000,2000000,2720000,727
+suburb:BELROSE,suburb,Belrose,Northern Beaches,700-999,2022,37,2530000,2085000,2785000,726
+suburb:BELROSE,suburb,Belrose,Northern Beaches,700-999,2023,37,2295000,2058000,2610000,734
+suburb:BELROSE,suburb,Belrose,Northern Beaches,700-999,2024,43,2410000,2102500,2675000,752
+suburb:BELROSE,suburb,Belrose,Northern Beaches,700-999,2025,51,2400000,2262500,2690000,714
+suburb:BELROSE,suburb,Belrose,Northern Beaches,700-999,2026,32,2377500,2175000,2535000,735
+suburb:BELROSE,suburb,Belrose,Northern Beaches,1000-3999,2001,6,575000,480625,956250,1198
+suburb:BELROSE,suburb,Belrose,Northern Beaches,1000-3999,2002,4,,,,
+suburb:BELROSE,suburb,Belrose,Northern Beaches,1000-3999,2003,6,790000,568750,891250,1128
+suburb:BELROSE,suburb,Belrose,Northern Beaches,1000-3999,2004,3,,,,
+suburb:BELROSE,suburb,Belrose,Northern Beaches,1000-3999,2005,5,680000,620000,735000,1126
+suburb:BELROSE,suburb,Belrose,Northern Beaches,1000-3999,2006,4,,,,
+suburb:BELROSE,suburb,Belrose,Northern Beaches,1000-3999,2007,3,,,,
+suburb:BELROSE,suburb,Belrose,Northern Beaches,1000-3999,2008,5,850000,765000,950000,1690
+suburb:BELROSE,suburb,Belrose,Northern Beaches,1000-3999,2009,2,,,,
+suburb:BELROSE,suburb,Belrose,Northern Beaches,1000-3999,2010,3,,,,
+suburb:BELROSE,suburb,Belrose,Northern Beaches,1000-3999,2011,3,,,,
+suburb:BELROSE,suburb,Belrose,Northern Beaches,1000-3999,2012,1,,,,
+suburb:BELROSE,suburb,Belrose,Northern Beaches,1000-3999,2013,4,,,,
+suburb:BELROSE,suburb,Belrose,Northern Beaches,1000-3999,2014,2,,,,
+suburb:BELROSE,suburb,Belrose,Northern Beaches,1000-3999,2015,9,1675000,1300000,2100000,1391
+suburb:BELROSE,suburb,Belrose,Northern Beaches,1000-3999,2016,1,,,,
+suburb:BELROSE,suburb,Belrose,Northern Beaches,1000-3999,2017,3,,,,
+suburb:BELROSE,suburb,Belrose,Northern Beaches,1000-3999,2018,1,,,,
+suburb:BELROSE,suburb,Belrose,Northern Beaches,1000-3999,2019,2,,,,
+suburb:BELROSE,suburb,Belrose,Northern Beaches,1000-3999,2020,3,,,,
+suburb:BELROSE,suburb,Belrose,Northern Beaches,1000-3999,2021,2,,,,
+suburb:BELROSE,suburb,Belrose,Northern Beaches,1000-3999,2022,5,2200000,1920000,2395000,1069
+suburb:BELROSE,suburb,Belrose,Northern Beaches,1000-3999,2023,2,,,,
+suburb:BELROSE,suburb,Belrose,Northern Beaches,1000-3999,2024,4,,,,
+suburb:BELROSE,suburb,Belrose,Northern Beaches,1000-3999,2025,3,,,,
+suburb:BELROSE,suburb,Belrose,Northern Beaches,1000-3999,2026,1,,,,
+suburb:BELROSE,suburb,Belrose,Northern Beaches,4000+,2001,5,4000000,3400000,4100000,10830
+suburb:BELROSE,suburb,Belrose,Northern Beaches,4000+,2002,2,,,,
+suburb:BELROSE,suburb,Belrose,Northern Beaches,4000+,2003,3,,,,
+suburb:BELROSE,suburb,Belrose,Northern Beaches,4000+,2004,1,,,,
+suburb:BELROSE,suburb,Belrose,Northern Beaches,4000+,2005,4,,,,
+suburb:BELROSE,suburb,Belrose,Northern Beaches,4000+,2006,5,1240000,800000,2175000,10520
+suburb:BELROSE,suburb,Belrose,Northern Beaches,4000+,2007,4,,,,
+suburb:BELROSE,suburb,Belrose,Northern Beaches,4000+,2008,3,,,,
+suburb:BELROSE,suburb,Belrose,Northern Beaches,4000+,2009,2,,,,
+suburb:BELROSE,suburb,Belrose,Northern Beaches,4000+,2010,3,,,,
+suburb:BELROSE,suburb,Belrose,Northern Beaches,4000+,2011,2,,,,
+suburb:BELROSE,suburb,Belrose,Northern Beaches,4000+,2012,6,1585000,1366250,1751250,8066
+suburb:BELROSE,suburb,Belrose,Northern Beaches,4000+,2013,2,,,,
+suburb:BELROSE,suburb,Belrose,Northern Beaches,4000+,2014,4,,,,
+suburb:BELROSE,suburb,Belrose,Northern Beaches,4000+,2015,1,,,,
+suburb:BELROSE,suburb,Belrose,Northern Beaches,4000+,2016,3,,,,
+suburb:BELROSE,suburb,Belrose,Northern Beaches,4000+,2017,4,,,,
+suburb:BELROSE,suburb,Belrose,Northern Beaches,4000+,2018,2,,,,
+suburb:BELROSE,suburb,Belrose,Northern Beaches,4000+,2019,2,,,,
+suburb:BELROSE,suburb,Belrose,Northern Beaches,4000+,2020,2,,,,
+suburb:BELROSE,suburb,Belrose,Northern Beaches,4000+,2021,6,5650002,4425001,7925000,9996
+suburb:BELROSE,suburb,Belrose,Northern Beaches,4000+,2022,1,,,,
+suburb:BELROSE,suburb,Belrose,Northern Beaches,4000+,2023,1,,,,
+suburb:BELROSE,suburb,Belrose,Northern Beaches,4000+,2024,2,,,,
+suburb:BELROSE,suburb,Belrose,Northern Beaches,4000+,2025,6,4500000,2981250,5700000,9213
+
+area_id,quarter,index_nominal,index_real,lo95,hi95,pairs
+suburb:BELROSE,2001-Q1,100.0,100.0,100.0,100.0,16
+suburb:BELROSE,2001-Q2,105.1,104.3,97.4,112.8,16
+suburb:BELROSE,2001-Q3,106.7,105.6,100.3,113.4,26
+suburb:BELROSE,2001-Q4,102.8,100.9,94.6,111.2,17
+suburb:BELROSE,2002-Q1,111.6,108.5,104.2,119.8,21
+suburb:BELROSE,2002-Q2,119.3,115.2,108.5,131.0,15
+suburb:BELROSE,2002-Q3,114.9,110.3,100.5,132.8,11
+suburb:BELROSE,2002-Q4,127.8,121.9,119.4,135.8,28
+suburb:BELROSE,2003-Q1,128.6,121.2,119.8,138.0,20
+suburb:BELROSE,2003-Q2,132.2,124.6,123.7,139.6,31
+suburb:BELROSE,2003-Q3,137.2,129.1,127.3,147.2,26
+suburb:BELROSE,2003-Q4,138.7,129.4,129.3,150.6,29
+suburb:BELROSE,2004-Q1,152.7,141.1,141.4,168.4,20
+suburb:BELROSE,2004-Q2,140.9,129.8,131.6,149.6,29
+suburb:BELROSE,2004-Q3,138.0,126.5,129.3,146.4,30
+suburb:BELROSE,2004-Q4,137.3,124.9,129.3,146.5,31
+suburb:BELROSE,2005-Q1,135.9,122.9,127.3,144.4,26
+suburb:BELROSE,2005-Q2,135.5,121.9,127.3,144.7,30
+suburb:BELROSE,2005-Q3,136.2,121.3,126.7,145.3,23
+suburb:BELROSE,2005-Q4,142.0,126.0,133.5,151.7,33
+suburb:BELROSE,2006-Q1,133.7,117.7,123.2,143.2,24
+suburb:BELROSE,2006-Q2,143.6,124.4,134.4,153.3,32
+suburb:BELROSE,2006-Q3,143.0,122.8,133.6,151.9,22
+suburb:BELROSE,2006-Q4,142.9,122.9,134.4,152.2,19
+suburb:BELROSE,2007-Q1,144.8,124.7,134.1,156.9,20
+suburb:BELROSE,2007-Q2,155.0,132.0,144.5,165.7,27
+suburb:BELROSE,2007-Q3,158.4,134.2,148.6,169.2,16
+suburb:BELROSE,2007-Q4,163.3,137.2,153.5,173.3,27
+suburb:BELROSE,2008-Q1,157.0,130.1,145.9,168.1,20
+suburb:BELROSE,2008-Q2,158.7,129.6,147.9,168.9,19
+suburb:BELROSE,2008-Q3,153.9,124.3,143.3,167.4,27
+suburb:BELROSE,2008-Q4,157.7,127.6,147.1,168.1,11
+suburb:BELROSE,2009-Q1,151.1,122.2,141.4,160.4,18
+suburb:BELROSE,2009-Q2,157.3,126.7,147.5,167.3,33
+suburb:BELROSE,2009-Q3,159.3,127.0,149.6,170.4,29
+suburb:BELROSE,2009-Q4,163.5,129.5,151.4,176.3,27
+suburb:BELROSE,2010-Q1,169.4,133.1,155.7,182.0,20
+suburb:BELROSE,2010-Q2,180.5,141.3,162.5,199.5,19
+suburb:BELROSE,2010-Q3,165.4,128.5,153.4,179.9,22
+suburb:BELROSE,2010-Q4,171.2,132.5,157.1,184.0,26
+suburb:BELROSE,2011-Q1,168.8,128.6,158.1,178.4,23
+suburb:BELROSE,2011-Q2,164.4,124.0,152.6,177.9,20
+suburb:BELROSE,2011-Q3,164.7,123.4,154.7,174.7,22
+suburb:BELROSE,2011-Q4,174.5,130.8,164.0,186.5,13
+suburb:BELROSE,2012-Q1,163.4,122.4,150.6,177.0,16
+suburb:BELROSE,2012-Q2,165.8,123.5,155.4,176.4,18
+suburb:BELROSE,2012-Q3,168.7,123.5,159.0,179.1,27
+suburb:BELROSE,2012-Q4,168.9,123.6,158.4,180.3,21
+suburb:BELROSE,2013-Q1,169.1,123.2,157.4,181.4,26
+suburb:BELROSE,2013-Q2,173.3,125.7,162.2,186.3,37
+suburb:BELROSE,2013-Q3,184.8,132.5,173.3,196.7,27
+suburb:BELROSE,2013-Q4,192.4,137.1,180.7,207.2,29
+suburb:BELROSE,2014-Q1,208.5,147.7,190.6,223.1,24
+suburb:BELROSE,2014-Q2,203.2,143.4,188.4,218.1,22
+suburb:BELROSE,2014-Q3,219.8,154.2,204.5,238.3,33
+suburb:BELROSE,2014-Q4,221.3,155.0,203.6,237.7,21
+suburb:BELROSE,2015-Q1,243.0,169.4,227.7,258.4,25
+suburb:BELROSE,2015-Q2,264.1,182.4,244.1,282.1,18
+suburb:BELROSE,2015-Q3,256.7,176.8,234.7,279.5,12
+suburb:BELROSE,2015-Q4,259.4,178.2,241.1,275.1,19
+suburb:BELROSE,2016-Q1,244.8,168.5,217.9,266.3,10
+suburb:BELROSE,2016-Q2,267.8,183.4,244.9,294.6,11
+suburb:BELROSE,2016-Q3,277.3,188.0,253.5,305.3,19
+suburb:BELROSE,2016-Q4,290.6,196.0,267.2,319.3,14
+suburb:BELROSE,2017-Q1,320.1,215.1,293.3,345.8,10
+suburb:BELROSE,2017-Q2,329.2,220.6,303.5,352.9,15
+suburb:BELROSE,2017-Q3,319.9,212.7,297.3,341.8,12
+suburb:BELROSE,2017-Q4,305.1,201.5,284.6,327.8,18
+suburb:BELROSE,2018-Q1,300.3,197.8,281.2,320.3,16
+suburb:BELROSE,2018-Q2,275.2,180.6,254.2,297.2,17
+suburb:BELROSE,2018-Q3,281.1,183.4,248.2,318.3,6
+suburb:BELROSE,2018-Q4,268.4,174.3,245.0,288.9,11
+suburb:BELROSE,2019-Q1,266.1,172.9,241.4,285.6,10
+suburb:BELROSE,2019-Q2,268.8,173.5,237.0,288.9,5
+suburb:BELROSE,2019-Q3,292.5,187.8,269.8,311.1,11
+suburb:BELROSE,2019-Q4,317.6,202.9,292.1,345.0,17
+suburb:BELROSE,2020-Q1,323.6,206.2,296.4,354.1,10
+suburb:BELROSE,2020-Q2,308.8,201.5,290.5,329.5,15
+suburb:BELROSE,2020-Q3,306.7,196.5,283.1,329.2,14
+suburb:BELROSE,2020-Q4,339.9,215.4,316.5,375.9,20
+suburb:BELROSE,2021-Q1,369.0,232.9,338.2,397.7,19
+suburb:BELROSE,2021-Q2,437.2,274.0,399.1,477.4,22
+suburb:BELROSE,2021-Q3,454.1,282.6,423.0,494.0,20
+suburb:BELROSE,2021-Q4,476.6,293.2,442.5,514.5,21
+suburb:BELROSE,2022-Q1,434.4,262.8,399.9,480.5,14
+suburb:BELROSE,2022-Q2,429.9,255.9,398.1,465.4,12
+suburb:BELROSE,2022-Q3,391.3,227.6,361.0,420.7,13
+suburb:BELROSE,2022-Q4,390.8,223.3,362.0,426.2,11
+suburb:BELROSE,2023-Q1,412.6,232.5,369.7,463.7,10
+suburb:BELROSE,2023-Q2,424.8,237.2,388.7,458.5,13
+suburb:BELROSE,2023-Q3,411.1,226.5,374.8,457.3,15
+suburb:BELROSE,2023-Q4,456.8,250.6,405.0,508.4,8
+suburb:BELROSE,2024-Q1,454.0,246.8,385.2,501.3,7
+suburb:BELROSE,2024-Q2,431.7,232.1,392.5,476.6,19
+suburb:BELROSE,2024-Q3,485.2,259.7,446.6,522.3,18
+suburb:BELROSE,2024-Q4,453.6,242.9,403.9,500.1,9
+suburb:BELROSE,2025-Q1,465.8,247.4,413.2,523.6,13
+suburb:BELROSE,2025-Q2,475.1,250.7,426.7,519.7,20
+suburb:BELROSE,2025-Q3,437.8,227.7,402.8,482.8,19
+suburb:BELROSE,2025-Q4,479.9,248.4,429.5,529.2,10
+suburb:BELROSE,2026-Q1,442.9,226.0,406.0,477.9,11
+suburb:BELROSE,2026-Q2,446.6,226.4,408.2,489.9,10
+suburb:BELROSE,2026-Q3,408.5,204.7,375.7,441.2,18

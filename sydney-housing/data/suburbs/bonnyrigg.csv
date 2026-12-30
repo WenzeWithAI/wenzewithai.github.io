@@ -1,0 +1,253 @@
+area_id,level,area,council,lot_band,year,sales,median_price,p25,p75,median_land_m2
+suburb:BONNYRIGG,suburb,Bonnyrigg,Fairfield / Liverpool,all,2001,258,255500,230000,293500,559
+suburb:BONNYRIGG,suburb,Bonnyrigg,Fairfield / Liverpool,all,2002,230,324000,279250,388500,568
+suburb:BONNYRIGG,suburb,Bonnyrigg,Fairfield / Liverpool,all,2003,159,365500,333250,431500,560
+suburb:BONNYRIGG,suburb,Bonnyrigg,Fairfield / Liverpool,all,2004,87,390000,360250,461500,562
+suburb:BONNYRIGG,suburb,Bonnyrigg,Fairfield / Liverpool,all,2005,83,375000,342250,409000,561
+suburb:BONNYRIGG,suburb,Bonnyrigg,Fairfield / Liverpool,all,2006,79,350000,319500,372000,582
+suburb:BONNYRIGG,suburb,Bonnyrigg,Fairfield / Liverpool,all,2007,94,349475,320000,391000,556
+suburb:BONNYRIGG,suburb,Bonnyrigg,Fairfield / Liverpool,all,2008,89,358000,320000,415000,558
+suburb:BONNYRIGG,suburb,Bonnyrigg,Fairfield / Liverpool,all,2009,111,375000,350000,420000,552
+suburb:BONNYRIGG,suburb,Bonnyrigg,Fairfield / Liverpool,all,2010,118,431000,400000,449000,308
+suburb:BONNYRIGG,suburb,Bonnyrigg,Fairfield / Liverpool,all,2011,127,446000,409438,486000,316
+suburb:BONNYRIGG,suburb,Bonnyrigg,Fairfield / Liverpool,all,2012,93,472000,439000,505000,451
+suburb:BONNYRIGG,suburb,Bonnyrigg,Fairfield / Liverpool,all,2013,66,462500,429250,519750,552
+suburb:BONNYRIGG,suburb,Bonnyrigg,Fairfield / Liverpool,all,2014,53,555000,510000,638000,561
+suburb:BONNYRIGG,suburb,Bonnyrigg,Fairfield / Liverpool,all,2015,63,670000,626500,716000,550
+suburb:BONNYRIGG,suburb,Bonnyrigg,Fairfield / Liverpool,all,2016,54,690000,596250,757500,551
+suburb:BONNYRIGG,suburb,Bonnyrigg,Fairfield / Liverpool,all,2017,51,780000,727500,850000,565
+suburb:BONNYRIGG,suburb,Bonnyrigg,Fairfield / Liverpool,all,2018,34,710125,627500,788750,550
+suburb:BONNYRIGG,suburb,Bonnyrigg,Fairfield / Liverpool,all,2019,61,710000,650000,765000,550
+suburb:BONNYRIGG,suburb,Bonnyrigg,Fairfield / Liverpool,all,2020,76,745000,682175,791000,384
+suburb:BONNYRIGG,suburb,Bonnyrigg,Fairfield / Liverpool,all,2021,120,867450,779975,941225,355
+suburb:BONNYRIGG,suburb,Bonnyrigg,Fairfield / Liverpool,all,2022,51,915000,807500,995000,531
+suburb:BONNYRIGG,suburb,Bonnyrigg,Fairfield / Liverpool,all,2023,48,900000,828725,1003000,559
+suburb:BONNYRIGG,suburb,Bonnyrigg,Fairfield / Liverpool,all,2024,58,1000000,813250,1220250,544
+suburb:BONNYRIGG,suburb,Bonnyrigg,Fairfield / Liverpool,all,2025,47,1230000,1077500,1373500,550
+suburb:BONNYRIGG,suburb,Bonnyrigg,Fairfield / Liverpool,all,2026,26,1290000,1200000,1567625,557
+suburb:BONNYRIGG,suburb,Bonnyrigg,Fairfield / Liverpool,<250,2009,19,382000,368500,415000,195
+suburb:BONNYRIGG,suburb,Bonnyrigg,Fairfield / Liverpool,<250,2010,27,430000,395798,434000,222
+suburb:BONNYRIGG,suburb,Bonnyrigg,Fairfield / Liverpool,<250,2011,29,433000,403000,446125,211
+suburb:BONNYRIGG,suburb,Bonnyrigg,Fairfield / Liverpool,<250,2012,19,445000,434500,479500,230
+suburb:BONNYRIGG,suburb,Bonnyrigg,Fairfield / Liverpool,<250,2013,8,420000,360000,442500,223
+suburb:BONNYRIGG,suburb,Bonnyrigg,Fairfield / Liverpool,<250,2014,7,520000,505000,540000,222
+suburb:BONNYRIGG,suburb,Bonnyrigg,Fairfield / Liverpool,<250,2015,8,653000,604000,672000,236
+suburb:BONNYRIGG,suburb,Bonnyrigg,Fairfield / Liverpool,<250,2016,3,,,,
+suburb:BONNYRIGG,suburb,Bonnyrigg,Fairfield / Liverpool,<250,2017,1,,,,
+suburb:BONNYRIGG,suburb,Bonnyrigg,Fairfield / Liverpool,<250,2018,3,,,,
+suburb:BONNYRIGG,suburb,Bonnyrigg,Fairfield / Liverpool,<250,2019,7,663000,622950,705000,210
+suburb:BONNYRIGG,suburb,Bonnyrigg,Fairfield / Liverpool,<250,2020,14,747450,731175,760000,226
+suburb:BONNYRIGG,suburb,Bonnyrigg,Fairfield / Liverpool,<250,2021,20,789900,693275,799900,201
+suburb:BONNYRIGG,suburb,Bonnyrigg,Fairfield / Liverpool,<250,2022,9,830000,800000,915000,210
+suburb:BONNYRIGG,suburb,Bonnyrigg,Fairfield / Liverpool,<250,2023,6,841000,826175,858000,197
+suburb:BONNYRIGG,suburb,Bonnyrigg,Fairfield / Liverpool,<250,2024,11,800000,510000,902500,228
+suburb:BONNYRIGG,suburb,Bonnyrigg,Fairfield / Liverpool,<250,2025,5,1100000,1055000,1225000,228
+suburb:BONNYRIGG,suburb,Bonnyrigg,Fairfield / Liverpool,<250,2026,2,,,,
+suburb:BONNYRIGG,suburb,Bonnyrigg,Fairfield / Liverpool,250-449,2001,4,,,,
+suburb:BONNYRIGG,suburb,Bonnyrigg,Fairfield / Liverpool,250-449,2002,3,,,,
+suburb:BONNYRIGG,suburb,Bonnyrigg,Fairfield / Liverpool,250-449,2003,1,,,,
+suburb:BONNYRIGG,suburb,Bonnyrigg,Fairfield / Liverpool,250-449,2004,1,,,,
+suburb:BONNYRIGG,suburb,Bonnyrigg,Fairfield / Liverpool,250-449,2005,4,,,,
+suburb:BONNYRIGG,suburb,Bonnyrigg,Fairfield / Liverpool,250-449,2006,2,,,,
+suburb:BONNYRIGG,suburb,Bonnyrigg,Fairfield / Liverpool,250-449,2007,1,,,,
+suburb:BONNYRIGG,suburb,Bonnyrigg,Fairfield / Liverpool,250-449,2008,4,,,,
+suburb:BONNYRIGG,suburb,Bonnyrigg,Fairfield / Liverpool,250-449,2009,9,445000,421000,462743,283
+suburb:BONNYRIGG,suburb,Bonnyrigg,Fairfield / Liverpool,250-449,2010,41,442000,432000,462000,281
+suburb:BONNYRIGG,suburb,Bonnyrigg,Fairfield / Liverpool,250-449,2011,50,485000,449000,492000,300
+suburb:BONNYRIGG,suburb,Bonnyrigg,Fairfield / Liverpool,250-449,2012,27,505000,489000,511500,286
+suburb:BONNYRIGG,suburb,Bonnyrigg,Fairfield / Liverpool,250-449,2013,8,485000,451250,501250,298
+suburb:BONNYRIGG,suburb,Bonnyrigg,Fairfield / Liverpool,250-449,2014,4,,,,
+suburb:BONNYRIGG,suburb,Bonnyrigg,Fairfield / Liverpool,250-449,2015,10,645000,621000,702500,266
+suburb:BONNYRIGG,suburb,Bonnyrigg,Fairfield / Liverpool,250-449,2016,5,690000,672000,710000,312
+suburb:BONNYRIGG,suburb,Bonnyrigg,Fairfield / Liverpool,250-449,2017,4,,,,
+suburb:BONNYRIGG,suburb,Bonnyrigg,Fairfield / Liverpool,250-449,2018,11,668000,620000,719125,290
+suburb:BONNYRIGG,suburb,Bonnyrigg,Fairfield / Liverpool,250-449,2019,14,744900,721175,783900,303
+suburb:BONNYRIGG,suburb,Bonnyrigg,Fairfield / Liverpool,250-449,2020,28,749450,679900,825000,313
+suburb:BONNYRIGG,suburb,Bonnyrigg,Fairfield / Liverpool,250-449,2021,46,873950,799800,943650,308
+suburb:BONNYRIGG,suburb,Bonnyrigg,Fairfield / Liverpool,250-449,2022,11,911000,732500,979000,302
+suburb:BONNYRIGG,suburb,Bonnyrigg,Fairfield / Liverpool,250-449,2023,7,830000,800000,910000,273
+suburb:BONNYRIGG,suburb,Bonnyrigg,Fairfield / Liverpool,250-449,2024,10,697050,668730,940750,299
+suburb:BONNYRIGG,suburb,Bonnyrigg,Fairfield / Liverpool,250-449,2025,7,1075000,960000,1190000,268
+suburb:BONNYRIGG,suburb,Bonnyrigg,Fairfield / Liverpool,250-449,2026,4,,,,
+suburb:BONNYRIGG,suburb,Bonnyrigg,Fairfield / Liverpool,450-699,2001,218,255000,230000,291500,556
+suburb:BONNYRIGG,suburb,Bonnyrigg,Fairfield / Liverpool,450-699,2002,192,322000,279000,385500,561
+suburb:BONNYRIGG,suburb,Bonnyrigg,Fairfield / Liverpool,450-699,2003,131,360000,331000,409000,555
+suburb:BONNYRIGG,suburb,Bonnyrigg,Fairfield / Liverpool,450-699,2004,72,397250,360875,460750,557
+suburb:BONNYRIGG,suburb,Bonnyrigg,Fairfield / Liverpool,450-699,2005,70,376000,343125,399750,560
+suburb:BONNYRIGG,suburb,Bonnyrigg,Fairfield / Liverpool,450-699,2006,63,350000,327500,370000,570
+suburb:BONNYRIGG,suburb,Bonnyrigg,Fairfield / Liverpool,450-699,2007,82,348000,320000,384750,554
+suburb:BONNYRIGG,suburb,Bonnyrigg,Fairfield / Liverpool,450-699,2008,73,363500,325000,420000,553
+suburb:BONNYRIGG,suburb,Bonnyrigg,Fairfield / Liverpool,450-699,2009,76,370000,349988,395250,561
+suburb:BONNYRIGG,suburb,Bonnyrigg,Fairfield / Liverpool,450-699,2010,46,404000,382750,431500,559
+suburb:BONNYRIGG,suburb,Bonnyrigg,Fairfield / Liverpool,450-699,2011,45,413000,380000,441000,559
+suburb:BONNYRIGG,suburb,Bonnyrigg,Fairfield / Liverpool,450-699,2012,37,444000,420000,485000,556
+suburb:BONNYRIGG,suburb,Bonnyrigg,Fairfield / Liverpool,450-699,2013,42,462500,435000,533500,555
+suburb:BONNYRIGG,suburb,Bonnyrigg,Fairfield / Liverpool,450-699,2014,34,545000,500000,620000,571
+suburb:BONNYRIGG,suburb,Bonnyrigg,Fairfield / Liverpool,450-699,2015,41,671000,628000,705000,556
+suburb:BONNYRIGG,suburb,Bonnyrigg,Fairfield / Liverpool,450-699,2016,40,700000,622500,768500,552
+suburb:BONNYRIGG,suburb,Bonnyrigg,Fairfield / Liverpool,450-699,2017,39,777000,727500,801500,564
+suburb:BONNYRIGG,suburb,Bonnyrigg,Fairfield / Liverpool,450-699,2018,16,757500,683750,812875,551
+suburb:BONNYRIGG,suburb,Bonnyrigg,Fairfield / Liverpool,450-699,2019,36,682500,650000,746250,554
+suburb:BONNYRIGG,suburb,Bonnyrigg,Fairfield / Liverpool,450-699,2020,32,737500,663750,792500,554
+suburb:BONNYRIGG,suburb,Bonnyrigg,Fairfield / Liverpool,450-699,2021,40,877500,796500,939750,554
+suburb:BONNYRIGG,suburb,Bonnyrigg,Fairfield / Liverpool,450-699,2022,28,915000,815000,1015250,552
+suburb:BONNYRIGG,suburb,Bonnyrigg,Fairfield / Liverpool,450-699,2023,30,929000,835000,1025500,566
+suburb:BONNYRIGG,suburb,Bonnyrigg,Fairfield / Liverpool,450-699,2024,35,1130000,992500,1397500,553
+suburb:BONNYRIGG,suburb,Bonnyrigg,Fairfield / Liverpool,450-699,2025,30,1250000,1107500,1384250,557
+suburb:BONNYRIGG,suburb,Bonnyrigg,Fairfield / Liverpool,450-699,2026,16,1310000,1215000,1580125,562
+suburb:BONNYRIGG,suburb,Bonnyrigg,Fairfield / Liverpool,700-999,2001,22,263000,237000,368750,796
+suburb:BONNYRIGG,suburb,Bonnyrigg,Fairfield / Liverpool,700-999,2002,21,335000,290000,407000,790
+suburb:BONNYRIGG,suburb,Bonnyrigg,Fairfield / Liverpool,700-999,2003,19,412500,370000,478750,788
+suburb:BONNYRIGG,suburb,Bonnyrigg,Fairfield / Liverpool,700-999,2004,11,390000,309500,485000,790
+suburb:BONNYRIGG,suburb,Bonnyrigg,Fairfield / Liverpool,700-999,2005,7,460000,352500,502500,735
+suburb:BONNYRIGG,suburb,Bonnyrigg,Fairfield / Liverpool,700-999,2006,11,350000,295000,495000,792
+suburb:BONNYRIGG,suburb,Bonnyrigg,Fairfield / Liverpool,700-999,2007,8,380000,329750,472500,790
+suburb:BONNYRIGG,suburb,Bonnyrigg,Fairfield / Liverpool,700-999,2008,11,345000,321500,402500,778
+suburb:BONNYRIGG,suburb,Bonnyrigg,Fairfield / Liverpool,700-999,2009,5,390000,340000,455000,779
+suburb:BONNYRIGG,suburb,Bonnyrigg,Fairfield / Liverpool,700-999,2010,3,,,,
+suburb:BONNYRIGG,suburb,Bonnyrigg,Fairfield / Liverpool,700-999,2011,3,,,,
+suburb:BONNYRIGG,suburb,Bonnyrigg,Fairfield / Liverpool,700-999,2012,7,480000,463000,597500,809
+suburb:BONNYRIGG,suburb,Bonnyrigg,Fairfield / Liverpool,700-999,2013,4,,,,
+suburb:BONNYRIGG,suburb,Bonnyrigg,Fairfield / Liverpool,700-999,2014,4,,,,
+suburb:BONNYRIGG,suburb,Bonnyrigg,Fairfield / Liverpool,700-999,2015,3,,,,
+suburb:BONNYRIGG,suburb,Bonnyrigg,Fairfield / Liverpool,700-999,2016,5,550000,435000,727500,726
+suburb:BONNYRIGG,suburb,Bonnyrigg,Fairfield / Liverpool,700-999,2017,5,850000,810000,850000,747
+suburb:BONNYRIGG,suburb,Bonnyrigg,Fairfield / Liverpool,700-999,2018,3,,,,
+suburb:BONNYRIGG,suburb,Bonnyrigg,Fairfield / Liverpool,700-999,2019,2,,,,
+suburb:BONNYRIGG,suburb,Bonnyrigg,Fairfield / Liverpool,700-999,2020,2,,,,
+suburb:BONNYRIGG,suburb,Bonnyrigg,Fairfield / Liverpool,700-999,2021,10,950000,928750,1123750,825
+suburb:BONNYRIGG,suburb,Bonnyrigg,Fairfield / Liverpool,700-999,2022,1,,,,
+suburb:BONNYRIGG,suburb,Bonnyrigg,Fairfield / Liverpool,700-999,2023,3,,,,
+suburb:BONNYRIGG,suburb,Bonnyrigg,Fairfield / Liverpool,700-999,2024,1,,,,
+suburb:BONNYRIGG,suburb,Bonnyrigg,Fairfield / Liverpool,700-999,2025,5,1510000,1380000,1700070,780
+suburb:BONNYRIGG,suburb,Bonnyrigg,Fairfield / Liverpool,700-999,2026,3,,,,
+suburb:BONNYRIGG,suburb,Bonnyrigg,Fairfield / Liverpool,1000-3999,2001,6,272500,232750,313750,1077
+suburb:BONNYRIGG,suburb,Bonnyrigg,Fairfield / Liverpool,1000-3999,2002,6,469000,376250,709500,1144
+suburb:BONNYRIGG,suburb,Bonnyrigg,Fairfield / Liverpool,1000-3999,2003,4,,,,
+suburb:BONNYRIGG,suburb,Bonnyrigg,Fairfield / Liverpool,1000-3999,2005,1,,,,
+suburb:BONNYRIGG,suburb,Bonnyrigg,Fairfield / Liverpool,1000-3999,2006,2,,,,
+suburb:BONNYRIGG,suburb,Bonnyrigg,Fairfield / Liverpool,1000-3999,2007,2,,,,
+suburb:BONNYRIGG,suburb,Bonnyrigg,Fairfield / Liverpool,1000-3999,2008,1,,,,
+suburb:BONNYRIGG,suburb,Bonnyrigg,Fairfield / Liverpool,1000-3999,2009,2,,,,
+suburb:BONNYRIGG,suburb,Bonnyrigg,Fairfield / Liverpool,1000-3999,2010,1,,,,
+suburb:BONNYRIGG,suburb,Bonnyrigg,Fairfield / Liverpool,1000-3999,2012,3,,,,
+suburb:BONNYRIGG,suburb,Bonnyrigg,Fairfield / Liverpool,1000-3999,2013,4,,,,
+suburb:BONNYRIGG,suburb,Bonnyrigg,Fairfield / Liverpool,1000-3999,2014,2,,,,
+suburb:BONNYRIGG,suburb,Bonnyrigg,Fairfield / Liverpool,1000-3999,2015,1,,,,
+suburb:BONNYRIGG,suburb,Bonnyrigg,Fairfield / Liverpool,1000-3999,2016,1,,,,
+suburb:BONNYRIGG,suburb,Bonnyrigg,Fairfield / Liverpool,1000-3999,2017,2,,,,
+suburb:BONNYRIGG,suburb,Bonnyrigg,Fairfield / Liverpool,1000-3999,2018,1,,,,
+suburb:BONNYRIGG,suburb,Bonnyrigg,Fairfield / Liverpool,1000-3999,2019,2,,,,
+suburb:BONNYRIGG,suburb,Bonnyrigg,Fairfield / Liverpool,1000-3999,2021,4,,,,
+suburb:BONNYRIGG,suburb,Bonnyrigg,Fairfield / Liverpool,1000-3999,2022,2,,,,
+suburb:BONNYRIGG,suburb,Bonnyrigg,Fairfield / Liverpool,1000-3999,2023,1,,,,
+suburb:BONNYRIGG,suburb,Bonnyrigg,Fairfield / Liverpool,1000-3999,2024,1,,,,
+suburb:BONNYRIGG,suburb,Bonnyrigg,Fairfield / Liverpool,1000-3999,2026,1,,,,
+suburb:BONNYRIGG,suburb,Bonnyrigg,Fairfield / Liverpool,4000+,2001,1,,,,
+suburb:BONNYRIGG,suburb,Bonnyrigg,Fairfield / Liverpool,4000+,2007,1,,,,
+suburb:BONNYRIGG,suburb,Bonnyrigg,Fairfield / Liverpool,4000+,2014,2,,,,
+
+area_id,quarter,index_nominal,index_real,lo95,hi95,pairs
+suburb:BONNYRIGG,2001-Q1,100.0,100.0,100.0,100.0,22
+suburb:BONNYRIGG,2001-Q2,106.6,105.8,99.9,115.4,25
+suburb:BONNYRIGG,2001-Q3,109.7,108.6,103.7,116.8,28
+suburb:BONNYRIGG,2001-Q4,110.9,108.8,103.3,119.8,25
+suburb:BONNYRIGG,2002-Q1,119.1,115.8,111.6,129.3,16
+suburb:BONNYRIGG,2002-Q2,126.1,121.7,118.6,134.1,26
+suburb:BONNYRIGG,2002-Q3,137.5,132.0,128.1,148.2,16
+suburb:BONNYRIGG,2002-Q4,132.1,126.0,122.6,141.8,18
+suburb:BONNYRIGG,2003-Q1,145.5,137.1,134.6,156.6,15
+suburb:BONNYRIGG,2003-Q2,154.6,145.7,145.5,163.3,32
+suburb:BONNYRIGG,2003-Q3,163.9,154.1,155.3,173.7,23
+suburb:BONNYRIGG,2003-Q4,175.5,163.8,162.0,186.1,17
+suburb:BONNYRIGG,2004-Q1,164.5,152.0,155.7,177.4,9
+suburb:BONNYRIGG,2004-Q2,170.5,157.0,158.9,185.5,20
+suburb:BONNYRIGG,2004-Q3,159.1,145.8,146.8,172.8,10
+suburb:BONNYRIGG,2004-Q4,169.1,153.8,152.4,191.2,14
+suburb:BONNYRIGG,2005-Q1,166.8,150.9,154.5,184.3,10
+suburb:BONNYRIGG,2005-Q2,162.1,145.7,149.2,180.1,12
+suburb:BONNYRIGG,2005-Q3,150.0,133.6,140.2,160.2,19
+suburb:BONNYRIGG,2005-Q4,161.2,143.1,141.6,186.3,10
+suburb:BONNYRIGG,2006-Q1,155.7,137.1,138.7,176.2,10
+suburb:BONNYRIGG,2006-Q2,158.6,137.3,147.2,175.0,17
+suburb:BONNYRIGG,2006-Q3,156.9,134.6,142.6,169.9,11
+suburb:BONNYRIGG,2006-Q4,149.8,128.8,141.5,160.2,14
+suburb:BONNYRIGG,2007-Q1,133.6,115.0,123.5,145.5,12
+suburb:BONNYRIGG,2007-Q2,146.3,124.6,138.9,155.0,19
+suburb:BONNYRIGG,2007-Q3,147.2,124.7,135.3,166.6,14
+suburb:BONNYRIGG,2007-Q4,141.5,118.9,130.4,153.6,15
+suburb:BONNYRIGG,2008-Q1,130.6,108.2,118.6,144.6,6
+suburb:BONNYRIGG,2008-Q2,146.0,119.2,128.3,164.5,13
+suburb:BONNYRIGG,2008-Q3,145.5,117.5,137.0,155.1,12
+suburb:BONNYRIGG,2008-Q4,155.6,126.0,146.3,167.6,26
+suburb:BONNYRIGG,2009-Q1,159.1,128.7,151.2,168.1,23
+suburb:BONNYRIGG,2009-Q2,161.7,130.3,149.9,174.6,18
+suburb:BONNYRIGG,2009-Q3,165.2,131.6,148.9,179.6,19
+suburb:BONNYRIGG,2009-Q4,180.5,143.0,170.0,192.0,19
+suburb:BONNYRIGG,2010-Q1,185.4,145.7,173.0,201.1,11
+suburb:BONNYRIGG,2010-Q2,187.1,146.5,173.3,200.4,23
+suburb:BONNYRIGG,2010-Q3,191.1,148.4,178.5,205.3,22
+suburb:BONNYRIGG,2010-Q4,191.5,148.2,178.9,207.5,19
+suburb:BONNYRIGG,2011-Q1,182.5,139.0,170.1,196.8,12
+suburb:BONNYRIGG,2011-Q2,191.2,144.2,176.0,210.3,14
+suburb:BONNYRIGG,2011-Q3,203.4,152.4,190.6,218.1,15
+suburb:BONNYRIGG,2011-Q4,190.6,142.9,176.5,206.7,18
+suburb:BONNYRIGG,2012-Q1,202.1,151.4,188.4,222.7,10
+suburb:BONNYRIGG,2012-Q2,196.9,146.6,183.1,214.7,12
+suburb:BONNYRIGG,2012-Q3,207.3,151.8,192.2,225.9,19
+suburb:BONNYRIGG,2012-Q4,198.4,145.1,182.8,212.5,15
+suburb:BONNYRIGG,2013-Q1,216.3,157.6,200.1,244.9,5
+suburb:BONNYRIGG,2013-Q2,203.5,147.6,191.0,216.1,23
+suburb:BONNYRIGG,2013-Q3,204.4,146.6,191.9,219.0,11
+suburb:BONNYRIGG,2013-Q4,212.6,151.6,197.8,229.3,7
+suburb:BONNYRIGG,2014-Q1,230.3,163.2,207.9,257.0,2
+suburb:BONNYRIGG,2014-Q2,237.2,167.4,216.3,259.3,11
+suburb:BONNYRIGG,2014-Q3,237.4,166.6,222.7,252.3,15
+suburb:BONNYRIGG,2014-Q4,258.5,181.0,243.8,278.9,9
+suburb:BONNYRIGG,2015-Q1,301.5,210.1,274.2,339.7,10
+suburb:BONNYRIGG,2015-Q2,282.6,195.2,264.6,306.4,16
+suburb:BONNYRIGG,2015-Q3,293.9,202.4,273.9,314.0,18
+suburb:BONNYRIGG,2015-Q4,289.1,198.6,262.5,317.2,5
+suburb:BONNYRIGG,2016-Q1,278.6,191.8,247.3,318.6,9
+suburb:BONNYRIGG,2016-Q2,297.4,203.6,270.7,338.5,5
+suburb:BONNYRIGG,2016-Q3,290.2,196.7,262.7,317.8,20
+suburb:BONNYRIGG,2016-Q4,303.4,204.6,275.8,334.1,10
+suburb:BONNYRIGG,2017-Q1,319.4,214.6,287.5,373.4,6
+suburb:BONNYRIGG,2017-Q2,320.0,214.4,290.2,349.9,12
+suburb:BONNYRIGG,2017-Q3,326.9,217.3,302.7,353.0,13
+suburb:BONNYRIGG,2017-Q4,310.1,204.8,263.1,351.5,9
+suburb:BONNYRIGG,2018-Q1,337.3,222.2,314.0,374.5,10
+suburb:BONNYRIGG,2018-Q2,301.1,197.6,253.0,331.3,3
+suburb:BONNYRIGG,2018-Q3,296.8,193.6,267.5,336.1,7
+suburb:BONNYRIGG,2018-Q4,298.7,193.9,272.5,333.6,9
+suburb:BONNYRIGG,2019-Q1,275.2,178.8,255.9,306.8,4
+suburb:BONNYRIGG,2019-Q2,300.2,193.8,273.3,336.1,10
+suburb:BONNYRIGG,2019-Q3,316.3,203.2,274.6,371.3,7
+suburb:BONNYRIGG,2019-Q4,299.5,191.3,262.6,330.7,6
+suburb:BONNYRIGG,2020-Q1,339.1,216.1,308.0,395.3,6
+suburb:BONNYRIGG,2020-Q2,311.4,203.2,288.4,347.4,5
+suburb:BONNYRIGG,2020-Q3,315.7,202.3,285.1,374.5,3
+suburb:BONNYRIGG,2020-Q4,315.3,199.9,295.6,338.6,9
+suburb:BONNYRIGG,2021-Q1,353.5,223.1,300.9,415.1,7
+suburb:BONNYRIGG,2021-Q2,395.2,247.8,317.2,454.8,7
+suburb:BONNYRIGG,2021-Q3,386.7,240.7,348.9,439.7,7
+suburb:BONNYRIGG,2021-Q4,394.6,242.8,364.6,434.9,16
+suburb:BONNYRIGG,2022-Q1,423.4,256.1,381.2,456.6,12
+suburb:BONNYRIGG,2022-Q2,430.6,256.3,375.7,540.3,5
+suburb:BONNYRIGG,2022-Q3,410.1,238.6,359.7,468.3,4
+suburb:BONNYRIGG,2022-Q4,450.3,257.3,378.5,527.5,7
+suburb:BONNYRIGG,2023-Q1,372.1,209.7,335.5,424.2,11
+suburb:BONNYRIGG,2023-Q2,425.1,237.5,379.2,474.1,9
+suburb:BONNYRIGG,2023-Q3,415.2,228.7,359.9,465.8,7
+suburb:BONNYRIGG,2023-Q4,477.9,262.2,435.2,520.5,3
+suburb:BONNYRIGG,2024-Q1,434.1,235.9,399.0,473.5,9
+suburb:BONNYRIGG,2024-Q2,464.9,250.0,416.9,539.2,8
+suburb:BONNYRIGG,2024-Q3,524.6,280.7,460.2,595.9,8
+suburb:BONNYRIGG,2024-Q4,496.4,265.8,425.9,587.7,7
+suburb:BONNYRIGG,2025-Q1,527.0,280.0,446.2,632.6,5
+suburb:BONNYRIGG,2025-Q2,517.3,273.0,470.1,589.2,6
+suburb:BONNYRIGG,2025-Q3,507.6,264.0,449.2,562.2,10
+suburb:BONNYRIGG,2025-Q4,538.8,278.9,497.7,601.1,6
+suburb:BONNYRIGG,2026-Q1,483.1,246.6,398.7,591.6,6
+suburb:BONNYRIGG,2026-Q2,516.9,262.1,464.1,590.4,5
+suburb:BONNYRIGG,2026-Q3,488.0,244.5,378.2,617.8,5

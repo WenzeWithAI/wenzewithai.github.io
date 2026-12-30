@@ -1,0 +1,42 @@
+area_id,level,area,council,lot_band,year,sales,median_price,p25,p75,median_land_m2
+suburb:DAWES POINT,suburb,Dawes Point,City of Sydney,all,2005,1,,,,
+suburb:DAWES POINT,suburb,Dawes Point,City of Sydney,all,2006,1,,,,
+suburb:DAWES POINT,suburb,Dawes Point,City of Sydney,all,2008,1,,,,
+suburb:DAWES POINT,suburb,Dawes Point,City of Sydney,all,2009,1,,,,
+suburb:DAWES POINT,suburb,Dawes Point,City of Sydney,all,2010,1,,,,
+suburb:DAWES POINT,suburb,Dawes Point,City of Sydney,all,2014,4,,,,
+suburb:DAWES POINT,suburb,Dawes Point,City of Sydney,all,2015,3,,,,
+suburb:DAWES POINT,suburb,Dawes Point,City of Sydney,all,2016,13,4000000,3360000,4700000,215
+suburb:DAWES POINT,suburb,Dawes Point,City of Sydney,all,2017,6,1675000,237500,3412500,153
+suburb:DAWES POINT,suburb,Dawes Point,City of Sydney,all,2018,12,262500,125000,3419500,116
+suburb:DAWES POINT,suburb,Dawes Point,City of Sydney,all,2019,3,,,,
+suburb:DAWES POINT,suburb,Dawes Point,City of Sydney,all,2020,2,,,,
+suburb:DAWES POINT,suburb,Dawes Point,City of Sydney,all,2021,3,,,,
+suburb:DAWES POINT,suburb,Dawes Point,City of Sydney,all,2022,3,,,,
+suburb:DAWES POINT,suburb,Dawes Point,City of Sydney,all,2024,1,,,,
+suburb:DAWES POINT,suburb,Dawes Point,City of Sydney,all,2025,4,,,,
+suburb:DAWES POINT,suburb,Dawes Point,City of Sydney,all,2026,2,,,,
+suburb:DAWES POINT,suburb,Dawes Point,City of Sydney,<250,2005,1,,,,
+suburb:DAWES POINT,suburb,Dawes Point,City of Sydney,<250,2006,1,,,,
+suburb:DAWES POINT,suburb,Dawes Point,City of Sydney,<250,2008,1,,,,
+suburb:DAWES POINT,suburb,Dawes Point,City of Sydney,<250,2009,1,,,,
+suburb:DAWES POINT,suburb,Dawes Point,City of Sydney,<250,2010,1,,,,
+suburb:DAWES POINT,suburb,Dawes Point,City of Sydney,<250,2014,4,,,,
+suburb:DAWES POINT,suburb,Dawes Point,City of Sydney,<250,2015,3,,,,
+suburb:DAWES POINT,suburb,Dawes Point,City of Sydney,<250,2016,11,3900000,3242500,4337500,207
+suburb:DAWES POINT,suburb,Dawes Point,City of Sydney,<250,2017,5,350000,200000,3000000,117
+suburb:DAWES POINT,suburb,Dawes Point,City of Sydney,<250,2018,11,250000,125000,2880500,115
+suburb:DAWES POINT,suburb,Dawes Point,City of Sydney,<250,2019,3,,,,
+suburb:DAWES POINT,suburb,Dawes Point,City of Sydney,<250,2020,2,,,,
+suburb:DAWES POINT,suburb,Dawes Point,City of Sydney,<250,2021,3,,,,
+suburb:DAWES POINT,suburb,Dawes Point,City of Sydney,<250,2022,2,,,,
+suburb:DAWES POINT,suburb,Dawes Point,City of Sydney,<250,2024,1,,,,
+suburb:DAWES POINT,suburb,Dawes Point,City of Sydney,<250,2025,4,,,,
+suburb:DAWES POINT,suburb,Dawes Point,City of Sydney,<250,2026,2,,,,
+suburb:DAWES POINT,suburb,Dawes Point,City of Sydney,250-449,2016,1,,,,
+suburb:DAWES POINT,suburb,Dawes Point,City of Sydney,250-449,2017,1,,,,
+suburb:DAWES POINT,suburb,Dawes Point,City of Sydney,250-449,2018,1,,,,
+suburb:DAWES POINT,suburb,Dawes Point,City of Sydney,250-449,2022,1,,,,
+suburb:DAWES POINT,suburb,Dawes Point,City of Sydney,700-999,2016,1,,,,
+
+area_id,quarter,index_nominal,index_real,lo95,hi95,pairs

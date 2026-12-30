@@ -1,0 +1,244 @@
+area_id,level,area,council,lot_band,year,sales,median_price,p25,p75,median_land_m2
+suburb:BASS HILL,suburb,Bass Hill,Canterbury-Bankstown,all,2001,128,290000,255000,325000,566
+suburb:BASS HILL,suburb,Bass Hill,Canterbury-Bankstown,all,2002,135,350000,315500,400000,560
+suburb:BASS HILL,suburb,Bass Hill,Canterbury-Bankstown,all,2003,127,425000,380000,480000,556
+suburb:BASS HILL,suburb,Bass Hill,Canterbury-Bankstown,all,2004,82,440000,395500,480000,556
+suburb:BASS HILL,suburb,Bass Hill,Canterbury-Bankstown,all,2005,74,396250,370000,453750,556
+suburb:BASS HILL,suburb,Bass Hill,Canterbury-Bankstown,all,2006,93,400000,367000,447000,556
+suburb:BASS HILL,suburb,Bass Hill,Canterbury-Bankstown,all,2007,109,375000,340000,450000,556
+suburb:BASS HILL,suburb,Bass Hill,Canterbury-Bankstown,all,2008,88,382500,350000,429750,556
+suburb:BASS HILL,suburb,Bass Hill,Canterbury-Bankstown,all,2009,113,430000,370500,490000,556
+suburb:BASS HILL,suburb,Bass Hill,Canterbury-Bankstown,all,2010,112,471500,421125,530000,558
+suburb:BASS HILL,suburb,Bass Hill,Canterbury-Bankstown,all,2011,73,485000,435000,550000,556
+suburb:BASS HILL,suburb,Bass Hill,Canterbury-Bankstown,all,2012,85,511000,450000,565000,558
+suburb:BASS HILL,suburb,Bass Hill,Canterbury-Bankstown,all,2013,113,555000,495000,640500,566
+suburb:BASS HILL,suburb,Bass Hill,Canterbury-Bankstown,all,2014,121,650500,600000,711000,556
+suburb:BASS HILL,suburb,Bass Hill,Canterbury-Bankstown,all,2015,115,800000,725000,872750,601
+suburb:BASS HILL,suburb,Bass Hill,Canterbury-Bankstown,all,2016,111,820000,730000,897500,556
+suburb:BASS HILL,suburb,Bass Hill,Canterbury-Bankstown,all,2017,96,885250,820000,980000,556
+suburb:BASS HILL,suburb,Bass Hill,Canterbury-Bankstown,all,2018,69,830000,780000,900000,556
+suburb:BASS HILL,suburb,Bass Hill,Canterbury-Bankstown,all,2019,87,780000,700000,877500,558
+suburb:BASS HILL,suburb,Bass Hill,Canterbury-Bankstown,all,2020,92,858000,807500,963500,556
+suburb:BASS HILL,suburb,Bass Hill,Canterbury-Bankstown,all,2021,113,999500,896000,1150000,556
+suburb:BASS HILL,suburb,Bass Hill,Canterbury-Bankstown,all,2022,85,1100000,971000,1250000,556
+suburb:BASS HILL,suburb,Bass Hill,Canterbury-Bankstown,all,2023,90,1147500,1010250,1317500,556
+suburb:BASS HILL,suburb,Bass Hill,Canterbury-Bankstown,all,2024,96,1300000,1152750,1417500,556
+suburb:BASS HILL,suburb,Bass Hill,Canterbury-Bankstown,all,2025,108,1400000,1200000,1550000,556
+suburb:BASS HILL,suburb,Bass Hill,Canterbury-Bankstown,all,2026,64,1490000,1285250,1627000,563
+suburb:BASS HILL,suburb,Bass Hill,Canterbury-Bankstown,<250,2005,2,,,,
+suburb:BASS HILL,suburb,Bass Hill,Canterbury-Bankstown,<250,2009,2,,,,
+suburb:BASS HILL,suburb,Bass Hill,Canterbury-Bankstown,<250,2010,2,,,,
+suburb:BASS HILL,suburb,Bass Hill,Canterbury-Bankstown,<250,2012,1,,,,
+suburb:BASS HILL,suburb,Bass Hill,Canterbury-Bankstown,<250,2017,1,,,,
+suburb:BASS HILL,suburb,Bass Hill,Canterbury-Bankstown,<250,2019,1,,,,
+suburb:BASS HILL,suburb,Bass Hill,Canterbury-Bankstown,<250,2021,1,,,,
+suburb:BASS HILL,suburb,Bass Hill,Canterbury-Bankstown,<250,2025,2,,,,
+suburb:BASS HILL,suburb,Bass Hill,Canterbury-Bankstown,<250,2026,1,,,,
+suburb:BASS HILL,suburb,Bass Hill,Canterbury-Bankstown,250-449,2001,10,271500,231250,296250,310
+suburb:BASS HILL,suburb,Bass Hill,Canterbury-Bankstown,250-449,2002,6,336000,293750,380500,336
+suburb:BASS HILL,suburb,Bass Hill,Canterbury-Bankstown,250-449,2003,14,420000,401250,430000,317
+suburb:BASS HILL,suburb,Bass Hill,Canterbury-Bankstown,250-449,2004,9,420000,300000,440000,362
+suburb:BASS HILL,suburb,Bass Hill,Canterbury-Bankstown,250-449,2005,17,405000,365000,455000,322
+suburb:BASS HILL,suburb,Bass Hill,Canterbury-Bankstown,250-449,2006,20,390000,377500,408750,342
+suburb:BASS HILL,suburb,Bass Hill,Canterbury-Bankstown,250-449,2007,22,350000,331250,368000,337
+suburb:BASS HILL,suburb,Bass Hill,Canterbury-Bankstown,250-449,2008,15,360000,345000,411250,336
+suburb:BASS HILL,suburb,Bass Hill,Canterbury-Bankstown,250-449,2009,21,398000,350000,437000,329
+suburb:BASS HILL,suburb,Bass Hill,Canterbury-Bankstown,250-449,2010,18,457000,364850,486875,328
+suburb:BASS HILL,suburb,Bass Hill,Canterbury-Bankstown,250-449,2011,16,465000,431250,516250,316
+suburb:BASS HILL,suburb,Bass Hill,Canterbury-Bankstown,250-449,2012,12,475500,449125,503750,335
+suburb:BASS HILL,suburb,Bass Hill,Canterbury-Bankstown,250-449,2013,19,550000,505000,625000,354
+suburb:BASS HILL,suburb,Bass Hill,Canterbury-Bankstown,250-449,2014,28,635000,553750,682500,311
+suburb:BASS HILL,suburb,Bass Hill,Canterbury-Bankstown,250-449,2015,21,710000,650000,790000,329
+suburb:BASS HILL,suburb,Bass Hill,Canterbury-Bankstown,250-449,2016,36,783000,726250,865000,304
+suburb:BASS HILL,suburb,Bass Hill,Canterbury-Bankstown,250-449,2017,27,835000,757500,861500,322
+suburb:BASS HILL,suburb,Bass Hill,Canterbury-Bankstown,250-449,2018,17,817000,750000,860000,306
+suburb:BASS HILL,suburb,Bass Hill,Canterbury-Bankstown,250-449,2019,23,720000,650000,807500,282
+suburb:BASS HILL,suburb,Bass Hill,Canterbury-Bankstown,250-449,2020,25,835000,800000,870000,309
+suburb:BASS HILL,suburb,Bass Hill,Canterbury-Bankstown,250-449,2021,33,910000,850000,965000,307
+suburb:BASS HILL,suburb,Bass Hill,Canterbury-Bankstown,250-449,2022,24,1078500,945250,1200000,302
+suburb:BASS HILL,suburb,Bass Hill,Canterbury-Bankstown,250-449,2023,25,1070000,960000,1252000,327
+suburb:BASS HILL,suburb,Bass Hill,Canterbury-Bankstown,250-449,2024,31,1160000,1050000,1342500,342
+suburb:BASS HILL,suburb,Bass Hill,Canterbury-Bankstown,250-449,2025,34,1200000,1023750,1393750,292
+suburb:BASS HILL,suburb,Bass Hill,Canterbury-Bankstown,250-449,2026,13,1322000,1205000,1600000,306
+suburb:BASS HILL,suburb,Bass Hill,Canterbury-Bankstown,450-699,2001,61,300000,259000,335000,556
+suburb:BASS HILL,suburb,Bass Hill,Canterbury-Bankstown,450-699,2002,67,362000,322750,434000,556
+suburb:BASS HILL,suburb,Bass Hill,Canterbury-Bankstown,450-699,2003,63,443000,391950,503000,556
+suburb:BASS HILL,suburb,Bass Hill,Canterbury-Bankstown,450-699,2004,43,452500,422531,490000,556
+suburb:BASS HILL,suburb,Bass Hill,Canterbury-Bankstown,450-699,2005,42,390000,370000,436250,558
+suburb:BASS HILL,suburb,Bass Hill,Canterbury-Bankstown,450-699,2006,53,395000,365000,460000,562
+suburb:BASS HILL,suburb,Bass Hill,Canterbury-Bankstown,450-699,2007,69,380000,340000,440000,556
+suburb:BASS HILL,suburb,Bass Hill,Canterbury-Bankstown,450-699,2008,51,378000,360000,431500,556
+suburb:BASS HILL,suburb,Bass Hill,Canterbury-Bankstown,450-699,2009,74,433750,376250,498750,556
+suburb:BASS HILL,suburb,Bass Hill,Canterbury-Bankstown,450-699,2010,67,475000,423250,530000,556
+suburb:BASS HILL,suburb,Bass Hill,Canterbury-Bankstown,450-699,2011,47,482000,433750,545000,558
+suburb:BASS HILL,suburb,Bass Hill,Canterbury-Bankstown,450-699,2012,53,513000,450000,565000,557
+suburb:BASS HILL,suburb,Bass Hill,Canterbury-Bankstown,450-699,2013,68,557500,488750,617888,558
+suburb:BASS HILL,suburb,Bass Hill,Canterbury-Bankstown,450-699,2014,72,662500,600000,711325,571
+suburb:BASS HILL,suburb,Bass Hill,Canterbury-Bankstown,450-699,2015,70,823500,731250,880375,601
+suburb:BASS HILL,suburb,Bass Hill,Canterbury-Bankstown,450-699,2016,56,820750,741750,896250,556
+suburb:BASS HILL,suburb,Bass Hill,Canterbury-Bankstown,450-699,2017,52,900000,857500,978125,557
+suburb:BASS HILL,suburb,Bass Hill,Canterbury-Bankstown,450-699,2018,42,816500,769375,867500,556
+suburb:BASS HILL,suburb,Bass Hill,Canterbury-Bankstown,450-699,2019,52,800250,715000,876250,577
+suburb:BASS HILL,suburb,Bass Hill,Canterbury-Bankstown,450-699,2020,51,865000,813250,971000,563
+suburb:BASS HILL,suburb,Bass Hill,Canterbury-Bankstown,450-699,2021,56,1022500,900000,1165250,556
+suburb:BASS HILL,suburb,Bass Hill,Canterbury-Bankstown,450-699,2022,49,1085000,971000,1200000,556
+suburb:BASS HILL,suburb,Bass Hill,Canterbury-Bankstown,450-699,2023,49,1143000,1050000,1289000,556
+suburb:BASS HILL,suburb,Bass Hill,Canterbury-Bankstown,450-699,2024,49,1320000,1265000,1425000,556
+suburb:BASS HILL,suburb,Bass Hill,Canterbury-Bankstown,450-699,2025,56,1450000,1295000,1648500,556
+suburb:BASS HILL,suburb,Bass Hill,Canterbury-Bankstown,450-699,2026,38,1448000,1313286,1600750,582
+suburb:BASS HILL,suburb,Bass Hill,Canterbury-Bankstown,700-999,2001,14,318500,298250,361000,841
+suburb:BASS HILL,suburb,Bass Hill,Canterbury-Bankstown,700-999,2002,14,337000,291250,365750,832
+suburb:BASS HILL,suburb,Bass Hill,Canterbury-Bankstown,700-999,2003,12,425000,395000,468375,797
+suburb:BASS HILL,suburb,Bass Hill,Canterbury-Bankstown,700-999,2004,6,448000,422250,514250,834
+suburb:BASS HILL,suburb,Bass Hill,Canterbury-Bankstown,700-999,2005,6,420000,245000,463750,828
+suburb:BASS HILL,suburb,Bass Hill,Canterbury-Bankstown,700-999,2006,10,417500,387250,427500,778
+suburb:BASS HILL,suburb,Bass Hill,Canterbury-Bankstown,700-999,2007,9,400000,350000,434000,759
+suburb:BASS HILL,suburb,Bass Hill,Canterbury-Bankstown,700-999,2008,11,358000,333750,405000,792
+suburb:BASS HILL,suburb,Bass Hill,Canterbury-Bankstown,700-999,2009,16,461250,408750,501625,844
+suburb:BASS HILL,suburb,Bass Hill,Canterbury-Bankstown,700-999,2010,20,467500,442250,534000,813
+suburb:BASS HILL,suburb,Bass Hill,Canterbury-Bankstown,700-999,2011,8,550000,498750,595012,898
+suburb:BASS HILL,suburb,Bass Hill,Canterbury-Bankstown,700-999,2012,16,531000,495000,592500,864
+suburb:BASS HILL,suburb,Bass Hill,Canterbury-Bankstown,700-999,2013,19,542000,501750,644250,792
+suburb:BASS HILL,suburb,Bass Hill,Canterbury-Bankstown,700-999,2014,19,650500,600000,726000,826
+suburb:BASS HILL,suburb,Bass Hill,Canterbury-Bankstown,700-999,2015,20,797500,783750,865000,816
+suburb:BASS HILL,suburb,Bass Hill,Canterbury-Bankstown,700-999,2016,12,805250,746125,942500,792
+suburb:BASS HILL,suburb,Bass Hill,Canterbury-Bankstown,700-999,2017,12,1025250,981250,1098000,850
+suburb:BASS HILL,suburb,Bass Hill,Canterbury-Bankstown,700-999,2018,6,861500,850000,878250,803
+suburb:BASS HILL,suburb,Bass Hill,Canterbury-Bankstown,700-999,2019,6,830000,766250,879500,764
+suburb:BASS HILL,suburb,Bass Hill,Canterbury-Bankstown,700-999,2020,11,930000,763500,1040500,765
+suburb:BASS HILL,suburb,Bass Hill,Canterbury-Bankstown,700-999,2021,21,1137000,1090000,1242000,766
+suburb:BASS HILL,suburb,Bass Hill,Canterbury-Bankstown,700-999,2022,8,1216500,1107500,1313750,769
+suburb:BASS HILL,suburb,Bass Hill,Canterbury-Bankstown,700-999,2023,13,1250000,1120000,1350000,795
+suburb:BASS HILL,suburb,Bass Hill,Canterbury-Bankstown,700-999,2024,12,1345000,1222500,1508250,765
+suburb:BASS HILL,suburb,Bass Hill,Canterbury-Bankstown,700-999,2025,14,1430000,1365000,1550250,778
+suburb:BASS HILL,suburb,Bass Hill,Canterbury-Bankstown,700-999,2026,11,1600000,1374500,1850000,806
+suburb:BASS HILL,suburb,Bass Hill,Canterbury-Bankstown,1000-3999,2001,3,,,,
+suburb:BASS HILL,suburb,Bass Hill,Canterbury-Bankstown,1000-3999,2002,4,,,,
+suburb:BASS HILL,suburb,Bass Hill,Canterbury-Bankstown,1000-3999,2003,2,,,,
+suburb:BASS HILL,suburb,Bass Hill,Canterbury-Bankstown,1000-3999,2004,1,,,,
+suburb:BASS HILL,suburb,Bass Hill,Canterbury-Bankstown,1000-3999,2005,2,,,,
+suburb:BASS HILL,suburb,Bass Hill,Canterbury-Bankstown,1000-3999,2006,3,,,,
+suburb:BASS HILL,suburb,Bass Hill,Canterbury-Bankstown,1000-3999,2007,5,585000,585000,799000,1227
+suburb:BASS HILL,suburb,Bass Hill,Canterbury-Bankstown,1000-3999,2008,4,,,,
+suburb:BASS HILL,suburb,Bass Hill,Canterbury-Bankstown,1000-3999,2010,5,600000,600000,745000,1669
+suburb:BASS HILL,suburb,Bass Hill,Canterbury-Bankstown,1000-3999,2011,2,,,,
+suburb:BASS HILL,suburb,Bass Hill,Canterbury-Bankstown,1000-3999,2012,3,,,,
+suburb:BASS HILL,suburb,Bass Hill,Canterbury-Bankstown,1000-3999,2013,6,830000,752750,897500,1163
+suburb:BASS HILL,suburb,Bass Hill,Canterbury-Bankstown,1000-3999,2014,2,,,,
+suburb:BASS HILL,suburb,Bass Hill,Canterbury-Bankstown,1000-3999,2015,4,,,,
+suburb:BASS HILL,suburb,Bass Hill,Canterbury-Bankstown,1000-3999,2016,7,1050000,905000,1219500,1182
+suburb:BASS HILL,suburb,Bass Hill,Canterbury-Bankstown,1000-3999,2017,4,,,,
+suburb:BASS HILL,suburb,Bass Hill,Canterbury-Bankstown,1000-3999,2018,4,,,,
+suburb:BASS HILL,suburb,Bass Hill,Canterbury-Bankstown,1000-3999,2019,5,1250000,830000,1320000,1239
+suburb:BASS HILL,suburb,Bass Hill,Canterbury-Bankstown,1000-3999,2020,5,1085000,820000,1341000,1385
+suburb:BASS HILL,suburb,Bass Hill,Canterbury-Bankstown,1000-3999,2021,2,,,,
+suburb:BASS HILL,suburb,Bass Hill,Canterbury-Bankstown,1000-3999,2022,3,,,,
+suburb:BASS HILL,suburb,Bass Hill,Canterbury-Bankstown,1000-3999,2023,2,,,,
+suburb:BASS HILL,suburb,Bass Hill,Canterbury-Bankstown,1000-3999,2024,4,,,,
+suburb:BASS HILL,suburb,Bass Hill,Canterbury-Bankstown,1000-3999,2025,2,,,,
+suburb:BASS HILL,suburb,Bass Hill,Canterbury-Bankstown,4000+,2006,1,,,,
+
+area_id,quarter,index_nominal,index_real,lo95,hi95,pairs
+suburb:BASS HILL,2001-Q1,100.0,100.0,100.0,100.0,10
+suburb:BASS HILL,2001-Q2,106.5,105.7,95.3,119.0,21
+suburb:BASS HILL,2001-Q3,105.0,103.9,94.4,116.8,11
+suburb:BASS HILL,2001-Q4,112.3,110.1,102.5,125.6,23
+suburb:BASS HILL,2002-Q1,118.4,115.1,106.1,131.7,20
+suburb:BASS HILL,2002-Q2,124.7,120.4,110.2,139.6,23
+suburb:BASS HILL,2002-Q3,138.8,133.3,125.8,155.4,13
+suburb:BASS HILL,2002-Q4,149.6,142.8,134.7,164.4,18
+suburb:BASS HILL,2003-Q1,134.3,126.6,120.3,150.1,13
+suburb:BASS HILL,2003-Q2,154.2,145.3,138.2,173.2,19
+suburb:BASS HILL,2003-Q3,164.1,154.3,146.6,181.4,27
+suburb:BASS HILL,2003-Q4,171.0,159.6,156.2,189.1,17
+suburb:BASS HILL,2004-Q1,163.9,151.5,150.7,183.4,8
+suburb:BASS HILL,2004-Q2,164.6,151.6,146.7,187.7,16
+suburb:BASS HILL,2004-Q3,163.6,149.9,146.6,182.6,12
+suburb:BASS HILL,2004-Q4,166.2,151.2,145.0,190.7,10
+suburb:BASS HILL,2005-Q1,155.3,140.4,141.5,173.0,15
+suburb:BASS HILL,2005-Q2,162.8,146.4,145.5,186.1,8
+suburb:BASS HILL,2005-Q3,154.8,137.9,136.8,173.7,20
+suburb:BASS HILL,2005-Q4,152.6,135.4,137.2,170.6,19
+suburb:BASS HILL,2006-Q1,142.3,125.2,123.8,162.0,18
+suburb:BASS HILL,2006-Q2,147.7,127.9,132.0,167.9,16
+suburb:BASS HILL,2006-Q3,149.4,128.2,134.5,165.6,19
+suburb:BASS HILL,2006-Q4,144.2,124.0,130.3,160.2,13
+suburb:BASS HILL,2007-Q1,140.7,121.2,128.7,154.5,20
+suburb:BASS HILL,2007-Q2,149.5,127.3,133.7,167.6,23
+suburb:BASS HILL,2007-Q3,149.0,126.2,126.3,170.5,16
+suburb:BASS HILL,2007-Q4,152.8,128.4,139.0,169.0,23
+suburb:BASS HILL,2008-Q1,143.9,119.3,130.6,160.7,12
+suburb:BASS HILL,2008-Q2,146.8,119.9,131.6,164.6,13
+suburb:BASS HILL,2008-Q3,147.2,118.9,131.9,164.9,17
+suburb:BASS HILL,2008-Q4,155.5,125.9,140.2,171.2,18
+suburb:BASS HILL,2009-Q1,162.2,131.2,145.7,182.3,10
+suburb:BASS HILL,2009-Q2,157.4,126.8,142.2,174.0,21
+suburb:BASS HILL,2009-Q3,158.1,126.0,145.2,175.4,24
+suburb:BASS HILL,2009-Q4,163.9,129.9,148.4,184.7,23
+suburb:BASS HILL,2010-Q1,173.6,136.4,154.7,195.9,16
+suburb:BASS HILL,2010-Q2,171.1,134.0,155.3,190.0,35
+suburb:BASS HILL,2010-Q3,176.3,136.9,160.2,195.2,21
+suburb:BASS HILL,2010-Q4,174.1,134.7,154.6,195.5,15
+suburb:BASS HILL,2011-Q1,163.5,124.6,130.6,208.8,4
+suburb:BASS HILL,2011-Q2,187.3,141.3,165.1,210.8,13
+suburb:BASS HILL,2011-Q3,179.8,134.7,159.5,201.5,11
+suburb:BASS HILL,2011-Q4,183.9,137.9,167.7,204.6,22
+suburb:BASS HILL,2012-Q1,177.0,132.6,157.9,200.4,19
+suburb:BASS HILL,2012-Q2,196.8,146.6,176.1,219.8,13
+suburb:BASS HILL,2012-Q3,185.1,135.5,166.9,208.3,20
+suburb:BASS HILL,2012-Q4,185.0,135.3,162.8,206.2,12
+suburb:BASS HILL,2013-Q1,196.5,143.2,176.0,223.8,17
+suburb:BASS HILL,2013-Q2,198.4,143.9,175.2,231.0,7
+suburb:BASS HILL,2013-Q3,209.5,150.2,187.7,232.3,18
+suburb:BASS HILL,2013-Q4,218.5,155.8,196.9,244.5,24
+suburb:BASS HILL,2014-Q1,224.5,159.1,202.9,254.2,24
+suburb:BASS HILL,2014-Q2,233.3,164.6,206.9,264.9,19
+suburb:BASS HILL,2014-Q3,250.8,176.0,226.2,277.4,22
+suburb:BASS HILL,2014-Q4,257.5,180.4,232.8,284.5,23
+suburb:BASS HILL,2015-Q1,278.4,194.0,252.5,309.5,22
+suburb:BASS HILL,2015-Q2,292.0,201.7,254.4,329.3,11
+suburb:BASS HILL,2015-Q3,307.6,211.9,274.6,344.6,19
+suburb:BASS HILL,2015-Q4,302.6,207.9,270.7,343.0,14
+suburb:BASS HILL,2016-Q1,281.6,193.9,245.6,323.1,13
+suburb:BASS HILL,2016-Q2,306.9,210.2,275.2,343.0,17
+suburb:BASS HILL,2016-Q3,309.7,210.0,278.0,349.7,19
+suburb:BASS HILL,2016-Q4,316.3,213.3,282.3,356.4,21
+suburb:BASS HILL,2017-Q1,337.3,226.6,300.2,379.9,10
+suburb:BASS HILL,2017-Q2,332.6,222.9,296.1,373.4,18
+suburb:BASS HILL,2017-Q3,322.3,214.3,292.1,357.1,19
+suburb:BASS HILL,2017-Q4,325.2,214.8,291.2,360.8,21
+suburb:BASS HILL,2018-Q1,308.7,203.4,281.1,345.0,8
+suburb:BASS HILL,2018-Q2,341.0,223.7,295.8,392.2,10
+suburb:BASS HILL,2018-Q3,339.3,221.4,302.9,386.2,11
+suburb:BASS HILL,2018-Q4,298.7,193.9,270.6,326.1,10
+suburb:BASS HILL,2019-Q1,294.8,191.6,262.9,342.0,7
+suburb:BASS HILL,2019-Q2,283.8,183.2,253.0,318.6,11
+suburb:BASS HILL,2019-Q3,311.6,200.1,271.2,354.2,11
+suburb:BASS HILL,2019-Q4,320.5,204.7,287.0,353.6,14
+suburb:BASS HILL,2020-Q1,339.9,216.6,300.6,372.9,10
+suburb:BASS HILL,2020-Q2,339.8,221.7,294.0,385.0,5
+suburb:BASS HILL,2020-Q3,338.7,217.0,292.2,392.0,14
+suburb:BASS HILL,2020-Q4,329.0,208.6,297.7,368.0,20
+suburb:BASS HILL,2021-Q1,371.0,234.1,326.7,421.8,13
+suburb:BASS HILL,2021-Q2,342.8,214.9,307.2,385.3,14
+suburb:BASS HILL,2021-Q3,396.3,246.7,358.2,440.8,18
+suburb:BASS HILL,2021-Q4,404.1,248.6,367.4,456.3,14
+suburb:BASS HILL,2022-Q1,417.4,252.6,371.9,466.1,16
+suburb:BASS HILL,2022-Q2,398.4,237.1,362.2,444.0,21
+suburb:BASS HILL,2022-Q3,417.7,243.0,373.1,468.3,8
+suburb:BASS HILL,2022-Q4,375.3,214.5,332.1,437.2,8
+suburb:BASS HILL,2023-Q1,422.1,237.9,375.0,491.6,8
+suburb:BASS HILL,2023-Q2,427.5,238.8,352.0,515.0,10
+suburb:BASS HILL,2023-Q3,398.6,219.6,355.2,454.3,12
+suburb:BASS HILL,2023-Q4,439.4,241.1,397.3,487.2,15
+suburb:BASS HILL,2024-Q1,436.5,237.2,396.0,488.0,8
+suburb:BASS HILL,2024-Q2,449.6,241.8,400.1,509.6,10
+suburb:BASS HILL,2024-Q3,455.8,243.9,408.7,516.0,18
+suburb:BASS HILL,2024-Q4,474.1,253.9,430.0,524.9,18
+suburb:BASS HILL,2025-Q1,509.4,270.6,441.9,604.6,9
+suburb:BASS HILL,2025-Q2,504.0,266.0,453.9,568.5,12
+suburb:BASS HILL,2025-Q3,550.7,286.4,492.6,615.1,15
+suburb:BASS HILL,2025-Q4,519.7,269.0,469.1,583.2,15
+suburb:BASS HILL,2026-Q1,547.9,279.6,490.8,616.5,3
+suburb:BASS HILL,2026-Q2,537.1,272.3,494.0,610.3,14
+suburb:BASS HILL,2026-Q3,490.2,245.6,414.6,567.4,8

@@ -1,0 +1,258 @@
+area_id,level,area,council,lot_band,year,sales,median_price,p25,p75,median_land_m2
+suburb:GLENHAVEN,suburb,Glenhaven,The Hills / Hornsby,all,2001,137,530000,450000,730000,933
+suburb:GLENHAVEN,suburb,Glenhaven,The Hills / Hornsby,all,2002,118,636250,540000,851250,934
+suburb:GLENHAVEN,suburb,Glenhaven,The Hills / Hornsby,all,2003,111,720000,616750,967500,960
+suburb:GLENHAVEN,suburb,Glenhaven,The Hills / Hornsby,all,2004,95,770000,679000,987500,959
+suburb:GLENHAVEN,suburb,Glenhaven,The Hills / Hornsby,all,2005,85,710000,623750,1050000,960
+suburb:GLENHAVEN,suburb,Glenhaven,The Hills / Hornsby,all,2006,80,735000,621875,1019750,942
+suburb:GLENHAVEN,suburb,Glenhaven,The Hills / Hornsby,all,2007,96,797500,654750,991250,933
+suburb:GLENHAVEN,suburb,Glenhaven,The Hills / Hornsby,all,2008,70,807500,680000,1187500,983
+suburb:GLENHAVEN,suburb,Glenhaven,The Hills / Hornsby,all,2009,110,780000,675000,965000,920
+suburb:GLENHAVEN,suburb,Glenhaven,The Hills / Hornsby,all,2010,101,880000,785000,1150000,937
+suburb:GLENHAVEN,suburb,Glenhaven,The Hills / Hornsby,all,2011,69,875000,760000,1030000,923
+suburb:GLENHAVEN,suburb,Glenhaven,The Hills / Hornsby,all,2012,98,902500,756250,1228750,930
+suburb:GLENHAVEN,suburb,Glenhaven,The Hills / Hornsby,all,2013,114,952500,850250,1220000,1010
+suburb:GLENHAVEN,suburb,Glenhaven,The Hills / Hornsby,all,2014,121,1200000,1005000,1520000,942
+suburb:GLENHAVEN,suburb,Glenhaven,The Hills / Hornsby,all,2015,89,1500000,1300000,1700000,989
+suburb:GLENHAVEN,suburb,Glenhaven,The Hills / Hornsby,all,2016,85,1450000,1260000,1748000,926
+suburb:GLENHAVEN,suburb,Glenhaven,The Hills / Hornsby,all,2017,84,1702500,1475000,2153750,987
+suburb:GLENHAVEN,suburb,Glenhaven,The Hills / Hornsby,all,2018,60,1670000,1360000,1935220,982
+suburb:GLENHAVEN,suburb,Glenhaven,The Hills / Hornsby,all,2019,76,1580000,1368750,1778750,981
+suburb:GLENHAVEN,suburb,Glenhaven,The Hills / Hornsby,all,2020,88,1765000,1443000,2220625,958
+suburb:GLENHAVEN,suburb,Glenhaven,The Hills / Hornsby,all,2021,115,2100000,1800000,2655000,937
+suburb:GLENHAVEN,suburb,Glenhaven,The Hills / Hornsby,all,2022,93,2550000,2010000,3300000,1000
+suburb:GLENHAVEN,suburb,Glenhaven,The Hills / Hornsby,all,2023,96,2523000,2197500,3212500,1007
+suburb:GLENHAVEN,suburb,Glenhaven,The Hills / Hornsby,all,2024,77,2640000,2310000,3430000,1003
+suburb:GLENHAVEN,suburb,Glenhaven,The Hills / Hornsby,all,2025,86,2720000,2333750,3510000,935
+suburb:GLENHAVEN,suburb,Glenhaven,The Hills / Hornsby,all,2026,53,2300000,2100000,2875000,940
+suburb:GLENHAVEN,suburb,Glenhaven,The Hills / Hornsby,<250,2012,1,,,,
+suburb:GLENHAVEN,suburb,Glenhaven,The Hills / Hornsby,250-449,2001,1,,,,
+suburb:GLENHAVEN,suburb,Glenhaven,The Hills / Hornsby,250-449,2002,1,,,,
+suburb:GLENHAVEN,suburb,Glenhaven,The Hills / Hornsby,250-449,2003,2,,,,
+suburb:GLENHAVEN,suburb,Glenhaven,The Hills / Hornsby,250-449,2005,1,,,,
+suburb:GLENHAVEN,suburb,Glenhaven,The Hills / Hornsby,250-449,2006,1,,,,
+suburb:GLENHAVEN,suburb,Glenhaven,The Hills / Hornsby,250-449,2007,3,,,,
+suburb:GLENHAVEN,suburb,Glenhaven,The Hills / Hornsby,250-449,2008,1,,,,
+suburb:GLENHAVEN,suburb,Glenhaven,The Hills / Hornsby,250-449,2009,1,,,,
+suburb:GLENHAVEN,suburb,Glenhaven,The Hills / Hornsby,250-449,2010,2,,,,
+suburb:GLENHAVEN,suburb,Glenhaven,The Hills / Hornsby,250-449,2012,5,575000,560000,586000,363
+suburb:GLENHAVEN,suburb,Glenhaven,The Hills / Hornsby,250-449,2013,3,,,,
+suburb:GLENHAVEN,suburb,Glenhaven,The Hills / Hornsby,250-449,2014,4,,,,
+suburb:GLENHAVEN,suburb,Glenhaven,The Hills / Hornsby,250-449,2016,2,,,,
+suburb:GLENHAVEN,suburb,Glenhaven,The Hills / Hornsby,250-449,2017,2,,,,
+suburb:GLENHAVEN,suburb,Glenhaven,The Hills / Hornsby,250-449,2018,1,,,,
+suburb:GLENHAVEN,suburb,Glenhaven,The Hills / Hornsby,250-449,2019,1,,,,
+suburb:GLENHAVEN,suburb,Glenhaven,The Hills / Hornsby,250-449,2020,1,,,,
+suburb:GLENHAVEN,suburb,Glenhaven,The Hills / Hornsby,250-449,2021,3,,,,
+suburb:GLENHAVEN,suburb,Glenhaven,The Hills / Hornsby,250-449,2022,1,,,,
+suburb:GLENHAVEN,suburb,Glenhaven,The Hills / Hornsby,250-449,2023,1,,,,
+suburb:GLENHAVEN,suburb,Glenhaven,The Hills / Hornsby,250-449,2025,1,,,,
+suburb:GLENHAVEN,suburb,Glenhaven,The Hills / Hornsby,250-449,2026,4,,,,
+suburb:GLENHAVEN,suburb,Glenhaven,The Hills / Hornsby,450-699,2001,3,,,,
+suburb:GLENHAVEN,suburb,Glenhaven,The Hills / Hornsby,450-699,2002,5,465000,423000,500000,652
+suburb:GLENHAVEN,suburb,Glenhaven,The Hills / Hornsby,450-699,2003,4,,,,
+suburb:GLENHAVEN,suburb,Glenhaven,The Hills / Hornsby,450-699,2004,5,515000,485000,550000,480
+suburb:GLENHAVEN,suburb,Glenhaven,The Hills / Hornsby,450-699,2005,1,,,,
+suburb:GLENHAVEN,suburb,Glenhaven,The Hills / Hornsby,450-699,2006,2,,,,
+suburb:GLENHAVEN,suburb,Glenhaven,The Hills / Hornsby,450-699,2007,4,,,,
+suburb:GLENHAVEN,suburb,Glenhaven,The Hills / Hornsby,450-699,2009,6,622500,578750,640000,477
+suburb:GLENHAVEN,suburb,Glenhaven,The Hills / Hornsby,450-699,2010,1,,,,
+suburb:GLENHAVEN,suburb,Glenhaven,The Hills / Hornsby,450-699,2011,1,,,,
+suburb:GLENHAVEN,suburb,Glenhaven,The Hills / Hornsby,450-699,2012,3,,,,
+suburb:GLENHAVEN,suburb,Glenhaven,The Hills / Hornsby,450-699,2013,2,,,,
+suburb:GLENHAVEN,suburb,Glenhaven,The Hills / Hornsby,450-699,2014,3,,,,
+suburb:GLENHAVEN,suburb,Glenhaven,The Hills / Hornsby,450-699,2015,3,,,,
+suburb:GLENHAVEN,suburb,Glenhaven,The Hills / Hornsby,450-699,2016,3,,,,
+suburb:GLENHAVEN,suburb,Glenhaven,The Hills / Hornsby,450-699,2017,2,,,,
+suburb:GLENHAVEN,suburb,Glenhaven,The Hills / Hornsby,450-699,2018,2,,,,
+suburb:GLENHAVEN,suburb,Glenhaven,The Hills / Hornsby,450-699,2019,1,,,,
+suburb:GLENHAVEN,suburb,Glenhaven,The Hills / Hornsby,450-699,2020,4,,,,
+suburb:GLENHAVEN,suburb,Glenhaven,The Hills / Hornsby,450-699,2021,2,,,,
+suburb:GLENHAVEN,suburb,Glenhaven,The Hills / Hornsby,450-699,2022,3,,,,
+suburb:GLENHAVEN,suburb,Glenhaven,The Hills / Hornsby,450-699,2023,1,,,,
+suburb:GLENHAVEN,suburb,Glenhaven,The Hills / Hornsby,450-699,2024,3,,,,
+suburb:GLENHAVEN,suburb,Glenhaven,The Hills / Hornsby,450-699,2025,3,,,,
+suburb:GLENHAVEN,suburb,Glenhaven,The Hills / Hornsby,450-699,2026,3,,,,
+suburb:GLENHAVEN,suburb,Glenhaven,The Hills / Hornsby,700-999,2001,78,506500,434250,595375,900
+suburb:GLENHAVEN,suburb,Glenhaven,The Hills / Hornsby,700-999,2002,63,595000,532000,660000,902
+suburb:GLENHAVEN,suburb,Glenhaven,The Hills / Hornsby,700-999,2003,51,666000,610000,742500,907
+suburb:GLENHAVEN,suburb,Glenhaven,The Hills / Hornsby,700-999,2004,46,742500,681250,881750,901
+suburb:GLENHAVEN,suburb,Glenhaven,The Hills / Hornsby,700-999,2005,47,680000,599000,847500,901
+suburb:GLENHAVEN,suburb,Glenhaven,The Hills / Hornsby,700-999,2006,47,660000,607500,805000,904
+suburb:GLENHAVEN,suburb,Glenhaven,The Hills / Hornsby,700-999,2007,51,720000,653500,862500,901
+suburb:GLENHAVEN,suburb,Glenhaven,The Hills / Hornsby,700-999,2008,37,725000,670000,810000,903
+suburb:GLENHAVEN,suburb,Glenhaven,The Hills / Hornsby,700-999,2009,68,761250,674250,878000,900
+suburb:GLENHAVEN,suburb,Glenhaven,The Hills / Hornsby,700-999,2010,57,850000,780000,912000,903
+suburb:GLENHAVEN,suburb,Glenhaven,The Hills / Hornsby,700-999,2011,46,800500,750875,898750,904
+suburb:GLENHAVEN,suburb,Glenhaven,The Hills / Hornsby,700-999,2012,48,805000,747500,972500,902
+suburb:GLENHAVEN,suburb,Glenhaven,The Hills / Hornsby,700-999,2013,50,919000,817500,993750,902
+suburb:GLENHAVEN,suburb,Glenhaven,The Hills / Hornsby,700-999,2014,63,1120000,1000000,1275000,904
+suburb:GLENHAVEN,suburb,Glenhaven,The Hills / Hornsby,700-999,2015,42,1390000,1292500,1533250,901
+suburb:GLENHAVEN,suburb,Glenhaven,The Hills / Hornsby,700-999,2016,44,1330000,1235000,1488750,904
+suburb:GLENHAVEN,suburb,Glenhaven,The Hills / Hornsby,700-999,2017,40,1556000,1382500,1731250,903
+suburb:GLENHAVEN,suburb,Glenhaven,The Hills / Hornsby,700-999,2018,28,1535000,1226000,1752500,904
+suburb:GLENHAVEN,suburb,Glenhaven,The Hills / Hornsby,700-999,2019,37,1460000,1385000,1620000,905
+suburb:GLENHAVEN,suburb,Glenhaven,The Hills / Hornsby,700-999,2020,43,1660000,1400000,1977500,900
+suburb:GLENHAVEN,suburb,Glenhaven,The Hills / Hornsby,700-999,2021,62,2017500,1806250,2273750,904
+suburb:GLENHAVEN,suburb,Glenhaven,The Hills / Hornsby,700-999,2022,42,2255000,1920000,2796250,903
+suburb:GLENHAVEN,suburb,Glenhaven,The Hills / Hornsby,700-999,2023,46,2390000,2117750,2768750,902
+suburb:GLENHAVEN,suburb,Glenhaven,The Hills / Hornsby,700-999,2024,34,2402500,2237916,2700000,901
+suburb:GLENHAVEN,suburb,Glenhaven,The Hills / Hornsby,700-999,2025,45,2600000,2250000,2890000,900
+suburb:GLENHAVEN,suburb,Glenhaven,The Hills / Hornsby,700-999,2026,24,2442500,2231250,2800000,901
+suburb:GLENHAVEN,suburb,Glenhaven,The Hills / Hornsby,1000-3999,2001,33,605000,482500,845000,1108
+suburb:GLENHAVEN,suburb,Glenhaven,The Hills / Hornsby,1000-3999,2002,29,899000,639000,1235000,1644
+suburb:GLENHAVEN,suburb,Glenhaven,The Hills / Hornsby,1000-3999,2003,32,823500,651250,1077500,1176
+suburb:GLENHAVEN,suburb,Glenhaven,The Hills / Hornsby,1000-3999,2004,30,780000,687500,1165000,1252
+suburb:GLENHAVEN,suburb,Glenhaven,The Hills / Hornsby,1000-3999,2005,23,775000,633750,1227500,1168
+suburb:GLENHAVEN,suburb,Glenhaven,The Hills / Hornsby,1000-3999,2006,15,710000,665000,1112500,1113
+suburb:GLENHAVEN,suburb,Glenhaven,The Hills / Hornsby,1000-3999,2007,25,830000,677500,985000,1139
+suburb:GLENHAVEN,suburb,Glenhaven,The Hills / Hornsby,1000-3999,2008,20,975000,674625,1276250,1280
+suburb:GLENHAVEN,suburb,Glenhaven,The Hills / Hornsby,1000-3999,2009,24,815000,731500,998250,1194
+suburb:GLENHAVEN,suburb,Glenhaven,The Hills / Hornsby,1000-3999,2010,22,932500,813750,1250000,1270
+suburb:GLENHAVEN,suburb,Glenhaven,The Hills / Hornsby,1000-3999,2011,15,960000,830000,1192500,1192
+suburb:GLENHAVEN,suburb,Glenhaven,The Hills / Hornsby,1000-3999,2012,27,1325000,882500,1795000,1958
+suburb:GLENHAVEN,suburb,Glenhaven,The Hills / Hornsby,1000-3999,2013,37,1040000,880000,1324800,1462
+suburb:GLENHAVEN,suburb,Glenhaven,The Hills / Hornsby,1000-3999,2014,34,1290000,1083750,1692500,2000
+suburb:GLENHAVEN,suburb,Glenhaven,The Hills / Hornsby,1000-3999,2015,34,1590000,1443750,1868750,1400
+suburb:GLENHAVEN,suburb,Glenhaven,The Hills / Hornsby,1000-3999,2016,27,1740000,1474500,2062500,1295
+suburb:GLENHAVEN,suburb,Glenhaven,The Hills / Hornsby,1000-3999,2017,25,1840000,1525000,2175000,1256
+suburb:GLENHAVEN,suburb,Glenhaven,The Hills / Hornsby,1000-3999,2018,22,1815000,1510000,2163750,1222
+suburb:GLENHAVEN,suburb,Glenhaven,The Hills / Hornsby,1000-3999,2019,28,1595000,1337500,2256000,1142
+suburb:GLENHAVEN,suburb,Glenhaven,The Hills / Hornsby,1000-3999,2020,27,1850000,1584333,2707500,2000
+suburb:GLENHAVEN,suburb,Glenhaven,The Hills / Hornsby,1000-3999,2021,34,2275000,1832500,3051250,1176
+suburb:GLENHAVEN,suburb,Glenhaven,The Hills / Hornsby,1000-3999,2022,33,2780000,2200000,3780000,1387
+suburb:GLENHAVEN,suburb,Glenhaven,The Hills / Hornsby,1000-3999,2023,28,2427500,2235000,3100000,1290
+suburb:GLENHAVEN,suburb,Glenhaven,The Hills / Hornsby,1000-3999,2024,24,2937500,2440000,3657500,1468
+suburb:GLENHAVEN,suburb,Glenhaven,The Hills / Hornsby,1000-3999,2025,21,3075000,2648000,4000000,1206
+suburb:GLENHAVEN,suburb,Glenhaven,The Hills / Hornsby,1000-3999,2026,15,2500000,2215000,3514000,1453
+suburb:GLENHAVEN,suburb,Glenhaven,The Hills / Hornsby,4000+,2001,14,997500,710000,1287500,20060
+suburb:GLENHAVEN,suburb,Glenhaven,The Hills / Hornsby,4000+,2002,14,1027500,854750,1290000,20230
+suburb:GLENHAVEN,suburb,Glenhaven,The Hills / Hornsby,4000+,2003,16,1790000,1195000,2282500,12155
+suburb:GLENHAVEN,suburb,Glenhaven,The Hills / Hornsby,4000+,2004,9,1120000,950000,1260000,8107
+suburb:GLENHAVEN,suburb,Glenhaven,The Hills / Hornsby,4000+,2005,11,1255000,1077500,2675000,20270
+suburb:GLENHAVEN,suburb,Glenhaven,The Hills / Hornsby,4000+,2006,14,1220000,891250,1523750,6102
+suburb:GLENHAVEN,suburb,Glenhaven,The Hills / Hornsby,4000+,2007,10,1185000,1077500,1522500,4198
+suburb:GLENHAVEN,suburb,Glenhaven,The Hills / Hornsby,4000+,2008,12,1489000,1185000,1847250,9789
+suburb:GLENHAVEN,suburb,Glenhaven,The Hills / Hornsby,4000+,2009,11,1300000,1178500,1695000,7531
+suburb:GLENHAVEN,suburb,Glenhaven,The Hills / Hornsby,4000+,2010,19,1470000,1025000,1701000,9280
+suburb:GLENHAVEN,suburb,Glenhaven,The Hills / Hornsby,4000+,2011,7,2070000,1521500,3482500,19020
+suburb:GLENHAVEN,suburb,Glenhaven,The Hills / Hornsby,4000+,2012,14,1420000,1011250,1651250,20195
+suburb:GLENHAVEN,suburb,Glenhaven,The Hills / Hornsby,4000+,2013,22,1195000,945000,1415000,4319
+suburb:GLENHAVEN,suburb,Glenhaven,The Hills / Hornsby,4000+,2014,17,1802000,1385000,4300000,9135
+suburb:GLENHAVEN,suburb,Glenhaven,The Hills / Hornsby,4000+,2015,10,1765000,1487500,2398750,4590
+suburb:GLENHAVEN,suburb,Glenhaven,The Hills / Hornsby,4000+,2016,9,2150000,1860000,2450000,5001
+suburb:GLENHAVEN,suburb,Glenhaven,The Hills / Hornsby,4000+,2017,15,3800000,3175000,5250000,20000
+suburb:GLENHAVEN,suburb,Glenhaven,The Hills / Hornsby,4000+,2018,7,2250000,1740000,2545000,4031
+suburb:GLENHAVEN,suburb,Glenhaven,The Hills / Hornsby,4000+,2019,9,2425000,1950000,4000000,4400
+suburb:GLENHAVEN,suburb,Glenhaven,The Hills / Hornsby,4000+,2020,13,2520000,1780000,3085000,5275
+suburb:GLENHAVEN,suburb,Glenhaven,The Hills / Hornsby,4000+,2021,14,3775000,2825000,4437500,7198
+suburb:GLENHAVEN,suburb,Glenhaven,The Hills / Hornsby,4000+,2022,14,3862500,2950000,4337500,5394
+suburb:GLENHAVEN,suburb,Glenhaven,The Hills / Hornsby,4000+,2023,20,3445000,3157500,5375000,6101
+suburb:GLENHAVEN,suburb,Glenhaven,The Hills / Hornsby,4000+,2024,16,3850000,2643750,4331250,9106
+suburb:GLENHAVEN,suburb,Glenhaven,The Hills / Hornsby,4000+,2025,16,4010000,2987500,5787500,8246
+suburb:GLENHAVEN,suburb,Glenhaven,The Hills / Hornsby,4000+,2026,7,2800000,2232500,3885000,4418
+
+area_id,quarter,index_nominal,index_real,lo95,hi95,pairs
+suburb:GLENHAVEN,2001-Q1,100.0,100.0,100.0,100.0,14
+suburb:GLENHAVEN,2001-Q2,101.3,100.5,91.1,111.0,20
+suburb:GLENHAVEN,2001-Q3,106.8,105.7,93.8,119.1,21
+suburb:GLENHAVEN,2001-Q4,110.6,108.5,99.1,122.3,30
+suburb:GLENHAVEN,2002-Q1,110.6,107.4,101.1,127.0,17
+suburb:GLENHAVEN,2002-Q2,119.0,114.8,106.7,132.5,16
+suburb:GLENHAVEN,2002-Q3,125.3,120.3,114.2,138.9,25
+suburb:GLENHAVEN,2002-Q4,140.0,133.6,119.8,157.2,12
+suburb:GLENHAVEN,2003-Q1,137.4,129.6,123.3,151.3,20
+suburb:GLENHAVEN,2003-Q2,131.8,124.2,118.7,145.8,24
+suburb:GLENHAVEN,2003-Q3,138.6,130.4,126.3,151.8,17
+suburb:GLENHAVEN,2003-Q4,156.9,146.4,135.7,174.7,18
+suburb:GLENHAVEN,2004-Q1,153.5,141.9,138.2,169.9,22
+suburb:GLENHAVEN,2004-Q2,146.8,135.2,131.8,161.6,17
+suburb:GLENHAVEN,2004-Q3,136.5,125.1,121.3,150.7,14
+suburb:GLENHAVEN,2004-Q4,138.6,126.1,124.6,153.7,20
+suburb:GLENHAVEN,2005-Q1,136.8,123.7,124.9,150.6,17
+suburb:GLENHAVEN,2005-Q2,141.2,126.9,127.5,159.6,23
+suburb:GLENHAVEN,2005-Q3,143.2,127.5,130.3,158.3,19
+suburb:GLENHAVEN,2005-Q4,143.9,127.7,128.2,156.3,13
+suburb:GLENHAVEN,2006-Q1,142.6,125.6,129.7,158.9,17
+suburb:GLENHAVEN,2006-Q2,135.7,117.5,123.7,148.3,29
+suburb:GLENHAVEN,2006-Q3,148.9,127.8,133.1,169.8,15
+suburb:GLENHAVEN,2006-Q4,142.7,122.7,126.2,161.0,14
+suburb:GLENHAVEN,2007-Q1,139.7,120.3,127.6,157.0,19
+suburb:GLENHAVEN,2007-Q2,145.8,124.1,131.7,158.6,28
+suburb:GLENHAVEN,2007-Q3,150.7,127.7,132.4,171.6,20
+suburb:GLENHAVEN,2007-Q4,149.7,125.7,134.3,166.1,17
+suburb:GLENHAVEN,2008-Q1,147.2,122.0,127.9,170.8,7
+suburb:GLENHAVEN,2008-Q2,148.7,121.4,133.5,165.3,18
+suburb:GLENHAVEN,2008-Q3,148.1,119.6,132.7,164.4,18
+suburb:GLENHAVEN,2008-Q4,142.5,115.4,128.1,159.8,17
+suburb:GLENHAVEN,2009-Q1,150.8,122.0,132.8,172.9,20
+suburb:GLENHAVEN,2009-Q2,152.2,122.6,136.5,167.3,26
+suburb:GLENHAVEN,2009-Q3,154.5,123.2,139.5,170.0,18
+suburb:GLENHAVEN,2009-Q4,152.6,120.9,138.3,167.0,36
+suburb:GLENHAVEN,2010-Q1,166.0,130.4,150.0,184.7,29
+suburb:GLENHAVEN,2010-Q2,159.0,124.5,139.4,178.1,22
+suburb:GLENHAVEN,2010-Q3,155.2,120.5,139.4,170.9,19
+suburb:GLENHAVEN,2010-Q4,163.7,126.7,146.9,177.5,31
+suburb:GLENHAVEN,2011-Q1,167.9,127.9,150.2,186.2,19
+suburb:GLENHAVEN,2011-Q2,164.5,124.1,148.0,188.8,14
+suburb:GLENHAVEN,2011-Q3,165.8,124.3,150.8,181.6,15
+suburb:GLENHAVEN,2011-Q4,166.9,125.2,139.4,193.4,12
+suburb:GLENHAVEN,2012-Q1,160.6,120.3,146.5,174.8,27
+suburb:GLENHAVEN,2012-Q2,167.2,124.5,147.0,185.3,16
+suburb:GLENHAVEN,2012-Q3,162.2,118.7,145.3,178.8,21
+suburb:GLENHAVEN,2012-Q4,180.3,131.9,160.9,200.5,25
+suburb:GLENHAVEN,2013-Q1,171.4,124.9,154.5,189.8,19
+suburb:GLENHAVEN,2013-Q2,176.2,127.8,161.0,192.9,30
+suburb:GLENHAVEN,2013-Q3,177.2,127.1,161.2,196.2,24
+suburb:GLENHAVEN,2013-Q4,192.8,137.4,174.0,215.2,30
+suburb:GLENHAVEN,2014-Q1,203.0,143.8,180.9,227.4,25
+suburb:GLENHAVEN,2014-Q2,218.0,153.8,194.7,240.1,41
+suburb:GLENHAVEN,2014-Q3,220.6,154.8,197.3,244.1,21
+suburb:GLENHAVEN,2014-Q4,222.9,156.1,201.0,247.6,31
+suburb:GLENHAVEN,2015-Q1,238.7,166.4,216.2,266.2,16
+suburb:GLENHAVEN,2015-Q2,258.7,178.6,232.3,284.7,26
+suburb:GLENHAVEN,2015-Q3,272.6,187.7,246.4,302.6,27
+suburb:GLENHAVEN,2015-Q4,258.3,177.5,227.9,292.9,11
+suburb:GLENHAVEN,2016-Q1,258.1,177.7,233.7,285.7,11
+suburb:GLENHAVEN,2016-Q2,282.8,193.6,255.3,307.7,15
+suburb:GLENHAVEN,2016-Q3,278.6,188.9,252.1,304.9,15
+suburb:GLENHAVEN,2016-Q4,285.6,192.6,254.8,316.2,31
+suburb:GLENHAVEN,2017-Q1,309.1,207.7,270.9,340.3,23
+suburb:GLENHAVEN,2017-Q2,299.8,200.9,270.1,336.4,18
+suburb:GLENHAVEN,2017-Q3,301.8,200.7,269.9,334.3,17
+suburb:GLENHAVEN,2017-Q4,292.2,192.9,261.9,322.6,25
+suburb:GLENHAVEN,2018-Q1,308.7,203.4,277.0,350.0,15
+suburb:GLENHAVEN,2018-Q2,280.7,184.2,253.8,315.5,15
+suburb:GLENHAVEN,2018-Q3,285.4,186.2,252.6,313.3,8
+suburb:GLENHAVEN,2018-Q4,251.8,163.5,211.4,296.4,6
+suburb:GLENHAVEN,2019-Q1,266.9,173.4,237.5,295.0,14
+suburb:GLENHAVEN,2019-Q2,291.8,188.4,248.6,327.7,10
+suburb:GLENHAVEN,2019-Q3,300.3,192.8,268.9,336.7,16
+suburb:GLENHAVEN,2019-Q4,309.5,197.7,277.4,345.0,19
+suburb:GLENHAVEN,2020-Q1,306.7,195.4,272.2,344.5,21
+suburb:GLENHAVEN,2020-Q2,299.0,195.1,269.1,338.6,13
+suburb:GLENHAVEN,2020-Q3,314.1,201.2,281.7,350.6,21
+suburb:GLENHAVEN,2020-Q4,300.1,190.2,265.5,341.9,19
+suburb:GLENHAVEN,2021-Q1,349.8,220.7,310.9,393.1,15
+suburb:GLENHAVEN,2021-Q2,379.2,237.7,343.5,419.5,24
+suburb:GLENHAVEN,2021-Q3,395.2,246.0,352.5,434.3,18
+suburb:GLENHAVEN,2021-Q4,437.0,268.9,395.1,474.1,23
+suburb:GLENHAVEN,2022-Q1,430.8,260.6,382.7,485.7,18
+suburb:GLENHAVEN,2022-Q2,432.5,257.4,387.5,472.1,22
+suburb:GLENHAVEN,2022-Q3,418.0,243.2,371.4,476.5,15
+suburb:GLENHAVEN,2022-Q4,465.5,266.0,407.1,531.7,12
+suburb:GLENHAVEN,2023-Q1,459.4,258.9,403.1,544.3,9
+suburb:GLENHAVEN,2023-Q2,422.2,235.8,379.6,470.4,21
+suburb:GLENHAVEN,2023-Q3,449.4,247.5,398.0,492.3,19
+suburb:GLENHAVEN,2023-Q4,450.6,247.2,391.0,510.9,14
+suburb:GLENHAVEN,2024-Q1,459.5,249.7,410.1,506.0,14
+suburb:GLENHAVEN,2024-Q2,445.4,239.5,406.1,495.2,12
+suburb:GLENHAVEN,2024-Q3,472.6,252.9,417.1,528.5,8
+suburb:GLENHAVEN,2024-Q4,497.2,266.2,438.7,552.6,17
+suburb:GLENHAVEN,2025-Q1,471.9,250.7,401.8,535.9,11
+suburb:GLENHAVEN,2025-Q2,463.6,244.6,421.0,520.7,13
+suburb:GLENHAVEN,2025-Q3,492.3,256.0,445.0,545.3,14
+suburb:GLENHAVEN,2025-Q4,497.0,257.3,450.7,558.1,13
+suburb:GLENHAVEN,2026-Q1,474.7,242.3,425.6,536.4,10
+suburb:GLENHAVEN,2026-Q2,442.3,224.2,394.2,500.4,15
+suburb:GLENHAVEN,2026-Q3,461.1,231.0,397.6,525.5,12

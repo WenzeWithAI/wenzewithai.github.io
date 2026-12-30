@@ -1,0 +1,246 @@
+area_id,level,area,council,lot_band,year,sales,median_price,p25,p75,median_land_m2
+suburb:PROSPECT,suburb,Prospect,Blacktown / Cumberland,all,2001,89,280000,248000,305000,560
+suburb:PROSPECT,suburb,Prospect,Blacktown / Cumberland,all,2002,92,314250,280000,361250,560
+suburb:PROSPECT,suburb,Prospect,Blacktown / Cumberland,all,2003,85,364000,309950,395000,557
+suburb:PROSPECT,suburb,Prospect,Blacktown / Cumberland,all,2004,66,385000,352000,430000,563
+suburb:PROSPECT,suburb,Prospect,Blacktown / Cumberland,all,2005,58,385000,350000,448750,566
+suburb:PROSPECT,suburb,Prospect,Blacktown / Cumberland,all,2006,65,370000,331000,408000,561
+suburb:PROSPECT,suburb,Prospect,Blacktown / Cumberland,all,2007,58,355000,330250,401988,560
+suburb:PROSPECT,suburb,Prospect,Blacktown / Cumberland,all,2008,47,360000,334500,380000,562
+suburb:PROSPECT,suburb,Prospect,Blacktown / Cumberland,all,2009,73,380000,350000,428000,562
+suburb:PROSPECT,suburb,Prospect,Blacktown / Cumberland,all,2010,51,445000,395000,475000,563
+suburb:PROSPECT,suburb,Prospect,Blacktown / Cumberland,all,2011,46,419000,402750,471500,565
+suburb:PROSPECT,suburb,Prospect,Blacktown / Cumberland,all,2012,67,435000,406500,477588,560
+suburb:PROSPECT,suburb,Prospect,Blacktown / Cumberland,all,2013,52,545000,479750,646125,567
+suburb:PROSPECT,suburb,Prospect,Blacktown / Cumberland,all,2014,57,560000,510000,615000,561
+suburb:PROSPECT,suburb,Prospect,Blacktown / Cumberland,all,2015,61,686000,645000,820000,574
+suburb:PROSPECT,suburb,Prospect,Blacktown / Cumberland,all,2016,65,750000,640000,857500,562
+suburb:PROSPECT,suburb,Prospect,Blacktown / Cumberland,all,2017,39,815000,771500,860000,569
+suburb:PROSPECT,suburb,Prospect,Blacktown / Cumberland,all,2018,47,792000,702500,855000,567
+suburb:PROSPECT,suburb,Prospect,Blacktown / Cumberland,all,2019,41,780000,685000,850000,560
+suburb:PROSPECT,suburb,Prospect,Blacktown / Cumberland,all,2020,52,802500,747500,890500,564
+suburb:PROSPECT,suburb,Prospect,Blacktown / Cumberland,all,2021,53,928500,850000,1080000,560
+suburb:PROSPECT,suburb,Prospect,Blacktown / Cumberland,all,2022,44,990750,887500,1103750,570
+suburb:PROSPECT,suburb,Prospect,Blacktown / Cumberland,all,2023,51,1050000,940000,1215000,558
+suburb:PROSPECT,suburb,Prospect,Blacktown / Cumberland,all,2024,44,1247500,1078750,1553750,566
+suburb:PROSPECT,suburb,Prospect,Blacktown / Cumberland,all,2025,55,1160000,1020000,1347500,570
+suburb:PROSPECT,suburb,Prospect,Blacktown / Cumberland,all,2026,37,1330000,1200000,1400000,567
+suburb:PROSPECT,suburb,Prospect,Blacktown / Cumberland,<250,2003,3,,,,
+suburb:PROSPECT,suburb,Prospect,Blacktown / Cumberland,<250,2004,1,,,,
+suburb:PROSPECT,suburb,Prospect,Blacktown / Cumberland,<250,2005,1,,,,
+suburb:PROSPECT,suburb,Prospect,Blacktown / Cumberland,<250,2010,1,,,,
+suburb:PROSPECT,suburb,Prospect,Blacktown / Cumberland,<250,2014,1,,,,
+suburb:PROSPECT,suburb,Prospect,Blacktown / Cumberland,<250,2016,1,,,,
+suburb:PROSPECT,suburb,Prospect,Blacktown / Cumberland,<250,2022,1,,,,
+suburb:PROSPECT,suburb,Prospect,Blacktown / Cumberland,<250,2023,3,,,,
+suburb:PROSPECT,suburb,Prospect,Blacktown / Cumberland,<250,2025,1,,,,
+suburb:PROSPECT,suburb,Prospect,Blacktown / Cumberland,250-449,2001,11,285000,259500,295500,387
+suburb:PROSPECT,suburb,Prospect,Blacktown / Cumberland,250-449,2002,4,,,,
+suburb:PROSPECT,suburb,Prospect,Blacktown / Cumberland,250-449,2003,12,325000,258500,355712,400
+suburb:PROSPECT,suburb,Prospect,Blacktown / Cumberland,250-449,2004,3,,,,
+suburb:PROSPECT,suburb,Prospect,Blacktown / Cumberland,250-449,2005,2,,,,
+suburb:PROSPECT,suburb,Prospect,Blacktown / Cumberland,250-449,2006,2,,,,
+suburb:PROSPECT,suburb,Prospect,Blacktown / Cumberland,250-449,2007,1,,,,
+suburb:PROSPECT,suburb,Prospect,Blacktown / Cumberland,250-449,2008,3,,,,
+suburb:PROSPECT,suburb,Prospect,Blacktown / Cumberland,250-449,2009,2,,,,
+suburb:PROSPECT,suburb,Prospect,Blacktown / Cumberland,250-449,2010,6,427500,396500,431500,435
+suburb:PROSPECT,suburb,Prospect,Blacktown / Cumberland,250-449,2011,1,,,,
+suburb:PROSPECT,suburb,Prospect,Blacktown / Cumberland,250-449,2012,3,,,,
+suburb:PROSPECT,suburb,Prospect,Blacktown / Cumberland,250-449,2013,1,,,,
+suburb:PROSPECT,suburb,Prospect,Blacktown / Cumberland,250-449,2014,3,,,,
+suburb:PROSPECT,suburb,Prospect,Blacktown / Cumberland,250-449,2015,2,,,,
+suburb:PROSPECT,suburb,Prospect,Blacktown / Cumberland,250-449,2016,6,880000,880000,887500,322
+suburb:PROSPECT,suburb,Prospect,Blacktown / Cumberland,250-449,2017,4,,,,
+suburb:PROSPECT,suburb,Prospect,Blacktown / Cumberland,250-449,2018,8,821000,742500,849990,312
+suburb:PROSPECT,suburb,Prospect,Blacktown / Cumberland,250-449,2019,3,,,,
+suburb:PROSPECT,suburb,Prospect,Blacktown / Cumberland,250-449,2020,6,741250,669375,803750,355
+suburb:PROSPECT,suburb,Prospect,Blacktown / Cumberland,250-449,2021,3,,,,
+suburb:PROSPECT,suburb,Prospect,Blacktown / Cumberland,250-449,2022,5,1052500,1012000,1195000,322
+suburb:PROSPECT,suburb,Prospect,Blacktown / Cumberland,250-449,2023,1,,,,
+suburb:PROSPECT,suburb,Prospect,Blacktown / Cumberland,250-449,2024,1,,,,
+suburb:PROSPECT,suburb,Prospect,Blacktown / Cumberland,250-449,2025,3,,,,
+suburb:PROSPECT,suburb,Prospect,Blacktown / Cumberland,250-449,2026,3,,,,
+suburb:PROSPECT,suburb,Prospect,Blacktown / Cumberland,450-699,2001,52,267500,241500,292875,559
+suburb:PROSPECT,suburb,Prospect,Blacktown / Cumberland,450-699,2002,69,308450,280000,350000,559
+suburb:PROSPECT,suburb,Prospect,Blacktown / Cumberland,450-699,2003,45,370000,345000,392000,558
+suburb:PROSPECT,suburb,Prospect,Blacktown / Cumberland,450-699,2004,51,385000,352000,423500,562
+suburb:PROSPECT,suburb,Prospect,Blacktown / Cumberland,450-699,2005,44,392500,350000,455000,562
+suburb:PROSPECT,suburb,Prospect,Blacktown / Cumberland,450-699,2006,50,365000,330250,393750,559
+suburb:PROSPECT,suburb,Prospect,Blacktown / Cumberland,450-699,2007,47,350000,328750,383750,560
+suburb:PROSPECT,suburb,Prospect,Blacktown / Cumberland,450-699,2008,42,360000,333250,377500,563
+suburb:PROSPECT,suburb,Prospect,Blacktown / Cumberland,450-699,2009,66,380000,350000,423750,560
+suburb:PROSPECT,suburb,Prospect,Blacktown / Cumberland,450-699,2010,40,445500,405250,488500,564
+suburb:PROSPECT,suburb,Prospect,Blacktown / Cumberland,450-699,2011,37,420000,410000,475000,559
+suburb:PROSPECT,suburb,Prospect,Blacktown / Cumberland,450-699,2012,57,426000,400000,470000,560
+suburb:PROSPECT,suburb,Prospect,Blacktown / Cumberland,450-699,2013,39,538000,472500,605500,559
+suburb:PROSPECT,suburb,Prospect,Blacktown / Cumberland,450-699,2014,45,570000,520000,610000,561
+suburb:PROSPECT,suburb,Prospect,Blacktown / Cumberland,450-699,2015,52,690500,645000,820000,572
+suburb:PROSPECT,suburb,Prospect,Blacktown / Cumberland,450-699,2016,49,745000,643900,835000,562
+suburb:PROSPECT,suburb,Prospect,Blacktown / Cumberland,450-699,2017,27,800000,771500,846500,559
+suburb:PROSPECT,suburb,Prospect,Blacktown / Cumberland,450-699,2018,34,777500,693750,857488,570
+suburb:PROSPECT,suburb,Prospect,Blacktown / Cumberland,450-699,2019,34,770000,688750,833750,559
+suburb:PROSPECT,suburb,Prospect,Blacktown / Cumberland,450-699,2020,39,800000,750000,855000,563
+suburb:PROSPECT,suburb,Prospect,Blacktown / Cumberland,450-699,2021,46,933250,846250,1076250,560
+suburb:PROSPECT,suburb,Prospect,Blacktown / Cumberland,450-699,2022,34,966250,882500,1086250,572
+suburb:PROSPECT,suburb,Prospect,Blacktown / Cumberland,450-699,2023,42,1100000,953750,1221250,558
+suburb:PROSPECT,suburb,Prospect,Blacktown / Cumberland,450-699,2024,34,1144750,1061500,1320000,558
+suburb:PROSPECT,suburb,Prospect,Blacktown / Cumberland,450-699,2025,46,1150000,1021000,1268250,570
+suburb:PROSPECT,suburb,Prospect,Blacktown / Cumberland,450-699,2026,29,1299000,1200000,1395000,561
+suburb:PROSPECT,suburb,Prospect,Blacktown / Cumberland,700-999,2001,9,300000,237500,338000,771
+suburb:PROSPECT,suburb,Prospect,Blacktown / Cumberland,700-999,2002,5,416000,320000,457000,795
+suburb:PROSPECT,suburb,Prospect,Blacktown / Cumberland,700-999,2003,6,391000,318000,470000,789
+suburb:PROSPECT,suburb,Prospect,Blacktown / Cumberland,700-999,2004,5,488000,417000,492000,768
+suburb:PROSPECT,suburb,Prospect,Blacktown / Cumberland,700-999,2005,4,,,,
+suburb:PROSPECT,suburb,Prospect,Blacktown / Cumberland,700-999,2006,8,460000,409500,544375,798
+suburb:PROSPECT,suburb,Prospect,Blacktown / Cumberland,700-999,2007,4,,,,
+suburb:PROSPECT,suburb,Prospect,Blacktown / Cumberland,700-999,2008,2,,,,
+suburb:PROSPECT,suburb,Prospect,Blacktown / Cumberland,700-999,2009,3,,,,
+suburb:PROSPECT,suburb,Prospect,Blacktown / Cumberland,700-999,2010,2,,,,
+suburb:PROSPECT,suburb,Prospect,Blacktown / Cumberland,700-999,2011,5,414000,370000,470000,784
+suburb:PROSPECT,suburb,Prospect,Blacktown / Cumberland,700-999,2012,5,463000,450000,495000,756
+suburb:PROSPECT,suburb,Prospect,Blacktown / Cumberland,700-999,2013,10,623500,515000,697000,730
+suburb:PROSPECT,suburb,Prospect,Blacktown / Cumberland,700-999,2014,5,478000,450155,618650,797
+suburb:PROSPECT,suburb,Prospect,Blacktown / Cumberland,700-999,2015,3,,,,
+suburb:PROSPECT,suburb,Prospect,Blacktown / Cumberland,700-999,2016,6,612500,510000,778000,857
+suburb:PROSPECT,suburb,Prospect,Blacktown / Cumberland,700-999,2017,6,900000,857500,950000,792
+suburb:PROSPECT,suburb,Prospect,Blacktown / Cumberland,700-999,2018,4,,,,
+suburb:PROSPECT,suburb,Prospect,Blacktown / Cumberland,700-999,2019,1,,,,
+suburb:PROSPECT,suburb,Prospect,Blacktown / Cumberland,700-999,2020,3,,,,
+suburb:PROSPECT,suburb,Prospect,Blacktown / Cumberland,700-999,2021,1,,,,
+suburb:PROSPECT,suburb,Prospect,Blacktown / Cumberland,700-999,2022,2,,,,
+suburb:PROSPECT,suburb,Prospect,Blacktown / Cumberland,700-999,2023,3,,,,
+suburb:PROSPECT,suburb,Prospect,Blacktown / Cumberland,700-999,2024,5,1545000,1390000,1615000,753
+suburb:PROSPECT,suburb,Prospect,Blacktown / Cumberland,700-999,2025,3,,,,
+suburb:PROSPECT,suburb,Prospect,Blacktown / Cumberland,700-999,2026,5,1390000,660000,1480000,788
+suburb:PROSPECT,suburb,Prospect,Blacktown / Cumberland,1000-3999,2001,7,305000,290000,340000,1254
+suburb:PROSPECT,suburb,Prospect,Blacktown / Cumberland,1000-3999,2003,5,335000,305000,490000,1489
+suburb:PROSPECT,suburb,Prospect,Blacktown / Cumberland,1000-3999,2004,1,,,,
+suburb:PROSPECT,suburb,Prospect,Blacktown / Cumberland,1000-3999,2005,1,,,,
+suburb:PROSPECT,suburb,Prospect,Blacktown / Cumberland,1000-3999,2006,2,,,,
+suburb:PROSPECT,suburb,Prospect,Blacktown / Cumberland,1000-3999,2007,3,,,,
+suburb:PROSPECT,suburb,Prospect,Blacktown / Cumberland,1000-3999,2009,2,,,,
+suburb:PROSPECT,suburb,Prospect,Blacktown / Cumberland,1000-3999,2010,2,,,,
+suburb:PROSPECT,suburb,Prospect,Blacktown / Cumberland,1000-3999,2011,3,,,,
+suburb:PROSPECT,suburb,Prospect,Blacktown / Cumberland,1000-3999,2012,2,,,,
+suburb:PROSPECT,suburb,Prospect,Blacktown / Cumberland,1000-3999,2013,1,,,,
+suburb:PROSPECT,suburb,Prospect,Blacktown / Cumberland,1000-3999,2014,3,,,,
+suburb:PROSPECT,suburb,Prospect,Blacktown / Cumberland,1000-3999,2015,3,,,,
+suburb:PROSPECT,suburb,Prospect,Blacktown / Cumberland,1000-3999,2016,3,,,,
+suburb:PROSPECT,suburb,Prospect,Blacktown / Cumberland,1000-3999,2017,2,,,,
+suburb:PROSPECT,suburb,Prospect,Blacktown / Cumberland,1000-3999,2018,1,,,,
+suburb:PROSPECT,suburb,Prospect,Blacktown / Cumberland,1000-3999,2019,2,,,,
+suburb:PROSPECT,suburb,Prospect,Blacktown / Cumberland,1000-3999,2020,4,,,,
+suburb:PROSPECT,suburb,Prospect,Blacktown / Cumberland,1000-3999,2021,3,,,,
+suburb:PROSPECT,suburb,Prospect,Blacktown / Cumberland,1000-3999,2022,2,,,,
+suburb:PROSPECT,suburb,Prospect,Blacktown / Cumberland,1000-3999,2023,2,,,,
+suburb:PROSPECT,suburb,Prospect,Blacktown / Cumberland,1000-3999,2024,4,,,,
+suburb:PROSPECT,suburb,Prospect,Blacktown / Cumberland,1000-3999,2025,2,,,,
+suburb:PROSPECT,suburb,Prospect,Blacktown / Cumberland,4000+,2002,1,,,,
+suburb:PROSPECT,suburb,Prospect,Blacktown / Cumberland,4000+,2013,1,,,,
+suburb:PROSPECT,suburb,Prospect,Blacktown / Cumberland,4000+,2015,1,,,,
+suburb:PROSPECT,suburb,Prospect,Blacktown / Cumberland,4000+,2019,1,,,,
+
+area_id,quarter,index_nominal,index_real,lo95,hi95,pairs
+suburb:PROSPECT,2001-Q1,100.0,100.0,100.0,100.0,12
+suburb:PROSPECT,2001-Q2,97.9,97.2,89.2,107.2,17
+suburb:PROSPECT,2001-Q3,104.4,103.3,94.6,113.3,15
+suburb:PROSPECT,2001-Q4,112.9,110.8,96.9,136.0,8
+suburb:PROSPECT,2002-Q1,115.0,111.8,104.5,126.3,12
+suburb:PROSPECT,2002-Q2,127.1,122.7,115.3,139.4,16
+suburb:PROSPECT,2002-Q3,137.0,131.5,124.2,150.5,20
+suburb:PROSPECT,2002-Q4,139.0,132.6,129.0,151.9,18
+suburb:PROSPECT,2003-Q1,149.0,140.5,138.6,165.7,10
+suburb:PROSPECT,2003-Q2,141.9,133.8,128.6,159.0,17
+suburb:PROSPECT,2003-Q3,146.4,137.7,129.5,162.7,13
+suburb:PROSPECT,2003-Q4,154.2,143.9,143.2,168.6,17
+suburb:PROSPECT,2004-Q1,156.7,144.8,140.4,177.0,7
+suburb:PROSPECT,2004-Q2,151.5,139.6,140.0,167.4,20
+suburb:PROSPECT,2004-Q3,158.5,145.2,145.5,178.8,13
+suburb:PROSPECT,2004-Q4,150.2,136.6,133.6,166.5,9
+suburb:PROSPECT,2005-Q1,153.7,139.0,142.6,167.9,15
+suburb:PROSPECT,2005-Q2,147.5,132.6,135.9,162.4,10
+suburb:PROSPECT,2005-Q3,155.1,138.1,133.4,178.7,9
+suburb:PROSPECT,2005-Q4,150.7,133.7,138.2,169.1,12
+suburb:PROSPECT,2006-Q1,148.5,130.8,136.8,162.5,14
+suburb:PROSPECT,2006-Q2,149.9,129.8,138.6,165.8,14
+suburb:PROSPECT,2006-Q3,153.0,131.3,138.4,169.6,20
+suburb:PROSPECT,2006-Q4,137.8,118.5,126.6,153.4,8
+suburb:PROSPECT,2007-Q1,151.7,130.6,140.3,168.3,13
+suburb:PROSPECT,2007-Q2,142.8,121.6,128.2,158.6,11
+suburb:PROSPECT,2007-Q3,146.1,123.8,132.5,159.6,21
+suburb:PROSPECT,2007-Q4,158.2,132.9,142.6,176.5,3
+suburb:PROSPECT,2008-Q1,151.3,125.4,141.2,167.0,12
+suburb:PROSPECT,2008-Q2,154.4,126.0,139.0,170.8,9
+suburb:PROSPECT,2008-Q3,152.1,122.8,140.7,165.8,7
+suburb:PROSPECT,2008-Q4,138.5,112.1,122.2,158.3,5
+suburb:PROSPECT,2009-Q1,141.5,114.4,126.4,157.5,11
+suburb:PROSPECT,2009-Q2,159.3,128.3,147.1,176.9,22
+suburb:PROSPECT,2009-Q3,159.3,126.9,146.2,176.4,15
+suburb:PROSPECT,2009-Q4,159.6,126.5,147.2,174.0,19
+suburb:PROSPECT,2010-Q1,168.7,132.6,154.7,185.3,12
+suburb:PROSPECT,2010-Q2,178.7,139.9,161.4,193.6,11
+suburb:PROSPECT,2010-Q3,171.4,133.1,153.4,196.0,10
+suburb:PROSPECT,2010-Q4,169.5,131.2,155.3,187.6,11
+suburb:PROSPECT,2011-Q1,181.9,138.5,164.7,201.9,8
+suburb:PROSPECT,2011-Q2,169.3,127.7,154.3,187.0,5
+suburb:PROSPECT,2011-Q3,175.3,131.3,160.8,193.4,8
+suburb:PROSPECT,2011-Q4,167.9,125.9,151.6,186.2,13
+suburb:PROSPECT,2012-Q1,188.9,141.5,174.7,206.0,11
+suburb:PROSPECT,2012-Q2,176.5,131.5,161.3,192.2,12
+suburb:PROSPECT,2012-Q3,176.4,129.1,162.9,194.8,21
+suburb:PROSPECT,2012-Q4,191.4,140.0,177.7,208.2,16
+suburb:PROSPECT,2013-Q1,199.1,145.1,182.4,224.5,10
+suburb:PROSPECT,2013-Q2,194.4,141.0,180.0,213.5,6
+suburb:PROSPECT,2013-Q3,200.3,143.6,183.2,219.6,11
+suburb:PROSPECT,2013-Q4,217.7,155.2,199.7,247.8,13
+suburb:PROSPECT,2014-Q1,200.7,142.2,173.8,228.5,7
+suburb:PROSPECT,2014-Q2,223.2,157.5,207.9,244.2,16
+suburb:PROSPECT,2014-Q3,229.9,161.3,209.4,253.4,9
+suburb:PROSPECT,2014-Q4,246.2,172.5,224.8,273.7,11
+suburb:PROSPECT,2015-Q1,244.6,170.5,215.8,272.5,8
+suburb:PROSPECT,2015-Q2,276.2,190.7,240.3,318.3,10
+suburb:PROSPECT,2015-Q3,286.5,197.3,262.5,314.2,14
+suburb:PROSPECT,2015-Q4,270.0,185.5,248.4,292.7,8
+suburb:PROSPECT,2016-Q1,274.2,188.8,251.9,306.6,8
+suburb:PROSPECT,2016-Q2,275.0,188.3,252.9,298.9,16
+suburb:PROSPECT,2016-Q3,314.8,213.4,283.8,376.6,9
+suburb:PROSPECT,2016-Q4,300.9,202.9,273.9,333.7,11
+suburb:PROSPECT,2017-Q1,297.9,200.2,256.8,334.8,4
+suburb:PROSPECT,2017-Q2,294.0,197.0,263.1,339.0,3
+suburb:PROSPECT,2017-Q3,298.1,198.2,248.7,343.4,6
+suburb:PROSPECT,2017-Q4,309.1,204.1,267.9,359.7,8
+suburb:PROSPECT,2018-Q1,299.6,197.3,269.4,336.8,4
+suburb:PROSPECT,2018-Q2,297.3,195.1,269.9,330.9,12
+suburb:PROSPECT,2018-Q3,308.2,201.1,249.4,357.9,2
+suburb:PROSPECT,2018-Q4,286.1,185.7,253.9,324.6,9
+suburb:PROSPECT,2019-Q1,286.1,185.9,258.7,319.1,4
+suburb:PROSPECT,2019-Q2,260.1,167.9,230.3,298.8,9
+suburb:PROSPECT,2019-Q3,265.4,170.4,180.3,319.0,4
+suburb:PROSPECT,2019-Q4,306.0,195.5,271.8,354.7,7
+suburb:PROSPECT,2020-Q1,287.3,183.1,266.9,316.1,12
+suburb:PROSPECT,2020-Q2,323.9,211.3,293.1,377.1,5
+suburb:PROSPECT,2020-Q3,304.8,195.3,277.7,335.8,6
+suburb:PROSPECT,2020-Q4,339.8,215.4,302.6,378.7,12
+suburb:PROSPECT,2021-Q1,342.5,216.1,309.6,383.4,11
+suburb:PROSPECT,2021-Q2,370.2,232.0,332.1,429.1,7
+suburb:PROSPECT,2021-Q3,379.4,236.1,341.1,410.7,1
+suburb:PROSPECT,2021-Q4,385.6,237.3,355.6,423.5,14
+suburb:PROSPECT,2022-Q1,407.1,246.3,367.1,463.6,8
+suburb:PROSPECT,2022-Q2,404.1,240.5,370.7,459.5,9
+suburb:PROSPECT,2022-Q3,378.3,220.1,275.2,445.8,5
+suburb:PROSPECT,2022-Q4,351.9,201.1,276.7,429.6,4
+suburb:PROSPECT,2023-Q1,406.6,229.2,370.2,469.3,9
+suburb:PROSPECT,2023-Q2,384.1,214.5,329.6,462.7,4
+suburb:PROSPECT,2023-Q3,430.5,237.1,388.0,493.5,9
+suburb:PROSPECT,2023-Q4,436.6,239.5,396.5,492.8,5
+suburb:PROSPECT,2024-Q1,453.3,246.4,407.9,507.6,8
+suburb:PROSPECT,2024-Q2,448.9,241.4,412.0,498.5,10
+suburb:PROSPECT,2024-Q3,497.0,265.9,409.9,599.6,5
+suburb:PROSPECT,2024-Q4,441.5,236.4,410.7,489.1,1
+suburb:PROSPECT,2025-Q1,447.3,237.6,371.9,527.8,5
+suburb:PROSPECT,2025-Q2,482.3,254.5,427.3,551.3,10
+suburb:PROSPECT,2025-Q3,465.4,242.0,418.0,527.2,9
+suburb:PROSPECT,2025-Q4,536.9,277.9,459.4,624.4,6
+suburb:PROSPECT,2026-Q1,502.9,256.7,458.4,577.2,6
+suburb:PROSPECT,2026-Q2,502.8,254.9,451.3,571.8,6
+suburb:PROSPECT,2026-Q3,464.5,232.7,413.4,517.7,2

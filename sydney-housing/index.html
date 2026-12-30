@@ -1,0 +1,1835 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>悉尼房价追踪 | AI 随想</title>
+<link rel="icon" href="../favicon.ico">
+<meta name="description" content="用 2001 年以来的成交记录，看悉尼房价走到了哪一步。">
+<link rel="stylesheet" href="theme.css">
+<script src="d3.min.js"></script>
+<script>window.HOUSING_FILES = {"quarterly":"tracker_quarterly.csv","sales_area":"tracker_sales_area.csv","cash":"tracker_cash.csv","path":"tracker_path.csv","rounds":"tracker_rounds.csv","insolvency":"tracker_insolvency.csv","valuation_area":"tracker_valuation_area.csv","trends":"trends_areas.csv","rs_index":"rs_index_areas.csv"};</script>
+<script src="runtime.js"></script>
+</head>
+<body>
+<a class="site-back" href="../"><span class="back-zh">← AI 随想</span><span class="back-en" lang="en">← Home</span></a>
+<!-- 以下由 scripts/sync-housing.mjs 从研究项目生成，不要在这里直接改 -->
+<meta name="dash-one-writer">
+<meta name="dash-form" content="dashboard">
+<style>
+  .tk { display: flex; flex-direction: column; gap: 56px; max-width: 1120px; margin-inline: auto; font-family: var(--font-anthropic-sans); font-size: 17px; color: var(--color-fg); }
+  .tk .tk-ask { margin: 4px 0 2px; }
+  .tk p, .tk h1, .tk h2, .tk h3 { margin: 0; }
+  .tk-section { display: flex; flex-direction: column; gap: 24px; min-width: 0; }
+  .tk-title { font-weight: 700; font-size: clamp(30px, 4.6vw, 44px); line-height: 1.2; text-wrap: balance; }
+  #intro { gap: 12px; }
+  .tk-answer { font-size: 22px; line-height: 1.5; text-wrap: pretty; }
+  .tk-lead { font-size: 18px; color: var(--color-fg-muted); line-height: 1.6; }
+  .tk-sub { font-size: 16px; color: var(--color-fg-muted); line-height: 1.6; }
+  .tk-h2 { font-size: 30px; font-weight: 700; line-height: 1.3; border-top: 2px solid var(--color-fg); padding-top: 16px; }
+  .tk-grid { display: grid; grid-template-columns: minmax(0, 1fr); gap: 40px; }
+  .tk-card { display: flex; flex-direction: column; gap: 16px; min-width: 0; }
+  .tk-wide { grid-column: 1 / -1; }
+  .tk-card + .tk-card { border-top: 1px solid var(--color-border-line); padding-top: 32px; }
+  .tk-card-head { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: flex-start; gap: var(--cds-gap-sm) var(--cds-gap-lg); }
+  .tk-card-title { flex: 1 1 150px; min-width: 0; }
+  .tk-q { font-size: 24px; font-weight: 700; line-height: 1.35; }
+  .tk-name, .tk-note { font-size: 16px; color: var(--color-fg-muted); line-height: 1.5; }
+  .tk-ask { font-size: 18px; color: var(--color-fg); line-height: 1.5; }
+  .tk-fig { text-align: right; }
+  .tk-figs { display: flex; flex-wrap: wrap; gap: var(--cds-gap-sm) 28px; }
+  .tk-figs .tk-fig { text-align: left; }
+  .tk-figs .tk-val { font-size: 32px; }
+  .tk-val { font-size: 38px; font-weight: 600; line-height: 1.15; font-variant-numeric: tabular-nums; }
+  .tk-val small { font-size: 16px; font-weight: 400; color: var(--color-fg-muted); }
+  .tk-cap { font-size: 17px; line-height: 1.65; max-width: 46em; }
+  .tk-cap:has(> p:nth-of-type(3)) { max-width: none; columns: 2; column-gap: 40px; }
+  .tk .tk-cap p { color: var(--color-fg-muted); margin-bottom: 10px; break-inside: avoid; }
+  .tk .tk-cap p:empty { display: none; }
+  .tk .tk-cap p[data-draw], .tk-cap b { color: var(--color-fg); }
+  .tk-chart { position: relative; width: 100%; min-height: 220px; }
+  .tk-tall { min-height: 320px; }
+  .tk-chart svg { display: block; overflow: visible; }
+  .tk-chart .tick text { fill: var(--cds-text-secondary); font-size: 15px; font-family: var(--font-anthropic-sans); }
+  .tk-lab { fill: var(--color-fg-muted); font-size: 15px; font-family: var(--font-anthropic-sans); paint-order: stroke; stroke: var(--color-bg); stroke-width: 4px; stroke-linejoin: round; pointer-events: none; }
+  .tk-lab-b { fill: var(--color-fg); font-weight: 600; }
+  .tk-chart .domain { stroke: var(--cds-chart-axis); }
+  .tk-chart .tick line { stroke: var(--cds-chart-grid); }
+  .tk-legend { display: flex; flex-wrap: wrap; gap: 4px var(--cds-gap-md); font-size: 16px; color: var(--color-fg-muted); }
+  .tk-key { display: inline-flex; align-items: center; gap: 6px; }
+  .tk-swatch { display: inline-block; width: 18px; height: 3px; border-radius: 2px; }
+  .tk-tip { position: absolute; pointer-events: none; background: var(--cds-surface-popover); border: 1px solid var(--cds-border); box-shadow: var(--cds-shadow-popover); border-radius: var(--cds-radius); padding: var(--cds-pad-sm) var(--cds-pad-md); font-size: 16px; line-height: 1.5; white-space: nowrap; font-variant-numeric: tabular-nums; z-index: 2; }
+  .tk-tip .muted { color: var(--cds-text-secondary); }
+  .tk-empty { color: var(--color-fg-muted); font-size: 16px; }
+  .tk-more { border-top: 2px solid var(--color-fg); padding-top: 16px; font-size: 16px; color: var(--color-fg-muted); line-height: 1.65; }
+  .tk-more > summary { cursor: pointer; color: var(--color-fg); font-size: 18px; font-weight: 600; }
+  .tk-more ul { margin: 8px 0 0; padding-left: 1.3em; display: flex; flex-direction: column; gap: 4px; }
+  .tk-hero { display: grid; grid-template-columns: 300px minmax(0, 1fr); gap: 40px; margin-top: 20px; }
+  .tk-stats { display: flex; flex-direction: column; justify-content: space-between; gap: 20px; }
+  .tk-stat { border-top: 1px solid var(--color-border-line); padding-top: 12px; min-width: 0; }
+  .tk-stat:first-child { border-top: 2px solid var(--color-fg); }
+  .tk-stat:first-child .tk-val { font-size: 64px; }
+  .tk-lab-h { font-size: 18px; font-weight: 600; }
+  .tk.is-narrow { gap: 44px; font-size: 16px; }
+  .tk.is-narrow .tk-hero { grid-template-columns: minmax(0, 1fr); gap: 28px; }
+  .tk.is-narrow .tk-stats { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; }
+  .tk.is-narrow .tk-stat:first-child { grid-column: 1 / -1; }
+  .tk.is-narrow .tk-val { font-size: 32px; }
+  .tk.is-narrow .tk-stat:first-child .tk-val { font-size: 60px; }
+  .tk.is-narrow .tk-answer { font-size: 19px; }
+  .tk.is-narrow .tk-h2 { font-size: 26px; }
+  .tk.is-narrow .tk-q { font-size: 22px; }
+  .tk.is-narrow .tk-ask, .tk.is-narrow .tk-lead { font-size: 17px; }
+  .tk.is-narrow .tk-cap { font-size: 16px; columns: 1; }
+  .tk.is-narrow .tk-chart .tick text, .tk.is-narrow .tk-lab { font-size: 14px; }
+  .tk:not(.is-narrow) .tk-legend.tk-ends { display: none; }
+  .tk.is-narrow .tk-fig { text-align: left; }
+  .tk.is-narrow .tk-tall { min-height: 260px; }
+  .tk:not(.is-en) .en { display: none !important; }
+  .tk.is-en :has(+ .en) { display: none !important; }
+  .hx-controls { display: flex; flex-direction: column; gap: var(--cds-gap-md); }
+  .hx-pick { display: flex; flex-wrap: wrap; align-items: center; gap: var(--cds-gap-xs) var(--cds-gap-sm); }
+  .hx-pick .dash-select { flex: 0 1 auto; max-width: 100%; min-height: 40px; padding: 6px 10px; font: inherit; font-size: 16px; color: var(--color-fg); background-color: var(--color-panel); border: 1px solid var(--color-border-line); border-radius: 8px; }
+  .hx-pick .dash-select:focus-visible { outline: 2px solid var(--color-fg-muted); outline-offset: 1px; }
+  .tk-wide .hx-toggle { margin-left: var(--cds-gap-xs); }
+  .tk .hx-box { height: 12px; width: 14px; }
+  .tk .tk-swatch.hx-box.hx-c0 { background: var(--hx-c0); }
+  .hx-chip[data-basis="nominal"] { margin-left: var(--cds-gap-md); }
+  .hx-toggle { font-size: 16px; color: var(--color-fg-muted); }
+  .hx-toggle { display: flex; align-items: center; gap: var(--cds-gap-xs); }
+  .hx-chips { display: flex; flex-wrap: wrap; gap: var(--cds-gap-xs); }
+  .hx-chip { font: inherit; font-size: 16px; min-height: 40px; color: var(--color-fg); background-color: var(--color-panel); border: 1px solid var(--color-border-line); border-radius: 999px; padding: 4px 16px; cursor: pointer; font-variant-numeric: tabular-nums; }
+  .hx-chip:hover { border-color: var(--color-fg-muted); }
+  .hx-chip:disabled { opacity: 0.4; cursor: default; }
+  .hx-chip:focus-visible { outline: 2px solid var(--color-fg-muted); outline-offset: 1px; }
+  .hx-chip[aria-pressed="true"] { background-color: var(--color-fg); color: var(--color-bg); border-color: var(--color-fg); }
+  .hx-swatch-band { height: 10px; opacity: 0.18; }
+  .hx-swatch-shade { height: 10px; background: var(--cds-chart-muted); opacity: 0.35; }
+  .hx-swatch-dash { background: repeating-linear-gradient(90deg, var(--cds-chart-muted) 0 5px, transparent 5px 8px); }
+  .hx-tip-dot { display: inline-block; width: 8px; height: 8px; border-radius: 50%; margin-right: 6px; vertical-align: middle; }
+  .hx-band-shade { fill: var(--cds-chart-muted); opacity: 0.22; }
+  /* One colour family, light to dark: lot sizes small to large (s0 to s5), past downturns old to recent (r0 to r3). r1 also marks increases and the second line of a two-line chart. */
+  .tk { --tk-s0: light-dark(#55bfb3, #3c61a7); --tk-s1: light-dark(#13a1a9, #347fbd); --tk-s2: light-dark(#027f99, #2d9ece); --tk-s3: light-dark(#035f85, #49bcd6); --tk-s4: light-dark(#003f74, #7ed5da); --tk-s5: light-dark(#122056, #b2ece3); --tk-r0: light-dark(#4eb9ad, #4167ad); --tk-r1: light-dark(#0a899d, #3196cb); --tk-r2: light-dark(#045884, #54c3d6); --tk-r3: light-dark(#19285f, #a3e7dd); }
+  .tk .hx-c1 { background: var(--tk-r1); }
+  .tk .hx-ink { background: var(--color-fg); }
+  .tk .hx-down { color: color-mix(in srgb, var(--hx-c0) 82%, var(--color-fg)); }
+  .tk-lang { display: flex; gap: var(--cds-gap-xs); justify-content: flex-end; }
+  .tk-langbtn { font: inherit; font-size: 16px; color: var(--color-fg); background: var(--color-panel); border: 1px solid var(--color-border-line); border-radius: 999px; padding: 3px 12px; cursor: pointer; }
+  .tk-langbtn[aria-pressed="true"] { background: var(--color-fg); color: var(--color-bg); border-color: var(--color-fg); }
+</style>
+
+<div class="tk" lang="zh-CN">
+  <header class="tk-section" id="intro">
+    <div class="tk-lang" role="group" aria-label="语言 / Language"><button type="button" class="tk-langbtn" data-lang="zh" aria-pressed="true">中文</button><button type="button" class="tk-langbtn" data-lang="en" aria-pressed="false">English</button></div>
+    <h1 class="tk-title" data-draw="headline"></h1>
+    <p class="tk-answer" data-draw="answer"></p>
+    <p class="tk-lead">House 指非分层产权住宅，包括独立屋，以及有独立地契的半独立屋、排屋等，不含公寓。</p><p class="tk-lead en" lang="en">“House” means a home that is not strata-titled: detached houses, plus semis, terraces and similar homes on their own land title. Apartments are excluded.</p>
+    <div class="tk-hero" id="takeaway">
+      <div class="tk-stats">
+        <div class="tk-stat"><p class="tk-lab-h">房价比上一季</p><p class="tk-lab-h en" lang="en">Prices on the previous quarter</p><div class="tk-val" data-draw="h-change">—</div><div class="tk-note" data-draw="h-change-note">—</div></div>
+        <div class="tk-stat"><p class="tk-lab-h">下跌的议会区</p><p class="tk-lab-h en" lang="en">Councils falling</p><div class="tk-val" data-draw="councils-big">—</div><div class="tk-note" data-draw="h-councils-note">—</div></div>
+        <div class="tk-stat"><p class="tk-lab-h">成交量比上年同季</p><p class="tk-lab-h en" lang="en">Sales on a year earlier</p><div class="tk-val" data-draw="volume-big">—</div><div class="tk-note" data-draw="h-volume-note">—</div></div>
+      </div>
+      <div>
+        <p class="tk-lab-h">大悉尼重复交易指数</p><p class="tk-lab-h en" lang="en">Greater Sydney repeat-sales index</p>
+        <p class="tk-sub">只比较同一套房子的前后成交价，2001 Q1 = 100。阴影为下跌期</p><p class="tk-sub en" lang="en">Compares only sales of the same house, 2001 Q1 = 100. Shading marks downturns</p>
+        <div class="tk-chart tk-tall dash-skeleton" id="hero-chart" data-draw="hero-chart" data-source="quarterly rounds"></div>
+      </div>
+    </div>
+    <p class="tk-sub" data-draw="cash-line">—</p>
+    <p class="tk-sub">个人研究，不是投资建议。</p><p class="tk-sub en" lang="en">Personal research, not investment advice.</p>
+  </header>
+
+  <section class="tk-section" id="sale-prices">
+    <h2 class="tk-h2">成交中位价</h2><h2 class="tk-h2 en" lang="en">Median sale prices</h2>
+    <div class="tk-grid">
+      <article class="tk-card tk-wide" id="median" data-embeddable="">
+        <div class="tk-card-head">
+          <div class="tk-card-title"><h3 class="tk-q">中位价</h3><h3 class="tk-q en" lang="en">Median price</h3><p class="tk-ask">一套房屋的成交中位价是多少？</p><p class="tk-ask en" lang="en">What is the median sale price of a house?</p><p class="tk-name"><span>所选地区：</span><span class="en" lang="en">Selected area: </span><span data-draw="s-area">—</span><span data-draw="s-band"></span><span> · 每年 · 数据：房屋成交价，不含公寓</span><span class="en" lang="en"> · by year · data: house sale prices, excluding apartments</span></p></div>
+          <div class="tk-figs">
+            <div class="tk-fig"><div class="tk-note">中位价</div><div class="tk-note en" lang="en">Median price</div><div class="tk-val" data-draw="k-median">—</div><div class="tk-note" data-draw="k-range"></div></div>
+            <div class="tk-fig"><div class="tk-note">比上一年</div><div class="tk-note en" lang="en">On the previous year</div><div class="tk-val" data-draw="k-yoy">—</div><div class="tk-note" data-draw="k-prev"></div></div>
+            <div class="tk-fig"><div class="tk-note">近十年年均涨幅</div><div class="tk-note en" lang="en">Average annual change over ten years</div><div class="tk-val" data-draw="k-cagr">—</div><div class="tk-note" data-draw="k-10y"></div></div>
+          </div>
+        </div>
+        <div class="hx-pick" role="group" aria-label="只改这张图 / Changes this chart only"><select class="dash-select" data-draw="area-council" data-pick="council" aria-label="选择大悉尼或议会区 / Choose Greater Sydney or a council"></select><select class="dash-select" data-draw="area-suburb" data-pick="suburb" aria-label="选择郊区 / Choose a suburb"></select><select class="dash-select" data-draw="band-opts" data-pick="band" aria-label="地块面积 / Lot size"></select><label class="hx-toggle"><input type="checkbox" data-pick="cmp" checked> <span>对比大悉尼</span><span class="en" lang="en">Compare with Greater Sydney</span></label></div>
+        <div class="tk-legend" aria-hidden="true"><span class="tk-key"><span class="tk-swatch hx-ink"></span>所选地区</span><span class="tk-key en" lang="en"><span class="tk-swatch hx-ink"></span>Selected area</span><span class="tk-key"><span class="tk-swatch hx-ink hx-swatch-band"></span>中间 50% 成交的价格范围</span><span class="tk-key en" lang="en"><span class="tk-swatch hx-ink hx-swatch-band"></span>Range of the middle 50% of sale prices</span><span class="tk-key"><span class="tk-swatch hx-swatch-dash"></span>大悉尼</span><span class="tk-key en" lang="en"><span class="tk-swatch hx-swatch-dash"></span>Greater Sydney</span></div>
+        <div class="tk-chart dash-skeleton" id="price-chart" data-draw="price-chart" data-source="trends"></div>
+        <div class="tk-cap"><p>中位价受当年卖出哪些房子影响，判断涨跌应看重复交易指数。空心点为 2026 年，数据不完整。</p><p class="en" lang="en">The median depends on which houses sell each year, so use the repeat-sales index to judge price changes. The hollow dot is 2026, which is incomplete.</p></div>
+      </article>
+      <article class="tk-card tk-wide" id="band-compare" data-embeddable="">
+        <div class="tk-card-head"><div class="tk-card-title"><h3 class="tk-q">不同地块面积的中位价</h3><h3 class="tk-q en" lang="en">Median price by lot size</h3><p class="tk-ask">地块面积不同，中位价相差多少？</p><p class="tk-ask en" lang="en">How does the median differ by lot size?</p><p class="tk-name"><span>所选地区：</span><span class="en" lang="en">Selected area: </span><span data-draw="s-area">—</span><span data-draw="s-band"></span><span> · 每年 · 数据：房屋成交价，不含公寓</span><span class="en" lang="en"> · by year · data: house sale prices, excluding apartments</span></p></div>
+          <div class="tk-fig"><div class="tk-val" data-draw="k-median">—</div><div class="tk-note" data-draw="k-range"></div></div></div>
+        <div class="hx-pick" role="group" aria-label="只改这张图 / Changes this chart only"><select class="dash-select" data-draw="area-council" data-pick="council" aria-label="选择大悉尼或议会区 / Choose Greater Sydney or a council"></select><select class="dash-select" data-draw="area-suburb" data-pick="suburb" aria-label="选择郊区 / Choose a suburb"></select></div>
+        <div class="hx-chips" role="group" aria-label="突出哪种地块面积 / Lot size to highlight"><button type="button" class="hx-chip" data-lot="0" aria-pressed="false">&lt; 250 m²</button><button type="button" class="hx-chip" data-lot="1" aria-pressed="false">250–449 m²</button><button type="button" class="hx-chip" data-lot="2" aria-pressed="false">450–699 m²</button><button type="button" class="hx-chip" data-lot="3" aria-pressed="false">700–999 m²</button><button type="button" class="hx-chip" data-lot="4" aria-pressed="false">1,000–3,999 m²</button><button type="button" class="hx-chip" data-lot="5" aria-pressed="false"><span>4,000 m² 以上</span><span class="en" lang="en">4,000 m² and over</span></button></div>
+        <div class="tk-chart dash-skeleton" id="band-chart" data-draw="band-chart" data-source="trends"></div>
+        <div class="tk-cap"><p>点上面的面积，对应的线加粗显示，其余为灰色细线。空心点为 2026 年，数据不完整。</p><p class="en" lang="en">Choose a lot size above to show its line in bold; the others are thin and grey. The hollow dot is 2026, which is incomplete.</p><p>成交不足 5 笔的年份不显示。小地块的中位价不一定低：大悉尼 250 m² 以下的成交约一半在 Inner West 和 City of Sydney，这两个区离市中心近，房价较高。</p><p class="en" lang="en">Years with fewer than 5 sales are not shown. Small lots are not always cheaper: about half of Greater Sydney sales under 250 m² are in Inner West and City of Sydney, two higher-priced councils close to the city centre.</p></div>
+      </article>
+    </div>
+  </section>
+
+  <section class="tk-section" id="sales-volume">
+    <h2 class="tk-h2">成交量</h2><h2 class="tk-h2 en" lang="en">Sales volume</h2>
+    <div class="tk-grid">
+      <article class="tk-card tk-wide" id="sales-trend" data-embeddable="">
+        <div class="tk-card-head"><div class="tk-card-title"><h3 class="tk-q">每年成交量</h3><h3 class="tk-q en" lang="en">Sales per year</h3><p class="tk-ask">所选地区每年成交多少笔？</p><p class="tk-ask en" lang="en">How many house sales are there each year in the selected area?</p><p class="tk-name"><span>所选地区：</span><span class="en" lang="en">Selected area: </span><span data-draw="s-area">—</span><span data-draw="s-band"></span><span> · 笔 · 数据：房屋成交笔数，不含公寓</span><span class="en" lang="en"> · data: number of house sales, excluding apartments</span></p></div>
+          <div class="tk-fig"><div class="tk-val" data-draw="k-sales">—</div><div class="tk-note" data-draw="k-land"></div></div></div>
+        <div class="hx-pick" role="group" aria-label="只改这张图 / Changes this chart only"><select class="dash-select" data-draw="area-council" data-pick="council" aria-label="选择大悉尼或议会区 / Choose Greater Sydney or a council"></select><select class="dash-select" data-draw="area-suburb" data-pick="suburb" aria-label="选择郊区 / Choose a suburb"></select><select class="dash-select" data-draw="band-opts" data-pick="band" aria-label="地块面积 / Lot size"></select></div>
+        <div class="tk-legend" data-draw="sales-legend" aria-hidden="true"></div>
+        <div class="tk-chart dash-skeleton" id="sales-chart" data-draw="sales-chart" data-source="trends"></div>
+        <div class="tk-cap"><p>柱高为全年成交笔数，颜色为地块面积。灰色为没有面积记录的成交，主要在 2001–2008 年。颜色较淡的柱为 2026 年，数据不完整。</p><p class="en" lang="en">Bar height is the number of sales in the year; colours are lot sizes. Grey marks sales with no lot size on record, mostly in 2001–2008. The faded bar is 2026, which is incomplete.</p></div>
+      </article>
+      <article class="tk-card tk-wide" id="volume" data-embeddable="">
+        <div class="tk-card-head">
+          <div class="tk-card-title"><h3 class="tk-q">每季成交量</h3><h3 class="tk-q en" lang="en">Sales per quarter</h3><p class="tk-ask">成交量比上年同季增加还是减少？</p><p class="tk-ask en" lang="en">Are sales up or down on the same quarter a year earlier?</p><p class="tk-name"><span>所选地区：</span><span class="en" lang="en">Selected area: </span><span data-draw="s-area">—</span><span> · 比上年同季的变化 · 数据：房屋成交笔数，不含公寓</span><span class="en" lang="en"> · change on a year earlier · data: number of house sales, excluding apartments</span></p></div>
+          <div class="tk-fig"><div class="tk-val" data-draw="volume-big">—</div><div class="tk-note" data-draw="volume-when">—</div></div>
+        </div>
+        <div class="hx-pick" role="group" aria-label="只改这张图 / Changes this chart only"><select class="dash-select" data-draw="volume-opts" data-pick="area" aria-label="选择议会区 / Choose a council"></select><div class="hx-chips" role="group" aria-label="时间长度 / Time span"><button type="button" class="hx-chip" data-span="5" aria-pressed="false"><span>近 5 年</span><span class="en" lang="en">5 years</span></button><button type="button" class="hx-chip" data-span="10" aria-pressed="false"><span>近 10 年</span><span class="en" lang="en">10 years</span></button><button type="button" class="hx-chip" data-span="all" aria-pressed="false"><span>全部</span><span class="en" lang="en">All</span></button></div></div>
+        <div class="tk-legend" aria-hidden="true"><span class="tk-key"><span class="tk-swatch hx-box hx-c1"></span>比上年同季增加</span><span class="tk-key en" lang="en"><span class="tk-swatch hx-box hx-c1"></span>Up on a year earlier</span><span class="tk-key"><span class="tk-swatch hx-box hx-c0"></span>比上年同季减少</span><span class="tk-key en" lang="en"><span class="tk-swatch hx-box hx-c0"></span>Down on a year earlier</span></div>
+        <div class="tk-chart dash-skeleton" data-draw="volume-chart" data-source="sales_area"></div>
+        <div class="tk-cap"><p data-draw="volume-few"></p><p>底色深浅相间，每条为一年，四根柱子依次为第 1 至第 4 季。成交量有季节性，因此与上年同季比较。</p><p class="en" lang="en">The background alternates by year; the four bars in each strip are quarters 1 to 4. Sales are seasonal, so each quarter is compared with the same quarter a year earlier.</p><p>两年都只计算截至季度结束后 3 个月已登记的成交，使登记程度一致；结束不满 3 个月的季度不显示。提示框里的笔数是目前已登记的总数。</p><p class="en" lang="en">Both years count only sales registered within 3 months of the end of the quarter, so they are equally complete; quarters that ended less than 3 months ago are not shown. The number in the tooltip is all sales registered so far.</p></div>
+      </article>
+    </div>
+  </section>
+
+  <section class="tk-section" id="same-house">
+    <h2 class="tk-h2">同一套房子的涨跌</h2><h2 class="tk-h2 en" lang="en">Price changes for the same houses</h2>
+    <div class="tk-cap"><p><b>什么是重复交易指数（Repeat-Sales Index）：</b>它只比较同一套房子的前后两次成交价。假设一套房子 2015 年卖 100 万澳元，2020 年再卖 120 万澳元，这五年就涨了 20%。把约 41 万对这样的成交合在一起估算，就得到每一季的房价水平。</p><p class="en" lang="en"><b>What a repeat-sales index is:</b> it compares only two sales of the same house. Suppose a house sold for A$1.0 million in 2015 and again for A$1.2 million in 2020: it rose 20% over those five years. Combining about 410,000 such pairs gives an estimate of the price level in each quarter.</p><p><b>为什么用它：</b>中位价会因为当季卖出的贵房多或便宜房多而变化；这个指数比较的是同一套房子，受这种影响小得多，更适合判断涨跌。</p><p class="en" lang="en"><b>Why it is used:</b> the median changes when more expensive or more cheap houses happen to sell. This index compares each house with itself, so it is much less affected and is better for judging price changes.</p><p><b>怎么看：</b>以 2001 年第一季度为 100。指数为 200，表示房价是当时的 2 倍；从 200 降到 190，表示跌了 5%。</p><p class="en" lang="en"><b>How to read it:</b> the first quarter of 2001 is set to 100. An index of 200 means prices are twice that level; a move from 200 to 190 is a fall of 5%.</p><p><b>局限：</b>2001 年以来只成交过一次的房子不计入。翻修或加建也会抬高卖价，指数已剔除价格变化异常的成交，但不能完全排除这种影响。</p><p class="en" lang="en"><b>Limits:</b> houses sold only once since 2001 are not counted. Renovations and extensions also raise sale prices; pairs with unusual price changes are removed, but this effect cannot be fully excluded.</p></div>
+    <div class="tk-grid">
+      <article class="tk-card tk-wide" id="index" data-embeddable="">
+        <div class="tk-card-head">
+          <div class="tk-card-title"><h3 class="tk-q">重复交易指数</h3><h3 class="tk-q en" lang="en">Repeat-sales index</h3><p class="tk-ask">同一套房子的价格涨跌了多少？</p><p class="tk-ask en" lang="en">How much has the price of the same house changed?</p><p class="tk-name"><span>所选地区：</span><span class="en" lang="en">Selected area: </span><span data-draw="i-area">—</span><span> · 每季，2001 Q1 = 100 · 数据：同一套房子的前后两次成交价，不含公寓</span><span class="en" lang="en"> · by quarter, 2001 Q1 = 100 · data: two sales of the same house, excluding apartments</span></p></div>
+          <div class="tk-fig"><div class="tk-val" data-draw="index-big">—</div><div class="tk-note" data-draw="index-when">—</div></div>
+        </div>
+        <div class="hx-pick" role="group" aria-label="只改这张图 / Changes this chart only"><select class="dash-select" data-draw="area-council" data-pick="council" aria-label="选择大悉尼或议会区 / Choose Greater Sydney or a council"></select><select class="dash-select" data-draw="area-suburb" data-pick="suburb" aria-label="选择郊区 / Choose a suburb"></select><button type="button" class="hx-chip" data-basis="nominal" aria-pressed="true"><span>名义价格</span><span class="en" lang="en">Nominal</span></button><button type="button" class="hx-chip" data-basis="real" aria-pressed="false"><span>扣除通胀</span><span class="en" lang="en">Inflation-adjusted</span></button><label class="hx-toggle"><input type="checkbox" data-pick="cmp" checked> <span>对比大悉尼</span><span class="en" lang="en">Compare with Greater Sydney</span></label></div>
+        <div class="tk-legend" aria-hidden="true"><span class="tk-key"><span class="tk-swatch hx-ink"></span>所选地区</span><span class="tk-key en" lang="en"><span class="tk-swatch hx-ink"></span>Selected area</span><span class="tk-key"><span class="tk-swatch hx-ink hx-swatch-band"></span>95% 区间</span><span class="tk-key en" lang="en"><span class="tk-swatch hx-ink hx-swatch-band"></span>95% interval</span><span class="tk-key"><span class="tk-swatch hx-swatch-dash"></span>大悉尼</span><span class="tk-key en" lang="en"><span class="tk-swatch hx-swatch-dash"></span>Greater Sydney</span></div>
+        <div class="tk-chart tk-tall dash-skeleton" id="index-chart" data-draw="index-chart" data-source="rs_index rounds"></div>
+        <div class="tk-cap"><p data-draw="index-live">—</p><p data-draw="idx-note"></p><p>阴影为大悉尼房价下跌期，包括尚未结束的本轮；橙色线段为大悉尼本轮高点以来的走势；空心点为初步数字。郊区成交少，95% 区间较宽，几个百分点以内的差异可能只是误差。</p><p class="en" lang="en">Shading marks Greater Sydney downturns, including the current one; the orange segment runs from the current Greater Sydney peak; hollow dots are provisional. Suburbs have few sales and wide 95% intervals, so differences of a few percentage points may be error.</p></div>
+      </article>
+      <article class="tk-card tk-wide" id="rounds" data-embeddable="">
+        <div class="tk-card-head">
+          <div class="tk-card-title"><h3 class="tk-q">本轮与历次下跌对比</h3><h3 class="tk-q en" lang="en">This downturn and earlier ones</h3><p class="tk-ask">本轮下跌比以往更快、更深吗？</p><p class="tk-ask en" lang="en">Is this downturn faster or deeper than earlier ones?</p><p class="tk-name"><span>所选地区：</span><span class="en" lang="en">Selected area: </span><span data-draw="s-area">—</span><span> · 大悉尼房价高点季度 = 100 · 根据重复交易指数</span><span class="en" lang="en"> · Greater Sydney peak quarter = 100 · from the repeat-sales index</span></p></div>
+          <div class="tk-fig"><div class="tk-val" data-draw="rounds-big">—</div><div class="tk-note" data-draw="rounds-when">—</div></div>
+        </div>
+        <div class="hx-pick" role="group" aria-label="只改这张图 / Changes this chart only"><select class="dash-select" data-draw="council-opts" data-pick="area" aria-label="选择议会区 / Choose a council"></select></div>
+        <div class="tk-legend" data-draw="round-legend" aria-hidden="true"></div>
+        <div class="tk-chart dash-skeleton" data-draw="rounds-chart" data-source="area_path rounds"></div>
+        <div class="tk-cap"><p data-draw="pace-text">—</p><p>横轴为大悉尼房价高点之后的季度数，所有地区都从大悉尼的高点算起。实心点为各轮在图中范围内的最低点，空心点为初步数字。单个议会区成交少，几个百分点以内的差异可能只是误差。</p><p class="en" lang="en">The horizontal axis counts quarters after the Greater Sydney peak, for every area. Solid dots mark the lowest point of each downturn within the chart; hollow dots are provisional. A single council has few sales, so differences of a few percentage points may be error.</p></div>
+      </article>
+      <article class="tk-card tk-wide" id="councils" data-embeddable="">
+        <div class="tk-card-head">
+          <div class="tk-card-title"><h3 class="tk-q">下跌的议会区占比</h3><h3 class="tk-q en" lang="en">Share of councils falling</h3><p class="tk-ask">有多少议会区在下跌？</p><p class="tk-ask en" lang="en">How many councils are falling?</p><p class="tk-name"><span>大悉尼 24 个议会区 · 价格比上一季下跌的占比 · 根据各区的重复交易指数</span><span class="en" lang="en">Greater Sydney · share of 24 councils where prices fell on the previous quarter · from each council's repeat-sales index</span></p></div>
+          <div class="tk-fig"><div class="tk-val" data-draw="councils-big">—</div><div class="tk-note" data-draw="councils-when">—</div></div>
+        </div>
+        <div class="hx-pick" role="group" aria-label="只改这张图 / Changes this chart only"><div class="hx-chips" role="group" aria-label="时间长度 / Time span"><button type="button" class="hx-chip" data-span="5" aria-pressed="false"><span>近 5 年</span><span class="en" lang="en">5 years</span></button><button type="button" class="hx-chip" data-span="10" aria-pressed="false"><span>近 10 年</span><span class="en" lang="en">10 years</span></button><button type="button" class="hx-chip" data-span="all" aria-pressed="false"><span>全部</span><span class="en" lang="en">All</span></button></div></div>
+        <div class="tk-chart dash-skeleton" data-draw="councils-chart" data-source="quarterly"></div>
+        <div class="tk-cap"><p>底色深浅相间，每条为一年，四根柱子依次为第 1 至第 4 季。占比越高，下跌的地区越多。虚线为 50%，超过虚线表示一半以上的议会区在下跌。结束不满 3 个月的季度不显示。</p><p class="en" lang="en">The background alternates by year; the four bars in each strip are quarters 1 to 4. The higher the share, the more areas are falling. The dashed line is 50%; above it, more than half of the councils are falling. Quarters that ended less than 3 months ago are not shown.</p></div>
+      </article>
+      <article class="tk-card tk-wide" id="change" data-embeddable="">
+        <div class="tk-card-head">
+          <div class="tk-card-title"><h3 class="tk-q">每季涨跌幅</h3><h3 class="tk-q en" lang="en">Quarterly price change</h3><p class="tk-ask">每季涨跌多少，跌幅在扩大还是缩小？</p><p class="tk-ask en" lang="en">How much do prices change each quarter, and are falls growing or shrinking?</p><p class="tk-name"><span>大悉尼 · 比上一季 · 根据重复交易指数</span><span class="en" lang="en">Greater Sydney · on the previous quarter · from the repeat-sales index</span></p></div>
+          <div class="tk-fig"><div class="tk-val" data-draw="change-big">—</div><div class="tk-note" data-draw="change-when">—</div></div>
+        </div>
+        <div class="hx-pick" role="group" aria-label="只改这张图 / Changes this chart only"><div class="hx-chips" role="group" aria-label="时间长度 / Time span"><button type="button" class="hx-chip" data-span="5" aria-pressed="false"><span>近 5 年</span><span class="en" lang="en">5 years</span></button><button type="button" class="hx-chip" data-span="10" aria-pressed="false"><span>近 10 年</span><span class="en" lang="en">10 years</span></button><button type="button" class="hx-chip" data-span="all" aria-pressed="false"><span>全部</span><span class="en" lang="en">All</span></button></div></div>
+        <div class="tk-legend" aria-hidden="true"><span class="tk-key"><span class="tk-swatch hx-box hx-c1"></span>上涨</span><span class="tk-key en" lang="en"><span class="tk-swatch hx-box hx-c1"></span>Rise</span><span class="tk-key"><span class="tk-swatch hx-box hx-c0"></span>下跌</span><span class="tk-key en" lang="en"><span class="tk-swatch hx-box hx-c0"></span>Fall</span></div>
+        <div class="tk-chart dash-skeleton" data-draw="change-chart" data-source="quarterly"></div>
+        <div class="tk-cap"><p data-draw="change-live">—</p><p>底色深浅相间，每条为一年，四根柱子依次为第 1 至第 4 季。颜色较淡的柱为初步数字。</p><p class="en" lang="en">The background alternates by year; the four bars in each strip are quarters 1 to 4. Faded bars are provisional.</p></div>
+      </article>
+      <article class="tk-card tk-wide" id="loss" data-embeddable="">
+        <div class="tk-card-head">
+          <div class="tk-card-title"><h3 class="tk-q">亏损卖出比例</h3><h3 class="tk-q en" lang="en">Share of resales at a loss</h3><p class="tk-ask">再次卖出的房子中，有多少卖价低于买入价？</p><p class="tk-ask en" lang="en">Of houses that are resold, how many sell for less than their owners paid?</p><p class="tk-name"><span>大悉尼 · 每季 · 占同一套房子再次成交的比例 · 数据来源与重复交易指数相同</span><span class="en" lang="en">Greater Sydney · by quarter · share of resales of the same house · same source as the repeat-sales index</span></p></div>
+          <div class="tk-fig"><div class="tk-val" data-draw="loss-big">—</div><div class="tk-note" data-draw="loss-when">—</div></div>
+        </div>
+        <div class="tk-chart dash-skeleton" data-draw="loss-chart" data-source="quarterly"></div>
+        <div class="tk-cap"><p data-draw="loss-live">—</p><p>假设一套房子 2021 年以 150 万澳元买入，2026 年以 140 万澳元卖出，就计为亏损卖出。这里只比较两次成交价，没有计入印花税、中介费、贷款利息和通胀；计入后，比例会更高。</p><p class="en" lang="en">Suppose a house was bought for A$1.5 million in 2021 and sold for A$1.4 million in 2026: it counts as a loss. Only the two sale prices are compared. Stamp duty, agent fees, loan interest and inflation are not included; with them, the share would be higher.</p><p>数据从 2001 年开始，早年只包括持有时间较短的房子，比例偏高，不宜与近年直接比较。统计已剔除价格变化异常的成交，因此比例可能偏低。</p><p class="en" lang="en">The data start in 2001, so the early years include only houses held for a short time. Their share is higher and should not be compared directly with recent years. Sales with unusual price changes are removed, so the share may be understated.</p></div>
+      </article>
+    </div>
+  </section>
+
+  <section class="tk-section" id="outside-data">
+    <h2 class="tk-h2">与外部数据对照</h2><h2 class="tk-h2 en" lang="en">Compared with external data</h2>
+    <div class="tk-grid">
+      <article class="tk-card tk-wide" id="valuation" data-embeddable="">
+        <div class="tk-card-head">
+          <div class="tk-card-title"><h3 class="tk-q">房价和月供，与租金相比</h3><h3 class="tk-q en" lang="en">Prices and mortgage payments against rents</h3><p class="tk-ask">房价比租金涨得快吗？新贷款的月供比租金涨得快吗？</p><p class="tk-ask en" lang="en">Have prices risen faster than rents? Have payments on new loans?</p><p class="tk-name"><span>所选地区：</span><span class="en" lang="en">Selected area: </span><span data-draw="s-area">—</span><span> · 每季，2017 Q3 = 100 · 根据重复交易指数、租金（DCJ）和房贷利率（RBA）</span><span class="en" lang="en"> · by quarter, 2017 Q3 = 100 · from the repeat-sales index, rents (DCJ) and mortgage rates (RBA)</span></p></div>
+          <div class="tk-figs">
+            <div class="tk-fig"><div class="tk-note">房价相对租金</div><div class="tk-note en" lang="en">Prices relative to rents</div><div class="tk-val" data-draw="v-price">—</div></div>
+            <div class="tk-fig"><div class="tk-note">新贷款月供相对租金</div><div class="tk-note en" lang="en">New mortgage payments relative to rents</div><div class="tk-val" data-draw="v-pay">—</div></div>
+          </div>
+        </div>
+        <div class="hx-pick" role="group" aria-label="只改这张图 / Changes this chart only"><select class="dash-select" data-draw="value-opts" data-pick="area" aria-label="选择议会区 / Choose a council"></select></div>
+        <div class="tk-legend tk-ends" data-draw="v-legend" aria-hidden="true"></div>
+        <div class="tk-chart dash-skeleton" id="valuation-chart" data-draw="valuation-chart" data-source="valuation_area"></div>
+        <div class="tk-cap"><p data-draw="v-note"></p><p><b>为什么和租金比：</b>房价和租金都是住房的价格，一个是买，一个是租。只看房价，只知道涨了多少；和租金比，才知道买房的价格相对租房是变高了还是变低了。</p><p class="en" lang="en"><b>Why compare with rents:</b> house prices and rents are both prices of housing, one for buying and one for renting. Prices alone show only how much they rose; set against rents, they show whether buying has become dearer or cheaper relative to renting.</p><p><b>房价相对租金：</b>回答“房价比租金涨得快还是慢”。线从 100 升到 110，表示房价相对租金高了 10%。</p><p class="en" lang="en"><b>Prices relative to rents:</b> shows whether prices have risen faster or slower than rents. A move from 100 to 110 means prices are 10% higher relative to rents.</p><p><b>月供相对租金：</b>回答“现在贷款买房，每月还款相对租金比过去高还是低”。月供按当季利率和固定的贷款比例估算，只针对新贷款，不代表已有贷款的人。</p><p class="en" lang="en"><b>Payments relative to rents:</b> shows whether monthly repayments for someone buying now are higher or lower relative to rents than before. Payments are estimated at that quarter’s interest rate with a fixed loan share, for new loans only, not for existing borrowers.</p><p><b>为什么要看两个：</b>两条线用的房价和租金相同，差别只来自房贷利率。房价不变时，利率上升也会使月供变高，只看房价就看不到这一点。</p><p class="en" lang="en"><b>Why show both:</b> the two lines use the same prices and rents and differ only because of mortgage rates. When rates rise, payments rise even if prices do not, and prices alone would miss this.</p><p><b>不能回答什么：</b>两条线都以 2017 Q3 为 100，只能看各自的变化，不能比较谁更高。它们也不能说明房价是否合理，或买房和租房哪个更划算，因为没有计入首付、税费、维修和收入。</p><p class="en" lang="en"><b>What it cannot answer:</b> both lines are set to 100 in 2017 Q3, so read each one’s own change, not which is higher. They do not show whether prices are fair, or whether buying or renting is the better deal, because deposits, taxes, repairs and incomes are not included.</p><p>房价采用重复交易指数，不用中位价，因为中位价会随当季卖出哪些房子而变化。</p><p class="en" lang="en">Prices use the repeat-sales index rather than the median, because the median changes with which homes sell.</p></div>
+      </article>
+      <article class="tk-card tk-wide" id="loans" data-embeddable="">
+        <div class="tk-card-head">
+          <div class="tk-card-title"><h3 class="tk-q">新增住房贷款</h3><h3 class="tk-q en" lang="en">New housing loans</h3><p class="tk-ask">新增贷款在增加还是减少？</p><p class="tk-ask en" lang="en">Is new lending rising or falling?</p><p class="tk-name"><span>新州 · 每季，十亿澳元，季调 · 独立数据：ABS</span><span class="en" lang="en">NSW · by quarter, A$ billion, seasonally adjusted · independent data: ABS</span></p></div>
+          <div class="tk-fig"><div class="tk-val" data-draw="loans-big">—</div><div class="tk-note" data-draw="loans-when">—</div></div>
+        </div>
+        <div class="tk-chart dash-skeleton" data-draw="loans-chart" data-source="quarterly"></div>
+        <div class="tk-cap"><p>包括购买公寓的贷款，不只是 House。新增贷款总额下降，表示贷款笔数减少、平均每笔金额减少，或两者都有。</p><p class="en" lang="en">Includes loans for apartments, not only houses. A fall in new lending means fewer loans, smaller loans, or both.</p></div>
+      </article>
+      <article class="tk-card tk-wide" id="insolvency" data-embeddable="">
+        <div class="tk-card-head">
+          <div class="tk-card-title"><h3 class="tk-q">个人无力偿债率</h3><h3 class="tk-q en" lang="en">Personal insolvency rate</h3><p class="tk-ask">进入无力偿债程序的人增加了吗？</p><p class="tk-ask en" lang="en">Are more people entering insolvency?</p><p class="tk-name"><span>大悉尼 · 过去四季累计，每万居民人数 · 独立数据：AFSA、ABS</span><span class="en" lang="en">Greater Sydney · people per 10,000 residents, total of the past four quarters · independent data: AFSA, ABS</span></p></div>
+          <div class="tk-fig"><div class="tk-val" data-draw="insolvency-big">—</div><div class="tk-note" data-draw="insolvency-when">—</div></div>
+        </div>
+        <div class="tk-legend" aria-hidden="true"><span class="tk-key"><span class="tk-swatch hx-swatch-shade"></span>大悉尼房价下跌期</span><span class="tk-key en" lang="en"><span class="tk-swatch hx-swatch-shade"></span>Greater Sydney downturns</span><span class="tk-key"><span class="tk-swatch hx-swatch-dash"></span>2019 年第三季度：债务协议制度改革</span><span class="tk-key en" lang="en"><span class="tk-swatch hx-swatch-dash"></span>2019 Q3: debt agreement reform</span></div>
+        <div class="tk-chart dash-skeleton" data-draw="insolvency-chart" data-source="insolvency rounds"></div>
+        <div class="tk-cap"><p>统计进入破产、债务协议等个人无力偿债程序的人数，包括租客和有经营性债务的人，不等于房贷违约人数。本项目检验后未发现它与房价有稳定关系。2019 年改革前后的数字不宜直接比较。</p><p class="en" lang="en">Counts people entering bankruptcy, debt agreements and other personal insolvency procedures. It includes renters and people with business debts, so it is not a count of mortgage defaults. This project found no stable link with house prices. Figures before and after the 2019 reform should not be compared directly.</p></div>
+      </article>
+    </div>
+  </section>
+
+  <details class="tk-more" id="notes">
+    <summary><span>数据和方法</span><span class="en" lang="en">Data and method</span></summary>
+    <ul>
+      <li>范围：大悉尼 33 个议会区的 House，包括独立屋，以及有独立地契（Torrens title）的半独立屋、排屋、双拼和联排别墅；不含公寓，也不含分层产权（strata）的联排别墅和 villa。</li>
+      <li>初步数字：季度结束后 3 个月内，成交仍在补登记，数字还会变。图上用空心点或颜色较淡的柱表示，文字中注明“初步”。季度刚结束时看到的涨跌幅，平均比最终值偏低。</li>
+      <li>地区和面积：成交太少的郊区不列出，或不显示中位价。地块面积指土地面积，不是建筑面积。</li>
+      <li>重复交易指数：由本项目编制，采用 Case–Shiller 方法，已剔除持有时间很短、地块明显改变和价格变化异常的成交。95% 区间表示估算的误差范围。郊区成交配对不足时，显示所在议会区的指数。</li>
+      <li>下跌期：大悉尼指数（未扣除通胀）从高点到低点至少下跌 5%、持续至少 2 季，计为一次主要下跌。2008 年跌幅为 3.8%，未达标准，仅供对照。</li>
+      <li>下跌的议会区占比：只统计指数精度达标的 24 个议会区。</li>
+      <li>亏损卖出比例：只统计 2001 年以来至少成交过两次的房子，并剔除价格变化异常的成交。被剔除的成交中亏损较多，所以实际比例可能高于图中数字。</li>
+      <li>房价、月供与租金：月供按 30 年等额本息和自住浮动利率估算，包含本金；租金为三居室独立屋新租约的中位租金。对照期从 2017 Q3 才开始，时间较短，其中包括利率极低的时期；如果剔除这段时期，大悉尼月供相对租金偏高的幅度会明显缩小。</li>
+      <li>个人无力偿债率：不含 Central Coast。最新人口尚未公布，暂用 2025 年 6 月的数字，因此最新比率可能略高。2020–21 年疫情期间曾临时放宽破产规则，这一时期的数字偏低可能与此有关。</li>
+      <li>数据来源：成交记录来自 NSW Valuer General；贷款、人口和物价来自 ABS；利率来自 RBA；租金来自 © State of New South Wales (Department of Communities and Justice)，<a href="https://dcj.nsw.gov.au/statements/copyright-and-disclaimer.html">CC BY 4.0</a>，经筛选、插补和加权；无力偿债人数来自 <a href="https://data.gov.au/data/dataset/quarterly_personal_insolvency_statistics">AFSA</a>（© Commonwealth of Australia，<a href="https://creativecommons.org/licenses/by/2.5/au/">CC BY 2.5 AU</a>），经本项目汇总。</li>
+    </ul>
+    <ul class="en" lang="en">
+      <li>Scope: houses in the 33 councils of Greater Sydney. This covers detached houses, plus semis, terraces, duplexes and townhouses on their own (Torrens) title. Apartments and strata-titled townhouses and villas are excluded.</li>
+      <li>Provisional figures: sales are still being registered for 3 months after a quarter ends, so the figures will change. They appear as hollow dots or faded bars and are marked “provisional” in the text. On average, the change seen just after a quarter ends is lower than the final figure.</li>
+      <li>Areas and lot sizes: suburbs with too few sales are not listed, or show no median. Lot size means land area, not floor area.</li>
+      <li>Repeat-sales index: compiled by this project with the Case–Shiller method. Sales of houses held only briefly, with a clear change in land area or with unusual price changes are removed. The 95% interval shows the margin of error. Suburbs with too few sale pairs show the index of their council.</li>
+      <li>Downturns: a main downturn is a fall of at least 5% in the Greater Sydney index (not adjusted for inflation) from peak to low, lasting at least 2 quarters. The 2008 fall was 3.8%, below the threshold, and is shown for comparison only.</li>
+      <li>Share of councils falling: covers only the 24 councils whose index is precise enough.</li>
+      <li>Share of resales at a loss: covers only houses sold at least twice since 2001, without sales that show unusual price changes. Losses are more common among the excluded sales, so the true share may be higher than shown.</li>
+      <li>Prices, payments and rents: payments are estimated for a 30-year principal-and-interest loan at the owner-occupier variable rate. Rents are median rents on new leases of three-bedroom houses. The reference period is short: it starts only in 2017 Q3 and includes a time of very low rates. With that time left out, Greater Sydney payments are much less elevated relative to rents.</li>
+      <li>Personal insolvency rate: excludes the Central Coast. The latest population is not yet published, so the June 2025 figure is reused and the latest rate may be slightly high. Bankruptcy rules were eased temporarily during COVID in 2020–21, which may partly explain the low figures for that period.</li>
+      <li>Sources: sales records are from the NSW Valuer General; lending, population and consumer prices are from the ABS; interest rates are from the RBA; rents are © State of New South Wales (Department of Communities and Justice), <a href="https://dcj.nsw.gov.au/statements/copyright-and-disclaimer.html">CC BY 4.0</a>, filtered, interpolated and weighted; insolvency counts are from <a href="https://data.gov.au/data/dataset/quarterly_personal_insolvency_statistics">AFSA</a> (© Commonwealth of Australia, <a href="https://creativecommons.org/licenses/by/2.5/au/">CC BY 2.5 AU</a>), summed by this project.</li>
+    </ul>
+  </details>
+
+  <p class="tk-credit">成交数据来源：<a href="https://valuation.property.nsw.gov.au/embed/propertySalesInformation">NSW Valuer General</a></p><p class="tk-credit en" lang="en">Sales data: <a href="https://valuation.property.nsw.gov.au/embed/propertySalesInformation">NSW Valuer General</a></p>
+</div>
+
+<script>
+  window.tk = window.tk || {};
+  window.tk.lang = 'zh';
+  try { if (localStorage.getItem('tk-lang') === 'en') window.tk.lang = 'en'; } catch (e) { /* storage blocked */ }
+  window.tk.isEn = (el) => {
+    if (el && el.closest('.en')) return true;
+    if (el && el.closest('.tk :has(+ .en)')) return false;
+    return window.tk.lang === 'en';
+  };
+  window.tk.L = (el, zh, en) => (window.tk.isEn(el) ? en : zh);
+  window.tk.applyLang = () => {
+    for (const root of document.querySelectorAll('.tk')) root.classList.toggle('is-en', window.tk.lang === 'en');
+    for (const b of document.querySelectorAll('.tk-langbtn')) b.setAttribute('aria-pressed', String(b.getAttribute('data-lang') === window.tk.lang));
+  };
+  for (const b of document.querySelectorAll('.tk-langbtn')) {
+    b.addEventListener('click', () => {
+      window.tk.lang = b.getAttribute('data-lang');
+      try { localStorage.setItem('tk-lang', window.tk.lang); } catch (e) { /* storage blocked */ }
+      window.tk.applyLang();
+      if (window.hx && window.hx.sync) window.hx.sync();
+      const names = new Set([...document.querySelectorAll('.tk [data-draw]')].map((el) => el.getAttribute('data-draw')));
+      for (const name of names) dash.draw(name);
+    });
+  }
+  window.tk.applyLang();
+  // One column when the page itself is narrow (chat beside it), not only the window.
+  if (window.ResizeObserver) {
+    const ro = new ResizeObserver((es) => requestAnimationFrame(() => { for (const e of es) e.target.classList.toggle('is-narrow', e.contentRect.width < 720); }));
+    for (const root of document.querySelectorAll('.tk')) ro.observe(root);
+  }
+  window.tk.ROUNDS = ['2004', '2008', '2017', '2022', '2026'];
+  // Colours: ink for a single line, orange only for falls and the current downturn, one teal-to-navy family for the rest.
+  window.tk.INK = 'var(--color-fg)';
+  window.tk.UP = 'var(--tk-r1)';
+  window.tk.down = () => dash.colors[1];
+  window.tk.roundColor = (rd) => {
+    if (rd === '2026') return window.tk.down();
+    return 'var(--tk-r' + window.tk.ROUNDS.indexOf(rd) + ')';
+  };
+  window.tk.roundName = (rd) => {
+    const en = window.tk.lang === 'en';
+    return { '2004': '2004–05', '2008': '2008', '2017': '2017–19', '2022': '2022', '2026': en ? '2026 (current)' : '2026（本轮）' }[rd] || rd;
+  };
+  // Chart labels. text(): one label with a page-coloured halo. spread(): end-of-line labels without overlap.
+  window.tk.textW = (s) => [...s].reduce((n, c) => n + (c.charCodeAt(0) > 0x2e80 ? 15 : 8.4), 0);
+  window.tk.text = (svg, s, x, y, anchor, bold) => svg.append('text').attr('class', 'tk-lab' + (bold ? ' tk-lab-b' : '')).attr('x', x).attr('y', y).attr('text-anchor', anchor || 'start').text(s);
+  window.tk.spread = (items, top, bottom, gap) => {
+    const a = items.slice().sort((p, q) => p.y - q.y);
+    a.forEach((d, i) => { d.ly = Math.max(d.y, i ? a[i - 1].ly + gap : top); });
+    for (let i = a.length - 1, lim = bottom; i >= 0; i--) { a[i].ly = Math.min(a[i].ly, lim); lim = a[i].ly - gap; }
+    return a;
+  };
+  window.tk.ends = (svg, items, x, top, bottom) => {
+    for (const d of window.tk.spread(items, top, bottom, 19)) {
+      svg.append('line').attr('x1', x + 8).attr('x2', x + 18).attr('y1', d.ly).attr('y2', d.ly).style('stroke', d.color).style('stroke-width', 3);
+      window.tk.text(svg, d.text, x + 23, d.ly + 5);
+    }
+  };
+  // Names of the downturns above their shading. spans: [x0, x1, peak year]; a name that would touch the last one is left out.
+  window.tk.fallNames = (svg, el, spans, y, right) => {
+    let edge = -Infinity;
+    for (const [x0, x1, yr] of spans) {
+      const cur = yr === window.tk.ROUNDS[window.tk.ROUNDS.length - 1];
+      const s = cur ? window.tk.L(el, '本轮', 'Now') : window.tk.roundName(yr);
+      const w = window.tk.textW(s), mid = Math.min((x0 + x1) / 2, right - w / 2);
+      if (mid - w / 2 < edge + 4) continue;
+      edge = mid + w / 2;
+      window.tk.text(svg, s, mid, y, 'middle', cur);
+    }
+  };
+  window.tk.mark = (text, source, field, where) => {
+    const s = document.createElement('span');
+    s.setAttribute('data-source', source);
+    if (field) s.setAttribute('data-field', field);
+    if (where) s.setAttribute('data-where', where);
+    s.textContent = text;
+    return s;
+  };
+</script>
+
+<script>
+  // Each area's index after every Greater Sydney peak, and how this downturn compares.
+  dash.calc('area_path', {
+    title: '各地区在历次下跌中的走势',
+    description: '大悉尼和各议会区的重复交易指数（名义），以大悉尼每轮高点所在季度 = 100，到高点后第 16 季。',
+    inputs: ['rs_index', 'rounds', 'path'],
+    fn: (rs_index, rounds, path) => {
+      const t = (q) => +q.slice(0, 4) * 4 + +q.slice(-1) - 1;
+      const by = new Map();
+      for (const r of rs_index) {
+        if (String(r.area_id).startsWith('suburb:') || r.area_id === 'sydney') continue;
+        if (!by.has(r.area_id)) by.set(r.area_id, new Map());
+        by.get(r.area_id).set(t(r.quarter), r);
+      }
+      // Greater Sydney comes from the finer Study 01 path; the page's index file keeps one decimal.
+      const out = path.map((r) => ({ area_id: 'sydney', round: String(r.round), k: +r.k, quarter: r.quarter, rel_index: +r.rel_index }));
+      for (const [area_id, m] of by) for (const rd of rounds) {
+        const t0 = t(rd.peak), base = m.get(t0);
+        if (!base) continue;
+        for (let k = 0; k <= 16; k++) {
+          const r = m.get(t0 + k);
+          if (r) out.push({ area_id, round: String(rd.round), k, quarter: r.quarter, rel_index: 100 * r.index_nominal / base.index_nominal });
+        }
+      }
+      return out;
+    },
+  });
+  dash.calc('area_pace', {
+    title: '与以往各轮同期相比',
+    description: '每个地区这一轮最新一季相对大悉尼高点季度的变化（%），以往各轮在高点后同一季度的变化范围，以及以往各轮在高点后 16 季内最低点的变化范围。负数是下跌。',
+    inputs: ['area_path', 'rounds', 'quarterly'],
+    fn: (area_path, rounds, quarterly) => {
+      const cur = rounds.find((r) => r.complete === '否');
+      if (!cur) return [];
+      const open = new Set(quarterly.filter((r) => r.provisional === '是').map((r) => r.quarter));
+      const chg = (r) => Math.round((r.rel_index - 100) * 10) / 10;
+      const areas = new Map();
+      for (const r of area_path) { if (!areas.has(r.area_id)) areas.set(r.area_id, []); areas.get(r.area_id).push(r); }
+      const out = [];
+      for (const [area_id, rows] of areas) {
+        const mine = rows.filter((r) => r.round === String(cur.round));
+        const last = mine[mine.length - 1];
+        if (!last) continue;
+        const old = rounds.filter((r) => r.complete === '是').map((rd) => rows.filter((r) => r.round === String(rd.round)));
+        const same = old.map((p) => p.find((r) => r.k === last.k)).filter(Boolean).map(chg);
+        const lows = old.filter((p) => p.length).map((p) => Math.min(...p.map(chg)));
+        if (!same.length || !lows.length) continue;
+        out.push({ area_id, k: last.k, quarter: last.quarter, provisional: open.has(last.quarter) ? '是' : '否', now_change: chg(last),
+          same_low: Math.min(...same), same_high: Math.max(...same), final_low: Math.min(...lows), final_high: Math.max(...lows) });
+      }
+      return out;
+    },
+  });
+  (function () {
+    const mark = window.tk.mark;
+    const get = (el) => { const d = dash.data('area_pace'); return d.status === 'ok' ? d.data.find((r) => r.area_id === window.hx.of(el).area) || null : null; };
+    const pc = (v) => (v > 0 ? '+' : v < 0 ? '−' : '') + Math.abs(v).toFixed(1) + '%';
+    const m = (p, f) => mark(pc(p[f]), 'area_pace', f, 'area_id=' + window.hx.enc(p.area_id));
+    dash.draw('rounds-big', (el) => { const p = get(el); el.replaceChildren(p ? m(p, 'now_change') : '—');  const s = el.querySelector('[data-source]'); if (s && s.textContent.startsWith('−')) s.className = 'hx-down'; });
+    dash.draw('rounds-when', (el) => { const p = get(el); el.replaceChildren(p ? String(p.quarter).replace('-', ' ') + (p.provisional === '是' ? window.tk.L(el, '，初步', ', provisional') : '') : '—'); });
+    dash.draw('pace-text', (el) => {
+      const p = get(el);
+      if (!p) { el.replaceChildren('—'); return; }
+      const w = p.now_change < p.same_low ? ['本轮低于以往各轮同期', 'Lower than in every earlier downturn at this stage'] : p.now_change > p.same_high ? ['本轮高于以往各轮同期', 'Higher than in every earlier downturn at this stage'] : ['本轮在以往各轮同期的范围内', 'Within the range of earlier downturns at this stage'];
+      el.replaceChildren(...window.tk.L(el,
+        [w[0] + '：高点后第 ' + p.k + ' 季，本轮累计变化 ', m(p, 'now_change'), (p.provisional === '是' ? '（初步）' : '') + '，以往各轮为 ', m(p, 'same_low'), ' 至 ', m(p, 'same_high'), '。以往各轮在高点后 16 季内的最低点为 ', m(p, 'final_low'), ' 至 ', m(p, 'final_high'), '。'],
+        [w[1] + ': ', m(p, 'now_change'), (p.provisional === '是' ? ' (provisional)' : '') + ' ' + p.k + ' quarters after the peak, against ', m(p, 'same_low'), ' to ', m(p, 'same_high'), ' in earlier downturns. The lowest points of earlier downturns within 16 quarters of the peak were ', m(p, 'final_low'), ' to ', m(p, 'final_high'), '.']));
+    });
+  })();
+</script>
+
+<script>
+  // Quarterly charts: one shared time axis, 2001 to now.
+  (function () {
+    const mark = window.tk.mark;
+    const qn = (q) => String(q).replace('-', ' ');
+    const L = window.tk.L;
+    const num = (v) => (v === null || v === undefined || v === '' || isNaN(+v) ? null : +v);
+    const src = () => { const d = dash.data('quarterly'); return d.status === 'ok' ? d.data : []; };
+    const lastWith = (f, provisionalOk) => src().filter((r) => num(r[f]) !== null && (provisionalOk || r.provisional !== '是')).pop() || null;
+    const before = (row) => { const a = src(); return a[a.findIndex((r) => r.quarter === row.quarter) - 1] || null; };
+    const signed = (v, d) => (v > 0 ? '+' : v < 0 ? '−' : '') + Math.abs(v).toFixed(d === undefined ? 1 : d) + '%';
+    const abs1 = (v) => Math.abs(v).toFixed(1) + '%';
+    const at = (f, row, text) => mark(text, 'quarterly', f, 'quarter=' + row.quarter);
+    const small = (t) => { const s = document.createElement('small'); s.textContent = t; return s; };
+    const put = (el, parts) => el.replaceChildren(...(parts || ['—']));
+
+    dash.calc('now', {
+      title: '贷款的季度变化',
+      description: '新州新增住房贷款额比上一季的变化（%）。',
+      inputs: ['quarterly'],
+      fn: (quarterly) => {
+        const loans = quarterly.filter((r) => r.loans_bn !== null && r.loans_bn !== '');
+        const last = loans[loans.length - 1];
+        return [{ loans_quarter: last.quarter, loans_change: 100 * (+last.loans_bn / +loans[loans.length - 2].loans_bn - 1) }];
+      },
+    });
+    const now = () => { const d = dash.data('now'); return d.status === 'ok' && d.data.length ? d.data[0] : null; };
+
+    // The title follows the state of the downturn: still open, or ended at a confirmed low.
+    dash.calc('state', {
+      title: '本轮所处的位置',
+      description: '大悉尼重复交易指数最新一季，相对本轮高点的变化（%）；本轮下跌结束后，改为相对低点的变化。prev_fall 为上一轮下跌从高点到低点的跌幅（%）。',
+      inputs: ['quarterly', 'rounds'],
+      fn: (quarterly, rounds) => {
+        const rows = quarterly.filter((r) => r.index !== null && r.index !== '');
+        const last = rows[rows.length - 1], cur = rounds[rounds.length - 1], prev = rounds[rounds.length - 2];
+        const since = cur.trough || cur.peak, base = rows.find((r) => r.quarter === since);
+        const now = Math.round(1000 * (last.index / base.index - 1)) / 10;
+        return [{ open: cur.trough ? '否' : '是', since, quarter: last.quarter, provisional: last.provisional, change: now, size: Math.abs(now), prev_round: String(prev.round), prev_fall: +prev.fall_pct }];
+      },
+    });
+    const state = () => { const d = dash.data('state'); return d.status === 'ok' && d.data.length ? d.data[0] : null; };
+    dash.draw('headline', (el) => {
+      const s = state();
+      if (!s) return;
+      put(el, [s.open === '是' ? L(el, '悉尼房价这一轮，跌到哪了？', 'How far have Sydney house prices fallen this time?') : L(el, '悉尼房价这一轮，涨到哪了？', 'How far have Sydney house prices risen this time?')]);
+    });
+    dash.draw('answer', (el) => {
+      const s = state();
+      if (!s) return;
+      const size = mark(s.size.toFixed(1) + '%', 'state', 'size'), prev = mark(s.prev_fall.toFixed(1) + '%', 'state', 'prev_fall');
+      const down = s.open === '是', low = s.change < 0, prov = s.provisional === '是', yr = window.tk.roundName(s.prev_round);
+      const gap = Math.sign(s.size - s.prev_fall);
+      const zh = ['截至 ' + qn(s.quarter) + '，House 价格比 ' + qn(s.since) + (down ? ' 高点' : ' 低点') + (low ? '低 ' : '高 '), size, prov ? '（初步）' : ''];
+      const en = ['As of ' + qn(s.quarter) + ', house prices are ', size, (low ? ' below' : ' above') + ' their ' + qn(s.since) + (down ? ' peak' : ' low') + (prov ? ' (provisional)' : '')];
+      if (down && low) {
+        zh.push(gap > 0 ? '，跌幅已超过 ' + yr + ' 年整轮的 ' : gap < 0 ? '，跌幅小于 ' + yr + ' 年整轮的 ' : '，跌幅等于 ' + yr + ' 年整轮的 ', prev);
+        en.push(gap > 0 ? ', a larger fall than the whole ' + yr + ' downturn (' : gap < 0 ? ', a smaller fall than the whole ' + yr + ' downturn (' : ', the same fall as the whole ' + yr + ' downturn (', prev, ')');
+      }
+      put(el, L(el, [...zh, '。'], [...en, '.']));
+    });
+    dash.draw('h-change', (el) => {
+      const r = lastWith('change_pct');
+      if (!r) return put(el);
+      const s = at('change_pct', r, signed(+r.change_pct));
+      if (+r.change_pct < 0) s.className = 'hx-down';
+      put(el, [s]);
+    });
+    dash.draw('h-change-note', (el) => {
+      const r = lastWith('change_pct');
+      if (!r) return put(el);
+      const n = src()[src().length - 1];
+      const later = n.provisional === '是' && num(n.change_pct) !== null ? n : null;
+      const down = later && +later.change_pct < 0, again = later && down === (+r.change_pct < 0);
+      const v = later && at('change_pct', later, abs1(+later.change_pct));
+      put(el, L(el, [qn(r.quarter) + '，重复交易指数。', ...(later ? [qn(later.quarter) + (again ? ' 再' : ' ') + (down ? '跌 ' : '涨 '), v, '（初步）'] : [])],
+        [qn(r.quarter) + ', repeat-sales index. ', ...(later ? [qn(later.quarter) + (down ? ': down ' : ': up ') + (again ? 'another ' : ''), v, ' (provisional)'] : [])]));
+    });
+    dash.draw('h-councils-note', (el) => { const r = lastWith('falling_pct'); put(el, r && [qn(r.quarter) + L(el, '，纳入统计的议会区', ', of councils counted')]); });
+    dash.draw('h-volume-note', (el) => { const r = lastWith('sales_yoy_pct'); put(el, r && [qn(r.quarter) + L(el, '，大悉尼', ', Greater Sydney')]); });
+    dash.draw('hero-chart', (el) => {
+      const d = dash.data('quarterly'), cyc = dash.data('rounds');
+      if (d.status === 'loading') return;
+      el.classList.remove('dash-skeleton');
+      const rows = src().filter((r) => num(r.index) !== null).map((r) => ({ q: r.quarter, v: +r.index, prov: r.provisional === '是' }));
+      if (!rows.length) {
+        const p = document.createElement('p');
+        p.className = 'tk-empty';
+        p.textContent = L(el, '这张图的数据没有加载成功，请刷新页面。', 'The data for this chart did not load. Please refresh.');
+        el.replaceChildren(p);
+        return;
+      }
+      const W = Math.max(280, el.clientWidth), H = W < 500 ? 270 : 370, n = rows.length;
+      const m = { top: 30, right: W < 500 ? 56 : 72, bottom: 32, left: 40 };
+      const x = d3.scaleLinear().domain([0, n - 1]).range([m.left, W - m.right]);
+      const y = d3.scaleLinear().domain([0, d3.max(rows, (r) => r.v)]).nice(3).range([H - m.bottom, m.top]);
+      const svg = d3.create('svg').attr('width', W).attr('height', H).attr('role', 'img').attr('aria-label', L(el, '大悉尼房屋季度重复交易指数，2001 Q1 = 100，阴影为下跌期', 'Greater Sydney quarterly repeat-sales house index, 2001 Q1 = 100; shading marks downturns'));
+      const spans = [];
+      let peak = -1;
+      for (const c of cyc.status === 'ok' ? cyc.data : []) {
+        const a = rows.findIndex((r) => r.q === c.peak), b = c.trough ? rows.findIndex((r) => r.q === c.trough) : n - 1;
+        if (a < 0 || b < 0) continue;
+        if (!c.trough) peak = a;
+        const s = svg.append('rect').attr('class', 'hx-band-shade').attr('x', x(a)).attr('width', x(b) - x(a)).attr('y', m.top).attr('height', H - m.top - m.bottom);
+        if (!c.trough) s.style('fill', window.tk.down());
+        spans.push([x(a), x(b), String(c.round).slice(0, 4)]);
+      }
+      const ticks = rows.map((r, i) => i).filter((i) => rows[i].q.endsWith('Q1') && (+rows[i].q.slice(0, 4) - 2001) % (W < 500 ? 10 : 5) === 0);
+      svg.append('g').attr('transform', 'translate(0,' + (H - m.bottom) + ')').call(d3.axisBottom(x).tickValues(ticks).tickFormat((i) => rows[i].q.slice(0, 4)).tickSizeOuter(0));
+      svg.append('g').attr('transform', 'translate(' + m.left + ',0)').call(d3.axisLeft(y).ticks(3).tickSize(-(W - m.left - m.right))).call((g) => g.select('.domain').remove());
+      const line = d3.line().x((r) => x(rows.indexOf(r))).y((r) => y(r.v));
+      const path = (part, col, w) => svg.append('path').datum(part).attr('d', line).style('fill', 'none').style('stroke', col).style('stroke-width', w).style('stroke-linejoin', 'round');
+      path(peak < 0 ? rows : rows.slice(0, peak + 1), 'var(--color-fg)', 2);
+      const e = rows[n - 1], col = peak < 0 ? 'var(--color-fg)' : window.tk.down();
+      if (peak >= 0) {
+        path(rows.slice(peak), col, 3);
+        svg.append('circle').attr('cx', x(peak)).attr('cy', y(rows[peak].v)).attr('r', 4).style('fill', 'var(--color-fg)');
+        window.tk.text(svg, L(el, '高点 ', 'Peak ') + rows[peak].v.toFixed(1), x(peak) - 10, y(rows[peak].v) + 2, 'end', true);
+      }
+      svg.append('circle').attr('cx', x(n - 1)).attr('cy', y(e.v)).attr('r', 5).style('fill', e.prov ? 'var(--color-bg)' : col).style('stroke', col).style('stroke-width', 2.5);
+      window.tk.text(svg, e.v.toFixed(1), x(n - 1) + 10, y(e.v) + 5, 'start', true);
+      if (e.prov) window.tk.text(svg, L(el, '初步', W < 500 ? 'prov.' : 'provis.'), x(n - 1) + 10, y(e.v) + 23);
+      window.tk.fallNames(svg, el, spans, m.top - 10, W);
+      const guide = svg.append('line').attr('y1', m.top).attr('y2', H - m.bottom).style('stroke', 'var(--cds-chart-reference)').style('opacity', 0);
+      const tip = document.createElement('div');
+      tip.className = 'tk-tip';
+      tip.hidden = true;
+      const show = (ev) => {
+        const i = Math.max(0, Math.min(n - 1, Math.round(x.invert(d3.pointer(ev, svg.node())[0]))));
+        guide.attr('x1', x(i)).attr('x2', x(i)).style('opacity', 1);
+        const st = document.createElement('strong'), ln = document.createElement('div');
+        st.textContent = qn(rows[i].q) + (rows[i].prov ? L(el, '（初步）', ' (provisional)') : '');
+        ln.textContent = L(el, '指数：', 'Index: ') + rows[i].v.toFixed(1);
+        tip.replaceChildren(st, ln);
+        window.hx.placeTip(tip, x(i), W, m.top);
+      };
+      svg.append('rect').attr('x', m.left).attr('y', m.top).attr('width', W - m.left - m.right).attr('height', H - m.top - m.bottom)
+        .style('fill', 'transparent').style('touch-action', 'pan-y')
+        .on('pointermove', show).on('pointerdown', show).on('pointerleave', () => { tip.hidden = true; guide.style('opacity', 0); });
+      el.replaceChildren(svg.node(), tip);
+    });
+    dash.draw('cash-line', (el) => {
+      const d = dash.data('cash');
+      const r = d.status === 'ok' ? d.data[0] : null;
+      if (!r) return put(el);
+      const m = (f, t) => mark(t, 'cash', f, 'as_of=' + r.as_of);
+      const up = +r.rises, down = +r.cuts;
+      const zh = [], en = [];
+      if (up) { zh.push('加息 ', m('rises', String(up)), ' 次'); en.push(m('rises', String(up)), up === 1 ? ' rise' : ' rises'); }
+      if (up && down) { zh.push('、'); en.push(' and '); }
+      if (down) { zh.push('降息 ', m('cuts', String(down)), ' 次'); en.push(m('cuts', String(down)), down === 1 ? ' cut' : ' cuts'); }
+      if (!up && !down) { zh.push('没有调整'); en.push('no change'); }
+      const rate = m('rate_pct', (+r.rate_pct).toFixed(2) + '%');
+      const when = m('as_of', r.as_of);
+      put(el, L(el, ['澳洲联储（RBA）现金利率为 ', rate, '，' + r.year + ' 年', ...zh, '。成交和利率数据截至 ', when, '。'],
+        ['The Reserve Bank (RBA) cash rate is ', rate, ', with ', ...en, ' in ' + r.year + '. Sales and rate data are to ', when, '.']));
+    });
+
+    // Headline figures.
+    const big = (id, f, text, opts) => {
+      const o = opts || {};
+      dash.draw(id + '-big', (el) => { const r = lastWith(f, o.any); const s = r && at(f, r, text(+r[f])); if (s && o.fall && +r[f] < 0) s.className = 'hx-down'; put(el, r && [s, ...(o.after ? o.after(el, r) : [])]); });
+      dash.draw(id + '-when', (el) => { const r = lastWith(f, o.any); put(el, r && [qn(r.quarter) + (o.when ? L(el, o.when[0], o.when[1]) : '')]); });
+    };
+    big('change', 'change_pct', signed, { fall: true, when: ['，比上一季', ', on the quarter'] });
+    const areaOf = (el) => (window.hx && window.hx.of ? window.hx.of(el).area : 'sydney');
+    const volRows = (el) => { const d = dash.data('sales_area'), a = areaOf(el); return d.status === 'ok' ? d.data.filter((r) => r.area_id === a) : []; };
+    const volLast = (el) => volRows(el).filter((r) => num(r.sales_yoy_pct) !== null).pop() || null;
+    dash.draw('volume-big', (el) => { const r = volLast(el); put(el, r && [mark(signed(+r.sales_yoy_pct), 'sales_area', 'sales_yoy_pct', 'area_id=' + window.hx.enc(r.area_id) + '&quarter=' + r.quarter)]); });
+    dash.draw('volume-when', (el) => { const r = volLast(el); put(el, r && [qn(r.quarter) + L(el, '，比上年同季', ', on a year earlier')]); });
+    // Councils with few sales: say so, because their percentages swing.
+    dash.draw('volume-few', (el) => {
+      const rows = volRows(el).filter((r) => num(r.sales_yoy_pct) !== null).slice(-40);
+      const mid = rows.length ? d3.median(rows, (r) => +r.sales) : null;
+      put(el, mid !== null && mid < 100 ? [L(el, '这个议会区成交较少，近十年每季中位数约 ' + Math.round(mid) + ' 笔，相差几笔就会使比例明显变化。', 'This council has few sales, with a median of about ' + Math.round(mid) + ' a quarter over the past ten years, so a handful of sales moves the percentage noticeably.')] : []);
+    });
+    big('loss', 'loss_pct', (v) => v.toFixed(1) + '%', { when: ['，占再次卖出的房子', ', of houses resold'] });
+    dash.draw('loss-live', (el) => {
+      const r = lastWith('loss_pct');
+      const n = r && at('loss_pct', r, (+r.loss_pct).toFixed(0));
+      put(el, r && L(el, [qn(r.quarter) + '，每 100 套再次卖出的房子中，约有 ', n, ' 套的卖价低于上次买价。'], ['In ' + qn(r.quarter) + ', about ', n, ' of every 100 houses resold went for less than their previous price.']));
+    });
+    dash.draw('councils-big', (el) => { const r = lastWith('falling_pct'); put(el, r && [at('councils_falling', r, String(+r.councils_falling)), ' / ', at('councils_n', r, String(+r.councils_n))]); });
+    dash.draw('councils-when', (el) => { const r = lastWith('falling_pct'); put(el, r && [qn(r.quarter) + L(el, '，下跌 / 纳入统计的议会区', ', councils falling / councils counted')]); });
+    dash.draw('loans-big', (el) => { const r = now(); put(el, r && [mark(signed(r.loans_change), 'now', 'loans_change', 'loans_quarter=' + r.loans_quarter)]); });
+    dash.draw('loans-when', (el) => { const r = now(); put(el, r && [qn(r.loans_quarter) + L(el, '，比上一季', ', on the quarter')]); });
+    const ins = () => { const d = dash.data('insolvency'); return d.status === 'ok' && d.data.length ? d.data[d.data.length - 1] : null; };
+    const insAt = (r, f) => mark((+r[f]).toFixed(2), 'insolvency', f, 'quarter=' + r.quarter);
+    dash.draw('insolvency-big', (el) => { const r = ins(); put(el, r && [insAt(r, 'rate_4q')]); });
+    dash.draw('insolvency-when', (el) => { const r = ins(); put(el, r && [qn(r.quarter) + L(el, '，上年同期 ', ', a year earlier '), insAt(r, 'rate_4q_prev')]); });
+    dash.draw('change-live', (el) => {
+      const r = lastWith('change_pct');
+      const p = r && before(r);
+      if (!p) return put(el);
+      const say = (row) => { const v = +row.change_pct; return L(el, [qn(row.quarter) + (v < 0 ? ' 跌 ' : ' 涨 '), at('change_pct', row, abs1(v))], [qn(row.quarter) + (v < 0 ? ' fell ' : ' rose '), at('change_pct', row, abs1(v))]); };
+      const n = src()[src().length - 1];
+      put(el, [...say(p), L(el, '，', ', '), ...say(r), ...(n.provisional === '是' ? [L(el, '，', ', '), ...say(n), L(el, '（初步）', ' (provisional)')] : []), L(el, '。', '.')]);
+    });
+
+    // One chart: line or bars over quarters, with a tooltip.
+    const chart = (id, o) => dash.draw(id + '-chart', (el) => {
+      const d = dash.data(o.source || 'quarterly');
+      if (d.status === 'loading') return;
+      el.classList.remove('dash-skeleton');
+      if (d.status !== 'ok') {
+        const p = document.createElement('p');
+        p.className = 'tk-empty';
+        p.textContent = d.status === 'error' ? L(el, '这张图的数据没有加载成功，请刷新页面。', 'The data for this chart did not load. Please refresh.') : '—';
+        el.replaceChildren(p);
+        return;
+      }
+      const rows = d.data.map((r) => ({ q: r.quarter, v: num(r[o.field]), prov: r.provisional === '是' && !o.formal, r }));
+      const W = Math.max(260, el.clientWidth);
+      const H = W < 500 ? 220 : W < 700 ? 240 : 280;
+      const m = { top: 12, right: o.end ? 62 : 20, bottom: 32, left: o.left || 52 };
+      const x = d3.scaleLinear().domain([-0.5, rows.length - 0.5]).range([m.left, W - m.right]);
+      const vals = rows.filter((r) => r.v !== null).map((r) => r.v);
+      const y = d3.scaleLinear().domain(o.domain || [o.zero === false ? d3.min(vals) : Math.min(0, d3.min(vals)), d3.max(vals)]).nice().range([H - m.bottom, m.top]);
+      const svg = d3.create('svg').attr('width', W).attr('height', H).attr('role', 'img').attr('aria-label', L(el, o.aria[0], o.aria[1]));
+      const falls = o.falls ? dash.data('rounds') : null;
+      if (falls && falls.status === 'ok') for (const c of falls.data) {
+        const a = rows.findIndex((r) => r.q >= c.peak);
+        const b = c.trough ? rows.findIndex((r) => r.q === c.trough) : rows.length - 1;
+        if (a < 0 || b < 0) continue;
+        svg.append('rect').attr('class', 'hx-band-shade').attr('x', x(a)).attr('width', x(b) - x(a)).attr('y', m.top).attr('height', H - m.top - m.bottom);
+      }
+      if (o.mark) { const i = rows.findIndex((r) => r.q === o.mark); svg.append('line').attr('x1', x(i)).attr('x2', x(i)).attr('y1', m.top).attr('y2', H - m.bottom).style('stroke', 'var(--cds-chart-muted)').style('stroke-width', 2).style('stroke-dasharray', '5 3'); }
+      const step = W < 420 ? 6 : W < 800 ? 4 : 2;
+      const ticks = rows.map((r, i) => i).filter((i) => rows[i].q.endsWith('Q1') && (+rows[i].q.slice(0, 4) - 2002) % step === 0);
+      svg.append('g').attr('transform', 'translate(0,' + (H - m.bottom) + ')')
+        .call(d3.axisBottom(x).tickValues(ticks).tickFormat((i) => rows[i].q.slice(0, 4)).tickSizeOuter(0));
+      svg.append('g').attr('transform', 'translate(' + m.left + ',0)')
+        .call(d3.axisLeft(y).ticks(4).tickFormat(o.tick).tickSize(-(W - m.left - m.right)))
+        .call((g) => g.select('.domain').remove());
+      const main = window.tk.INK;
+      if (o.kind === 'bar') {
+        const bw = Math.max(1.5, (x(1) - x(0)) * 0.78);
+        const zero = y(Math.max(0, y.domain()[0]));
+        svg.append('g').selectAll('rect').data(rows.map((r, i) => ({ ...r, i })).filter((r) => r.v !== null)).join('rect')
+          .attr('x', (r) => x(r.i) - bw / 2).attr('width', bw)
+          .attr('y', (r) => Math.min(zero, y(r.v))).attr('height', (r) => Math.max(0.5, Math.abs(y(r.v) - zero)))
+          .style('fill', (r) => (o.split && r.v >= 0 ? window.tk.UP : main)).style('opacity', (r) => (r.prov ? 0.45 : 1));
+        if (y.domain()[0] < 0) svg.append('line').attr('x1', m.left).attr('x2', W - m.right).attr('y1', zero).attr('y2', zero).style('stroke', 'var(--cds-chart-axis)');
+      } else {
+        const pts = rows.map((r, i) => ({ ...r, i })).filter((r) => r.v !== null);
+        const line = d3.line().x((r) => x(r.i)).y((r) => y(r.v));
+        const solid = pts.filter((r) => !r.prov);
+        const prov = pts.filter((r) => r.prov);
+        svg.append('path').datum(solid).attr('d', line).style('fill', 'none').style('stroke', main).style('stroke-width', 2);
+        if (prov.length) {
+          svg.append('path').datum([solid[solid.length - 1], ...prov]).attr('d', line).style('fill', 'none').style('stroke', main).style('stroke-width', 2).style('stroke-dasharray', '3 3');
+          const e = prov[prov.length - 1];
+          svg.append('circle').attr('cx', x(e.i)).attr('cy', y(e.v)).attr('r', 4).style('fill', 'var(--color-bg)').style('stroke', main).style('stroke-width', 2);
+        } else {
+          const e = solid[solid.length - 1];
+          svg.append('circle').attr('cx', x(e.i)).attr('cy', y(e.v)).attr('r', 3.5).style('fill', main);
+        }
+      }
+      if (o.end) { const e = rows.map((r, i) => ({ ...r, i })).filter((r) => r.v !== null).pop(); window.tk.text(svg, o.end(e.v), x(e.i) + 10, y(e.v) + 5, 'start', true); }
+      if (o.ref !== undefined) svg.append('line').attr('x1', m.left).attr('x2', W - m.right).attr('y1', y(o.ref)).attr('y2', y(o.ref)).style('stroke', 'var(--color-fg)').style('stroke-dasharray', '4 3');
+      const guide = svg.append('line').attr('y1', m.top).attr('y2', H - m.bottom).style('stroke', 'var(--cds-chart-reference)').style('opacity', 0);
+      const tip = document.createElement('div');
+      tip.className = 'tk-tip';
+      tip.hidden = true;
+      const show = (ev) => {
+        const i = Math.max(0, Math.min(rows.length - 1, Math.round(x.invert(d3.pointer(ev, svg.node())[0]))));
+        const r = rows[i];
+        guide.attr('x1', x(i)).attr('x2', x(i)).style('opacity', 1);
+        const st = document.createElement('strong');
+        st.textContent = qn(r.q) + (r.prov ? L(el, '（初步）', ' (provisional)') : '');
+        const lines = (r.v === null ? [L(el, '没有数据', 'No data')] : o.tip(el, r.r)).map((t) => { const e = document.createElement('div'); e.textContent = t; return e; });
+        tip.replaceChildren(st, ...lines);
+        tip.hidden = false;
+        let left = x(i) + 12;
+        if (left + tip.offsetWidth > W) left = x(i) - tip.offsetWidth - 12;
+        tip.style.left = Math.max(0, left) + 'px';
+        tip.style.top = m.top + 'px';
+      };
+      svg.append('rect').attr('x', m.left).attr('y', m.top).attr('width', W - m.left - m.right).attr('height', H - m.top - m.bottom)
+        .style('fill', 'transparent').style('touch-action', 'pan-y')
+        .on('pointermove', show).on('pointerdown', show).on('pointerleave', () => { tip.hidden = true; guide.style('opacity', 0); });
+      el.replaceChildren(svg.node(), tip);
+    });
+    const comma = d3.format(',');
+    // Quarterly bars grouped by year: one strip per year, four slots in it.
+    const yearBars = (id, o) => dash.draw(id + '-chart', (el) => {
+      const d = dash.data(o.source || 'quarterly');
+      if (d.status === 'loading' || !window.hx || !window.hx.span) return;
+      el.classList.remove('dash-skeleton');
+      if (d.status !== 'ok') {
+        const p = document.createElement('p');
+        p.className = 'tk-empty';
+        p.textContent = d.status === 'error' ? L(el, '这张图的数据没有加载成功，请刷新页面。', 'The data for this chart did not load. Please refresh.') : '—';
+        el.replaceChildren(p);
+        return;
+      }
+      window.hx.syncSpan();
+      const span = window.hx.span(id), area = o.source ? areaOf(el) : null;
+      const every = d.data.filter((r) => (!area || r.area_id === area) && num(r[o.field]) !== null)
+        .map((r) => ({ yr: +r.quarter.slice(0, 4), k: +r.quarter.slice(-1), v: +r[o.field], prov: r.provisional === '是', r }));
+      if (!every.length) { el.replaceChildren(L(el, '没有数据', 'No data')); return; }
+      const last = every[every.length - 1].yr;
+      const first = span === 'all' ? every[0].yr : Math.max(every[0].yr, last - +span + 1);
+      const rows = every.filter((r) => r.yr >= first);
+      const W = Math.max(260, el.clientWidth), small = W < 560;
+      const H = small ? 320 : 400;
+      const left = small ? 50 : 58, years = last - first + 1, yw = (W - left) / years;
+      const pad = yw * 0.09, bw = (yw - 2 * pad) / 4;
+      const showQ = bw >= 11, showV = bw >= 38;
+      const bottom = H - (showQ ? 56 : 34);
+      const lo = Math.min(0, d3.min(rows, (r) => r.v)), hi = Math.max(0, d3.max(rows, (r) => r.v));
+      const y = d3.scaleLinear().domain(o.domain || [lo, hi]).range([bottom - (lo < 0 ? (showV ? 24 : 6) : 0), showV ? 28 : 12]);
+      const svg = d3.create('svg').attr('width', W).attr('height', H).attr('role', 'img').attr('aria-label', L(el, o.aria[0], o.aria[1]) + L(el, '，' + first + '–' + last + ' 年', ', ' + first + '–' + last));
+      const strip = (yr) => left + (yr - first) * yw;
+      const slot = (r) => strip(r.yr) + pad + (r.k - 1) * bw;
+      const every2 = yw >= 38 ? 1 : yw >= 20 ? 2 : 4;
+      for (let yr = first; yr <= last; yr++) {
+        if ((last - yr) % 2 === 0) svg.append('rect').attr('x', strip(yr)).attr('width', yw).attr('y', 0).attr('height', H).style('fill', 'var(--color-fg)').style('opacity', 0.05);
+        if ((last - yr) % every2 === 0) window.tk.text(svg, String(yr), Math.min(strip(yr) + yw / 2, W - 17), H - 10, 'middle', true);
+        if (showQ) for (let k = 1; k <= 4; k++) window.tk.text(svg, (bw >= 24 ? 'Q' : '') + k, strip(yr) + pad + (k - 0.5) * bw, bottom + 19, 'middle');
+      }
+      svg.append('g').attr('transform', 'translate(' + left + ',0)')
+        .call(d3.axisLeft(y).ticks(5).tickFormat(o.tick).tickSize(-(W - left)))
+        .call((g) => g.select('.domain').remove());
+      const down = window.tk.down(), up = window.tk.UP;
+      svg.append('g').selectAll('rect').data(rows).join('rect')
+        .attr('x', (r) => slot(r) + bw * 0.08).attr('width', bw * 0.84)
+        .attr('y', (r) => Math.min(y(0), y(r.v))).attr('height', (r) => Math.max(1, Math.abs(y(r.v) - y(0))))
+        .style('fill', (r) => (o.split && r.v >= 0 ? up : down)).style('opacity', (r) => (r.prov ? 0.45 : 1));
+      svg.append('line').attr('x1', left).attr('x2', W).attr('y1', y(0)).attr('y2', y(0)).style('stroke', 'var(--cds-chart-reference)');
+      if (o.ref !== undefined) svg.append('line').attr('x1', left).attr('x2', W).attr('y1', y(o.ref)).attr('y2', y(o.ref)).style('stroke', 'var(--color-fg)').style('stroke-dasharray', '4 3');
+      if (showV) for (const r of rows) window.tk.text(svg, o.value(r.v), slot(r) + bw / 2, r.v < 0 ? y(r.v) + 18 : y(r.v) - 7, 'middle');
+      const hit = svg.append('rect').attr('y', 0).attr('width', bw).attr('height', bottom).style('fill', 'var(--color-fg)').style('opacity', 0);
+      const tip = document.createElement('div');
+      tip.className = 'tk-tip';
+      tip.hidden = true;
+      const hide = () => { tip.hidden = true; hit.style('opacity', 0); };
+      const show = (ev) => {
+        const px = d3.pointer(ev, svg.node())[0];
+        const yr = Math.max(first, Math.min(last, first + Math.floor((px - left) / yw)));
+        const k = Math.max(1, Math.min(4, 1 + Math.floor((px - strip(yr) - pad) / bw)));
+        const r = rows.find((q) => q.yr === yr && q.k === k);
+        const st = document.createElement('strong');
+        st.textContent = qn(yr + '-Q' + k) + (r && r.prov ? L(el, '（初步）', ' (provisional)') : '');
+        hit.attr('x', slot({ yr, k })).style('opacity', 0.07);
+        tip.replaceChildren(st, ...(r ? o.tip(el, r.r) : [L(el, '没有数据', 'No data')]).map((s) => { const e = document.createElement('div'); e.textContent = s; return e; }));
+        window.hx.placeTip(tip, slot({ yr, k }) + bw, W, 0);
+      };
+      svg.append('rect').attr('x', left).attr('y', 0).attr('width', W - left).attr('height', H)
+        .style('fill', 'transparent').style('touch-action', 'pan-y')
+        .on('pointermove', show).on('pointerdown', show).on('pointerleave', hide);
+      el.replaceChildren(svg.node(), tip);
+    });
+    const plain = (v) => (v > 0 ? '+' : v < 0 ? '−' : '') + Math.abs(v).toFixed(1);
+    const axisPct = (v) => (v > 0 ? '+' : v < 0 ? '−' : '') + Math.abs(v) + '%';
+    yearBars('change', { field: 'change_pct', split: true, tick: axisPct, value: plain, aria: ['大悉尼重复交易指数每季涨跌幅', 'Quarterly change in the Greater Sydney repeat-sales index'], tip: (el, r) => [L(el, '比上一季 ', 'On the previous quarter ') + signed(+r.change_pct)] });
+    yearBars('councils', { field: 'falling_pct', domain: [0, 100], ref: 50, tick: (v) => v + '%', value: (v) => v.toFixed(0), aria: ['每季房价下跌的议会区占比，虚线为一半', 'Share of councils where prices fell each quarter; dashed line is half'],
+      tip: (el, r) => [L(el, r.councils_n + ' 个议会区中有 ' + r.councils_falling + ' 个下跌', r.councils_falling + ' of ' + r.councils_n + ' councils falling'), (+r.falling_pct).toFixed(1) + '%'] });
+    yearBars('volume', { source: 'sales_area', field: 'sales_yoy_pct', split: true, tick: axisPct, value: plain, aria: ['所选地区每季房屋成交量比上年同季的变化', 'House sales per quarter in the selected area, change on a year earlier'],
+      tip: (el, r) => [L(el, '比上年同季 ', 'On a year earlier ') + signed(+r.sales_yoy_pct), L(el, '目前已登记 ' + comma(+r.sales) + ' 笔', comma(+r.sales) + ' sales registered so far')] });
+    chart('loans', { field: 'loans_bn', formal: true, end: (v) => '$' + v.toFixed(1), tick: (v) => '$' + v, aria: ['新州每季新增住房贷款，十亿澳元', 'New housing loans in NSW per quarter, A$ billion'], tip: (el, r) => [L(el, (+r.loans_bn * 10).toFixed(0) + ' 亿澳元', 'A$' + (+r.loans_bn).toFixed(1) + ' billion')] });
+    chart('insolvency', { source: 'insolvency', field: 'rate_4q', falls: true, end: (v) => v.toFixed(2), mark: '2019-Q3', tick: (v) => v, aria: ['大悉尼过去四季每万居民进入个人无力偿债程序的人数，阴影为历次房价下跌', 'People entering personal insolvency in Greater Sydney over four quarters, per 10,000 residents; shading marks falls in house prices'],
+      tip: (el, r) => [L(el, '每万居民 ' + (+r.rate_4q).toFixed(2) + ' 人', (+r.rate_4q).toFixed(2) + ' per 10,000'), L(el, '四季共 ' + comma(+r.people_4q) + ' 人', comma(+r.people_4q) + ' people in four quarters')] });
+    chart('loss', { field: 'loss_pct', end: (v) => v.toFixed(1) + '%', tick: (v) => v + '%', aria: ['卖价低于上次买价的成交占比', 'Share of resales below the previous price'], tip: (el, r) => [(+r.loss_pct).toFixed(1) + '%' + L(el, ' 低于上次买价', ' below previous price')] });
+  })();
+</script>
+
+<script>
+  // Area and lot-size explorer, moved from the "悉尼房屋走势" page. window.hx holds its state.
+  window.hx = window.hx || {};
+  window.hx.isEn = (el) => window.tk.isEn(el);
+  window.hx.L = (zh, en, el) => (window.hx.isEn(el) ? en : zh);
+  // One set of choices per card, keyed by the card's id. A choice never touches another card.
+  window.hx.state = {};
+  for (const id of ['median', 'index', 'rounds', 'valuation', 'band-compare', 'sales-trend', 'volume', 'councils', 'change']) window.hx.state[id] = { area: 'sydney', band: 'all', cmp: true, basis: 'nominal' };
+  try {
+    const saved = JSON.parse(localStorage.getItem('tk-choices') || '{}');
+    for (const id of Object.keys(window.hx.state)) for (const k of ['area', 'via', 'band', 'basis', 'span']) if (saved[id] && typeof saved[id][k] === 'string') window.hx.state[id][k] = saved[id][k];
+  } catch (e) { /* storage blocked */ }
+  window.hx.card = (el) => { const c = el && el.closest('.tk-card'); return c ? c.id : ''; };
+  window.hx.of = (el) => {
+    const id = window.hx.card(el), s = window.hx.state[id] || { area: 'sydney', band: 'all', cmp: true, basis: 'nominal' };
+    return id === 'band-compare' ? { ...s, band: window.hx.lot(s) } : s;
+  };
+  // Lot size shown in black: the reader's choice if the area has a median for it, otherwise the size with the most sales.
+  window.hx.lot = (s) => {
+    const idx = window.hx.index(), a = idx && idx.get(s.area);
+    if (!a) return window.hx.BANDS.includes(s.band) ? s.band : '450-699';
+    const has = window.hx.BANDS.filter((b) => window.hx.rows(a, b).some((r) => r.median !== null));
+    if (has.includes(s.band) || !has.length) return has.length ? s.band : '450-699';
+    return d3.greatest(has, (b) => d3.sum(window.hx.rows(a, b), (r) => r.sales));
+  };
+
+  // Years shown by a quarterly bar chart: the reader's choice, or 10 years (5 on a narrow page).
+  window.hx.span = (id) => {
+    const s = window.hx.state[id].span;
+    if (['5', '10', 'all'].includes(s)) return s;
+    const root = document.querySelector('.tk');
+    return root && root.classList.contains('is-narrow') ? '5' : '10';
+  };
+  window.hx.syncSpan = () => { for (const b of document.querySelectorAll('.hx-chip[data-span]')) b.setAttribute('aria-pressed', String(b.getAttribute('data-span') === window.hx.span(window.hx.card(b)))); };
+
+  window.hx.BANDS = ['<250', '250-449', '450-699', '700-999', '1000-3999', '4000+'];
+  window.hx.BAND_NAMES = { all: '全部', '<250': '< 250 m²', '250-449': '250–449 m²', '450-699': '450–699 m²', '700-999': '700–999 m²', '1000-3999': '1,000–3,999 m²', '4000+': '4,000 m² 以上' };
+  window.hx.bandName = (b, el) => {
+    if (b === 'all') return window.hx.L('全部', 'All', el);
+    if (b === '4000+') return window.hx.L('4,000 m² 以上', '4,000 m² and over', el);
+    return window.hx.BAND_NAMES[b];
+  };
+
+  window.hx.bandColor = (i) => 'var(--tk-s' + i + ')';
+  window.hx.num = (v) => (v === null || v === undefined || v === '' ? null : +v);
+
+  // areas: area_id -> {id, level, area, council, bands: Map(band -> rows sorted by year)}
+  window.hx.index = function () {
+    const d = dash.data('trends');
+    if (d.status !== 'ok') return null;
+    if (window.hx._src === d.data) return window.hx._idx;
+    const byArea = new Map();
+    const n = window.hx.num;
+    for (const r of d.data) {
+      let a = byArea.get(r.area_id);
+      if (!a) {
+        a = { id: r.area_id, level: r.level, area: r.area, council: r.council || '', bands: new Map() };
+        byArea.set(r.area_id, a);
+      }
+      if (!a.bands.has(r.lot_band)) a.bands.set(r.lot_band, []);
+      a.bands.get(r.lot_band).push({ year: +r.year, sales: +r.sales, median: n(r.median_price), p25: n(r.p25), p75: n(r.p75), land: n(r.median_land_m2) });
+    }
+    let lastYear = 0;
+    for (const a of byArea.values()) for (const rows of a.bands.values()) {
+      rows.sort((x, y) => x.year - y.year);
+      lastYear = Math.max(lastYear, rows[rows.length - 1].year);
+    }
+    window.hx._src = d.data;
+    window.hx._idx = byArea;
+    window.hx.lastYear = lastYear;
+    return byArea;
+  };
+  window.hx.rows = (a, band) => (a && a.bands.get(band)) || [];
+  // Every year from 2001 to the last year, with empty rows for years without
+  // sales, so lines break instead of joining across missing years.
+  window.hx.series = function (a, band) {
+    const by = new Map(window.hx.rows(a, band).map((r) => [r.year, r]));
+    const out = [];
+    for (let y = 2001; y <= window.hx.lastYear; y++) out.push(by.get(y) || { year: y, sales: 0, median: null, p25: null, p75: null, land: null });
+    return out;
+  };
+  window.hx.medianText = (r, fmt) => (!r || r.sales === 0 ? window.hx.L('无成交', 'No sales') : r.median === null ? window.hx.L('成交不足 5 笔（' + r.sales + ' 笔）', 'Fewer than 5 sales (' + r.sales + ')') : fmt(r.median));
+
+  window.hx.councilName = (name, el) => window.hx.L(name + ' 议会区', name + ' Council', el);
+  window.hx.short = (a, el) => {
+    if (a.level === 'sydney') return window.hx.L(a.area, 'Greater Sydney', el);
+    return a.level === 'council' ? window.hx.councilName(a.area, el) : a.area;
+  };
+
+  window.hx.money = function (v) {
+    if (v === null || v === undefined || isNaN(v)) return '—';
+    if (Math.abs(v) >= 1e6) return '$' + (v / 1e6).toFixed(v >= 1e7 ? 1 : 2) + 'M';
+    return '$' + Math.round(v / 1e3) + 'k';
+  };
+  window.hx.moneyFull = (v) => (v === null || v === undefined ? '—' : '$' + d3.format(',')(Math.round(v)));
+  window.hx.pct = (v) => (v === null || v === undefined || isNaN(v) ? '—' : (v > 0 ? '+' : '') + v.toFixed(1) + '%');
+  window.hx.m2 = (v) => (v === null || v === undefined ? '—' : d3.format(',')(Math.round(v)) + ' m²');
+
+  // The council list's value for a card: the chosen council, or the one a chosen suburb sits in.
+  // A suburb can cross councils; keep the one the reader came from when it is one of them.
+  window.hx.parents = (a) => a.council.split('/').map((n) => 'council:' + n.trim());
+  window.hx.council = function (id) {
+    const idx = window.hx.index(), s = window.hx.state[id], a = idx && idx.get(s.area);
+    if (!a || a.level !== 'suburb') return s.area;
+    const ps = window.hx.parents(a);
+    return ps.includes(s.via) ? s.via : ps[0];
+  };
+
+  // Set one choice of one card, remember it and redraw that card only.
+  window.hx.set = function (id, key, value) {
+    window.hx.state[id][key] = value;
+    try { localStorage.setItem('tk-choices', JSON.stringify(window.hx.state)); } catch (e) { /* storage blocked */ }
+    window.hx.sync();
+    const names = new Set([...document.querySelectorAll('#' + id + ' [data-draw]')].map((el) => el.getAttribute('data-draw')));
+    for (const name of names) dash.draw(name);
+  };
+  // Show each card's choices in its own controls.
+  window.hx.sync = function () {
+    for (const el of document.querySelectorAll('.tk [data-pick]')) {
+      const s = window.hx.of(el), kind = el.getAttribute('data-pick');
+      if (kind === 'cmp') el.checked = s.cmp;
+    }
+    window.hx.syncSpan();
+    for (const b of document.querySelectorAll('.hx-chip[data-basis]')) b.setAttribute('aria-pressed', String(b.getAttribute('data-basis') === window.hx.of(b).basis));
+  };
+
+  // Headline numbers per area and land-size band.
+  dash.calc('area_stats', {
+    title: '各地区、各面积档的关键数字',
+    description: '每个地区、每个地块面积档最近一个完整年份的中位价、比上一年的变化、十年年均涨幅和成交量。数据最后一年（2026）不完整，所以用它前一年作为最近完整年份。',
+    inputs: ['trends'],
+    fn: (trends) => {
+      const latest = Math.max(...trends.map((r) => +r.year)) - 1;
+      const groups = new Map();
+      for (const r of trends) {
+        const key = r.area_id + '|' + r.lot_band;
+        if (!groups.has(key)) groups.set(key, { area_id: r.area_id, lot_band: r.lot_band, years: new Map() });
+        groups.get(key).years.set(+r.year, r);
+      }
+      const med = (m, y) => (m.get(y) && m.get(y).median_price !== null && m.get(y).median_price !== '' ? +m.get(y).median_price : null);
+      const out = [];
+      for (const g of groups.values()) {
+        const m = g.years;
+        const now = med(m, latest), prev = med(m, latest - 1), ten = med(m, latest - 10);
+        out.push({
+          area_id: g.area_id,
+          lot_band: g.lot_band,
+          latest_year: latest,
+          median_latest: now,
+          median_prev: prev,
+          yoy_pct: now && prev ? Math.round((now / prev - 1) * 1000) / 10 : null,
+          median_10y_ago: ten,
+          cagr_10y_pct: now && ten ? Math.round((Math.pow(now / ten, 1 / 10) - 1) * 1000) / 10 : null,
+          sales_latest: m.get(latest) ? +m.get(latest).sales : 0,
+        });
+      }
+      return out;
+    },
+  });
+
+  window.hx.stats = function (el) {
+    const s = dash.data('area_stats'), c = window.hx.of(el);
+    if (s.status !== 'ok' || !Array.isArray(s.data)) return null;
+    return s.data.find((r) => r.area_id === c.area && r.lot_band === c.band) || null;
+  };
+  window.hx.noSales = function (el) {
+    const idx = window.hx.index(), c = window.hx.of(el);
+    return !!idx && idx.has(c.area) && !window.hx.rows(idx.get(c.area), c.band).length;
+  };
+
+  window.hx.enc = (s) => String(s).replace(/%/g, '%25').replace(/&/g, '%26').replace(/=/g, '%3D');
+  window.hx.statSpan = function (field, text, el) {
+    const c = window.hx.of(el);
+    const span = document.createElement('span');
+    span.setAttribute('data-source', 'area_stats');
+    span.setAttribute('data-field', field);
+    span.setAttribute('data-where', 'area_id=' + window.hx.enc(c.area) + '&lot_band=' + window.hx.enc(c.band));
+    span.textContent = text;
+    return span;
+  };
+
+  window.hx.loading = () => dash.data('trends').status === 'loading';
+</script>
+
+<script>
+  // Controls: each acts on the card it sits in.
+  (function () {
+    for (const el of document.querySelectorAll('.tk [data-pick]')) {
+      const id = window.hx.card(el), kind = el.getAttribute('data-pick');
+      if (!window.hx.state[id]) continue;
+      if (kind === 'cmp') el.addEventListener('change', () => window.hx.set(id, 'cmp', el.checked));
+      else if (kind === 'council' || kind === 'suburb') el.addEventListener('change', () => {
+        if (kind === 'suburb' && el.value.startsWith('suburb:')) window.hx.state[id].via = window.hx.council(id);
+        window.hx.set(id, 'area', el.value);
+      });
+      else el.addEventListener('change', () => window.hx.set(id, kind, el.value));
+    }
+    for (const b of document.querySelectorAll('.hx-chip[data-span]')) b.addEventListener('click', () => window.hx.set(window.hx.card(b), 'span', b.getAttribute('data-span')));
+    for (const b of document.querySelectorAll('.hx-chip[data-lot]')) b.addEventListener('click', () => window.hx.set(window.hx.card(b), 'band', window.hx.BANDS[+b.getAttribute('data-lot')]));
+    for (const b of document.querySelectorAll('.hx-chip[data-basis]')) b.addEventListener('click', () => window.hx.set(window.hx.card(b), 'basis', b.getAttribute('data-basis')));
+    dash.onData(() => {
+      const idx = window.hx.index();
+      if (!idx) return;
+      for (const s of Object.values(window.hx.state)) if (!idx.has(s.area)) s.area = 'sydney';
+      window.hx.sync();
+    });
+    window.hx.sync();
+    const root = document.querySelector('.tk');
+    if (root && dash.colors && window.tk.down()) { root.style.setProperty('--hx-c0', window.tk.down()); }
+  })();
+</script>
+
+<script>
+  dash.draw('area-council', (el) => {
+    const idx = window.hx.index();
+    if (!idx) { el.replaceChildren(); return; }
+    const areas = [...idx.values()].filter((a) => a.level !== 'suburb').sort((a, b) => (b.level === 'sydney') - (a.level === 'sydney') || a.area.localeCompare(b.area));
+    el.replaceChildren(...areas.map((a) => new Option(window.hx.short(a), a.id)));
+    el.value = window.hx.council(window.hx.card(el));
+  });
+  // Suburbs of the chosen council, or every suburb when Greater Sydney is chosen.
+  dash.draw('area-suburb', (el) => {
+    const idx = window.hx.index();
+    if (!idx) { el.replaceChildren(); return; }
+    const council = window.hx.council(window.hx.card(el));
+    const areas = [...idx.values()].filter((a) => a.level === 'suburb' && (council === 'sydney' || window.hx.parents(a).includes(council))).sort((a, b) => a.area.localeCompare(b.area));
+    el.replaceChildren(new Option(window.hx.L('全部郊区', 'All suburbs'), council), ...areas.map((a) => new Option(a.area, a.id)));
+    el.value = window.hx.of(el).area;
+  });
+
+  (function () {
+    const settle = (el) => { if (!window.hx.loading()) el.classList.remove('dash-skeleton'); };
+    const setText = (name, get) => dash.draw(name, (el) => {
+      settle(el);
+      el.replaceChildren(get(window.hx.stats(el), window.hx.index(), el, window.hx.of(el)) ?? '—');
+    });
+    const L = window.hx.L;
+    const stat = (f, text, el) => window.hx.statSpan(f, text, el);
+    setText('s-area', (st, idx, el, c) => (idx && idx.get(c.area) ? window.hx.short(idx.get(c.area), el) : null));
+    setText('s-band', (st, idx, el, c) => (c.band === 'all' ? '' : L(' · 地块 ', ' · lots ', el) + window.hx.bandName(c.band, el)));
+    setText('k-median', (st, idx, el) => (st ? stat('median_latest', st.median_latest === null ? '—' : window.hx.moneyFull(st.median_latest), el) : null));
+    setText('k-range', (st, idx, el) => (st ? st.latest_year + (st.median_latest === null ? L(' 年，成交不足 5 笔', ', fewer than 5 sales') : L(' 年', '')) : window.hx.noSales(el) ? L('2001 年以来没有成交', 'No sales since 2001') : ''));
+    setText('k-yoy', (st, idx, el) => (st ? stat('yoy_pct', window.hx.pct(st.yoy_pct), el) : null));
+    setText('k-prev', (st) => (st && st.median_prev !== null ? (st.latest_year - 1) + L(' 年：', ': ') + window.hx.money(st.median_prev) : ''));
+    setText('k-cagr', (st, idx, el) => (st ? stat('cagr_10y_pct', window.hx.pct(st.cagr_10y_pct), el) : null));
+    setText('k-10y', (st) => (st && st.median_10y_ago !== null ? (st.latest_year - 10) + L(' 年：', ': ') + window.hx.money(st.median_10y_ago) : ''));
+    setText('k-sales', (st, idx, el) => (st ? stat('sales_latest', d3.format(',')(st.sales_latest), el) : null));
+    setText('k-land', (st, idx, el, c) => {
+      const r = st && idx ? window.hx.rows(idx.get(c.area), c.band).find((x) => x.year === st.latest_year) : null;
+      return st ? st.latest_year + L(' 年', '') + (r && r.land !== null ? L('，中位地块 ', ', median lot ') + window.hx.m2(r.land) : '') : window.hx.noSales(el) ? L('2001 年以来没有成交', 'No sales since 2001') : '';
+    });
+    dash.draw('band-opts', (el) => {
+      el.replaceChildren(...['all', ...window.hx.BANDS].map((b) => new Option(b === 'all' ? L('全部面积', 'All lot sizes') : window.hx.bandName(b), b)));
+      el.value = window.hx.of(el).band;
+    });
+    // Council lists: only the areas the chart has data for.
+    const councils = (name, source) => dash.draw(name, (el) => {
+      const d = dash.data(source), idx = window.hx.index();
+      if (d.status !== 'ok' || !idx) { el.replaceChildren(); return; }
+      const have = new Set(d.data.map((r) => r.area_id));
+      const c = window.hx.of(el);
+      const areas = [...idx.values()].filter((x) => x.level !== 'suburb' && have.has(x.id)).sort((x, y) => (y.level === 'sydney') - (x.level === 'sydney') || x.area.localeCompare(y.area));
+      el.replaceChildren(...areas.map((x) => new Option(window.hx.short(x), x.id)));
+      el.value = have.has(c.area) ? c.area : 'sydney';
+    });
+    councils('council-opts', 'rs_index');
+    councils('value-opts', 'valuation_area');
+    councils('volume-opts', 'sales_area');
+  })();
+</script>
+
+<script>
+  // Shared chart frame helpers.
+  window.hx.frame = function (el, H, label, right) {
+    const W = Math.max(280, el.clientWidth);
+    const m = { top: 12, right: right || 20, bottom: 34, left: 68 };
+    const svg = d3.create('svg').attr('width', W).attr('height', H).attr('role', 'img').attr('aria-label', label);
+    return { W, H, m, svg };
+  };
+  window.hx.status = function (el) {
+    const d = dash.data('trends');
+    if (d.status === 'loading') return false;
+    el.classList.remove('dash-skeleton');
+    if (d.status !== 'ok') {
+      const p = document.createElement('p');
+      p.className = 'tk-empty';
+      p.textContent = d.status === 'error' ? window.hx.L('图表数据没有加载成功，请刷新页面。', 'The chart data did not load. Please refresh.') : '—';
+      el.replaceChildren(p);
+      return false;
+    }
+    return true;
+  };
+  window.hx.placeTip = function (tip, xPos, W, top) {
+    tip.hidden = false;
+    const tw = tip.offsetWidth;
+    let left = xPos + 12;
+    if (left + tw > W) left = xPos - tw - 12;
+    tip.style.left = Math.max(0, left) + 'px';
+    tip.style.top = top + 'px';
+  };
+
+  window.hx.yearHead = (yr, last) => window.hx.L(yr + (yr === last ? ' 年（截至 11 月）' : ' 年'), yr + (yr === last ? ' (to November)' : ''));
+
+  // Price chart for the selected area and band.
+  dash.draw('price-chart', (el) => {
+    const c = window.hx.of(el);
+    if (!window.hx.status(el)) return;
+    const idx = window.hx.index();
+    const a = idx.get(c.area);
+    if (!a) { el.replaceChildren('—'); return; }
+    const band = c.band;
+    const rows = window.hx.series(a, band);
+    const syd = window.hx.series(idx.get('sydney'), band);
+    const showSyd = c.cmp && a.id !== 'sydney';
+    const lastYear = window.hx.lastYear;
+    const { W, H, m, svg } = window.hx.frame(el, el.clientWidth < 500 ? 250 : 340,
+      window.hx.L(window.hx.short(a) + ' 房屋成交中位价，地块 ' + window.hx.bandName(band) + '，2001 至 ' + lastYear + ' 年', 'Median house price, ' + window.hx.short(a) + ', lot size ' + window.hx.bandName(band) + ', 2001 to ' + lastYear), 78);
+    const ys = rows.flatMap((r) => [r.p75, r.median]).concat(showSyd ? syd.map((r) => r.median) : []).filter((v) => v !== null);
+    if (!ys.length) {
+      const p = document.createElement('p');
+      p.className = 'tk-empty';
+      p.textContent = window.hx.L('所选地区和面积档每年成交都不足 5 笔，无法计算中位价。', 'The selected area and lot size has fewer than 5 sales in every year, so no median is calculated.');
+      el.replaceChildren(p);
+      return;
+    }
+    const x = d3.scaleLinear().domain([2001, lastYear]).range([m.left, W - m.right]);
+    const y = d3.scaleLinear().domain([0, d3.max(ys) * 1.05]).nice().range([H - m.bottom, m.top]);
+    const c0 = window.tk.INK;
+    svg.append('g').attr('transform', `translate(0,${H - m.bottom})`)
+      .call(d3.axisBottom(x).ticks(W < 600 ? 5 : 10).tickFormat(d3.format('d')).tickSizeOuter(0));
+    svg.append('g').attr('transform', `translate(${m.left},0)`)
+      .call(d3.axisLeft(y).ticks(5).tickFormat((v) => (v === 0 ? '0' : window.hx.money(v))).tickSize(-(W - m.left - m.right)))
+      .call((g) => g.select('.domain').remove());
+    svg.append('path').datum(rows)
+      .attr('d', d3.area().defined((r) => r.p25 !== null).x((r) => x(r.year)).y0((r) => y(r.p25)).y1((r) => y(r.p75)))
+      .style('fill', c0).style('opacity', 0.16);
+    if (showSyd) {
+      svg.append('path').datum(syd)
+        .attr('d', d3.line().defined((r) => r.median !== null).x((r) => x(r.year)).y((r) => y(r.median)))
+        .style('fill', 'none').style('stroke', 'var(--cds-chart-muted)').style('stroke-width', 1.5).style('stroke-dasharray', '5 3');
+    }
+    svg.append('path').datum(rows)
+      .attr('d', d3.line().defined((r) => r.median !== null).x((r) => x(r.year)).y((r) => y(r.median)))
+      .style('fill', 'none').style('stroke', c0).style('stroke-width', 2.25);
+    svg.append('g').selectAll('circle').data(rows.filter((r) => r.median !== null)).join('circle')
+      .attr('cx', (r) => x(r.year)).attr('cy', (r) => y(r.median)).attr('r', (r) => (r.year === lastYear ? 4 : 2.5))
+      .style('fill', (r) => (r.year === lastYear ? 'var(--color-bg)' : c0)).style('stroke', c0).style('stroke-width', 1.5);
+
+    const end = rows[rows.length - 1];
+    if (end && end.year === lastYear && end.median !== null) {
+      window.tk.text(svg, window.hx.money(end.median), x(lastYear) + 10, y(end.median) + 5, 'start', true);
+      window.tk.text(svg, window.hx.L('截至 11 月', 'to Nov'), x(lastYear) + 10, y(end.median) + 23);
+    }
+    const guide = svg.append('line').attr('y1', m.top).attr('y2', H - m.bottom).style('stroke', 'var(--cds-chart-reference)').style('opacity', 0);
+    const tip = document.createElement('div');
+    tip.className = 'tk-tip';
+    tip.hidden = true;
+    const byYear = new Map(rows.map((r) => [r.year, r]));
+    const sydYear = new Map(syd.map((r) => [r.year, r]));
+    const show = (ev) => {
+      const [px] = d3.pointer(ev, svg.node());
+      const yr = Math.max(2001, Math.min(lastYear, Math.round(x.invert(px))));
+      const r = byYear.get(yr);
+      guide.attr('x1', x(yr)).attr('x2', x(yr)).style('opacity', 1);
+      const lines = [];
+      const head = document.createElement('div');
+      const strong = document.createElement('strong');
+      strong.textContent = window.hx.yearHead(yr, lastYear);
+      head.append(strong);
+      lines.push(head);
+      const add = (label, value, muted) => {
+        const row = document.createElement('div');
+        if (muted) row.className = 'muted';
+        row.textContent = label + window.hx.L('：', ': ') + value;
+        lines.push(row);
+      };
+      add(window.hx.L('中位价', 'Median'), window.hx.medianText(r, window.hx.moneyFull));
+      if (r && r.p25 !== null) add(window.hx.L('中间 50%', 'Middle 50%'), window.hx.money(r.p25) + ' – ' + window.hx.money(r.p75));
+      if (r && r.sales > 0 && r.median !== null) add(window.hx.L('成交量', 'Sales'), d3.format(',')(r.sales) + window.hx.L(' 笔', ''));
+      if (r && r.land !== null) add(window.hx.L('中位地块', 'Median lot'), window.hx.m2(r.land));
+      if (a.id !== 'sydney' && sydYear.get(yr) && sydYear.get(yr).median !== null) add(window.hx.L('大悉尼中位价', 'Greater Sydney median'), window.hx.moneyFull(sydYear.get(yr).median), true);
+      tip.replaceChildren(...lines);
+      window.hx.placeTip(tip, x(yr), W, m.top);
+    };
+    const hide = () => { tip.hidden = true; guide.style('opacity', 0); };
+    svg.append('rect').attr('x', m.left).attr('y', m.top).attr('width', W - m.left - m.right).attr('height', H - m.top - m.bottom)
+      .style('fill', 'transparent').style('touch-action', 'pan-y')
+      .on('pointermove', show).on('pointerdown', show).on('pointerleave', hide);
+    el.replaceChildren(svg.node(), tip);
+  });
+
+  // All land-size bands for the selected area on one chart.
+  dash.draw('band-chart', (el) => {
+    const c = window.hx.of(el);
+    if (!window.hx.status(el)) return;
+    const idx = window.hx.index();
+    const a = idx.get(c.area);
+    if (!a) { el.replaceChildren('—'); return; }
+    const lastYear = window.hx.lastYear;
+    const series = window.hx.BANDS.map((b) => ({ band: b, on: b === c.band, color: b === c.band ? window.tk.INK : 'var(--cds-chart-muted)', rows: window.hx.series(a, b) }))
+      .filter((s) => s.rows.some((r) => r.median !== null));
+    for (const b of document.querySelectorAll('.hx-chip[data-lot]')) {
+      const lot = window.hx.BANDS[+b.getAttribute('data-lot')], have = series.some((s) => s.band === lot);
+      b.setAttribute('aria-pressed', String(have && lot === c.band));
+      b.disabled = !have;
+    }
+    if (!series.length) {
+      const p = document.createElement('p');
+      p.className = 'tk-empty';
+      p.textContent = window.hx.L('所选地区各面积档每年成交都不足 5 笔，无法计算中位价。', 'Every lot-size band in the selected area has fewer than 5 sales in every year, so no median is calculated.');
+      el.replaceChildren(p);
+      return;
+    }
+    const { W, H, m, svg } = window.hx.frame(el, el.clientWidth < 500 ? 290 : 400, window.hx.L(window.hx.short(a) + ' 各地块面积档的房屋成交中位价', 'Median house price by lot size, ' + window.hx.short(a)), el.clientWidth >= 720 ? 148 : 66);
+    const ys = series.flatMap((s) => s.rows.map((r) => r.median)).filter((v) => v !== null);
+    const x = d3.scaleLinear().domain([2001, lastYear]).range([m.left, W - m.right]);
+    const y = d3.scaleLinear().domain([0, d3.max(ys) * 1.05]).nice().range([H - m.bottom, m.top]);
+    svg.append('g').attr('transform', `translate(0,${H - m.bottom})`)
+      .call(d3.axisBottom(x).ticks(W < 600 ? 5 : 10).tickFormat(d3.format('d')).tickSizeOuter(0));
+    svg.append('g').attr('transform', `translate(${m.left},0)`)
+      .call(d3.axisLeft(y).ticks(5).tickFormat((v) => (v === 0 ? '0' : window.hx.money(v))).tickSize(-(W - m.left - m.right)))
+      .call((g) => g.select('.domain').remove());
+    const dot = (s, r, rad) => svg.append('circle').attr('cx', x(r.year)).attr('cy', y(r.median)).attr('r', rad)
+      .style('fill', r.year === lastYear && s.on ? 'var(--color-bg)' : s.color).style('stroke', s.color).style('stroke-width', s.on ? 2 : 0);
+    // the chosen size is drawn last, on top of the others
+    for (const s of [...series].sort((p, q) => p.on - q.on)) {
+      const g = s.rows.map((r) => r.median !== null);
+      svg.append('path').datum(s.rows)
+        .attr('d', d3.line().defined((r) => r.median !== null).x((r) => x(r.year)).y((r) => y(r.median)))
+        .style('fill', 'none').style('stroke', s.color).style('stroke-width', s.on ? 3 : 1.75).style('stroke-linejoin', 'round').style('opacity', s.on ? 1 : 0.7);
+      // a year with no neighbour has no line, so it gets a dot
+      s.rows.forEach((r, i) => { if (g[i] && !g[i - 1] && !g[i + 1]) dot(s, r, s.on ? 3 : 2); });
+      if (s.on) dot(s, s.rows.filter((r) => r.median !== null).pop(), 4.5);
+    }
+    const ends = series.map((s) => { const r = s.rows.filter((q) => q.median !== null).pop(); return { s, r, y: y(r.median) }; });
+    if (W >= 720) for (const d of window.tk.spread(ends, m.top, H - m.bottom, 19)) window.tk.text(svg, window.hx.bandName(d.s.band), W - m.right + 12, d.ly + 5, 'start', d.s.on);
+    else for (const d of ends.filter((q) => q.s.on)) window.tk.text(svg, window.hx.money(d.r.median), x(d.r.year) + 10, d.y + 5, 'start', true);
+    const guide = svg.append('line').attr('y1', m.top).attr('y2', H - m.bottom).style('stroke', 'var(--cds-chart-reference)').style('opacity', 0);
+    const tip = document.createElement('div');
+    tip.className = 'tk-tip';
+    tip.hidden = true;
+    const show = (ev) => {
+      const [px] = d3.pointer(ev, svg.node());
+      const yr = Math.max(2001, Math.min(lastYear, Math.round(x.invert(px))));
+      guide.attr('x1', x(yr)).attr('x2', x(yr)).style('opacity', 1);
+      const head = document.createElement('div');
+      const strong = document.createElement('strong');
+      strong.textContent = window.hx.yearHead(yr, lastYear);
+      head.append(strong);
+      const lines = [head];
+      for (const s of series) {
+        const r = s.rows.find((q) => q.year === yr);
+        const row = document.createElement(s.on ? 'strong' : 'div');
+        if (s.on) row.style.display = 'block';
+        const dot = document.createElement('span');
+        dot.className = 'hx-tip-dot';
+        dot.style.background = s.color;
+        row.append(dot, window.hx.bandName(s.band) + window.hx.L('：', ': ') + (r && r.median !== null ? window.hx.money(r.median) + window.hx.L('（' + r.sales + ' 笔）', ' (' + r.sales + ' sales)') : window.hx.medianText(r, window.hx.money)));
+        lines.push(row);
+      }
+      tip.replaceChildren(...lines);
+      window.hx.placeTip(tip, x(yr), W, m.top);
+    };
+    const hide = () => { tip.hidden = true; guide.style('opacity', 0); };
+    svg.append('rect').attr('x', m.left).attr('y', m.top).attr('width', W - m.left - m.right).attr('height', H - m.top - m.bottom)
+      .style('fill', 'transparent').style('touch-action', 'pan-y')
+      .on('pointermove', show).on('pointerdown', show).on('pointerleave', hide);
+    el.replaceChildren(svg.node(), tip);
+  });
+
+  // Sales per year split by lot size, or the one chosen size. The last part is sales with no lot size on record.
+  window.hx.salesParts = function (a, band) {
+    const B = window.hx.BANDS;
+    const by = (b) => new Map(window.hx.rows(a, b).map((r) => [r.year, r.sales]));
+    if (band !== 'all') return [{ key: band, color: window.hx.bandColor(B.indexOf(band)), n: by(band) }];
+    const out = B.map((b, i) => ({ key: b, color: window.hx.bandColor(i), n: by(b) }));
+    const rest = new Map([...by('all')].map(([yr, n]) => [yr, n - out.reduce((s, p) => s + (p.n.get(yr) || 0), 0)]));
+    if ([...rest.values()].some((n) => n > 0)) out.push({ key: null, color: 'color-mix(in srgb, var(--color-fg) 20%, var(--color-bg))', n: rest });
+    return out.filter((p) => [...p.n.values()].some((n) => n > 0));
+  };
+  window.hx.partName = (k, el) => (k === null ? window.hx.L('面积不详', 'Size not recorded', el) : window.hx.bandName(k, el));
+  dash.draw('sales-legend', (el) => {
+    const c = window.hx.of(el), idx = window.hx.index(), a = idx && idx.get(c.area);
+    el.replaceChildren(...(a ? window.hx.salesParts(a, c.band) : []).map((p) => {
+      const k = document.createElement('span'), sw = document.createElement('span');
+      k.className = 'tk-key';
+      sw.className = 'tk-swatch hx-box';
+      sw.style.background = p.color;
+      k.append(sw, window.hx.partName(p.key, el));
+      return k;
+    }));
+  });
+
+  // Sales bars for the selected area and band.
+  dash.draw('sales-chart', (el) => {
+    const c = window.hx.of(el);
+    if (!window.hx.status(el)) return;
+    const idx = window.hx.index();
+    const a = idx.get(c.area);
+    if (!a) { el.replaceChildren('—'); return; }
+    const lastYear = window.hx.lastYear;
+    const years = d3.range(2001, lastYear + 1);
+    const sales = new Map(window.hx.rows(a, c.band).map((r) => [r.year, r.sales]));
+    const parts = window.hx.salesParts(a, c.band);
+    const W = Math.max(280, el.clientWidth);
+    const H = W < 500 ? 270 : W < 700 ? 300 : 360;
+    const m = { top: 14, right: 16, bottom: 32, left: 68 };
+    const x = d3.scaleBand().domain(years).range([m.left, W - m.right]).padding(0.2);
+    const y = d3.scaleLinear().domain([0, d3.max(years, (yr) => sales.get(yr) || 0) || 1]).nice().range([H - m.bottom, m.top]);
+    const svg = d3.create('svg').attr('width', W).attr('height', H).attr('role', 'img')
+      .attr('aria-label', window.hx.L(window.hx.short(a) + ' 每年房屋成交量，地块 ' + window.hx.bandName(c.band), 'House sales per year, ' + window.hx.short(a) + ', lot size ' + window.hx.bandName(c.band)));
+    svg.append('g').attr('transform', `translate(0,${H - m.bottom})`)
+      .call(d3.axisBottom(x).tickValues(years.filter((yr) => (yr - 2002) % (W < 420 ? 6 : W < 700 ? 4 : 2) === 0)).tickFormat(d3.format('d')).tickSizeOuter(0));
+    svg.append('g').attr('transform', `translate(${m.left},0)`)
+      .call(d3.axisLeft(y).ticks(3).tickFormat(d3.format(',')).tickSize(-(W - m.left - m.right)))
+      .call((g) => g.select('.domain').remove());
+    for (const yr of years) {
+      let from = 0;
+      for (const p of parts) {
+        const n = p.n.get(yr) || 0;
+        if (n <= 0) continue;
+        const h = y(from) - y(from + n);
+        svg.append('rect').attr('x', x(yr)).attr('width', x.bandwidth()).attr('y', y(from + n)).attr('height', h > 2.5 ? h - 1 : h)
+          .style('fill', p.color).style('opacity', yr === lastYear ? 0.45 : 1);
+        from += n;
+      }
+    }
+    const full = sales.get(lastYear - 1);
+    if (W >= 700 && full) window.tk.text(svg, d3.format(',')(full), x(lastYear - 1) + x.bandwidth() / 2, y(full) - 7, 'middle', true);
+    const tip = document.createElement('div');
+    tip.className = 'tk-tip';
+    tip.hidden = true;
+    const row = (name, n) => {
+      const e = document.createElement('div');
+      e.textContent = name + window.hx.L('：', ': ') + d3.format(',')(n);
+      return e;
+    };
+    svg.append('g').selectAll('rect').data(years).join('rect')
+      .attr('x', (yr) => x(yr) - x.step() * x.paddingInner() / 2).attr('width', x.step()).attr('y', m.top).attr('height', H - m.top - m.bottom)
+      .style('fill', 'transparent').style('touch-action', 'pan-y')
+      .on('pointerenter pointerdown', (ev, yr) => {
+        const n = d3.format(',')(sales.get(yr) || 0);
+        const st = document.createElement('strong');
+        st.textContent = window.hx.L(yr + ' 年：' + n + ' 笔' + (yr === lastYear ? '（截至 11 月）' : ''), yr + ': ' + n + ' sales' + (yr === lastYear ? ' (to November)' : ''));
+        tip.replaceChildren(st, ...(parts.length > 1 ? parts.filter((p) => p.n.get(yr) > 0).reverse().map((p) => row(window.hx.partName(p.key, el), p.n.get(yr))) : []));
+        window.hx.placeTip(tip, x(yr) + x.bandwidth() - 6, W, 0);
+      })
+      .on('pointerleave', () => { tip.hidden = true; });
+    el.replaceChildren(svg.node(), tip);
+  });
+</script>
+
+<script>
+  // Quarterly repeat-sales index (Study 01) for the selected area.
+  window.hx.rsIndex = function () {
+    const d = dash.data('rs_index');
+    if (d.status !== 'ok') return null;
+    if (window.hx._rsSrc === d.data) return window.hx._rs;
+    const by = new Map();
+    for (const r of d.data) {
+      if (!by.has(r.area_id)) by.set(r.area_id, []);
+      const parts = String(r.quarter).split('-Q');
+      by.get(r.area_id).push({ quarter: r.quarter, t: +parts[0] + (+parts[1] - 1) / 4, nom: +r.index_nominal, real: +r.index_real, lo: +r.lo95, hi: +r.hi95, pairs: +r.pairs });
+    }
+    for (const rows of by.values()) rows.sort((a, b) => a.t - b.t);
+    window.hx._rsSrc = d.data;
+    window.hx._rs = by;
+    return by;
+  };
+  // Which index to show: the area's own, or its council's when a suburb has none.
+  window.hx.rsPick = function () {
+    const c = window.hx.state.index;
+    const rs = window.hx.rsIndex();
+    const idx = window.hx.index();
+    if (!rs || !idx) return null;
+    const a = idx.get(c.area);
+    if (!a) return null;
+    if (rs.has(a.id)) return { id: a.id, name: window.hx.short(a), own: true, area: a };
+    const cid = 'council:' + a.council;
+    if (a.level === 'suburb' && rs.has(cid)) return { id: cid, name: window.hx.councilName(a.council), own: false, area: a };
+    return null;
+  };
+
+  dash.draw('idx-note', (el) => {
+    const c = window.hx.of(el);
+    const p = window.hx.rsPick();
+    const idx = window.hx.index();
+    const parts = [];
+    if (idx && idx.get(c.area) && !p && window.hx.rsIndex()) parts.push(window.hx.L('所选地区没有季度指数。', 'There is no quarterly index for the selected area.'));
+    if (p && !p.own) parts.push(window.hx.L(p.area.area + ' 的配对成交不足，没有单独的季度指数，图中显示其所在的 ' + p.name + '。', p.area.area + ' has too few sale pairs for its own quarterly index; the chart shows ' + p.name + ' instead.'));
+    el.replaceChildren(parts.join(window.hx.L('', ' ')));
+  });
+
+  dash.draw('index-chart', (el) => {
+    const c = window.hx.of(el);
+    const d = dash.data('rs_index');
+    if (d.status === 'loading') return;
+    el.classList.remove('dash-skeleton');
+    const empty = (text) => {
+      const e = document.createElement('p');
+      e.className = 'tk-empty';
+      e.textContent = text;
+      el.replaceChildren(e);
+    };
+    if (d.status !== 'ok') { empty(d.status === 'error' ? window.hx.L('指数数据没有加载成功，请刷新页面。', 'The index data did not load. Please refresh.') : '—'); return; }
+    const rs = window.hx.rsIndex();
+    const p = window.hx.rsPick();
+    if (!p) { empty('—'); return; }
+    const real = c.basis === 'real';
+    const val = (r) => (real ? r.real : r.nom);
+    const scale = (r) => (real ? r.real / r.nom : 1);
+    const rows = rs.get(p.id);
+    const syd = rs.get('sydney');
+    const showSyd = c.cmp && p.id !== 'sydney';
+    const cyc = dash.data('rounds');
+    const cycles = cyc.status === 'ok' ? cyc.data.map((c) => ({ round: c.round, open: !c.trough, peak: c.peak, trough: c.trough || rows[rows.length - 1].quarter, role: c.role === '主要' ? 'main' : 'other' })) : [];
+    const W = Math.max(280, el.clientWidth);
+    const H = el.clientWidth < 500 ? 290 : 420;
+    const m = { top: 30, right: W < 500 ? 58 : 76, bottom: 34, left: 46 };
+    const svg = d3.create('svg').attr('width', W).attr('height', H).attr('role', 'img')
+      .attr('aria-label', window.hx.L(p.name + ' 房屋季度重复交易指数，' + (real ? '扣除通胀' : '名义价格') + '，2001 年第 1 季度 = 100', 'Quarterly repeat-sales house index, ' + p.name + ', ' + (real ? 'inflation-adjusted' : 'nominal') + ', 2001 Q1 = 100'));
+    const t0 = rows[0].t, t1 = rows[rows.length - 1].t;
+    const x = d3.scaleLinear().domain([t0, t1]).range([m.left, W - m.right]);
+    const ys = rows.flatMap((r) => [r.lo * scale(r), r.hi * scale(r), val(r)]).concat(showSyd ? syd.map(val) : []);
+    const y = d3.scaleLinear().domain([Math.min(90, d3.min(ys) * 0.97), d3.max(ys) * 1.04]).nice().range([H - m.bottom, m.top]);
+    const qt = (q) => { const s = String(q).split('-Q'); return +s[0] + (+s[1] - 1) / 4; };
+    const spans = [];
+    for (const cy of cycles) {
+      const a0 = qt(cy.peak), a1 = qt(cy.trough) + 0.25;
+      if (a1 < t0 || a0 > t1) continue;
+      const shade = svg.append('rect').attr('class', 'hx-band-shade');
+      if (cy.open) shade.style('fill', window.tk.down());
+      shade.attr('x', x(Math.max(t0, a0))).attr('width', Math.max(1, x(Math.min(t1, a1)) - x(Math.max(t0, a0))))
+        .attr('y', m.top).attr('height', H - m.top - m.bottom);
+      spans.push([x(Math.max(t0, a0)), x(Math.min(t1, a1)), String(cy.round).slice(0, 4)]);
+    }
+    window.tk.fallNames(svg, el, spans, m.top - 10, W);
+    const years = d3.range(Math.ceil(t0), Math.floor(t1) + 1).filter((yr) => (yr - 2001) % (W < 500 ? 5 : W < 720 ? 4 : 2) === 0);
+    svg.append('g').attr('transform', 'translate(0,' + (H - m.bottom) + ')')
+      .call(d3.axisBottom(x).tickValues(years).tickFormat(d3.format('d')).tickSizeOuter(0));
+    svg.append('g').attr('transform', 'translate(' + m.left + ',0)')
+      .call(d3.axisLeft(y).ticks(5).tickSize(-(W - m.left - m.right)))
+      .call((g) => g.select('.domain').remove());
+    const c0 = 'var(--color-fg)';
+    const cur = cyc.status === 'ok' ? cyc.data.find((r) => !r.trough) : null;
+    const since = cur ? rows.filter((r) => r.quarter >= cur.peak) : [];
+    const c1 = since.length > 1 ? window.tk.down() : c0;
+    svg.append('path').datum(rows)
+      .attr('d', d3.area().x((r) => x(r.t)).y0((r) => y(r.lo * scale(r))).y1((r) => y(r.hi * scale(r))))
+      .style('fill', 'var(--cds-chart-muted)').style('opacity', 0.35);
+    if (showSyd) {
+      svg.append('path').datum(syd)
+        .attr('d', d3.line().x((r) => x(r.t)).y((r) => y(val(r))))
+        .style('fill', 'none').style('stroke', 'var(--cds-chart-muted)').style('stroke-width', 1.5).style('stroke-dasharray', '5 3');
+    }
+    svg.append('path').datum(rows)
+      .attr('d', d3.line().x((r) => x(r.t)).y((r) => y(val(r))))
+      .style('fill', 'none').style('stroke', c0).style('stroke-width', 2);
+    if (since.length > 1) svg.append('path').datum(since).attr('d', d3.line().x((r) => x(r.t)).y((r) => y(val(r)))).style('fill', 'none').style('stroke', c1).style('stroke-width', 3.5);
+    const last = rows[rows.length - 1];
+    const open = last.quarter === syd[syd.length - 1].quarter;
+    svg.append('circle').attr('cx', x(last.t)).attr('cy', y(val(last))).attr('r', 5)
+      .style('fill', open ? 'var(--color-bg)' : c1).style('stroke', c1).style('stroke-width', 2.5);
+    window.tk.text(svg, val(last).toFixed(1), x(last.t) + 10, y(val(last)) + 5, 'start', true);
+    if (open) window.tk.text(svg, window.hx.L('初步', 'provis.'), x(last.t) + 10, y(val(last)) + 23);
+    svg.append('line').attr('x1', m.left).attr('x2', W - m.right).attr('y1', y(100)).attr('y2', y(100))
+      .style('stroke', 'var(--cds-chart-reference)').style('stroke-dasharray', '2 3');
+
+    const guide = svg.append('line').attr('y1', m.top).attr('y2', H - m.bottom).style('stroke', 'var(--cds-chart-reference)').style('opacity', 0);
+    const tip = document.createElement('div');
+    tip.className = 'tk-tip';
+    tip.hidden = true;
+    const sydBy = new Map(syd.map((r) => [r.quarter, r]));
+    const fmt = d3.format('.1f');
+    const show = (ev) => {
+      const px = d3.pointer(ev, svg.node())[0];
+      const tv = x.invert(px);
+      const r = rows.reduce((b, q) => (Math.abs(q.t - tv) < Math.abs(b.t - tv) ? q : b), rows[0]);
+      guide.attr('x1', x(r.t)).attr('x2', x(r.t)).style('opacity', 1);
+      const lines = [];
+      const head = document.createElement('div');
+      const strong = document.createElement('strong');
+      strong.textContent = r.quarter.replace('-', ' ') + (r === last && open ? window.hx.L('（初步）', ' (provisional)') : '');
+      head.append(strong);
+      lines.push(head);
+      const add = (label, value, muted) => {
+        const row = document.createElement('div');
+        if (muted) row.className = 'muted';
+        row.textContent = label + window.hx.L('：', ': ') + value;
+        lines.push(row);
+      };
+      add(p.name + window.hx.L(real ? ' 指数（扣除通胀）' : ' 指数', real ? ' index (inflation-adjusted)' : ' index'), fmt(val(r)));
+      add(window.hx.L('95% 区间', '95% interval'), fmt(r.lo * scale(r)) + ' – ' + fmt(r.hi * scale(r)));
+      add(window.hx.L('重复交易配对', 'Repeat-sale pairs'), d3.format(',')(r.pairs) + window.hx.L(' 对', ''), true);
+      if (showSyd && sydBy.get(r.quarter)) add(window.hx.L('大悉尼', 'Greater Sydney'), fmt(val(sydBy.get(r.quarter))), true);
+      tip.replaceChildren(...lines);
+      window.hx.placeTip(tip, x(r.t), W, m.top);
+    };
+    const hide = () => { tip.hidden = true; guide.style('opacity', 0); };
+    svg.append('rect').attr('x', m.left).attr('y', m.top).attr('width', W - m.left - m.right).attr('height', H - m.top - m.bottom)
+      .style('fill', 'transparent').style('touch-action', 'pan-y')
+      .on('pointermove', show).on('pointerdown', show).on('pointerleave', hide);
+    el.replaceChildren(svg.node(), tip);
+  });
+
+  // How far the selected area's index has moved since the Greater Sydney peak.
+  dash.calc('area_index', {
+    title: '各地区指数与大悉尼高点时相比',
+    description: '每个地区的重复交易指数，从大悉尼这一轮的高点季度，到最新正式季度和最新初步季度的变化（%，名义价格；_real 为扣除通胀）。',
+    inputs: ['rs_index', 'quarterly', 'rounds'],
+    fn: (rs_index, quarterly, rounds) => {
+      const cur = rounds.find((r) => r.complete === '否');
+      if (!cur) return [];
+      const formal = quarterly.filter((r) => r.provisional !== '是').pop().quarter;
+      const newest = quarterly[quarterly.length - 1];
+      const by = new Map();
+      for (const r of rs_index) {
+        if (r.quarter !== cur.peak && r.quarter !== formal && r.quarter !== newest.quarter) continue;
+        if (!by.has(r.area_id)) by.set(r.area_id, {});
+        by.get(r.area_id)[r.quarter] = { n: +r.index_nominal, r: +r.index_real };
+      }
+      const chg = (v, q, k) => (v[q] && v[cur.peak] ? 100 * (v[q][k] / v[cur.peak][k] - 1) : null);
+      return [...by].map(([area_id, v]) => ({ area_id, peak_quarter: cur.peak, quarter: formal, change: chg(v, formal, 'n'), change_real: chg(v, formal, 'r'),
+        newest: newest.quarter, newest_provisional: newest.provisional, newest_change: chg(v, newest.quarter, 'n'), newest_change_real: chg(v, newest.quarter, 'r') }));
+    },
+  });
+  (function () {
+    const qn = (q) => String(q).replace('-', ' ');
+    const L = window.hx.L;
+    const get = () => {
+      const p = window.hx.rsPick();
+      const d = dash.data('area_index');
+      return p && d.status === 'ok' ? d.data.find((r) => r.area_id === p.id) || null : null;
+    };
+    const real = () => window.hx.state.index.basis === 'real';
+    const v = (r, f) => r[real() ? f + '_real' : f];
+    const m = (r, f, text) => window.tk.mark(text, 'area_index', real() ? f + '_real' : f, 'area_id=' + window.hx.enc(r.area_id));
+    const sign = (x) => (x > 0 ? '+' : x < 0 ? '−' : '');
+    const size = (x) => Math.abs(x).toFixed(1) + '%';
+    const word = (v) => (v < 0 ? L('跌 ', 'down ') : L('涨 ', 'up '));
+    dash.draw('i-area', (el) => { const p = window.hx.rsPick(); el.replaceChildren(p ? p.name : '—'); });
+    dash.draw('index-big', (el) => { const r = get(); el.replaceChildren(...(r && r.change !== null ? [m(r, 'change', sign(v(r, 'change')) + size(v(r, 'change')))] : ['—']));  const s = el.querySelector('[data-source]'); if (s && s.textContent.startsWith('−')) s.className = 'hx-down'; });
+    dash.draw('index-when', (el) => { const r = get(); el.replaceChildren(r && r.change !== null ? qn(r.quarter) + L('，与 ' + qn(r.peak_quarter) + ' 相比', ', since ' + qn(r.peak_quarter)) : '—'); });
+    dash.draw('index-live', (el) => {
+      const r = get();
+      if (!r || r.change === null) { el.replaceChildren('—'); return; }
+      const a = m(r, 'change', size(v(r, 'change')));
+      const parts = [L('从大悉尼房价高点 ' + qn(r.peak_quarter) + ' 到 ' + qn(r.quarter) + (real() ? '，扣除通胀后，' : '，') + window.hx.rsPick().name + ' ', 'From the Greater Sydney peak in ' + qn(r.peak_quarter) + ' to ' + qn(r.quarter) + ', ' + window.hx.rsPick().name + (real() ? ' is, after inflation, ' : ' is ')), word(v(r, 'change')), a];
+      if (r.newest_provisional === '是' && r.newest_change !== null) parts.push(L('；到 ' + qn(r.newest) + ' 累计', '; to ' + qn(r.newest) + ', it is '), word(v(r, 'newest_change')), m(r, 'newest_change', size(v(r, 'newest_change'))), L('（初步）', ' (provisional)'));
+      parts.push(L('。', '.'));
+      el.replaceChildren(...parts);
+    });
+  })();
+</script>
+
+<script>
+  // Rounds chart, legend and table.
+  dash.draw('round-legend', (el) => {
+    const ref = document.createElement('span');
+    ref.className = 'tk-key';
+    const line = document.createElement('span');
+    line.className = 'tk-swatch';
+    line.style.height = '1px';
+    line.style.background = 'repeating-linear-gradient(90deg, var(--cds-chart-reference) 0 2px, transparent 2px 5px)';
+    ref.append(line, window.tk.L(el, '虚线：大悉尼房价高点季度的水平（100）', 'Dashed line: level in the Greater Sydney peak quarter (100)'));
+    el.replaceChildren(ref);
+  });
+
+  dash.draw('rounds-chart', (el) => {
+    const d = dash.data('area_path');
+    if (d.status === 'loading') return;
+    el.classList.remove('dash-skeleton');
+    if (d.status !== 'ok') {
+      const p = document.createElement('p');
+      p.className = 'tk-empty';
+      p.textContent = d.status === 'error' ? window.tk.L(el, '走势数据没有加载成功，请刷新页面。', 'The chart data did not load. Please refresh.') : '—';
+      el.replaceChildren(p);
+      return;
+    }
+    const area = window.hx.of(el).area;
+    const q = dash.data('quarterly');
+    const open = new Set(q.status === 'ok' ? q.data.filter((r) => r.provisional === '是').map((r) => r.quarter) : []);
+    const rows = d.data.filter((r) => r.area_id === area).map((r) => ({ round: r.round, k: r.k, quarter: r.quarter, v: r.rel_index, inc: open.has(r.quarter) }));
+    if (!rows.length) { el.replaceChildren('—'); return; }
+    const by = d3.group(rows, (r) => r.round);
+    const W = Math.max(280, el.clientWidth);
+    const H = W < 500 ? 320 : 420;
+    const m = { top: 16, right: W < 500 ? 84 : 100, bottom: 34, left: 44 };
+    const svg = d3.create('svg').attr('width', W).attr('height', H).attr('role', 'img')
+      .attr('aria-label', window.tk.L(el, '所选地区房屋指数在大悉尼各轮下跌中的走势，大悉尼高点 = 100', 'House index of the chosen area in each Greater Sydney downturn, Greater Sydney peak = 100'));
+    const x = d3.scaleLinear().domain([0, d3.max(rows, (r) => r.k)]).range([m.left, W - m.right]);
+    const y = d3.scaleLinear().domain([d3.min(rows, (r) => r.v) - (W < 500 ? 6 : 4), d3.max(rows, (r) => r.v) + 1]).nice().range([H - m.bottom, m.top]);
+    svg.append('g').attr('transform', 'translate(0,' + (H - m.bottom) + ')')
+      .call(d3.axisBottom(x).ticks(W < 500 ? 4 : 8).tickFormat((v) => (v === 0 ? window.tk.L(el, '高点', 'Peak') : v + window.tk.L(el, ' 季', ' qtr'))).tickPadding(9).tickSizeOuter(0));
+    svg.append('g').attr('transform', 'translate(' + m.left + ',0)')
+      .call(d3.axisLeft(y).ticks(5).tickSize(-(W - m.left - m.right)))
+      .call((g) => g.select('.domain').remove());
+    svg.append('line').attr('x1', m.left).attr('x2', W - m.right).attr('y1', y(100)).attr('y2', y(100))
+      .style('stroke', 'var(--cds-chart-reference)').style('stroke-dasharray', '2 3');
+    const dots = [], ends = [], cloud = [], NOW = window.tk.ROUNDS[window.tk.ROUNDS.length - 1];
+    const rel = (v) => (v < 100 ? '−' : v > 100 ? '+' : '') + Math.abs(v - 100).toFixed(1) + '%';
+    for (const rd of window.tk.ROUNDS) {
+      const pts = (by.get(rd) || []).sort((a, b) => a.k - b.k);
+      if (!pts.length) continue;
+      const col = window.tk.roundColor(rd), cur = rd === NOW, last = pts[pts.length - 1];
+      svg.append('path').datum(pts).attr('d', d3.line().x((r) => x(r.k)).y((r) => y(r.v)))
+        .style('fill', 'none').style('stroke', col).style('stroke-width', cur ? 4 : 2.25).style('stroke-linejoin', 'round');
+      pts.forEach((r, i) => { for (let f = 0; i && f < 1; f += 0.1) cloud.push([x(r.k - 1 + f), y(pts[i - 1].v + (r.v - pts[i - 1].v) * f)]); });
+      const low = cur ? last : pts.reduce((p, r) => (r.v < p.v ? r : p));
+      if (low.k > 0) dots.push({ x: x(low.k), y: y(low.v), col, cur, open: cur && last.inc, text: (cur ? window.tk.L(el, '本轮 ', 'Now ') : W < 500 ? '' : window.tk.roundName(rd) + ' ') + rel(low.v) });
+      if (!cur) ends.push({ y: y(last.v), text: window.tk.roundName(rd), color: col });
+    }
+    // Each label goes to the free spot nearest its dot: off other labels and dots first, then off the lines.
+    const boxes = dots.map((d) => [d.x - 7, d.y - 7, d.x + 7, d.y + 7]);
+    for (const d of dots.slice().sort((a, b) => b.cur - a.cur)) {
+      svg.append('circle').attr('cx', d.x).attr('cy', d.y).attr('r', d.cur ? 6 : 5).style('fill', d.open ? 'var(--color-bg)' : d.col).style('stroke', d.open ? d.col : 'var(--color-bg)').style('stroke-width', d.open ? 3 : 2);
+      const w = window.tk.textW(d.text);
+      let best = null;
+      for (const dy of [23, -13, 5, 41, -31, -49, 59]) for (const dx of [-w / 2, 4, 12, -w - 4, -w - 12, -w * 0.8, -w * 0.2]) {
+        const b = [d.x + dx, d.y + dy - 13, d.x + dx + w, d.y + dy + 4];
+        if (b[0] < m.left + 2 || b[2] > W - m.right || b[1] < m.top || b[3] > H - m.bottom) continue;
+        const hit = boxes.filter((o) => b[0] < o[2] && b[2] > o[0] && b[1] < o[3] && b[3] > o[1]).length;
+        const on = cloud.filter((p) => p[0] > b[0] - 2 && p[0] < b[2] + 2 && p[1] > b[1] && p[1] < b[3]).length;
+        const lx = Math.max(b[0] + 4, Math.min(b[2] - 4, d.x)), ly = dy > 0 ? b[1] : b[3];
+        const cut = Math.abs(dy) > 25 && boxes.some((o) => [0.25, 0.4, 0.55, 0.7, 0.85, 1].some((f) => { const px = d.x + (lx - d.x) * f, py = d.y + (ly - d.y) * f; return px > o[0] && px < o[2] && py > o[1] && py < o[3]; }));
+        const cost = hit * 1000 + (cut ? 500 : 0) + on * 10 + Math.abs(dy) + Math.abs(dx + w / 2) / 4;
+        if (!best || cost < best.cost) best = { cost, dy, b };
+      }
+      if (!best) continue;
+      if (Math.abs(best.dy) > 25) svg.append('line').attr('x1', d.x).attr('x2', Math.max(best.b[0] + 4, Math.min(best.b[2] - 4, d.x))).attr('y1', d.y + (best.dy > 0 ? 7 : -7)).attr('y2', best.dy > 0 ? best.b[1] : best.b[3] + 1).style('stroke', d.col);
+      boxes.push(best.b);
+      window.tk.text(svg, d.text, best.b[0], d.y + best.dy, 'start', d.cur);
+    }
+    window.tk.ends(svg, ends, W - m.right, m.top, H - m.bottom);
+    const guide = svg.append('line').attr('y1', m.top).attr('y2', H - m.bottom).style('stroke', 'var(--cds-chart-reference)').style('opacity', 0);
+    const tip = document.createElement('div');
+    tip.className = 'tk-tip';
+    tip.hidden = true;
+    const show = (ev) => {
+      const px = d3.pointer(ev, svg.node())[0];
+      const k = Math.max(0, Math.min(x.domain()[1], Math.round(x.invert(px))));
+      guide.attr('x1', x(k)).attr('x2', x(k)).style('opacity', 1);
+      const head = document.createElement('div');
+      const st = document.createElement('strong');
+      st.textContent = window.tk.L(el, '高点后第 ' + k + ' 季', k + ' quarter(s) after peak');
+      head.append(st);
+      const lines = [head];
+      for (const rd of window.tk.ROUNDS) {
+        const r = (by.get(rd) || []).find((q) => q.k === k);
+        if (!r) continue;
+        const ln = document.createElement('div');
+        const when = r.quarter.replace('-', ' ');
+        ln.textContent = window.tk.roundName(rd) + window.tk.L(el, '：' + r.v.toFixed(1) + '（' + when + (r.inc ? '，初步' : '') + '）', ': ' + r.v.toFixed(1) + ' (' + when + (r.inc ? ', provisional' : '') + ')');
+        lines.push(ln);
+      }
+      tip.replaceChildren(...lines);
+      tip.hidden = false;
+      const tw = tip.offsetWidth;
+      let left = x(k) + 12;
+      if (left + tw > W) left = x(k) - tw - 12;
+      tip.style.left = Math.max(0, left) + 'px';
+      tip.style.top = m.top + 'px';
+    };
+    const hide = () => { tip.hidden = true; guide.style('opacity', 0); };
+    svg.append('rect').attr('x', m.left).attr('y', m.top).attr('width', W - m.left - m.right).attr('height', H - m.top - m.bottom)
+      .style('fill', 'transparent').style('touch-action', 'pan-y')
+      .on('pointermove', show).on('pointerdown', show).on('pointerleave', hide);
+    el.replaceChildren(svg.node(), tip);
+  });
+</script>
+
+<script>
+  // Valuation: prices and mortgage payments relative to rents (Study 04).
+  dash.calc('valuation_now', {
+    title: '估值现状',
+    description: '大悉尼和各议会区的房价租金比、月供租金比的最新一季，与此前各季度中位数的差距、百分位（低于最新一季的季度占比，相同算一半），以及与最高点的差距。',
+    inputs: ['valuation_area'],
+    fn: (all) => [...new Set(all.map((r) => r.area_id))].flatMap((area_id) => {
+      const qs = all.filter((r) => r.area_id === area_id).sort((a, b) => (a.quarter < b.quarter ? -1 : 1));
+      if (qs.length < 2) return [];
+      return ['price_rent', 'payment_rent'].map((f) => {
+        const v = qs.map((r) => +r[f]);
+        const now = v[v.length - 1];
+        const past = v.slice(0, -1);
+        const sorted = past.slice().sort((a, b) => a - b);
+        const h = sorted.length / 2;
+        const med = sorted.length % 2 ? sorted[Math.floor(h)] : (sorted[h - 1] + sorted[h]) / 2;
+        const peak = Math.max(...v);
+        const below = past.filter((x) => x < now).length + past.filter((x) => x === now).length / 2;
+        return { area_id, series: f, rent_small_n: +qs[0].rent_small_n, quarter: qs[qs.length - 1].quarter, value: now, median: med, vs_median: 100 * (now / med - 1),
+          percentile: 100 * below / past.length, n_past: past.length, peak, peak_quarter: qs[v.indexOf(peak)].quarter, vs_peak: 100 * (now / peak - 1) };
+      });
+    }),
+  });
+
+  (function () {
+    const mark = window.tk.mark;
+    const qn = (q) => String(q).replace('-', ' ');
+    const get = (s, el) => { const d = dash.data('valuation_now'); return d.status === 'ok' ? d.data.find((r) => r.series === s && r.area_id === window.hx.of(el).area) || null : null; };
+    const headline = (el, s) => {
+      const r = get(s, el);
+      if (!r) { el.replaceChildren('—'); return; }
+      const up = r.vs_median >= 0;
+      const pct = mark(Math.abs(r.vs_median).toFixed(0) + '%', 'valuation_now', 'vs_median', 'area_id=' + window.hx.enc(r.area_id) + '&series=' + s);
+      const small = document.createElement('small');
+      if (Math.abs(r.vs_median) < 3) {
+        small.append(...window.tk.L(el, [up ? ' 高约 ' : ' 低约 ', pct], [' about ', pct, up ? ' above' : ' below']));
+        el.replaceChildren(window.tk.L(el, '接近中位数', 'Near the median'), small);
+      } else {
+        small.textContent = window.tk.L(el, ' （与中位数相比）', up ? ' above the median' : ' below the median');
+        el.replaceChildren(...window.tk.L(el, [up ? '高约 ' : '低约 ', pct], ['About ', pct]), small);
+      }
+    };
+    dash.draw('v-price', (el) => headline(el, 'price_rent'));
+    dash.draw('v-pay', (el) => headline(el, 'payment_rent'));
+
+    dash.draw('v-note', (el) => {
+      const r = get('price_rent', el);
+      const parts = r ? [window.tk.L(el, '标题旁的数字为 ' + qn(r.quarter) + ' 与此前各季（2017 Q3 起）中位数的比较。', 'The headline figures compare ' + qn(r.quarter) + ' with the median of all earlier quarters since 2017 Q3.')] : [];
+      if (r && r.area_id !== 'sydney') parts.push(window.tk.L(el, '单个议会区的季度数字波动较大，应看多个季度的走势，不宜解读单季变化。', 'Quarterly figures for a single council are volatile; read the trend over several quarters, not single-quarter changes.'));
+      if (r && r.rent_small_n >= r.n_past / 2) parts.push(window.tk.L(el, '该区至少一半季度的新租约样本偏少，结果的可靠性较低。', 'At least half of the quarters for this council have few new leases, so the results are less reliable.'));
+      el.replaceChildren(parts.join(window.tk.L(el, '', ' ')));
+    });
+
+    const SERIES = [['payment_rent', '月供相对租金', 'Payments relative to rents', window.tk.UP], ['price_rent', '房价相对租金', 'Prices relative to rents', window.tk.INK]];
+    dash.draw('v-legend', (el) => {
+      el.replaceChildren(...SERIES.map(([, zh, en, c]) => {
+        const k = document.createElement('span');
+        k.className = 'tk-key';
+        const sw = document.createElement('span');
+        sw.className = 'tk-swatch';
+        sw.style.background = c;
+        k.append(sw, window.tk.L(el, zh, en));
+        return k;
+      }));
+    });
+    dash.draw('valuation-chart', (el) => {
+      const d = dash.data('valuation_area');
+      if (d.status === 'loading') return;
+      el.classList.remove('dash-skeleton');
+      if (d.status !== 'ok') {
+        const p = document.createElement('p');
+        p.className = 'tk-empty';
+        p.textContent = d.status === 'error' ? window.tk.L(el, '估值数据没有加载成功，请刷新页面。', 'The valuation data did not load. Please refresh.') : '—';
+        el.replaceChildren(p);
+        return;
+      }
+      const rows = d.data.filter((r) => r.area_id === window.hx.of(el).area).sort((a, b) => (a.quarter < b.quarter ? -1 : 1));
+      if (!rows.length) { el.replaceChildren('—'); return; }
+      const W = Math.max(280, el.clientWidth);
+      const H = W < 700 ? 260 : 360;
+      const m = { top: 12, right: W >= 720 ? (window.tk.isEn(el) ? 210 : 122) : 20, bottom: 34, left: 46 };
+      const svg = d3.create('svg').attr('width', W).attr('height', H).attr('role', 'img')
+        .attr('aria-label', window.tk.L(el, '2017 Q3 以来房价和月供相对租金的走势，2017 Q3 = 100', 'Prices and mortgage payments relative to rents since 2017 Q3, 2017 Q3 = 100'));
+      const all = rows.flatMap((r) => [+r.price_rent, +r.payment_rent]);
+      const x = d3.scaleLinear().domain([0, rows.length - 1]).range([m.left, W - m.right]);
+      const y = d3.scaleLinear().domain(d3.extent(all)).nice().range([H - m.bottom, m.top]);
+      const years = rows.map((r, i) => i).filter((i) => rows[i].quarter.endsWith('Q1') && (W >= 560 || +rows[i].quarter.slice(0, 4) % 2 === 0));
+      svg.append('g').attr('transform', 'translate(0,' + (H - m.bottom) + ')')
+        .call(d3.axisBottom(x).tickValues(years).tickFormat((i) => rows[i].quarter.slice(0, 4)).tickSizeOuter(0));
+      svg.append('g').attr('transform', 'translate(' + m.left + ',0)')
+        .call(d3.axisLeft(y).ticks(5).tickSize(-(W - m.left - m.right)))
+        .call((g) => g.select('.domain').remove());
+      svg.append('line').attr('x1', m.left).attr('x2', W - m.right).attr('y1', y(100)).attr('y2', y(100))
+        .style('stroke', 'var(--cds-chart-reference)').style('stroke-dasharray', '2 3');
+      for (const [f, , , c] of SERIES) {
+        svg.append('path').datum(rows).attr('d', d3.line().x((r, i) => x(i)).y((r) => y(+r[f])))
+          .style('fill', 'none').style('stroke', c).style('stroke-width', 2.5);
+        svg.append('circle').attr('cx', x(rows.length - 1)).attr('cy', y(+rows[rows.length - 1][f])).attr('r', 4).style('fill', c);
+      }
+      if (W >= 720) window.tk.ends(svg, SERIES.map(([f, zh, en, c]) => ({ y: y(+rows[rows.length - 1][f]), text: window.tk.L(el, zh, en), color: c })), W - m.right, m.top, H - m.bottom);
+      const guide = svg.append('line').attr('y1', m.top).attr('y2', H - m.bottom).style('stroke', 'var(--cds-chart-reference)').style('opacity', 0);
+      const tip = document.createElement('div');
+      tip.className = 'tk-tip';
+      tip.hidden = true;
+      const show = (ev) => {
+        const i = Math.max(0, Math.min(rows.length - 1, Math.round(x.invert(d3.pointer(ev, svg.node())[0]))));
+        guide.attr('x1', x(i)).attr('x2', x(i)).style('opacity', 1);
+        const st = document.createElement('strong');
+        st.textContent = qn(rows[i].quarter);
+        const lines = SERIES.map(([f, zh, en]) => {
+          const ln = document.createElement('div');
+          ln.textContent = window.tk.L(el, zh + '：', en + ': ') + (+rows[i][f]).toFixed(1);
+          return ln;
+        });
+        tip.replaceChildren(st, ...lines);
+        tip.hidden = false;
+        let left = x(i) + 12;
+        if (left + tip.offsetWidth > W) left = x(i) - tip.offsetWidth - 12;
+        tip.style.left = Math.max(0, left) + 'px';
+        tip.style.top = m.top + 'px';
+      };
+      svg.append('rect').attr('x', m.left).attr('y', m.top).attr('width', W - m.left - m.right).attr('height', H - m.top - m.bottom)
+        .style('fill', 'transparent').style('touch-action', 'pan-y')
+        .on('pointermove', show).on('pointerdown', show).on('pointerleave', () => { tip.hidden = true; guide.style('opacity', 0); });
+      el.replaceChildren(svg.node(), tip);
+    });
+  })();
+</script>
+
+</body>
+</html>

@@ -1,0 +1,255 @@
+area_id,level,area,council,lot_band,year,sales,median_price,p25,p75,median_land_m2
+suburb:DEE WHY,suburb,Dee Why,Northern Beaches,all,2001,178,552500,479250,719500,556
+suburb:DEE WHY,suburb,Dee Why,Northern Beaches,all,2002,165,660000,575000,878000,563
+suburb:DEE WHY,suburb,Dee Why,Northern Beaches,all,2003,162,720000,646000,866250,570
+suburb:DEE WHY,suburb,Dee Why,Northern Beaches,all,2004,107,750000,653750,1030500,569
+suburb:DEE WHY,suburb,Dee Why,Northern Beaches,all,2005,105,715000,635000,875000,556
+suburb:DEE WHY,suburb,Dee Why,Northern Beaches,all,2006,85,743000,655000,915000,592
+suburb:DEE WHY,suburb,Dee Why,Northern Beaches,all,2007,67,850000,700000,1173500,582
+suburb:DEE WHY,suburb,Dee Why,Northern Beaches,all,2008,84,898750,701500,1165000,585
+suburb:DEE WHY,suburb,Dee Why,Northern Beaches,all,2009,60,886000,768750,1356250,560
+suburb:DEE WHY,suburb,Dee Why,Northern Beaches,all,2010,74,941000,800000,1260250,578
+suburb:DEE WHY,suburb,Dee Why,Northern Beaches,all,2011,80,962500,798250,1276250,556
+suburb:DEE WHY,suburb,Dee Why,Northern Beaches,all,2012,60,925150,796500,1228750,582
+suburb:DEE WHY,suburb,Dee Why,Northern Beaches,all,2013,89,966000,851500,1275000,563
+suburb:DEE WHY,suburb,Dee Why,Northern Beaches,all,2014,63,1075000,930000,1402500,583
+suburb:DEE WHY,suburb,Dee Why,Northern Beaches,all,2015,82,1540000,1300000,1850000,575
+suburb:DEE WHY,suburb,Dee Why,Northern Beaches,all,2016,50,1722500,1466250,2090000,563
+suburb:DEE WHY,suburb,Dee Why,Northern Beaches,all,2017,65,1825000,1630000,2210000,582
+suburb:DEE WHY,suburb,Dee Why,Northern Beaches,all,2018,55,1611000,1370000,2052500,556
+suburb:DEE WHY,suburb,Dee Why,Northern Beaches,all,2019,59,1844000,1410000,2312500,569
+suburb:DEE WHY,suburb,Dee Why,Northern Beaches,all,2020,69,1891000,1600000,2350000,563
+suburb:DEE WHY,suburb,Dee Why,Northern Beaches,all,2021,77,2425000,2165000,3000000,581
+suburb:DEE WHY,suburb,Dee Why,Northern Beaches,all,2022,64,2600000,2200000,3237500,556
+suburb:DEE WHY,suburb,Dee Why,Northern Beaches,all,2023,59,2600000,2150000,3885000,620
+suburb:DEE WHY,suburb,Dee Why,Northern Beaches,all,2024,63,3000000,2420000,3875000,556
+suburb:DEE WHY,suburb,Dee Why,Northern Beaches,all,2025,64,2849000,2415000,3359600,582
+suburb:DEE WHY,suburb,Dee Why,Northern Beaches,all,2026,33,2360000,2007000,2950000,556
+suburb:DEE WHY,suburb,Dee Why,Northern Beaches,<250,2001,1,,,,
+suburb:DEE WHY,suburb,Dee Why,Northern Beaches,<250,2002,1,,,,
+suburb:DEE WHY,suburb,Dee Why,Northern Beaches,<250,2003,3,,,,
+suburb:DEE WHY,suburb,Dee Why,Northern Beaches,<250,2005,2,,,,
+suburb:DEE WHY,suburb,Dee Why,Northern Beaches,<250,2006,2,,,,
+suburb:DEE WHY,suburb,Dee Why,Northern Beaches,<250,2008,3,,,,
+suburb:DEE WHY,suburb,Dee Why,Northern Beaches,<250,2009,1,,,,
+suburb:DEE WHY,suburb,Dee Why,Northern Beaches,<250,2010,1,,,,
+suburb:DEE WHY,suburb,Dee Why,Northern Beaches,<250,2011,1,,,,
+suburb:DEE WHY,suburb,Dee Why,Northern Beaches,<250,2012,2,,,,
+suburb:DEE WHY,suburb,Dee Why,Northern Beaches,<250,2013,2,,,,
+suburb:DEE WHY,suburb,Dee Why,Northern Beaches,<250,2014,1,,,,
+suburb:DEE WHY,suburb,Dee Why,Northern Beaches,<250,2017,2,,,,
+suburb:DEE WHY,suburb,Dee Why,Northern Beaches,<250,2019,2,,,,
+suburb:DEE WHY,suburb,Dee Why,Northern Beaches,<250,2020,3,,,,
+suburb:DEE WHY,suburb,Dee Why,Northern Beaches,<250,2021,3,,,,
+suburb:DEE WHY,suburb,Dee Why,Northern Beaches,<250,2023,1,,,,
+suburb:DEE WHY,suburb,Dee Why,Northern Beaches,<250,2024,4,,,,
+suburb:DEE WHY,suburb,Dee Why,Northern Beaches,<250,2025,1,,,,
+suburb:DEE WHY,suburb,Dee Why,Northern Beaches,<250,2026,1,,,,
+suburb:DEE WHY,suburb,Dee Why,Northern Beaches,250-449,2001,24,607550,453500,732000,367
+suburb:DEE WHY,suburb,Dee Why,Northern Beaches,250-449,2002,23,585000,452500,720000,372
+suburb:DEE WHY,suburb,Dee Why,Northern Beaches,250-449,2003,18,680000,618500,818750,353
+suburb:DEE WHY,suburb,Dee Why,Northern Beaches,250-449,2004,10,678000,602250,897500,349
+suburb:DEE WHY,suburb,Dee Why,Northern Beaches,250-449,2005,15,600000,547500,907500,405
+suburb:DEE WHY,suburb,Dee Why,Northern Beaches,250-449,2006,9,785000,612000,925000,375
+suburb:DEE WHY,suburb,Dee Why,Northern Beaches,250-449,2007,9,710000,600000,1150000,360
+suburb:DEE WHY,suburb,Dee Why,Northern Beaches,250-449,2008,9,990000,830000,1160000,402
+suburb:DEE WHY,suburb,Dee Why,Northern Beaches,250-449,2009,10,1035124,727875,1553750,405
+suburb:DEE WHY,suburb,Dee Why,Northern Beaches,250-449,2010,10,968625,737500,1322500,392
+suburb:DEE WHY,suburb,Dee Why,Northern Beaches,250-449,2011,16,881500,747500,1231250,339
+suburb:DEE WHY,suburb,Dee Why,Northern Beaches,250-449,2012,11,937500,680000,1165000,394
+suburb:DEE WHY,suburb,Dee Why,Northern Beaches,250-449,2013,9,950000,820000,1770000,405
+suburb:DEE WHY,suburb,Dee Why,Northern Beaches,250-449,2014,8,980000,918750,1097188,368
+suburb:DEE WHY,suburb,Dee Why,Northern Beaches,250-449,2015,16,1580000,1171250,1806250,371
+suburb:DEE WHY,suburb,Dee Why,Northern Beaches,250-449,2016,8,1887500,1571250,2105000,370
+suburb:DEE WHY,suburb,Dee Why,Northern Beaches,250-449,2017,5,1825000,1502000,2830000,380
+suburb:DEE WHY,suburb,Dee Why,Northern Beaches,250-449,2018,9,1700000,1300000,1998000,379
+suburb:DEE WHY,suburb,Dee Why,Northern Beaches,250-449,2019,12,1690000,1268375,2117500,384
+suburb:DEE WHY,suburb,Dee Why,Northern Beaches,250-449,2020,10,1980000,1762500,2359375,383
+suburb:DEE WHY,suburb,Dee Why,Northern Beaches,250-449,2021,12,2193000,1927500,2612500,332
+suburb:DEE WHY,suburb,Dee Why,Northern Beaches,250-449,2022,9,2990000,2470000,3820000,405
+suburb:DEE WHY,suburb,Dee Why,Northern Beaches,250-449,2023,2,,,,
+suburb:DEE WHY,suburb,Dee Why,Northern Beaches,250-449,2024,10,3350000,2257500,5075000,384
+suburb:DEE WHY,suburb,Dee Why,Northern Beaches,250-449,2025,8,2385000,2066250,2517500,338
+suburb:DEE WHY,suburb,Dee Why,Northern Beaches,250-449,2026,6,2003500,1887500,2016750,376
+suburb:DEE WHY,suburb,Dee Why,Northern Beaches,450-699,2001,57,519000,470000,600000,556
+suburb:DEE WHY,suburb,Dee Why,Northern Beaches,450-699,2002,39,592500,546500,710000,569
+suburb:DEE WHY,suburb,Dee Why,Northern Beaches,450-699,2003,48,712500,670000,815000,565
+suburb:DEE WHY,suburb,Dee Why,Northern Beaches,450-699,2004,34,712500,643750,808125,560
+suburb:DEE WHY,suburb,Dee Why,Northern Beaches,450-699,2005,58,708750,636250,852500,560
+suburb:DEE WHY,suburb,Dee Why,Northern Beaches,450-699,2006,54,726000,655000,838750,569
+suburb:DEE WHY,suburb,Dee Why,Northern Beaches,450-699,2007,37,755000,695000,1000000,557
+suburb:DEE WHY,suburb,Dee Why,Northern Beaches,450-699,2008,44,775000,701500,1251250,556
+suburb:DEE WHY,suburb,Dee Why,Northern Beaches,450-699,2009,39,875000,752500,997500,563
+suburb:DEE WHY,suburb,Dee Why,Northern Beaches,450-699,2010,45,865000,814500,1100000,563
+suburb:DEE WHY,suburb,Dee Why,Northern Beaches,450-699,2011,45,960000,802000,1265000,556
+suburb:DEE WHY,suburb,Dee Why,Northern Beaches,450-699,2012,37,920000,820000,1163173,585
+suburb:DEE WHY,suburb,Dee Why,Northern Beaches,450-699,2013,59,930000,835000,1132500,556
+suburb:DEE WHY,suburb,Dee Why,Northern Beaches,450-699,2014,35,1046000,920000,1402500,563
+suburb:DEE WHY,suburb,Dee Why,Northern Beaches,450-699,2015,43,1500000,1410000,1950000,569
+suburb:DEE WHY,suburb,Dee Why,Northern Beaches,450-699,2016,30,1597500,1408750,1855000,556
+suburb:DEE WHY,suburb,Dee Why,Northern Beaches,450-699,2017,41,1720000,1610000,2035000,576
+suburb:DEE WHY,suburb,Dee Why,Northern Beaches,450-699,2018,32,1545000,1440000,1737500,556
+suburb:DEE WHY,suburb,Dee Why,Northern Beaches,450-699,2019,30,1685000,1323750,1971250,566
+suburb:DEE WHY,suburb,Dee Why,Northern Beaches,450-699,2020,41,1850000,1600000,2155000,556
+suburb:DEE WHY,suburb,Dee Why,Northern Beaches,450-699,2021,43,2459000,2218500,2960000,581
+suburb:DEE WHY,suburb,Dee Why,Northern Beaches,450-699,2022,43,2600000,2250000,3077000,556
+suburb:DEE WHY,suburb,Dee Why,Northern Beaches,450-699,2023,40,2372500,2100000,3425000,572
+suburb:DEE WHY,suburb,Dee Why,Northern Beaches,450-699,2024,33,2820000,2425000,3340000,556
+suburb:DEE WHY,suburb,Dee Why,Northern Beaches,450-699,2025,42,2806500,2412500,3453200,572
+suburb:DEE WHY,suburb,Dee Why,Northern Beaches,450-699,2026,19,2500000,2237500,2975000,556
+suburb:DEE WHY,suburb,Dee Why,Northern Beaches,700-999,2001,10,750000,554500,862500,781
+suburb:DEE WHY,suburb,Dee Why,Northern Beaches,700-999,2002,17,685000,650000,1000000,790
+suburb:DEE WHY,suburb,Dee Why,Northern Beaches,700-999,2003,17,700000,640000,767500,765
+suburb:DEE WHY,suburb,Dee Why,Northern Beaches,700-999,2004,11,985000,747000,1602500,765
+suburb:DEE WHY,suburb,Dee Why,Northern Beaches,700-999,2005,10,665000,632500,731750,832
+suburb:DEE WHY,suburb,Dee Why,Northern Beaches,700-999,2006,17,930000,655000,1300000,771
+suburb:DEE WHY,suburb,Dee Why,Northern Beaches,700-999,2007,16,986000,772250,1197750,765
+suburb:DEE WHY,suburb,Dee Why,Northern Beaches,700-999,2008,23,930000,660000,1107500,778
+suburb:DEE WHY,suburb,Dee Why,Northern Beaches,700-999,2009,9,1410000,1170000,2400000,765
+suburb:DEE WHY,suburb,Dee Why,Northern Beaches,700-999,2010,16,1258500,973500,1667500,758
+suburb:DEE WHY,suburb,Dee Why,Northern Beaches,700-999,2011,16,1200000,938778,1605500,765
+suburb:DEE WHY,suburb,Dee Why,Northern Beaches,700-999,2012,9,1000000,860000,1885000,743
+suburb:DEE WHY,suburb,Dee Why,Northern Beaches,700-999,2013,16,1300000,949500,1799250,738
+suburb:DEE WHY,suburb,Dee Why,Northern Beaches,700-999,2014,17,1180000,930000,1578000,766
+suburb:DEE WHY,suburb,Dee Why,Northern Beaches,700-999,2015,19,1455000,1290000,2210000,797
+suburb:DEE WHY,suburb,Dee Why,Northern Beaches,700-999,2016,10,1988000,1661250,2259500,794
+suburb:DEE WHY,suburb,Dee Why,Northern Beaches,700-999,2017,13,2115000,1835000,2300000,797
+suburb:DEE WHY,suburb,Dee Why,Northern Beaches,700-999,2018,11,2150000,1347500,2812500,743
+suburb:DEE WHY,suburb,Dee Why,Northern Beaches,700-999,2019,15,2370000,2044000,2775000,750
+suburb:DEE WHY,suburb,Dee Why,Northern Beaches,700-999,2020,12,2100500,1393750,2992500,850
+suburb:DEE WHY,suburb,Dee Why,Northern Beaches,700-999,2021,16,2560000,2238750,3692500,759
+suburb:DEE WHY,suburb,Dee Why,Northern Beaches,700-999,2022,12,2358500,2113750,4001500,737
+suburb:DEE WHY,suburb,Dee Why,Northern Beaches,700-999,2023,13,3770000,2625000,4850000,752
+suburb:DEE WHY,suburb,Dee Why,Northern Beaches,700-999,2024,13,3125000,2600000,3920000,740
+suburb:DEE WHY,suburb,Dee Why,Northern Beaches,700-999,2025,12,3265000,2842500,4687500,778
+suburb:DEE WHY,suburb,Dee Why,Northern Beaches,700-999,2026,6,2925000,2596250,3681250,842
+suburb:DEE WHY,suburb,Dee Why,Northern Beaches,1000-3999,2001,5,541000,485000,1200000,1056
+suburb:DEE WHY,suburb,Dee Why,Northern Beaches,1000-3999,2002,4,,,,
+suburb:DEE WHY,suburb,Dee Why,Northern Beaches,1000-3999,2003,6,976250,780625,1687500,1050
+suburb:DEE WHY,suburb,Dee Why,Northern Beaches,1000-3999,2004,4,,,,
+suburb:DEE WHY,suburb,Dee Why,Northern Beaches,1000-3999,2005,1,,,,
+suburb:DEE WHY,suburb,Dee Why,Northern Beaches,1000-3999,2006,1,,,,
+suburb:DEE WHY,suburb,Dee Why,Northern Beaches,1000-3999,2007,3,,,,
+suburb:DEE WHY,suburb,Dee Why,Northern Beaches,1000-3999,2008,3,,,,
+suburb:DEE WHY,suburb,Dee Why,Northern Beaches,1000-3999,2009,1,,,,
+suburb:DEE WHY,suburb,Dee Why,Northern Beaches,1000-3999,2010,1,,,,
+suburb:DEE WHY,suburb,Dee Why,Northern Beaches,1000-3999,2011,2,,,,
+suburb:DEE WHY,suburb,Dee Why,Northern Beaches,1000-3999,2012,1,,,,
+suburb:DEE WHY,suburb,Dee Why,Northern Beaches,1000-3999,2013,3,,,,
+suburb:DEE WHY,suburb,Dee Why,Northern Beaches,1000-3999,2014,2,,,,
+suburb:DEE WHY,suburb,Dee Why,Northern Beaches,1000-3999,2015,4,,,,
+suburb:DEE WHY,suburb,Dee Why,Northern Beaches,1000-3999,2016,2,,,,
+suburb:DEE WHY,suburb,Dee Why,Northern Beaches,1000-3999,2017,4,,,,
+suburb:DEE WHY,suburb,Dee Why,Northern Beaches,1000-3999,2018,3,,,,
+suburb:DEE WHY,suburb,Dee Why,Northern Beaches,1000-3999,2020,3,,,,
+suburb:DEE WHY,suburb,Dee Why,Northern Beaches,1000-3999,2021,3,,,,
+suburb:DEE WHY,suburb,Dee Why,Northern Beaches,1000-3999,2023,3,,,,
+suburb:DEE WHY,suburb,Dee Why,Northern Beaches,1000-3999,2024,3,,,,
+suburb:DEE WHY,suburb,Dee Why,Northern Beaches,1000-3999,2025,1,,,,
+suburb:DEE WHY,suburb,Dee Why,Northern Beaches,1000-3999,2026,1,,,,
+suburb:DEE WHY,suburb,Dee Why,Northern Beaches,4000+,2004,1,,,,
+
+area_id,quarter,index_nominal,index_real,lo95,hi95,pairs
+suburb:DEE WHY,2001-Q1,100.0,100.0,100.0,100.0,10
+suburb:DEE WHY,2001-Q2,107.2,106.4,89.2,123.4,8
+suburb:DEE WHY,2001-Q3,115.9,114.6,95.3,132.9,13
+suburb:DEE WHY,2001-Q4,118.4,116.2,99.3,134.5,20
+suburb:DEE WHY,2002-Q1,134.1,130.3,112.7,153.2,12
+suburb:DEE WHY,2002-Q2,136.2,131.5,113.6,149.7,14
+suburb:DEE WHY,2002-Q3,152.6,146.5,130.3,171.4,18
+suburb:DEE WHY,2002-Q4,143.2,136.7,122.0,164.8,13
+suburb:DEE WHY,2003-Q1,144.8,136.5,123.0,166.6,10
+suburb:DEE WHY,2003-Q2,141.6,133.4,117.8,161.8,19
+suburb:DEE WHY,2003-Q3,166.2,156.3,141.6,183.5,25
+suburb:DEE WHY,2003-Q4,152.2,142.0,127.1,175.6,16
+suburb:DEE WHY,2004-Q1,162.1,149.8,136.0,188.0,13
+suburb:DEE WHY,2004-Q2,170.9,157.4,141.5,193.6,13
+suburb:DEE WHY,2004-Q3,179.9,164.8,148.2,205.8,10
+suburb:DEE WHY,2004-Q4,170.2,154.8,142.0,203.4,14
+suburb:DEE WHY,2005-Q1,158.4,143.2,133.7,186.0,3
+suburb:DEE WHY,2005-Q2,155.9,140.2,132.5,171.6,21
+suburb:DEE WHY,2005-Q3,152.6,135.9,128.6,173.1,12
+suburb:DEE WHY,2005-Q4,164.4,145.9,137.5,184.0,12
+suburb:DEE WHY,2006-Q1,157.2,138.4,132.4,178.0,6
+suburb:DEE WHY,2006-Q2,163.1,141.3,136.5,183.1,18
+suburb:DEE WHY,2006-Q3,161.2,138.3,133.5,185.5,6
+suburb:DEE WHY,2006-Q4,158.7,136.5,131.8,180.6,10
+suburb:DEE WHY,2007-Q1,174.3,150.1,150.2,195.2,9
+suburb:DEE WHY,2007-Q2,165.4,140.9,140.4,197.1,13
+suburb:DEE WHY,2007-Q3,162.4,137.6,128.9,185.4,7
+suburb:DEE WHY,2007-Q4,181.4,152.4,150.2,210.8,10
+suburb:DEE WHY,2008-Q1,159.8,132.4,134.5,186.8,10
+suburb:DEE WHY,2008-Q2,191.1,156.0,162.6,214.0,21
+suburb:DEE WHY,2008-Q3,177.6,143.4,148.2,199.9,18
+suburb:DEE WHY,2008-Q4,161.8,131.0,135.0,181.6,11
+suburb:DEE WHY,2009-Q1,189.0,152.9,162.6,220.2,9
+suburb:DEE WHY,2009-Q2,175.3,141.3,146.3,199.8,13
+suburb:DEE WHY,2009-Q3,195.1,155.5,165.4,221.0,19
+suburb:DEE WHY,2009-Q4,195.3,154.8,160.3,236.4,9
+suburb:DEE WHY,2010-Q1,188.9,148.5,161.5,213.6,10
+suburb:DEE WHY,2010-Q2,204.1,159.8,176.3,227.0,16
+suburb:DEE WHY,2010-Q3,190.2,147.7,158.1,215.8,14
+suburb:DEE WHY,2010-Q4,199.9,154.7,174.8,226.5,15
+suburb:DEE WHY,2011-Q1,194.2,147.9,165.8,218.4,12
+suburb:DEE WHY,2011-Q2,198.5,149.8,170.7,226.9,17
+suburb:DEE WHY,2011-Q3,190.4,142.7,160.5,212.2,16
+suburb:DEE WHY,2011-Q4,185.2,138.9,163.2,211.4,14
+suburb:DEE WHY,2012-Q1,197.5,148.0,164.5,229.6,8
+suburb:DEE WHY,2012-Q2,179.7,133.9,154.8,206.7,11
+suburb:DEE WHY,2012-Q3,193.0,141.3,163.5,221.2,11
+suburb:DEE WHY,2012-Q4,194.3,142.1,161.8,222.5,11
+suburb:DEE WHY,2013-Q1,200.4,146.0,170.8,228.8,15
+suburb:DEE WHY,2013-Q2,193.2,140.1,159.9,221.8,10
+suburb:DEE WHY,2013-Q3,209.5,150.2,178.0,236.2,15
+suburb:DEE WHY,2013-Q4,212.7,151.6,179.7,243.7,23
+suburb:DEE WHY,2014-Q1,244.3,173.0,198.3,282.2,11
+suburb:DEE WHY,2014-Q2,247.2,174.4,207.2,285.7,7
+suburb:DEE WHY,2014-Q3,240.0,168.4,203.2,276.8,12
+suburb:DEE WHY,2014-Q4,241.4,169.1,202.3,271.8,14
+suburb:DEE WHY,2015-Q1,260.9,181.9,222.9,303.2,11
+suburb:DEE WHY,2015-Q2,296.2,204.6,252.8,335.1,18
+suburb:DEE WHY,2015-Q3,335.4,231.0,286.8,396.5,8
+suburb:DEE WHY,2015-Q4,298.7,205.2,253.4,335.6,20
+suburb:DEE WHY,2016-Q1,289.4,199.2,246.1,341.2,2
+suburb:DEE WHY,2016-Q2,306.3,209.8,264.1,351.7,16
+suburb:DEE WHY,2016-Q3,309.1,209.5,252.6,390.8,5
+suburb:DEE WHY,2016-Q4,335.6,226.3,276.8,389.9,15
+suburb:DEE WHY,2017-Q1,385.3,258.9,328.3,434.3,11
+suburb:DEE WHY,2017-Q2,375.2,251.4,310.1,421.2,11
+suburb:DEE WHY,2017-Q3,368.5,245.0,304.5,421.3,17
+suburb:DEE WHY,2017-Q4,365.4,241.3,312.6,411.8,17
+suburb:DEE WHY,2018-Q1,341.7,225.1,265.6,397.3,9
+suburb:DEE WHY,2018-Q2,362.4,237.8,310.2,410.4,12
+suburb:DEE WHY,2018-Q3,336.2,219.3,273.6,400.8,6
+suburb:DEE WHY,2018-Q4,331.5,215.2,276.8,378.5,10
+suburb:DEE WHY,2019-Q1,297.4,193.2,251.7,374.7,5
+suburb:DEE WHY,2019-Q2,340.3,219.7,292.5,383.6,14
+suburb:DEE WHY,2019-Q3,348.9,224.0,295.2,404.9,13
+suburb:DEE WHY,2019-Q4,365.4,233.4,291.5,439.8,8
+suburb:DEE WHY,2020-Q1,390.2,248.6,327.3,455.2,8
+suburb:DEE WHY,2020-Q2,405.4,264.6,339.1,456.9,8
+suburb:DEE WHY,2020-Q3,387.1,248.0,333.4,443.9,15
+suburb:DEE WHY,2020-Q4,410.3,260.1,340.4,465.6,9
+suburb:DEE WHY,2021-Q1,445.6,281.3,378.5,503.2,10
+suburb:DEE WHY,2021-Q2,497.1,311.6,419.6,566.5,16
+suburb:DEE WHY,2021-Q3,544.3,338.8,448.0,625.9,8
+suburb:DEE WHY,2021-Q4,593.2,365.0,509.8,676.1,11
+suburb:DEE WHY,2022-Q1,603.6,365.2,508.5,675.9,11
+suburb:DEE WHY,2022-Q2,534.9,318.4,423.7,687.8,5
+suburb:DEE WHY,2022-Q3,498.5,290.0,414.9,589.7,7
+suburb:DEE WHY,2022-Q4,471.9,269.7,386.5,538.5,6
+suburb:DEE WHY,2023-Q1,595.6,335.7,491.5,738.5,5
+suburb:DEE WHY,2023-Q2,526.6,294.1,428.3,655.2,7
+suburb:DEE WHY,2023-Q3,529.3,291.6,442.8,584.9,11
+suburb:DEE WHY,2023-Q4,530.1,290.8,435.4,609.0,10
+suburb:DEE WHY,2024-Q1,624.8,339.6,470.0,822.9,3
+suburb:DEE WHY,2024-Q2,569.9,306.4,489.5,651.2,12
+suburb:DEE WHY,2024-Q3,620.8,332.2,496.2,725.7,8
+suburb:DEE WHY,2024-Q4,584.7,313.1,486.5,686.5,12
+suburb:DEE WHY,2025-Q1,562.0,298.5,405.3,686.3,3
+suburb:DEE WHY,2025-Q2,608.2,320.9,509.7,699.6,10
+suburb:DEE WHY,2025-Q3,609.3,316.9,500.8,687.9,12
+suburb:DEE WHY,2025-Q4,599.4,310.3,490.6,748.5,5
+suburb:DEE WHY,2026-Q1,521.2,266.0,428.6,607.9,7
+suburb:DEE WHY,2026-Q2,564.0,285.9,485.1,651.6,3
+suburb:DEE WHY,2026-Q3,561.8,281.5,481.2,630.1,9

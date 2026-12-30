@@ -1,0 +1,208 @@
+area_id,level,area,council,lot_band,year,sales,median_price,p25,p75,median_land_m2
+suburb:ALEXANDRIA,suburb,Alexandria,City of Sydney,all,2001,119,455000,385000,535000,146
+suburb:ALEXANDRIA,suburb,Alexandria,City of Sydney,all,2002,102,525000,421250,630125,141
+suburb:ALEXANDRIA,suburb,Alexandria,City of Sydney,all,2003,89,642000,535000,720000,138
+suburb:ALEXANDRIA,suburb,Alexandria,City of Sydney,all,2004,61,585000,470000,735000,139
+suburb:ALEXANDRIA,suburb,Alexandria,City of Sydney,all,2005,78,602500,505000,781250,136
+suburb:ALEXANDRIA,suburb,Alexandria,City of Sydney,all,2006,94,560000,511250,673750,142
+suburb:ALEXANDRIA,suburb,Alexandria,City of Sydney,all,2007,100,682500,574250,870625,145
+suburb:ALEXANDRIA,suburb,Alexandria,City of Sydney,all,2008,87,760000,637500,870000,142
+suburb:ALEXANDRIA,suburb,Alexandria,City of Sydney,all,2009,96,758250,648750,925250,139
+suburb:ALEXANDRIA,suburb,Alexandria,City of Sydney,all,2010,103,820000,712750,969000,145
+suburb:ALEXANDRIA,suburb,Alexandria,City of Sydney,all,2011,76,802250,747500,931250,139
+suburb:ALEXANDRIA,suburb,Alexandria,City of Sydney,all,2012,93,876000,770000,1072000,133
+suburb:ALEXANDRIA,suburb,Alexandria,City of Sydney,all,2013,75,950000,835000,1197500,145
+suburb:ALEXANDRIA,suburb,Alexandria,City of Sydney,all,2014,96,1295000,992500,1601250,139
+suburb:ALEXANDRIA,suburb,Alexandria,City of Sydney,all,2015,70,1500000,1135375,1587500,145
+suburb:ALEXANDRIA,suburb,Alexandria,City of Sydney,all,2016,59,1510000,1272500,1778000,138
+suburb:ALEXANDRIA,suburb,Alexandria,City of Sydney,all,2017,82,1800000,1550000,2127500,137
+suburb:ALEXANDRIA,suburb,Alexandria,City of Sydney,all,2018,77,1470000,1220000,1800000,138
+suburb:ALEXANDRIA,suburb,Alexandria,City of Sydney,all,2019,66,1580000,1306000,1875000,138
+suburb:ALEXANDRIA,suburb,Alexandria,City of Sydney,all,2020,71,1910000,1600500,2162500,152
+suburb:ALEXANDRIA,suburb,Alexandria,City of Sydney,all,2021,78,1965000,1626500,2325000,137
+suburb:ALEXANDRIA,suburb,Alexandria,City of Sydney,all,2022,61,1840000,1600000,2405000,145
+suburb:ALEXANDRIA,suburb,Alexandria,City of Sydney,all,2023,56,2102500,1790000,2490000,145
+suburb:ALEXANDRIA,suburb,Alexandria,City of Sydney,all,2024,70,2165000,1852000,2647500,137
+suburb:ALEXANDRIA,suburb,Alexandria,City of Sydney,all,2025,56,2262500,1896250,2713750,145
+suburb:ALEXANDRIA,suburb,Alexandria,City of Sydney,all,2026,47,2190000,1828500,2627500,133
+suburb:ALEXANDRIA,suburb,Alexandria,City of Sydney,<250,2001,54,469750,391250,534375,142
+suburb:ALEXANDRIA,suburb,Alexandria,City of Sydney,<250,2002,59,525000,419000,617500,138
+suburb:ALEXANDRIA,suburb,Alexandria,City of Sydney,<250,2003,47,640000,527500,707500,138
+suburb:ALEXANDRIA,suburb,Alexandria,City of Sydney,<250,2004,29,600000,500000,800000,139
+suburb:ALEXANDRIA,suburb,Alexandria,City of Sydney,<250,2005,56,625000,505000,791000,135
+suburb:ALEXANDRIA,suburb,Alexandria,City of Sydney,<250,2006,68,585000,518750,676250,138
+suburb:ALEXANDRIA,suburb,Alexandria,City of Sydney,<250,2007,77,685000,605000,860000,145
+suburb:ALEXANDRIA,suburb,Alexandria,City of Sydney,<250,2008,81,769000,640000,880000,142
+suburb:ALEXANDRIA,suburb,Alexandria,City of Sydney,<250,2009,90,745000,641250,891750,138
+suburb:ALEXANDRIA,suburb,Alexandria,City of Sydney,<250,2010,97,815000,712500,960000,138
+suburb:ALEXANDRIA,suburb,Alexandria,City of Sydney,<250,2011,76,802250,747500,931250,139
+suburb:ALEXANDRIA,suburb,Alexandria,City of Sydney,<250,2012,87,856000,770000,1007500,132
+suburb:ALEXANDRIA,suburb,Alexandria,City of Sydney,<250,2013,71,950000,827500,1175500,145
+suburb:ALEXANDRIA,suburb,Alexandria,City of Sydney,<250,2014,93,1290000,970000,1600000,138
+suburb:ALEXANDRIA,suburb,Alexandria,City of Sydney,<250,2015,67,1500000,1127500,1575000,145
+suburb:ALEXANDRIA,suburb,Alexandria,City of Sydney,<250,2016,55,1460000,1262500,1734000,136
+suburb:ALEXANDRIA,suburb,Alexandria,City of Sydney,<250,2017,79,1800000,1542500,2055000,137
+suburb:ALEXANDRIA,suburb,Alexandria,City of Sydney,<250,2018,74,1433000,1216250,1761500,138
+suburb:ALEXANDRIA,suburb,Alexandria,City of Sydney,<250,2019,62,1550500,1300250,1845000,137
+suburb:ALEXANDRIA,suburb,Alexandria,City of Sydney,<250,2020,65,1900000,1585000,2140000,145
+suburb:ALEXANDRIA,suburb,Alexandria,City of Sydney,<250,2021,75,1930000,1576000,2312500,135
+suburb:ALEXANDRIA,suburb,Alexandria,City of Sydney,<250,2022,56,1800000,1591250,2305625,145
+suburb:ALEXANDRIA,suburb,Alexandria,City of Sydney,<250,2023,54,2077500,1780000,2457500,145
+suburb:ALEXANDRIA,suburb,Alexandria,City of Sydney,<250,2024,65,2110000,1830000,2500000,133
+suburb:ALEXANDRIA,suburb,Alexandria,City of Sydney,<250,2025,54,2243000,1888750,2643750,145
+suburb:ALEXANDRIA,suburb,Alexandria,City of Sydney,<250,2026,44,2086000,1805250,2585000,130
+suburb:ALEXANDRIA,suburb,Alexandria,City of Sydney,250-449,2001,6,650000,503500,817500,281
+suburb:ALEXANDRIA,suburb,Alexandria,City of Sydney,250-449,2002,4,,,,
+suburb:ALEXANDRIA,suburb,Alexandria,City of Sydney,250-449,2003,1,,,,
+suburb:ALEXANDRIA,suburb,Alexandria,City of Sydney,250-449,2006,3,,,,
+suburb:ALEXANDRIA,suburb,Alexandria,City of Sydney,250-449,2007,1,,,,
+suburb:ALEXANDRIA,suburb,Alexandria,City of Sydney,250-449,2008,1,,,,
+suburb:ALEXANDRIA,suburb,Alexandria,City of Sydney,250-449,2009,2,,,,
+suburb:ALEXANDRIA,suburb,Alexandria,City of Sydney,250-449,2010,5,1430000,1175000,1640000,293
+suburb:ALEXANDRIA,suburb,Alexandria,City of Sydney,250-449,2012,3,,,,
+suburb:ALEXANDRIA,suburb,Alexandria,City of Sydney,250-449,2013,3,,,,
+suburb:ALEXANDRIA,suburb,Alexandria,City of Sydney,250-449,2014,1,,,,
+suburb:ALEXANDRIA,suburb,Alexandria,City of Sydney,250-449,2015,1,,,,
+suburb:ALEXANDRIA,suburb,Alexandria,City of Sydney,250-449,2016,2,,,,
+suburb:ALEXANDRIA,suburb,Alexandria,City of Sydney,250-449,2017,2,,,,
+suburb:ALEXANDRIA,suburb,Alexandria,City of Sydney,250-449,2018,2,,,,
+suburb:ALEXANDRIA,suburb,Alexandria,City of Sydney,250-449,2019,2,,,,
+suburb:ALEXANDRIA,suburb,Alexandria,City of Sydney,250-449,2020,6,2517500,2243750,2708750,335
+suburb:ALEXANDRIA,suburb,Alexandria,City of Sydney,250-449,2021,1,,,,
+suburb:ALEXANDRIA,suburb,Alexandria,City of Sydney,250-449,2022,3,,,,
+suburb:ALEXANDRIA,suburb,Alexandria,City of Sydney,250-449,2023,2,,,,
+suburb:ALEXANDRIA,suburb,Alexandria,City of Sydney,250-449,2024,4,,,,
+suburb:ALEXANDRIA,suburb,Alexandria,City of Sydney,250-449,2026,2,,,,
+suburb:ALEXANDRIA,suburb,Alexandria,City of Sydney,450-699,2001,1,,,,
+suburb:ALEXANDRIA,suburb,Alexandria,City of Sydney,450-699,2012,1,,,,
+suburb:ALEXANDRIA,suburb,Alexandria,City of Sydney,450-699,2014,1,,,,
+suburb:ALEXANDRIA,suburb,Alexandria,City of Sydney,700-999,2001,1,,,,
+suburb:ALEXANDRIA,suburb,Alexandria,City of Sydney,700-999,2005,1,,,,
+suburb:ALEXANDRIA,suburb,Alexandria,City of Sydney,700-999,2007,1,,,,
+suburb:ALEXANDRIA,suburb,Alexandria,City of Sydney,700-999,2009,1,,,,
+suburb:ALEXANDRIA,suburb,Alexandria,City of Sydney,700-999,2013,1,,,,
+suburb:ALEXANDRIA,suburb,Alexandria,City of Sydney,700-999,2014,1,,,,
+suburb:ALEXANDRIA,suburb,Alexandria,City of Sydney,700-999,2019,1,,,,
+suburb:ALEXANDRIA,suburb,Alexandria,City of Sydney,700-999,2021,1,,,,
+suburb:ALEXANDRIA,suburb,Alexandria,City of Sydney,700-999,2022,2,,,,
+suburb:ALEXANDRIA,suburb,Alexandria,City of Sydney,700-999,2024,1,,,,
+suburb:ALEXANDRIA,suburb,Alexandria,City of Sydney,1000-3999,2003,1,,,,
+suburb:ALEXANDRIA,suburb,Alexandria,City of Sydney,1000-3999,2007,1,,,,
+suburb:ALEXANDRIA,suburb,Alexandria,City of Sydney,1000-3999,2009,1,,,,
+suburb:ALEXANDRIA,suburb,Alexandria,City of Sydney,1000-3999,2016,1,,,,
+suburb:ALEXANDRIA,suburb,Alexandria,City of Sydney,1000-3999,2017,1,,,,
+suburb:ALEXANDRIA,suburb,Alexandria,City of Sydney,1000-3999,2018,1,,,,
+suburb:ALEXANDRIA,suburb,Alexandria,City of Sydney,1000-3999,2025,2,,,,
+suburb:ALEXANDRIA,suburb,Alexandria,City of Sydney,1000-3999,2026,1,,,,
+suburb:ALEXANDRIA,suburb,Alexandria,City of Sydney,4000+,2002,1,,,,
+suburb:ALEXANDRIA,suburb,Alexandria,City of Sydney,4000+,2003,1,,,,
+suburb:ALEXANDRIA,suburb,Alexandria,City of Sydney,4000+,2006,1,,,,
+suburb:ALEXANDRIA,suburb,Alexandria,City of Sydney,4000+,2012,2,,,,
+suburb:ALEXANDRIA,suburb,Alexandria,City of Sydney,4000+,2016,1,,,,
+suburb:ALEXANDRIA,suburb,Alexandria,City of Sydney,4000+,2019,1,,,,
+suburb:ALEXANDRIA,suburb,Alexandria,City of Sydney,4000+,2021,1,,,,
+
+area_id,quarter,index_nominal,index_real,lo95,hi95,pairs
+suburb:ALEXANDRIA,2001-Q1,100.0,100.0,100.0,100.0,10
+suburb:ALEXANDRIA,2001-Q2,101.8,101.0,86.9,115.6,22
+suburb:ALEXANDRIA,2001-Q3,114.7,113.5,99.1,127.5,22
+suburb:ALEXANDRIA,2001-Q4,114.1,111.9,98.7,130.9,16
+suburb:ALEXANDRIA,2002-Q1,123.5,120.0,99.5,143.1,12
+suburb:ALEXANDRIA,2002-Q2,128.8,124.3,112.3,145.8,23
+suburb:ALEXANDRIA,2002-Q3,124.2,119.2,105.2,138.5,23
+suburb:ALEXANDRIA,2002-Q4,133.3,127.2,117.5,153.6,17
+suburb:ALEXANDRIA,2003-Q1,143.4,135.2,126.8,162.1,15
+suburb:ALEXANDRIA,2003-Q2,144.6,136.3,124.0,161.6,20
+suburb:ALEXANDRIA,2003-Q3,161.3,151.7,138.6,184.8,19
+suburb:ALEXANDRIA,2003-Q4,163.9,153.0,142.2,185.2,15
+suburb:ALEXANDRIA,2004-Q1,164.4,151.9,140.4,186.2,3
+suburb:ALEXANDRIA,2004-Q2,150.0,138.2,128.6,166.6,17
+suburb:ALEXANDRIA,2004-Q3,148.8,136.4,128.1,170.1,12
+suburb:ALEXANDRIA,2004-Q4,148.7,135.3,126.1,170.9,16
+suburb:ALEXANDRIA,2005-Q1,143.6,129.9,122.2,163.7,10
+suburb:ALEXANDRIA,2005-Q2,146.1,131.4,125.6,162.3,12
+suburb:ALEXANDRIA,2005-Q3,146.7,130.7,125.2,169.7,13
+suburb:ALEXANDRIA,2005-Q4,148.4,131.7,129.2,167.5,32
+suburb:ALEXANDRIA,2006-Q1,142.4,125.4,121.1,158.2,16
+suburb:ALEXANDRIA,2006-Q2,149.4,129.4,128.4,167.7,37
+suburb:ALEXANDRIA,2006-Q3,154.1,132.3,130.1,176.7,16
+suburb:ALEXANDRIA,2006-Q4,153.7,132.1,133.4,173.9,19
+suburb:ALEXANDRIA,2007-Q1,151.8,130.7,122.3,180.5,9
+suburb:ALEXANDRIA,2007-Q2,159.3,135.7,136.9,181.1,31
+suburb:ALEXANDRIA,2007-Q3,173.2,146.8,148.5,197.3,24
+suburb:ALEXANDRIA,2007-Q4,169.4,142.3,147.4,191.3,19
+suburb:ALEXANDRIA,2008-Q1,193.1,160.0,162.9,226.4,9
+suburb:ALEXANDRIA,2008-Q2,182.2,148.8,155.8,206.1,28
+suburb:ALEXANDRIA,2008-Q3,163.1,131.7,143.4,181.2,27
+suburb:ALEXANDRIA,2008-Q4,173.5,140.4,146.7,197.4,22
+suburb:ALEXANDRIA,2009-Q1,168.8,136.6,146.0,192.1,10
+suburb:ALEXANDRIA,2009-Q2,179.1,144.3,152.6,199.7,24
+suburb:ALEXANDRIA,2009-Q3,190.2,151.6,164.6,214.6,33
+suburb:ALEXANDRIA,2009-Q4,189.6,150.2,162.3,217.5,32
+suburb:ALEXANDRIA,2010-Q1,202.1,158.8,173.9,227.9,20
+suburb:ALEXANDRIA,2010-Q2,207.9,162.7,181.6,235.5,35
+suburb:ALEXANDRIA,2010-Q3,201.6,156.6,171.0,225.7,17
+suburb:ALEXANDRIA,2010-Q4,204.7,158.4,176.9,231.9,22
+suburb:ALEXANDRIA,2011-Q1,202.0,153.8,174.4,227.0,18
+suburb:ALEXANDRIA,2011-Q2,213.1,160.8,186.7,236.8,24
+suburb:ALEXANDRIA,2011-Q3,207.9,155.8,178.5,233.8,19
+suburb:ALEXANDRIA,2011-Q4,213.8,160.3,184.8,238.8,17
+suburb:ALEXANDRIA,2012-Q1,222.1,166.4,193.2,250.3,14
+suburb:ALEXANDRIA,2012-Q2,211.0,157.1,179.6,245.9,21
+suburb:ALEXANDRIA,2012-Q3,201.5,147.5,171.4,230.1,15
+suburb:ALEXANDRIA,2012-Q4,225.8,165.1,193.7,252.2,20
+suburb:ALEXANDRIA,2013-Q1,219.7,160.1,186.8,250.7,13
+suburb:ALEXANDRIA,2013-Q2,230.8,167.4,195.4,262.4,12
+suburb:ALEXANDRIA,2013-Q3,253.6,181.9,220.5,294.9,19
+suburb:ALEXANDRIA,2013-Q4,250.2,178.3,215.1,292.0,18
+suburb:ALEXANDRIA,2014-Q1,274.3,194.3,228.4,318.1,14
+suburb:ALEXANDRIA,2014-Q2,268.1,189.2,231.8,303.2,33
+suburb:ALEXANDRIA,2014-Q3,275.0,193.0,235.6,312.2,18
+suburb:ALEXANDRIA,2014-Q4,279.3,195.6,234.2,314.6,18
+suburb:ALEXANDRIA,2015-Q1,289.0,201.4,246.3,323.7,7
+suburb:ALEXANDRIA,2015-Q2,333.2,230.1,283.6,374.3,18
+suburb:ALEXANDRIA,2015-Q3,336.6,231.8,279.2,397.7,9
+suburb:ALEXANDRIA,2015-Q4,304.9,209.5,261.6,352.6,14
+suburb:ALEXANDRIA,2016-Q1,337.5,232.4,284.3,395.0,9
+suburb:ALEXANDRIA,2016-Q2,346.1,237.0,294.3,392.3,16
+suburb:ALEXANDRIA,2016-Q3,350.7,237.7,301.9,397.1,9
+suburb:ALEXANDRIA,2016-Q4,372.5,251.2,317.1,419.3,17
+suburb:ALEXANDRIA,2017-Q1,395.5,265.7,340.6,444.0,10
+suburb:ALEXANDRIA,2017-Q2,395.3,264.9,342.6,454.0,20
+suburb:ALEXANDRIA,2017-Q3,401.6,267.0,343.3,462.4,18
+suburb:ALEXANDRIA,2017-Q4,379.6,250.7,323.7,430.2,18
+suburb:ALEXANDRIA,2018-Q1,379.6,250.0,327.9,435.8,17
+suburb:ALEXANDRIA,2018-Q2,363.9,238.8,311.1,413.5,19
+suburb:ALEXANDRIA,2018-Q3,380.8,248.5,324.7,433.1,18
+suburb:ALEXANDRIA,2018-Q4,340.4,221.0,292.3,381.4,15
+suburb:ALEXANDRIA,2019-Q1,345.0,224.1,294.2,401.0,10
+suburb:ALEXANDRIA,2019-Q2,353.9,228.5,303.9,407.5,11
+suburb:ALEXANDRIA,2019-Q3,390.7,250.9,337.0,451.0,16
+suburb:ALEXANDRIA,2019-Q4,417.3,266.5,354.5,492.4,11
+suburb:ALEXANDRIA,2020-Q1,426.0,271.4,332.7,495.1,6
+suburb:ALEXANDRIA,2020-Q2,380.3,248.1,313.5,434.9,4
+suburb:ALEXANDRIA,2020-Q3,407.4,261.0,351.7,468.7,9
+suburb:ALEXANDRIA,2020-Q4,428.1,271.4,369.7,482.9,19
+suburb:ALEXANDRIA,2021-Q1,439.3,277.3,381.7,515.8,18
+suburb:ALEXANDRIA,2021-Q2,479.9,300.8,405.2,532.9,11
+suburb:ALEXANDRIA,2021-Q3,491.1,305.7,421.1,571.6,17
+suburb:ALEXANDRIA,2021-Q4,499.1,307.1,426.2,567.3,15
+suburb:ALEXANDRIA,2022-Q1,505.0,305.6,426.5,580.2,12
+suburb:ALEXANDRIA,2022-Q2,482.4,287.1,415.5,555.0,13
+suburb:ALEXANDRIA,2022-Q3,434.5,252.7,360.2,501.6,9
+suburb:ALEXANDRIA,2022-Q4,393.2,224.7,328.5,447.6,9
+suburb:ALEXANDRIA,2023-Q1,517.6,291.7,376.3,658.6,5
+suburb:ALEXANDRIA,2023-Q2,484.1,270.4,401.7,550.1,10
+suburb:ALEXANDRIA,2023-Q3,473.1,260.6,391.6,551.1,10
+suburb:ALEXANDRIA,2023-Q4,517.5,283.9,435.9,606.0,12
+suburb:ALEXANDRIA,2024-Q1,553.7,300.9,468.7,636.0,7
+suburb:ALEXANDRIA,2024-Q2,524.4,282.0,453.0,606.6,11
+suburb:ALEXANDRIA,2024-Q3,500.6,267.9,431.0,573.7,18
+suburb:ALEXANDRIA,2024-Q4,500.5,268.0,427.5,578.9,14
+suburb:ALEXANDRIA,2025-Q1,562.2,298.6,479.0,641.5,9
+suburb:ALEXANDRIA,2025-Q2,516.3,272.4,428.9,607.2,6
+suburb:ALEXANDRIA,2025-Q3,559.5,291.0,474.6,659.4,13
+suburb:ALEXANDRIA,2025-Q4,596.6,308.8,499.4,692.5,9
+suburb:ALEXANDRIA,2026-Q1,534.7,272.9,459.2,615.5,11
+suburb:ALEXANDRIA,2026-Q2,561.9,284.9,476.7,650.9,10
+suburb:ALEXANDRIA,2026-Q3,509.4,255.2,429.1,579.1,7

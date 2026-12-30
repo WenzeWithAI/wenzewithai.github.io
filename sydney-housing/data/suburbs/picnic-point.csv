@@ -1,0 +1,255 @@
+area_id,level,area,council,lot_band,year,sales,median_price,p25,p75,median_land_m2
+suburb:PICNIC POINT,suburb,Picnic Point,Canterbury-Bankstown,all,2001,81,375000,330000,440000,563
+suburb:PICNIC POINT,suburb,Picnic Point,Canterbury-Bankstown,all,2002,82,492000,436250,635000,575
+suburb:PICNIC POINT,suburb,Picnic Point,Canterbury-Bankstown,all,2003,74,550000,497362,630750,569
+suburb:PICNIC POINT,suburb,Picnic Point,Canterbury-Bankstown,all,2004,71,580000,502500,716500,563
+suburb:PICNIC POINT,suburb,Picnic Point,Canterbury-Bankstown,all,2005,83,535000,493750,612500,558
+suburb:PICNIC POINT,suburb,Picnic Point,Canterbury-Bankstown,all,2006,77,510000,472000,570000,555
+suburb:PICNIC POINT,suburb,Picnic Point,Canterbury-Bankstown,all,2007,83,510000,477500,600000,558
+suburb:PICNIC POINT,suburb,Picnic Point,Canterbury-Bankstown,all,2008,58,527000,476250,587500,556
+suburb:PICNIC POINT,suburb,Picnic Point,Canterbury-Bankstown,all,2009,105,555000,500000,660000,556
+suburb:PICNIC POINT,suburb,Picnic Point,Canterbury-Bankstown,all,2010,108,634500,560000,776250,556
+suburb:PICNIC POINT,suburb,Picnic Point,Canterbury-Bankstown,all,2011,81,650000,600000,750000,556
+suburb:PICNIC POINT,suburb,Picnic Point,Canterbury-Bankstown,all,2012,78,680000,618250,839750,559
+suburb:PICNIC POINT,suburb,Picnic Point,Canterbury-Bankstown,all,2013,119,712500,663000,872500,557
+suburb:PICNIC POINT,suburb,Picnic Point,Canterbury-Bankstown,all,2014,103,870000,780000,974500,558
+suburb:PICNIC POINT,suburb,Picnic Point,Canterbury-Bankstown,all,2015,106,983750,886250,1159000,556
+suburb:PICNIC POINT,suburb,Picnic Point,Canterbury-Bankstown,all,2016,99,980000,907500,1155000,556
+suburb:PICNIC POINT,suburb,Picnic Point,Canterbury-Bankstown,all,2017,94,1150000,1054062,1288750,556
+suburb:PICNIC POINT,suburb,Picnic Point,Canterbury-Bankstown,all,2018,73,1080000,930000,1280000,556
+suburb:PICNIC POINT,suburb,Picnic Point,Canterbury-Bankstown,all,2019,84,1008000,920625,1120000,550
+suburb:PICNIC POINT,suburb,Picnic Point,Canterbury-Bankstown,all,2020,91,1090000,951000,1222500,556
+suburb:PICNIC POINT,suburb,Picnic Point,Canterbury-Bankstown,all,2021,138,1352500,1171250,1507500,556
+suburb:PICNIC POINT,suburb,Picnic Point,Canterbury-Bankstown,all,2022,104,1362000,1236250,1627500,556
+suburb:PICNIC POINT,suburb,Picnic Point,Canterbury-Bankstown,all,2023,86,1470500,1292500,1793750,517
+suburb:PICNIC POINT,suburb,Picnic Point,Canterbury-Bankstown,all,2024,108,1575000,1450000,1785000,450
+suburb:PICNIC POINT,suburb,Picnic Point,Canterbury-Bankstown,all,2025,116,1782500,1591250,2181250,520
+suburb:PICNIC POINT,suburb,Picnic Point,Canterbury-Bankstown,all,2026,60,1725000,1562750,1900000,553
+suburb:PICNIC POINT,suburb,Picnic Point,Canterbury-Bankstown,<250,2002,2,,,,
+suburb:PICNIC POINT,suburb,Picnic Point,Canterbury-Bankstown,<250,2004,1,,,,
+suburb:PICNIC POINT,suburb,Picnic Point,Canterbury-Bankstown,<250,2006,9,505000,480000,521000,227
+suburb:PICNIC POINT,suburb,Picnic Point,Canterbury-Bankstown,<250,2007,2,,,,
+suburb:PICNIC POINT,suburb,Picnic Point,Canterbury-Bankstown,<250,2010,2,,,,
+suburb:PICNIC POINT,suburb,Picnic Point,Canterbury-Bankstown,<250,2011,1,,,,
+suburb:PICNIC POINT,suburb,Picnic Point,Canterbury-Bankstown,<250,2013,4,,,,
+suburb:PICNIC POINT,suburb,Picnic Point,Canterbury-Bankstown,<250,2014,1,,,,
+suburb:PICNIC POINT,suburb,Picnic Point,Canterbury-Bankstown,<250,2015,1,,,,
+suburb:PICNIC POINT,suburb,Picnic Point,Canterbury-Bankstown,<250,2016,2,,,,
+suburb:PICNIC POINT,suburb,Picnic Point,Canterbury-Bankstown,<250,2017,3,,,,
+suburb:PICNIC POINT,suburb,Picnic Point,Canterbury-Bankstown,<250,2020,2,,,,
+suburb:PICNIC POINT,suburb,Picnic Point,Canterbury-Bankstown,<250,2022,2,,,,
+suburb:PICNIC POINT,suburb,Picnic Point,Canterbury-Bankstown,<250,2023,2,,,,
+suburb:PICNIC POINT,suburb,Picnic Point,Canterbury-Bankstown,<250,2024,2,,,,
+suburb:PICNIC POINT,suburb,Picnic Point,Canterbury-Bankstown,<250,2026,2,,,,
+suburb:PICNIC POINT,suburb,Picnic Point,Canterbury-Bankstown,250-449,2001,10,311500,262250,328000,282
+suburb:PICNIC POINT,suburb,Picnic Point,Canterbury-Bankstown,250-449,2002,7,417500,370500,455000,304
+suburb:PICNIC POINT,suburb,Picnic Point,Canterbury-Bankstown,250-449,2003,9,558000,485000,570000,348
+suburb:PICNIC POINT,suburb,Picnic Point,Canterbury-Bankstown,250-449,2004,10,602500,475375,642500,356
+suburb:PICNIC POINT,suburb,Picnic Point,Canterbury-Bankstown,250-449,2005,13,540000,503500,610000,323
+suburb:PICNIC POINT,suburb,Picnic Point,Canterbury-Bankstown,250-449,2006,22,485000,470000,515750,288
+suburb:PICNIC POINT,suburb,Picnic Point,Canterbury-Bankstown,250-449,2007,14,486500,461250,553125,307
+suburb:PICNIC POINT,suburb,Picnic Point,Canterbury-Bankstown,250-449,2008,12,497500,476250,533750,289
+suburb:PICNIC POINT,suburb,Picnic Point,Canterbury-Bankstown,250-449,2009,30,572500,500500,758750,344
+suburb:PICNIC POINT,suburb,Picnic Point,Canterbury-Bankstown,250-449,2010,34,625000,549000,783750,321
+suburb:PICNIC POINT,suburb,Picnic Point,Canterbury-Bankstown,250-449,2011,22,613750,595000,685000,301
+suburb:PICNIC POINT,suburb,Picnic Point,Canterbury-Bankstown,250-449,2012,13,665000,616000,832500,342
+suburb:PICNIC POINT,suburb,Picnic Point,Canterbury-Bankstown,250-449,2013,30,690000,636250,709125,315
+suburb:PICNIC POINT,suburb,Picnic Point,Canterbury-Bankstown,250-449,2014,29,780000,715000,870000,319
+suburb:PICNIC POINT,suburb,Picnic Point,Canterbury-Bankstown,250-449,2015,37,900000,865000,955000,293
+suburb:PICNIC POINT,suburb,Picnic Point,Canterbury-Bankstown,250-449,2016,27,940000,888500,1000000,300
+suburb:PICNIC POINT,suburb,Picnic Point,Canterbury-Bankstown,250-449,2017,23,1155000,1035000,1215000,313
+suburb:PICNIC POINT,suburb,Picnic Point,Canterbury-Bankstown,250-449,2018,21,1100000,988000,1152800,308
+suburb:PICNIC POINT,suburb,Picnic Point,Canterbury-Bankstown,250-449,2019,32,1025000,948750,1061250,282
+suburb:PICNIC POINT,suburb,Picnic Point,Canterbury-Bankstown,250-449,2020,32,1055000,951500,1122750,284
+suburb:PICNIC POINT,suburb,Picnic Point,Canterbury-Bankstown,250-449,2021,57,1290000,1135000,1405000,292
+suburb:PICNIC POINT,suburb,Picnic Point,Canterbury-Bankstown,250-449,2022,32,1325000,1197500,1473500,285
+suburb:PICNIC POINT,suburb,Picnic Point,Canterbury-Bankstown,250-449,2023,35,1430000,1250000,1687500,300
+suburb:PICNIC POINT,suburb,Picnic Point,Canterbury-Bankstown,250-449,2024,52,1570500,1407500,1679166,299
+suburb:PICNIC POINT,suburb,Picnic Point,Canterbury-Bankstown,250-449,2025,52,1667500,1505400,1802125,297
+suburb:PICNIC POINT,suburb,Picnic Point,Canterbury-Bankstown,250-449,2026,23,1615000,1552500,1730000,294
+suburb:PICNIC POINT,suburb,Picnic Point,Canterbury-Bankstown,450-699,2001,42,366250,340750,431250,563
+suburb:PICNIC POINT,suburb,Picnic Point,Canterbury-Bankstown,450-699,2002,39,489000,440000,560000,563
+suburb:PICNIC POINT,suburb,Picnic Point,Canterbury-Bankstown,450-699,2003,41,540000,499950,580000,563
+suburb:PICNIC POINT,suburb,Picnic Point,Canterbury-Bankstown,450-699,2004,34,568500,518500,749750,563
+suburb:PICNIC POINT,suburb,Picnic Point,Canterbury-Bankstown,450-699,2005,41,504000,478000,590000,563
+suburb:PICNIC POINT,suburb,Picnic Point,Canterbury-Bankstown,450-699,2006,31,530000,468500,585600,563
+suburb:PICNIC POINT,suburb,Picnic Point,Canterbury-Bankstown,450-699,2007,51,510000,479000,572500,558
+suburb:PICNIC POINT,suburb,Picnic Point,Canterbury-Bankstown,450-699,2008,35,516000,455000,573500,559
+suburb:PICNIC POINT,suburb,Picnic Point,Canterbury-Bankstown,450-699,2009,53,550000,500000,622000,563
+suburb:PICNIC POINT,suburb,Picnic Point,Canterbury-Bankstown,450-699,2010,49,615000,560000,665000,569
+suburb:PICNIC POINT,suburb,Picnic Point,Canterbury-Bankstown,450-699,2011,42,650000,592500,700000,556
+suburb:PICNIC POINT,suburb,Picnic Point,Canterbury-Bankstown,450-699,2012,47,679000,614000,835500,556
+suburb:PICNIC POINT,suburb,Picnic Point,Canterbury-Bankstown,450-699,2013,54,722500,684250,863750,561
+suburb:PICNIC POINT,suburb,Picnic Point,Canterbury-Bankstown,450-699,2014,41,865000,790000,920000,556
+suburb:PICNIC POINT,suburb,Picnic Point,Canterbury-Bankstown,450-699,2015,48,1037000,911250,1112500,562
+suburb:PICNIC POINT,suburb,Picnic Point,Canterbury-Bankstown,450-699,2016,59,980000,897500,1118000,556
+suburb:PICNIC POINT,suburb,Picnic Point,Canterbury-Bankstown,450-699,2017,50,1105000,1051250,1200000,556
+suburb:PICNIC POINT,suburb,Picnic Point,Canterbury-Bankstown,450-699,2018,43,987000,887500,1140000,558
+suburb:PICNIC POINT,suburb,Picnic Point,Canterbury-Bankstown,450-699,2019,36,943250,884500,1063875,556
+suburb:PICNIC POINT,suburb,Picnic Point,Canterbury-Bankstown,450-699,2020,40,1112000,938750,1205000,566
+suburb:PICNIC POINT,suburb,Picnic Point,Canterbury-Bankstown,450-699,2021,58,1350000,1216250,1474500,559
+suburb:PICNIC POINT,suburb,Picnic Point,Canterbury-Bankstown,450-699,2022,52,1350000,1236250,1507500,557
+suburb:PICNIC POINT,suburb,Picnic Point,Canterbury-Bankstown,450-699,2023,32,1440000,1345750,1675000,563
+suburb:PICNIC POINT,suburb,Picnic Point,Canterbury-Bankstown,450-699,2024,40,1553000,1440000,1740000,556
+suburb:PICNIC POINT,suburb,Picnic Point,Canterbury-Bankstown,450-699,2025,42,1797500,1626250,1973750,556
+suburb:PICNIC POINT,suburb,Picnic Point,Canterbury-Bankstown,450-699,2026,27,1790000,1593000,1925000,563
+suburb:PICNIC POINT,suburb,Picnic Point,Canterbury-Bankstown,700-999,2001,8,430000,393750,457625,789
+suburb:PICNIC POINT,suburb,Picnic Point,Canterbury-Bankstown,700-999,2002,11,565000,490000,680500,879
+suburb:PICNIC POINT,suburb,Picnic Point,Canterbury-Bankstown,700-999,2003,7,600000,515000,734000,734
+suburb:PICNIC POINT,suburb,Picnic Point,Canterbury-Bankstown,700-999,2004,10,591500,545000,615000,811
+suburb:PICNIC POINT,suburb,Picnic Point,Canterbury-Bankstown,700-999,2005,4,,,,
+suburb:PICNIC POINT,suburb,Picnic Point,Canterbury-Bankstown,700-999,2006,6,547500,507500,576250,812
+suburb:PICNIC POINT,suburb,Picnic Point,Canterbury-Bankstown,700-999,2007,8,523550,490625,552500,779
+suburb:PICNIC POINT,suburb,Picnic Point,Canterbury-Bankstown,700-999,2008,5,620000,605000,665000,858
+suburb:PICNIC POINT,suburb,Picnic Point,Canterbury-Bankstown,700-999,2009,16,588000,500000,651750,854
+suburb:PICNIC POINT,suburb,Picnic Point,Canterbury-Bankstown,700-999,2010,14,735000,687500,822500,812
+suburb:PICNIC POINT,suburb,Picnic Point,Canterbury-Bankstown,700-999,2011,11,715000,649250,810000,879
+suburb:PICNIC POINT,suburb,Picnic Point,Canterbury-Bankstown,700-999,2012,14,707500,638500,791250,792
+suburb:PICNIC POINT,suburb,Picnic Point,Canterbury-Bankstown,700-999,2013,17,861000,715000,931000,873
+suburb:PICNIC POINT,suburb,Picnic Point,Canterbury-Bankstown,700-999,2014,25,950000,860000,1070000,822
+suburb:PICNIC POINT,suburb,Picnic Point,Canterbury-Bankstown,700-999,2015,13,1180000,1100000,1421000,803
+suburb:PICNIC POINT,suburb,Picnic Point,Canterbury-Bankstown,700-999,2016,5,1200000,1180000,1555000,828
+suburb:PICNIC POINT,suburb,Picnic Point,Canterbury-Bankstown,700-999,2017,11,1602000,1410500,1680000,822
+suburb:PICNIC POINT,suburb,Picnic Point,Canterbury-Bankstown,700-999,2018,6,1412500,1340000,1443750,714
+suburb:PICNIC POINT,suburb,Picnic Point,Canterbury-Bankstown,700-999,2019,7,1110000,1007500,1315000,848
+suburb:PICNIC POINT,suburb,Picnic Point,Canterbury-Bankstown,700-999,2020,12,1257500,1012500,1502500,756
+suburb:PICNIC POINT,suburb,Picnic Point,Canterbury-Bankstown,700-999,2021,14,1732500,1544375,2122500,906
+suburb:PICNIC POINT,suburb,Picnic Point,Canterbury-Bankstown,700-999,2022,14,1992500,1711250,2140000,854
+suburb:PICNIC POINT,suburb,Picnic Point,Canterbury-Bankstown,700-999,2023,8,1750000,1602500,2128750,809
+suburb:PICNIC POINT,suburb,Picnic Point,Canterbury-Bankstown,700-999,2024,11,1891000,1655000,1977500,803
+suburb:PICNIC POINT,suburb,Picnic Point,Canterbury-Bankstown,700-999,2025,13,2237000,1882000,2400000,866
+suburb:PICNIC POINT,suburb,Picnic Point,Canterbury-Bankstown,700-999,2026,6,2200000,1965000,2378750,947
+suburb:PICNIC POINT,suburb,Picnic Point,Canterbury-Bankstown,1000-3999,2001,8,507500,413750,617500,1211
+suburb:PICNIC POINT,suburb,Picnic Point,Canterbury-Bankstown,1000-3999,2002,5,718000,670000,850000,1595
+suburb:PICNIC POINT,suburb,Picnic Point,Canterbury-Bankstown,1000-3999,2003,9,700000,620000,945000,1220
+suburb:PICNIC POINT,suburb,Picnic Point,Canterbury-Bankstown,1000-3999,2004,2,,,,
+suburb:PICNIC POINT,suburb,Picnic Point,Canterbury-Bankstown,1000-3999,2005,5,738000,730000,860000,1147
+suburb:PICNIC POINT,suburb,Picnic Point,Canterbury-Bankstown,1000-3999,2006,7,650000,612500,780000,1246
+suburb:PICNIC POINT,suburb,Picnic Point,Canterbury-Bankstown,1000-3999,2007,8,970000,756750,1331250,1189
+suburb:PICNIC POINT,suburb,Picnic Point,Canterbury-Bankstown,1000-3999,2008,2,,,,
+suburb:PICNIC POINT,suburb,Picnic Point,Canterbury-Bankstown,1000-3999,2009,4,,,,
+suburb:PICNIC POINT,suburb,Picnic Point,Canterbury-Bankstown,1000-3999,2010,7,976500,955000,976500,1239
+suburb:PICNIC POINT,suburb,Picnic Point,Canterbury-Bankstown,1000-3999,2011,5,860000,840000,985000,1159
+suburb:PICNIC POINT,suburb,Picnic Point,Canterbury-Bankstown,1000-3999,2012,4,,,,
+suburb:PICNIC POINT,suburb,Picnic Point,Canterbury-Bankstown,1000-3999,2013,13,1000000,890000,1350000,1221
+suburb:PICNIC POINT,suburb,Picnic Point,Canterbury-Bankstown,1000-3999,2014,7,1330000,1245000,1408000,1104
+suburb:PICNIC POINT,suburb,Picnic Point,Canterbury-Bankstown,1000-3999,2015,7,1425000,1368000,1767500,1528
+suburb:PICNIC POINT,suburb,Picnic Point,Canterbury-Bankstown,1000-3999,2016,6,1655000,1531250,1865000,1086
+suburb:PICNIC POINT,suburb,Picnic Point,Canterbury-Bankstown,1000-3999,2017,7,1785000,1690000,1977500,1104
+suburb:PICNIC POINT,suburb,Picnic Point,Canterbury-Bankstown,1000-3999,2018,3,,,,
+suburb:PICNIC POINT,suburb,Picnic Point,Canterbury-Bankstown,1000-3999,2019,8,1420000,968750,1711250,1119
+suburb:PICNIC POINT,suburb,Picnic Point,Canterbury-Bankstown,1000-3999,2020,5,2100000,1282500,2255000,1821
+suburb:PICNIC POINT,suburb,Picnic Point,Canterbury-Bankstown,1000-3999,2021,9,2085000,1385000,2400000,1197
+suburb:PICNIC POINT,suburb,Picnic Point,Canterbury-Bankstown,1000-3999,2022,3,,,,
+suburb:PICNIC POINT,suburb,Picnic Point,Canterbury-Bankstown,1000-3999,2023,7,2410000,2106000,2590000,1252
+suburb:PICNIC POINT,suburb,Picnic Point,Canterbury-Bankstown,1000-3999,2024,2,,,,
+suburb:PICNIC POINT,suburb,Picnic Point,Canterbury-Bankstown,1000-3999,2025,8,2437500,2245000,2737500,1248
+suburb:PICNIC POINT,suburb,Picnic Point,Canterbury-Bankstown,1000-3999,2026,2,,,,
+suburb:PICNIC POINT,suburb,Picnic Point,Canterbury-Bankstown,4000+,2019,1,,,,
+suburb:PICNIC POINT,suburb,Picnic Point,Canterbury-Bankstown,4000+,2024,1,,,,
+suburb:PICNIC POINT,suburb,Picnic Point,Canterbury-Bankstown,4000+,2025,1,,,,
+
+area_id,quarter,index_nominal,index_real,lo95,hi95,pairs
+suburb:PICNIC POINT,2001-Q1,100.0,100.0,100.0,100.0,11
+suburb:PICNIC POINT,2001-Q2,101.1,100.3,88.9,113.2,10
+suburb:PICNIC POINT,2001-Q3,116.0,114.8,104.4,128.0,15
+suburb:PICNIC POINT,2001-Q4,118.1,115.9,108.0,132.9,8
+suburb:PICNIC POINT,2002-Q1,121.8,118.4,110.0,136.8,13
+suburb:PICNIC POINT,2002-Q2,139.6,134.7,124.8,156.2,14
+suburb:PICNIC POINT,2002-Q3,139.6,134.0,121.2,157.2,9
+suburb:PICNIC POINT,2002-Q4,152.5,145.5,134.8,172.5,8
+suburb:PICNIC POINT,2003-Q1,149.5,140.9,118.5,175.0,6
+suburb:PICNIC POINT,2003-Q2,150.5,141.9,137.2,168.9,11
+suburb:PICNIC POINT,2003-Q3,163.7,154.0,152.0,179.8,18
+suburb:PICNIC POINT,2003-Q4,169.7,158.4,151.4,195.7,6
+suburb:PICNIC POINT,2004-Q1,176.7,163.3,148.3,220.9,6
+suburb:PICNIC POINT,2004-Q2,186.9,172.1,167.1,220.2,11
+suburb:PICNIC POINT,2004-Q3,163.7,150.1,143.4,180.5,12
+suburb:PICNIC POINT,2004-Q4,158.3,143.9,140.6,179.2,8
+suburb:PICNIC POINT,2005-Q1,164.7,149.0,149.6,185.3,9
+suburb:PICNIC POINT,2005-Q2,166.1,149.3,152.2,182.0,13
+suburb:PICNIC POINT,2005-Q3,163.2,145.4,147.1,185.8,10
+suburb:PICNIC POINT,2005-Q4,156.1,138.5,140.3,174.5,10
+suburb:PICNIC POINT,2006-Q1,157.4,138.5,141.2,176.9,7
+suburb:PICNIC POINT,2006-Q2,157.2,136.2,145.5,172.3,13
+suburb:PICNIC POINT,2006-Q3,150.0,128.7,135.0,165.8,11
+suburb:PICNIC POINT,2006-Q4,157.6,135.5,140.3,175.3,20
+suburb:PICNIC POINT,2007-Q1,153.6,132.3,138.5,168.8,11
+suburb:PICNIC POINT,2007-Q2,151.6,129.1,137.8,167.2,12
+suburb:PICNIC POINT,2007-Q3,163.3,138.3,152.8,178.4,21
+suburb:PICNIC POINT,2007-Q4,154.8,130.0,142.9,171.1,11
+suburb:PICNIC POINT,2008-Q1,151.6,125.7,135.9,171.0,11
+suburb:PICNIC POINT,2008-Q2,146.0,119.2,125.1,170.3,6
+suburb:PICNIC POINT,2008-Q3,156.4,126.3,142.2,174.4,15
+suburb:PICNIC POINT,2008-Q4,152.9,123.8,139.6,166.6,12
+suburb:PICNIC POINT,2009-Q1,154.8,125.2,139.1,168.9,22
+suburb:PICNIC POINT,2009-Q2,162.2,130.7,146.8,182.1,17
+suburb:PICNIC POINT,2009-Q3,176.1,140.4,158.6,194.4,15
+suburb:PICNIC POINT,2009-Q4,161.8,128.2,148.3,175.5,15
+suburb:PICNIC POINT,2010-Q1,174.2,136.9,161.1,189.1,19
+suburb:PICNIC POINT,2010-Q2,180.1,141.0,164.4,195.4,16
+suburb:PICNIC POINT,2010-Q3,186.5,144.9,167.7,205.9,14
+suburb:PICNIC POINT,2010-Q4,196.1,151.8,175.8,217.7,6
+suburb:PICNIC POINT,2011-Q1,187.0,142.4,169.2,207.0,15
+suburb:PICNIC POINT,2011-Q2,197.1,148.7,180.3,216.5,19
+suburb:PICNIC POINT,2011-Q3,193.9,145.3,176.3,213.3,14
+suburb:PICNIC POINT,2011-Q4,200.6,150.4,181.4,226.0,9
+suburb:PICNIC POINT,2012-Q1,189.5,142.0,168.6,211.7,11
+suburb:PICNIC POINT,2012-Q2,202.1,150.5,186.2,222.6,12
+suburb:PICNIC POINT,2012-Q3,202.2,148.1,183.6,223.6,17
+suburb:PICNIC POINT,2012-Q4,195.5,143.0,176.2,215.9,8
+suburb:PICNIC POINT,2013-Q1,216.1,157.5,197.2,237.8,20
+suburb:PICNIC POINT,2013-Q2,206.2,149.6,189.4,224.6,26
+suburb:PICNIC POINT,2013-Q3,201.5,144.5,184.3,218.1,19
+suburb:PICNIC POINT,2013-Q4,213.9,152.5,192.3,232.3,21
+suburb:PICNIC POINT,2014-Q1,221.8,157.1,205.3,243.0,15
+suburb:PICNIC POINT,2014-Q2,247.0,174.3,225.4,271.7,20
+suburb:PICNIC POINT,2014-Q3,246.4,172.9,224.6,270.6,13
+suburb:PICNIC POINT,2014-Q4,243.6,170.6,224.8,266.5,19
+suburb:PICNIC POINT,2015-Q1,259.0,180.5,235.2,284.8,19
+suburb:PICNIC POINT,2015-Q2,293.5,202.7,266.6,320.6,19
+suburb:PICNIC POINT,2015-Q3,283.8,195.4,258.9,309.7,10
+suburb:PICNIC POINT,2015-Q4,302.9,208.1,275.3,342.1,16
+suburb:PICNIC POINT,2016-Q1,292.4,201.3,259.8,331.2,13
+suburb:PICNIC POINT,2016-Q2,293.6,201.1,266.3,324.9,15
+suburb:PICNIC POINT,2016-Q3,306.7,207.9,267.2,351.1,12
+suburb:PICNIC POINT,2016-Q4,313.6,211.5,290.7,340.8,13
+suburb:PICNIC POINT,2017-Q1,331.7,222.9,304.2,375.8,17
+suburb:PICNIC POINT,2017-Q2,377.5,253.0,340.6,425.2,6
+suburb:PICNIC POINT,2017-Q3,321.1,213.5,290.6,353.1,17
+suburb:PICNIC POINT,2017-Q4,303.4,200.4,273.5,333.1,12
+suburb:PICNIC POINT,2018-Q1,328.1,216.1,299.5,360.3,9
+suburb:PICNIC POINT,2018-Q2,333.1,218.5,297.7,370.1,14
+suburb:PICNIC POINT,2018-Q3,348.1,227.1,298.8,397.7,2
+suburb:PICNIC POINT,2018-Q4,265.7,172.5,242.4,295.1,11
+suburb:PICNIC POINT,2019-Q1,284.5,184.9,256.4,314.4,8
+suburb:PICNIC POINT,2019-Q2,278.4,179.7,255.1,309.0,17
+suburb:PICNIC POINT,2019-Q3,290.1,186.3,261.2,313.1,12
+suburb:PICNIC POINT,2019-Q4,305.2,194.9,277.3,338.8,10
+suburb:PICNIC POINT,2020-Q1,309.3,197.1,274.3,342.0,10
+suburb:PICNIC POINT,2020-Q2,301.9,197.0,271.3,338.5,11
+suburb:PICNIC POINT,2020-Q3,311.1,199.3,284.4,336.9,15
+suburb:PICNIC POINT,2020-Q4,325.8,206.5,299.7,358.0,16
+suburb:PICNIC POINT,2021-Q1,363.8,229.6,326.5,398.7,18
+suburb:PICNIC POINT,2021-Q2,379.6,238.0,344.4,415.9,17
+suburb:PICNIC POINT,2021-Q3,412.6,256.8,381.9,453.7,15
+suburb:PICNIC POINT,2021-Q4,395.1,243.1,364.2,426.6,20
+suburb:PICNIC POINT,2022-Q1,408.7,247.3,368.6,446.8,18
+suburb:PICNIC POINT,2022-Q2,413.3,246.0,378.6,453.8,12
+suburb:PICNIC POINT,2022-Q3,373.0,217.0,344.5,403.3,14
+suburb:PICNIC POINT,2022-Q4,359.8,205.6,310.2,412.7,11
+suburb:PICNIC POINT,2023-Q1,392.5,221.2,335.5,442.1,5
+suburb:PICNIC POINT,2023-Q2,404.0,225.7,357.2,486.2,7
+suburb:PICNIC POINT,2023-Q3,413.0,227.5,370.6,456.5,15
+suburb:PICNIC POINT,2023-Q4,403.1,221.1,362.6,446.2,11
+suburb:PICNIC POINT,2024-Q1,444.3,241.5,387.3,532.7,8
+suburb:PICNIC POINT,2024-Q2,432.7,232.7,398.7,479.1,15
+suburb:PICNIC POINT,2024-Q3,453.5,242.7,412.7,507.1,16
+suburb:PICNIC POINT,2024-Q4,452.4,242.3,406.5,504.8,8
+suburb:PICNIC POINT,2025-Q1,452.3,240.2,411.1,503.2,6
+suburb:PICNIC POINT,2025-Q2,472.3,249.2,433.7,517.9,17
+suburb:PICNIC POINT,2025-Q3,479.0,249.1,427.1,531.6,9
+suburb:PICNIC POINT,2025-Q4,467.5,242.0,428.7,509.6,15
+suburb:PICNIC POINT,2026-Q1,478.6,244.3,445.1,520.5,14
+suburb:PICNIC POINT,2026-Q2,535.1,271.3,483.4,623.0,6
+suburb:PICNIC POINT,2026-Q3,429.8,215.3,391.0,478.1,5

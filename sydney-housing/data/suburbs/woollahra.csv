@@ -1,0 +1,258 @@
+area_id,level,area,council,lot_band,year,sales,median_price,p25,p75,median_land_m2
+suburb:WOOLLAHRA,suburb,Woollahra,Woollahra / Waverley,all,2001,146,992500,741250,1648750,204
+suburb:WOOLLAHRA,suburb,Woollahra,Woollahra / Waverley,all,2002,139,1375000,890000,1985000,190
+suburb:WOOLLAHRA,suburb,Woollahra,Woollahra / Waverley,all,2003,112,1430000,970750,2376250,202
+suburb:WOOLLAHRA,suburb,Woollahra,Woollahra / Waverley,all,2004,92,1560000,1038750,2570000,204
+suburb:WOOLLAHRA,suburb,Woollahra,Woollahra / Waverley,all,2005,87,1510000,967500,2350000,199
+suburb:WOOLLAHRA,suburb,Woollahra,Woollahra / Waverley,all,2006,108,1600000,987500,2555000,191
+suburb:WOOLLAHRA,suburb,Woollahra,Woollahra / Waverley,all,2007,128,1875000,1278250,3187500,202
+suburb:WOOLLAHRA,suburb,Woollahra,Woollahra / Waverley,all,2008,73,1900000,1285000,2900000,204
+suburb:WOOLLAHRA,suburb,Woollahra,Woollahra / Waverley,all,2009,86,1880000,1285500,2787500,193
+suburb:WOOLLAHRA,suburb,Woollahra,Woollahra / Waverley,all,2010,105,2015000,1315000,3000000,164
+suburb:WOOLLAHRA,suburb,Woollahra,Woollahra / Waverley,all,2011,79,1900000,1290000,2877500,204
+suburb:WOOLLAHRA,suburb,Woollahra,Woollahra / Waverley,all,2012,92,1935000,1325000,2962500,202
+suburb:WOOLLAHRA,suburb,Woollahra,Woollahra / Waverley,all,2013,113,2010000,1420000,2920000,202
+suburb:WOOLLAHRA,suburb,Woollahra,Woollahra / Waverley,all,2014,129,2000000,1580000,2850000,190
+suburb:WOOLLAHRA,suburb,Woollahra,Woollahra / Waverley,all,2015,145,2575000,1950000,3700000,204
+suburb:WOOLLAHRA,suburb,Woollahra,Woollahra / Waverley,all,2016,91,3250000,2175000,4000000,215
+suburb:WOOLLAHRA,suburb,Woollahra,Woollahra / Waverley,all,2017,91,3250000,2300000,4750000,202
+suburb:WOOLLAHRA,suburb,Woollahra,Woollahra / Waverley,all,2018,71,3380000,2612500,4550000,217
+suburb:WOOLLAHRA,suburb,Woollahra,Woollahra / Waverley,all,2019,98,2857500,2150000,3900000,192
+suburb:WOOLLAHRA,suburb,Woollahra,Woollahra / Waverley,all,2020,92,3440000,2484375,5010000,196
+suburb:WOOLLAHRA,suburb,Woollahra,Woollahra / Waverley,all,2021,117,4400000,3100000,6625000,204
+suburb:WOOLLAHRA,suburb,Woollahra,Woollahra / Waverley,all,2022,75,5050000,3200000,7482500,221
+suburb:WOOLLAHRA,suburb,Woollahra,Woollahra / Waverley,all,2023,99,5250000,3825000,7682500,207
+suburb:WOOLLAHRA,suburb,Woollahra,Woollahra / Waverley,all,2024,88,4387500,3160000,8237500,193
+suburb:WOOLLAHRA,suburb,Woollahra,Woollahra / Waverley,all,2025,85,5250000,3800000,8000000,196
+suburb:WOOLLAHRA,suburb,Woollahra,Woollahra / Waverley,all,2026,50,4392500,3212500,6340000,164
+suburb:WOOLLAHRA,suburb,Woollahra,Woollahra / Waverley,<250,2001,77,810000,706500,1115000,177
+suburb:WOOLLAHRA,suburb,Woollahra,Woollahra / Waverley,<250,2002,70,980000,807000,1327500,159
+suburb:WOOLLAHRA,suburb,Woollahra,Woollahra / Waverley,<250,2003,53,1100000,865000,1617000,170
+suburb:WOOLLAHRA,suburb,Woollahra,Woollahra / Waverley,<250,2004,44,1182500,936875,1628000,152
+suburb:WOOLLAHRA,suburb,Woollahra,Woollahra / Waverley,<250,2005,53,1055000,855000,1625000,177
+suburb:WOOLLAHRA,suburb,Woollahra,Woollahra / Waverley,<250,2006,72,1242500,862500,1783750,162
+suburb:WOOLLAHRA,suburb,Woollahra,Woollahra / Waverley,<250,2007,75,1325000,964000,1875000,158
+suburb:WOOLLAHRA,suburb,Woollahra,Woollahra / Waverley,<250,2008,45,1525000,1150000,2100000,164
+suburb:WOOLLAHRA,suburb,Woollahra,Woollahra / Waverley,<250,2009,60,1500000,1200000,2217500,168
+suburb:WOOLLAHRA,suburb,Woollahra,Woollahra / Waverley,<250,2010,74,1675000,1170000,2225000,145
+suburb:WOOLLAHRA,suburb,Woollahra,Woollahra / Waverley,<250,2011,52,1489500,1173750,2081250,177
+suburb:WOOLLAHRA,suburb,Woollahra,Woollahra / Waverley,<250,2012,57,1450000,1130000,1950000,170
+suburb:WOOLLAHRA,suburb,Woollahra,Woollahra / Waverley,<250,2013,77,1760000,1330500,2230000,171
+suburb:WOOLLAHRA,suburb,Woollahra,Woollahra / Waverley,<250,2014,91,1750000,1455000,2310000,158
+suburb:WOOLLAHRA,suburb,Woollahra,Woollahra / Waverley,<250,2015,84,2056000,1688750,2447500,153
+suburb:WOOLLAHRA,suburb,Woollahra,Woollahra / Waverley,<250,2016,60,2550000,1998750,3526750,177
+suburb:WOOLLAHRA,suburb,Woollahra,Woollahra / Waverley,<250,2017,57,2500000,2100000,3250000,152
+suburb:WOOLLAHRA,suburb,Woollahra,Woollahra / Waverley,<250,2018,41,2750000,2055000,3380000,172
+suburb:WOOLLAHRA,suburb,Woollahra,Woollahra / Waverley,<250,2019,61,2475000,2100000,3200000,158
+suburb:WOOLLAHRA,suburb,Woollahra,Woollahra / Waverley,<250,2020,62,2790000,2210000,3575000,171
+suburb:WOOLLAHRA,suburb,Woollahra,Woollahra / Waverley,<250,2021,74,3500000,2791000,4407500,158
+suburb:WOOLLAHRA,suburb,Woollahra,Woollahra / Waverley,<250,2022,42,3322500,2650000,5087500,164
+suburb:WOOLLAHRA,suburb,Woollahra,Woollahra / Waverley,<250,2023,57,4037000,3050000,5250000,177
+suburb:WOOLLAHRA,suburb,Woollahra,Woollahra / Waverley,<250,2024,62,3750000,2729750,4760000,166
+suburb:WOOLLAHRA,suburb,Woollahra,Woollahra / Waverley,<250,2025,58,4242500,3362500,5950000,171
+suburb:WOOLLAHRA,suburb,Woollahra,Woollahra / Waverley,<250,2026,36,3785000,2848750,4905000,153
+suburb:WOOLLAHRA,suburb,Woollahra,Woollahra / Waverley,250-449,2001,28,1735000,1325625,1952500,296
+suburb:WOOLLAHRA,suburb,Woollahra,Woollahra / Waverley,250-449,2002,13,2550000,1582000,2750000,297
+suburb:WOOLLAHRA,suburb,Woollahra,Woollahra / Waverley,250-449,2003,14,2272500,1625000,2875000,280
+suburb:WOOLLAHRA,suburb,Woollahra,Woollahra / Waverley,250-449,2004,9,1970000,1720000,2850000,299
+suburb:WOOLLAHRA,suburb,Woollahra,Woollahra / Waverley,250-449,2005,12,2300000,1860000,3087500,297
+suburb:WOOLLAHRA,suburb,Woollahra,Woollahra / Waverley,250-449,2006,20,2530000,1600000,3195000,342
+suburb:WOOLLAHRA,suburb,Woollahra,Woollahra / Waverley,250-449,2007,27,2700000,1787500,3712500,299
+suburb:WOOLLAHRA,suburb,Woollahra,Woollahra / Waverley,250-449,2008,16,3000000,2087138,3865000,293
+suburb:WOOLLAHRA,suburb,Woollahra,Woollahra / Waverley,250-449,2009,14,2565000,1945000,3105000,315
+suburb:WOOLLAHRA,suburb,Woollahra,Woollahra / Waverley,250-449,2010,16,2737500,2346250,3457500,329
+suburb:WOOLLAHRA,suburb,Woollahra,Woollahra / Waverley,250-449,2011,16,2375000,1750000,3787500,306
+suburb:WOOLLAHRA,suburb,Woollahra,Woollahra / Waverley,250-449,2012,15,2800000,2200000,3805000,303
+suburb:WOOLLAHRA,suburb,Woollahra,Woollahra / Waverley,250-449,2013,20,2850000,2100000,3825000,331
+suburb:WOOLLAHRA,suburb,Woollahra,Woollahra / Waverley,250-449,2014,23,2800000,2300000,3475000,284
+suburb:WOOLLAHRA,suburb,Woollahra,Woollahra / Waverley,250-449,2015,35,3325000,2717500,3800000,329
+suburb:WOOLLAHRA,suburb,Woollahra,Woollahra / Waverley,250-449,2016,13,3700000,2975000,4000000,273
+suburb:WOOLLAHRA,suburb,Woollahra,Woollahra / Waverley,250-449,2017,20,3912500,3650000,5162500,289
+suburb:WOOLLAHRA,suburb,Woollahra,Woollahra / Waverley,250-449,2018,14,3625000,2897500,4268750,300
+suburb:WOOLLAHRA,suburb,Woollahra,Woollahra / Waverley,250-449,2019,25,3210000,2835000,4325000,335
+suburb:WOOLLAHRA,suburb,Woollahra,Woollahra / Waverley,250-449,2020,14,4833000,4075000,6075000,329
+suburb:WOOLLAHRA,suburb,Woollahra,Woollahra / Waverley,250-449,2021,25,6625000,4822000,8300000,310
+suburb:WOOLLAHRA,suburb,Woollahra,Woollahra / Waverley,250-449,2022,19,6250000,4425000,7732500,310
+suburb:WOOLLAHRA,suburb,Woollahra,Woollahra / Waverley,250-449,2023,24,6975000,5237500,8350000,338
+suburb:WOOLLAHRA,suburb,Woollahra,Woollahra / Waverley,250-449,2024,12,7825000,5795000,11143750,348
+suburb:WOOLLAHRA,suburb,Woollahra,Woollahra / Waverley,250-449,2025,13,7000000,4600000,12100000,299
+suburb:WOOLLAHRA,suburb,Woollahra,Woollahra / Waverley,250-449,2026,10,6435000,4925000,7126250,300
+suburb:WOOLLAHRA,suburb,Woollahra,Woollahra / Waverley,450-699,2001,7,1920000,1757500,2510000,518
+suburb:WOOLLAHRA,suburb,Woollahra,Woollahra / Waverley,450-699,2002,11,2350000,1815000,3065000,596
+suburb:WOOLLAHRA,suburb,Woollahra,Woollahra / Waverley,450-699,2003,5,3100000,1980000,3205000,482
+suburb:WOOLLAHRA,suburb,Woollahra,Woollahra / Waverley,450-699,2004,8,3200000,1883750,3900000,547
+suburb:WOOLLAHRA,suburb,Woollahra,Woollahra / Waverley,450-699,2005,9,2840000,2350000,4460000,584
+suburb:WOOLLAHRA,suburb,Woollahra,Woollahra / Waverley,450-699,2006,6,3380000,2940000,3827500,556
+suburb:WOOLLAHRA,suburb,Woollahra,Woollahra / Waverley,450-699,2007,15,4225000,3225000,5191500,533
+suburb:WOOLLAHRA,suburb,Woollahra,Woollahra / Waverley,450-699,2008,9,4125000,2800000,4250000,601
+suburb:WOOLLAHRA,suburb,Woollahra,Woollahra / Waverley,450-699,2009,8,4525000,2725000,4925000,554
+suburb:WOOLLAHRA,suburb,Woollahra,Woollahra / Waverley,450-699,2010,10,3625500,3050000,4681250,563
+suburb:WOOLLAHRA,suburb,Woollahra,Woollahra / Waverley,450-699,2011,6,5550000,5368750,6350000,534
+suburb:WOOLLAHRA,suburb,Woollahra,Woollahra / Waverley,450-699,2012,10,3722500,2666250,4600000,500
+suburb:WOOLLAHRA,suburb,Woollahra,Woollahra / Waverley,450-699,2013,9,3700000,3115000,4750000,544
+suburb:WOOLLAHRA,suburb,Woollahra,Woollahra / Waverley,450-699,2014,11,4460000,3450000,5012500,594
+suburb:WOOLLAHRA,suburb,Woollahra,Woollahra / Waverley,450-699,2015,17,5550000,4520000,6500000,550
+suburb:WOOLLAHRA,suburb,Woollahra,Woollahra / Waverley,450-699,2016,12,5112500,3943750,6475000,549
+suburb:WOOLLAHRA,suburb,Woollahra,Woollahra / Waverley,450-699,2017,5,5275000,4950000,5500000,563
+suburb:WOOLLAHRA,suburb,Woollahra,Woollahra / Waverley,450-699,2018,9,7800000,4600000,10350000,531
+suburb:WOOLLAHRA,suburb,Woollahra,Woollahra / Waverley,450-699,2019,9,5700000,5150000,6500000,525
+suburb:WOOLLAHRA,suburb,Woollahra,Woollahra / Waverley,450-699,2020,8,5525000,4950000,6225000,534
+suburb:WOOLLAHRA,suburb,Woollahra,Woollahra / Waverley,450-699,2021,11,8800000,7025000,10875000,487
+suburb:WOOLLAHRA,suburb,Woollahra,Woollahra / Waverley,450-699,2022,9,9150000,7125000,14500000,518
+suburb:WOOLLAHRA,suburb,Woollahra,Woollahra / Waverley,450-699,2023,9,7300000,6790000,9875000,594
+suburb:WOOLLAHRA,suburb,Woollahra,Woollahra / Waverley,450-699,2024,5,10400000,8350000,12600000,582
+suburb:WOOLLAHRA,suburb,Woollahra,Woollahra / Waverley,450-699,2025,8,13075000,10375000,14562500,613
+suburb:WOOLLAHRA,suburb,Woollahra,Woollahra / Waverley,450-699,2026,3,,,,
+suburb:WOOLLAHRA,suburb,Woollahra,Woollahra / Waverley,700-999,2001,2,,,,
+suburb:WOOLLAHRA,suburb,Woollahra,Woollahra / Waverley,700-999,2002,3,,,,
+suburb:WOOLLAHRA,suburb,Woollahra,Woollahra / Waverley,700-999,2003,5,3500000,3175000,3500000,735
+suburb:WOOLLAHRA,suburb,Woollahra,Woollahra / Waverley,700-999,2004,2,,,,
+suburb:WOOLLAHRA,suburb,Woollahra,Woollahra / Waverley,700-999,2005,2,,,,
+suburb:WOOLLAHRA,suburb,Woollahra,Woollahra / Waverley,700-999,2006,7,6060000,4875000,6450014,778
+suburb:WOOLLAHRA,suburb,Woollahra,Woollahra / Waverley,700-999,2007,8,4725000,3862500,6375000,812
+suburb:WOOLLAHRA,suburb,Woollahra,Woollahra / Waverley,700-999,2008,2,,,,
+suburb:WOOLLAHRA,suburb,Woollahra,Woollahra / Waverley,700-999,2009,3,,,,
+suburb:WOOLLAHRA,suburb,Woollahra,Woollahra / Waverley,700-999,2010,5,7450000,4810000,8300000,764
+suburb:WOOLLAHRA,suburb,Woollahra,Woollahra / Waverley,700-999,2011,3,,,,
+suburb:WOOLLAHRA,suburb,Woollahra,Woollahra / Waverley,700-999,2012,5,4200000,3142500,4200000,764
+suburb:WOOLLAHRA,suburb,Woollahra,Woollahra / Waverley,700-999,2013,5,5868000,4600000,7130000,765
+suburb:WOOLLAHRA,suburb,Woollahra,Woollahra / Waverley,700-999,2014,1,,,,
+suburb:WOOLLAHRA,suburb,Woollahra,Woollahra / Waverley,700-999,2015,7,5700000,5200000,6300000,898
+suburb:WOOLLAHRA,suburb,Woollahra,Woollahra / Waverley,700-999,2016,3,,,,
+suburb:WOOLLAHRA,suburb,Woollahra,Woollahra / Waverley,700-999,2017,7,7075000,6710000,8575000,822
+suburb:WOOLLAHRA,suburb,Woollahra,Woollahra / Waverley,700-999,2018,5,6600000,6550000,6925000,859
+suburb:WOOLLAHRA,suburb,Woollahra,Woollahra / Waverley,700-999,2019,3,,,,
+suburb:WOOLLAHRA,suburb,Woollahra,Woollahra / Waverley,700-999,2020,5,9005000,7500000,9900000,765
+suburb:WOOLLAHRA,suburb,Woollahra,Woollahra / Waverley,700-999,2021,5,15000000,13300000,22000000,854
+suburb:WOOLLAHRA,suburb,Woollahra,Woollahra / Waverley,700-999,2022,3,,,,
+suburb:WOOLLAHRA,suburb,Woollahra,Woollahra / Waverley,700-999,2023,6,15875000,13000000,17437500,784
+suburb:WOOLLAHRA,suburb,Woollahra,Woollahra / Waverley,700-999,2024,9,15000000,9205000,16100000,759
+suburb:WOOLLAHRA,suburb,Woollahra,Woollahra / Waverley,700-999,2025,3,,,,
+suburb:WOOLLAHRA,suburb,Woollahra,Woollahra / Waverley,1000-3999,2001,1,,,,
+suburb:WOOLLAHRA,suburb,Woollahra,Woollahra / Waverley,1000-3999,2003,4,,,,
+suburb:WOOLLAHRA,suburb,Woollahra,Woollahra / Waverley,1000-3999,2004,3,,,,
+suburb:WOOLLAHRA,suburb,Woollahra,Woollahra / Waverley,1000-3999,2005,2,,,,
+suburb:WOOLLAHRA,suburb,Woollahra,Woollahra / Waverley,1000-3999,2006,1,,,,
+suburb:WOOLLAHRA,suburb,Woollahra,Woollahra / Waverley,1000-3999,2007,2,,,,
+suburb:WOOLLAHRA,suburb,Woollahra,Woollahra / Waverley,1000-3999,2008,1,,,,
+suburb:WOOLLAHRA,suburb,Woollahra,Woollahra / Waverley,1000-3999,2009,1,,,,
+suburb:WOOLLAHRA,suburb,Woollahra,Woollahra / Waverley,1000-3999,2011,2,,,,
+suburb:WOOLLAHRA,suburb,Woollahra,Woollahra / Waverley,1000-3999,2012,5,5000000,4600000,6300000,1304
+suburb:WOOLLAHRA,suburb,Woollahra,Woollahra / Waverley,1000-3999,2013,2,,,,
+suburb:WOOLLAHRA,suburb,Woollahra,Woollahra / Waverley,1000-3999,2014,3,,,,
+suburb:WOOLLAHRA,suburb,Woollahra,Woollahra / Waverley,1000-3999,2015,2,,,,
+suburb:WOOLLAHRA,suburb,Woollahra,Woollahra / Waverley,1000-3999,2016,3,,,,
+suburb:WOOLLAHRA,suburb,Woollahra,Woollahra / Waverley,1000-3999,2017,2,,,,
+suburb:WOOLLAHRA,suburb,Woollahra,Woollahra / Waverley,1000-3999,2018,2,,,,
+suburb:WOOLLAHRA,suburb,Woollahra,Woollahra / Waverley,1000-3999,2020,3,,,,
+suburb:WOOLLAHRA,suburb,Woollahra,Woollahra / Waverley,1000-3999,2021,2,,,,
+suburb:WOOLLAHRA,suburb,Woollahra,Woollahra / Waverley,1000-3999,2022,2,,,,
+suburb:WOOLLAHRA,suburb,Woollahra,Woollahra / Waverley,1000-3999,2023,2,,,,
+suburb:WOOLLAHRA,suburb,Woollahra,Woollahra / Waverley,1000-3999,2025,3,,,,
+suburb:WOOLLAHRA,suburb,Woollahra,Woollahra / Waverley,1000-3999,2026,1,,,,
+suburb:WOOLLAHRA,suburb,Woollahra,Woollahra / Waverley,4000+,2004,1,,,,
+
+area_id,quarter,index_nominal,index_real,lo95,hi95,pairs
+suburb:WOOLLAHRA,2001-Q1,100.0,100.0,100.0,100.0,17
+suburb:WOOLLAHRA,2001-Q2,100.0,99.2,88.9,109.4,25
+suburb:WOOLLAHRA,2001-Q3,119.9,118.7,109.4,130.6,29
+suburb:WOOLLAHRA,2001-Q4,104.5,102.5,95.7,114.3,29
+suburb:WOOLLAHRA,2002-Q1,121.5,118.1,110.3,132.7,19
+suburb:WOOLLAHRA,2002-Q2,128.3,123.9,116.1,139.0,28
+suburb:WOOLLAHRA,2002-Q3,123.4,118.4,112.4,133.4,24
+suburb:WOOLLAHRA,2002-Q4,138.2,131.8,126.1,150.2,23
+suburb:WOOLLAHRA,2003-Q1,124.9,117.7,112.4,137.4,18
+suburb:WOOLLAHRA,2003-Q2,132.6,124.9,117.5,143.4,26
+suburb:WOOLLAHRA,2003-Q3,145.1,136.5,132.3,159.8,29
+suburb:WOOLLAHRA,2003-Q4,152.3,142.1,136.3,172.9,16
+suburb:WOOLLAHRA,2004-Q1,143.9,133.0,125.6,160.3,18
+suburb:WOOLLAHRA,2004-Q2,143.1,131.8,128.2,160.5,21
+suburb:WOOLLAHRA,2004-Q3,139.0,127.4,124.7,153.2,16
+suburb:WOOLLAHRA,2004-Q4,155.5,141.4,140.7,167.6,24
+suburb:WOOLLAHRA,2005-Q1,134.7,121.8,117.5,155.1,6
+suburb:WOOLLAHRA,2005-Q2,146.0,131.3,131.6,160.9,21
+suburb:WOOLLAHRA,2005-Q3,143.1,127.4,125.3,158.8,15
+suburb:WOOLLAHRA,2005-Q4,151.5,134.4,133.5,173.1,23
+suburb:WOOLLAHRA,2006-Q1,148.1,130.4,134.0,162.5,21
+suburb:WOOLLAHRA,2006-Q2,154.3,133.6,142.0,168.4,24
+suburb:WOOLLAHRA,2006-Q3,157.2,134.9,140.6,177.7,24
+suburb:WOOLLAHRA,2006-Q4,162.4,139.6,147.6,179.6,33
+suburb:WOOLLAHRA,2007-Q1,176.8,152.2,159.5,194.2,20
+suburb:WOOLLAHRA,2007-Q2,176.1,150.0,161.3,190.7,40
+suburb:WOOLLAHRA,2007-Q3,191.3,162.1,171.6,204.9,34
+suburb:WOOLLAHRA,2007-Q4,192.0,161.3,174.8,209.6,41
+suburb:WOOLLAHRA,2008-Q1,184.6,153.0,166.4,201.3,18
+suburb:WOOLLAHRA,2008-Q2,186.2,152.0,165.9,209.4,17
+suburb:WOOLLAHRA,2008-Q3,181.7,146.7,165.1,203.7,20
+suburb:WOOLLAHRA,2008-Q4,168.3,136.2,146.1,189.5,12
+suburb:WOOLLAHRA,2009-Q1,160.7,130.0,141.3,179.0,8
+suburb:WOOLLAHRA,2009-Q2,174.1,140.3,152.8,191.8,22
+suburb:WOOLLAHRA,2009-Q3,188.2,150.0,171.4,201.1,32
+suburb:WOOLLAHRA,2009-Q4,176.2,139.5,156.3,194.1,29
+suburb:WOOLLAHRA,2010-Q1,205.6,161.6,188.2,222.8,30
+suburb:WOOLLAHRA,2010-Q2,203.0,159.0,184.1,221.4,33
+suburb:WOOLLAHRA,2010-Q3,200.1,155.4,181.1,220.7,22
+suburb:WOOLLAHRA,2010-Q4,196.9,152.4,174.5,217.0,26
+suburb:WOOLLAHRA,2011-Q1,210.7,160.5,189.8,230.1,16
+suburb:WOOLLAHRA,2011-Q2,202.6,152.9,177.6,228.8,21
+suburb:WOOLLAHRA,2011-Q3,184.1,138.0,165.1,206.0,15
+suburb:WOOLLAHRA,2011-Q4,187.6,140.7,165.5,211.1,14
+suburb:WOOLLAHRA,2012-Q1,168.5,126.2,150.2,185.9,16
+suburb:WOOLLAHRA,2012-Q2,186.5,138.9,170.6,202.6,28
+suburb:WOOLLAHRA,2012-Q3,181.0,132.6,163.2,199.0,17
+suburb:WOOLLAHRA,2012-Q4,185.5,135.7,168.1,205.2,29
+suburb:WOOLLAHRA,2013-Q1,175.9,128.2,157.4,191.6,19
+suburb:WOOLLAHRA,2013-Q2,198.6,144.1,181.0,215.6,29
+suburb:WOOLLAHRA,2013-Q3,189.5,135.9,173.0,204.6,36
+suburb:WOOLLAHRA,2013-Q4,210.5,150.0,192.1,228.1,27
+suburb:WOOLLAHRA,2014-Q1,209.3,148.3,187.3,231.2,26
+suburb:WOOLLAHRA,2014-Q2,217.1,153.2,198.1,236.5,32
+suburb:WOOLLAHRA,2014-Q3,219.1,153.8,201.0,236.4,31
+suburb:WOOLLAHRA,2014-Q4,222.6,155.9,199.3,239.2,38
+suburb:WOOLLAHRA,2015-Q1,225.0,156.8,202.7,248.6,24
+suburb:WOOLLAHRA,2015-Q2,260.1,179.6,238.8,283.7,34
+suburb:WOOLLAHRA,2015-Q3,255.0,175.6,230.7,276.3,46
+suburb:WOOLLAHRA,2015-Q4,239.7,164.7,219.8,258.7,43
+suburb:WOOLLAHRA,2016-Q1,263.4,181.3,239.7,283.6,32
+suburb:WOOLLAHRA,2016-Q2,277.6,190.1,254.9,301.1,30
+suburb:WOOLLAHRA,2016-Q3,288.4,195.5,255.0,316.3,22
+suburb:WOOLLAHRA,2016-Q4,276.7,186.6,243.1,304.8,15
+suburb:WOOLLAHRA,2017-Q1,278.1,186.9,245.5,317.0,17
+suburb:WOOLLAHRA,2017-Q2,301.5,202.0,272.0,329.7,24
+suburb:WOOLLAHRA,2017-Q3,306.3,203.7,277.2,332.4,28
+suburb:WOOLLAHRA,2017-Q4,307.0,202.8,282.4,339.7,21
+suburb:WOOLLAHRA,2018-Q1,331.2,218.1,291.3,374.8,14
+suburb:WOOLLAHRA,2018-Q2,301.4,197.8,269.7,333.0,9
+suburb:WOOLLAHRA,2018-Q3,302.7,197.5,262.9,335.3,17
+suburb:WOOLLAHRA,2018-Q4,323.9,210.3,283.5,369.1,19
+suburb:WOOLLAHRA,2019-Q1,276.2,179.4,246.6,308.0,14
+suburb:WOOLLAHRA,2019-Q2,307.2,198.4,270.2,345.5,20
+suburb:WOOLLAHRA,2019-Q3,312.5,200.7,282.0,338.9,32
+suburb:WOOLLAHRA,2019-Q4,345.1,220.4,313.6,374.9,24
+suburb:WOOLLAHRA,2020-Q1,336.6,214.5,302.3,379.5,16
+suburb:WOOLLAHRA,2020-Q2,340.9,222.5,292.3,385.6,19
+suburb:WOOLLAHRA,2020-Q3,322.0,206.3,289.5,378.9,18
+suburb:WOOLLAHRA,2020-Q4,349.9,221.8,314.6,386.2,22
+suburb:WOOLLAHRA,2021-Q1,410.3,258.9,369.0,456.9,21
+suburb:WOOLLAHRA,2021-Q2,427.7,268.1,391.3,466.3,39
+suburb:WOOLLAHRA,2021-Q3,463.5,288.5,414.8,511.7,27
+suburb:WOOLLAHRA,2021-Q4,445.5,274.1,400.5,497.0,17
+suburb:WOOLLAHRA,2022-Q1,450.9,272.8,382.3,554.8,11
+suburb:WOOLLAHRA,2022-Q2,513.8,305.8,429.8,624.9,9
+suburb:WOOLLAHRA,2022-Q3,447.2,260.1,402.6,487.6,15
+suburb:WOOLLAHRA,2022-Q4,464.1,265.2,406.3,511.9,17
+suburb:WOOLLAHRA,2023-Q1,484.7,273.2,429.1,542.7,14
+suburb:WOOLLAHRA,2023-Q2,448.8,250.7,400.1,505.7,18
+suburb:WOOLLAHRA,2023-Q3,479.7,264.2,431.9,521.5,23
+suburb:WOOLLAHRA,2023-Q4,477.4,261.9,412.1,541.5,14
+suburb:WOOLLAHRA,2024-Q1,542.1,294.6,481.7,600.2,16
+suburb:WOOLLAHRA,2024-Q2,540.6,290.7,474.5,607.0,18
+suburb:WOOLLAHRA,2024-Q3,549.8,294.2,487.0,628.6,10
+suburb:WOOLLAHRA,2024-Q4,551.9,295.5,497.1,600.9,17
+suburb:WOOLLAHRA,2025-Q1,503.2,267.3,449.3,568.2,14
+suburb:WOOLLAHRA,2025-Q2,533.5,281.5,470.5,605.8,16
+suburb:WOOLLAHRA,2025-Q3,574.4,298.7,479.0,664.4,12
+suburb:WOOLLAHRA,2025-Q4,532.7,275.8,463.5,603.2,16
+suburb:WOOLLAHRA,2026-Q1,534.3,272.7,469.6,587.6,20
+suburb:WOOLLAHRA,2026-Q2,523.1,265.2,430.3,605.2,6
+suburb:WOOLLAHRA,2026-Q3,471.4,236.2,432.1,521.0,9

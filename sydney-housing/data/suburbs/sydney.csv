@@ -1,0 +1,43 @@
+area_id,level,area,council,lot_band,year,sales,median_price,p25,p75,median_land_m2
+suburb:SYDNEY,suburb,Sydney,City of Sydney,all,2001,7,745000,491500,2235000,82
+suburb:SYDNEY,suburb,Sydney,City of Sydney,all,2002,11,835000,635750,1950000,114
+suburb:SYDNEY,suburb,Sydney,City of Sydney,all,2003,9,1610000,750000,6500000,259
+suburb:SYDNEY,suburb,Sydney,City of Sydney,all,2004,5,880000,600000,3262500,107
+suburb:SYDNEY,suburb,Sydney,City of Sydney,all,2005,3,,,,
+suburb:SYDNEY,suburb,Sydney,City of Sydney,all,2006,5,5550000,1800000,15100000,512
+suburb:SYDNEY,suburb,Sydney,City of Sydney,all,2007,4,,,,
+suburb:SYDNEY,suburb,Sydney,City of Sydney,all,2010,2,,,,
+suburb:SYDNEY,suburb,Sydney,City of Sydney,all,2015,1,,,,
+suburb:SYDNEY,suburb,Sydney,City of Sydney,all,2019,1,,,,
+suburb:SYDNEY,suburb,Sydney,City of Sydney,all,2021,2,,,,
+suburb:SYDNEY,suburb,Sydney,City of Sydney,all,2025,1,,,,
+suburb:SYDNEY,suburb,Sydney,City of Sydney,all,2026,1,,,,
+suburb:SYDNEY,suburb,Sydney,City of Sydney,<250,2001,6,626500,483250,1063750,79
+suburb:SYDNEY,suburb,Sydney,City of Sydney,<250,2002,9,690000,606500,840000,114
+suburb:SYDNEY,suburb,Sydney,City of Sydney,<250,2003,3,,,,
+suburb:SYDNEY,suburb,Sydney,City of Sydney,<250,2004,3,,,,
+suburb:SYDNEY,suburb,Sydney,City of Sydney,<250,2005,3,,,,
+suburb:SYDNEY,suburb,Sydney,City of Sydney,<250,2006,1,,,,
+suburb:SYDNEY,suburb,Sydney,City of Sydney,<250,2007,2,,,,
+suburb:SYDNEY,suburb,Sydney,City of Sydney,<250,2015,1,,,,
+suburb:SYDNEY,suburb,Sydney,City of Sydney,<250,2026,1,,,,
+suburb:SYDNEY,suburb,Sydney,City of Sydney,250-449,2002,1,,,,
+suburb:SYDNEY,suburb,Sydney,City of Sydney,250-449,2003,3,,,,
+suburb:SYDNEY,suburb,Sydney,City of Sydney,250-449,2004,1,,,,
+suburb:SYDNEY,suburb,Sydney,City of Sydney,250-449,2006,1,,,,
+suburb:SYDNEY,suburb,Sydney,City of Sydney,250-449,2010,1,,,,
+suburb:SYDNEY,suburb,Sydney,City of Sydney,250-449,2021,1,,,,
+suburb:SYDNEY,suburb,Sydney,City of Sydney,450-699,2002,1,,,,
+suburb:SYDNEY,suburb,Sydney,City of Sydney,450-699,2003,2,,,,
+suburb:SYDNEY,suburb,Sydney,City of Sydney,450-699,2007,1,,,,
+suburb:SYDNEY,suburb,Sydney,City of Sydney,450-699,2019,1,,,,
+suburb:SYDNEY,suburb,Sydney,City of Sydney,700-999,2001,1,,,,
+suburb:SYDNEY,suburb,Sydney,City of Sydney,700-999,2006,1,,,,
+suburb:SYDNEY,suburb,Sydney,City of Sydney,1000-3999,2003,1,,,,
+suburb:SYDNEY,suburb,Sydney,City of Sydney,1000-3999,2006,1,,,,
+suburb:SYDNEY,suburb,Sydney,City of Sydney,1000-3999,2007,1,,,,
+suburb:SYDNEY,suburb,Sydney,City of Sydney,1000-3999,2010,1,,,,
+suburb:SYDNEY,suburb,Sydney,City of Sydney,1000-3999,2021,1,,,,
+suburb:SYDNEY,suburb,Sydney,City of Sydney,1000-3999,2025,1,,,,
+
+area_id,quarter,index_nominal,index_real,lo95,hi95,pairs

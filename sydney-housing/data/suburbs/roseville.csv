@@ -1,0 +1,253 @@
+area_id,level,area,council,lot_band,year,sales,median_price,p25,p75,median_land_m2
+suburb:ROSEVILLE,suburb,Roseville,Ku-ring-gai / Willoughby,all,2001,155,830000,646000,1085000,843
+suburb:ROSEVILLE,suburb,Roseville,Ku-ring-gai / Willoughby,all,2002,151,905000,760000,1240000,822
+suburb:ROSEVILLE,suburb,Roseville,Ku-ring-gai / Willoughby,all,2003,119,1152000,872500,1500000,883
+suburb:ROSEVILLE,suburb,Roseville,Ku-ring-gai / Willoughby,all,2004,104,1112500,900000,1412500,879
+suburb:ROSEVILLE,suburb,Roseville,Ku-ring-gai / Willoughby,all,2005,113,1100000,880000,1510000,836
+suburb:ROSEVILLE,suburb,Roseville,Ku-ring-gai / Willoughby,all,2006,114,1220000,961250,1596875,828
+suburb:ROSEVILLE,suburb,Roseville,Ku-ring-gai / Willoughby,all,2007,125,1200000,1020000,1590000,828
+suburb:ROSEVILLE,suburb,Roseville,Ku-ring-gai / Willoughby,all,2008,92,1365000,1000000,1700000,814
+suburb:ROSEVILLE,suburb,Roseville,Ku-ring-gai / Willoughby,all,2009,135,1332500,1150000,1737500,800
+suburb:ROSEVILLE,suburb,Roseville,Ku-ring-gai / Willoughby,all,2010,131,1460000,1268000,1850000,836
+suburb:ROSEVILLE,suburb,Roseville,Ku-ring-gai / Willoughby,all,2011,129,1570000,1250000,1880000,866
+suburb:ROSEVILLE,suburb,Roseville,Ku-ring-gai / Willoughby,all,2012,106,1567500,1338500,1950000,836
+suburb:ROSEVILLE,suburb,Roseville,Ku-ring-gai / Willoughby,all,2013,173,1575000,1300000,2060000,858
+suburb:ROSEVILLE,suburb,Roseville,Ku-ring-gai / Willoughby,all,2014,144,1907500,1555750,2283750,790
+suburb:ROSEVILLE,suburb,Roseville,Ku-ring-gai / Willoughby,all,2015,135,2250000,1822500,2800000,835
+suburb:ROSEVILLE,suburb,Roseville,Ku-ring-gai / Willoughby,all,2016,108,2488500,2058250,2992500,832
+suburb:ROSEVILLE,suburb,Roseville,Ku-ring-gai / Willoughby,all,2017,87,2900000,2447500,3502500,878
+suburb:ROSEVILLE,suburb,Roseville,Ku-ring-gai / Willoughby,all,2018,79,2850000,2195000,3792500,839
+suburb:ROSEVILLE,suburb,Roseville,Ku-ring-gai / Willoughby,all,2019,100,2505000,2015250,3225000,804
+suburb:ROSEVILLE,suburb,Roseville,Ku-ring-gai / Willoughby,all,2020,117,2810000,2385000,3500000,848
+suburb:ROSEVILLE,suburb,Roseville,Ku-ring-gai / Willoughby,all,2021,130,3805500,3096250,4650000,842
+suburb:ROSEVILLE,suburb,Roseville,Ku-ring-gai / Willoughby,all,2022,92,3675000,2807500,4820000,848
+suburb:ROSEVILLE,suburb,Roseville,Ku-ring-gai / Willoughby,all,2023,110,3550000,2902060,4795000,836
+suburb:ROSEVILLE,suburb,Roseville,Ku-ring-gai / Willoughby,all,2024,84,4075000,3003975,4937500,879
+suburb:ROSEVILLE,suburb,Roseville,Ku-ring-gai / Willoughby,all,2025,99,4100000,3330000,4649444,835
+suburb:ROSEVILLE,suburb,Roseville,Ku-ring-gai / Willoughby,all,2026,49,4800000,3352000,6150000,845
+suburb:ROSEVILLE,suburb,Roseville,Ku-ring-gai / Willoughby,<250,2002,1,,,,
+suburb:ROSEVILLE,suburb,Roseville,Ku-ring-gai / Willoughby,<250,2005,2,,,,
+suburb:ROSEVILLE,suburb,Roseville,Ku-ring-gai / Willoughby,<250,2009,1,,,,
+suburb:ROSEVILLE,suburb,Roseville,Ku-ring-gai / Willoughby,<250,2010,1,,,,
+suburb:ROSEVILLE,suburb,Roseville,Ku-ring-gai / Willoughby,<250,2014,1,,,,
+suburb:ROSEVILLE,suburb,Roseville,Ku-ring-gai / Willoughby,<250,2020,1,,,,
+suburb:ROSEVILLE,suburb,Roseville,Ku-ring-gai / Willoughby,<250,2021,1,,,,
+suburb:ROSEVILLE,suburb,Roseville,Ku-ring-gai / Willoughby,<250,2022,1,,,,
+suburb:ROSEVILLE,suburb,Roseville,Ku-ring-gai / Willoughby,<250,2023,2,,,,
+suburb:ROSEVILLE,suburb,Roseville,Ku-ring-gai / Willoughby,250-449,2001,3,,,,
+suburb:ROSEVILLE,suburb,Roseville,Ku-ring-gai / Willoughby,250-449,2002,1,,,,
+suburb:ROSEVILLE,suburb,Roseville,Ku-ring-gai / Willoughby,250-449,2003,3,,,,
+suburb:ROSEVILLE,suburb,Roseville,Ku-ring-gai / Willoughby,250-449,2004,3,,,,
+suburb:ROSEVILLE,suburb,Roseville,Ku-ring-gai / Willoughby,250-449,2005,3,,,,
+suburb:ROSEVILLE,suburb,Roseville,Ku-ring-gai / Willoughby,250-449,2006,2,,,,
+suburb:ROSEVILLE,suburb,Roseville,Ku-ring-gai / Willoughby,250-449,2007,4,,,,
+suburb:ROSEVILLE,suburb,Roseville,Ku-ring-gai / Willoughby,250-449,2008,4,,,,
+suburb:ROSEVILLE,suburb,Roseville,Ku-ring-gai / Willoughby,250-449,2009,1,,,,
+suburb:ROSEVILLE,suburb,Roseville,Ku-ring-gai / Willoughby,250-449,2010,7,1120000,1020000,1182500,366
+suburb:ROSEVILLE,suburb,Roseville,Ku-ring-gai / Willoughby,250-449,2011,7,1200000,956000,1309000,370
+suburb:ROSEVILLE,suburb,Roseville,Ku-ring-gai / Willoughby,250-449,2013,4,,,,
+suburb:ROSEVILLE,suburb,Roseville,Ku-ring-gai / Willoughby,250-449,2014,7,1290000,1195000,1407500,374
+suburb:ROSEVILLE,suburb,Roseville,Ku-ring-gai / Willoughby,250-449,2015,8,1419944,1057500,1843750,374
+suburb:ROSEVILLE,suburb,Roseville,Ku-ring-gai / Willoughby,250-449,2016,2,,,,
+suburb:ROSEVILLE,suburb,Roseville,Ku-ring-gai / Willoughby,250-449,2017,3,,,,
+suburb:ROSEVILLE,suburb,Roseville,Ku-ring-gai / Willoughby,250-449,2018,2,,,,
+suburb:ROSEVILLE,suburb,Roseville,Ku-ring-gai / Willoughby,250-449,2019,3,,,,
+suburb:ROSEVILLE,suburb,Roseville,Ku-ring-gai / Willoughby,250-449,2020,1,,,,
+suburb:ROSEVILLE,suburb,Roseville,Ku-ring-gai / Willoughby,250-449,2021,3,,,,
+suburb:ROSEVILLE,suburb,Roseville,Ku-ring-gai / Willoughby,250-449,2022,3,,,,
+suburb:ROSEVILLE,suburb,Roseville,Ku-ring-gai / Willoughby,250-449,2023,7,2250000,2119000,2983334,375
+suburb:ROSEVILLE,suburb,Roseville,Ku-ring-gai / Willoughby,250-449,2025,3,,,,
+suburb:ROSEVILLE,suburb,Roseville,Ku-ring-gai / Willoughby,250-449,2026,1,,,,
+suburb:ROSEVILLE,suburb,Roseville,Ku-ring-gai / Willoughby,450-699,2001,24,630000,599500,716875,678
+suburb:ROSEVILLE,suburb,Roseville,Ku-ring-gai / Willoughby,450-699,2002,26,827500,673750,887500,645
+suburb:ROSEVILLE,suburb,Roseville,Ku-ring-gai / Willoughby,450-699,2003,23,920000,834500,1059500,632
+suburb:ROSEVILLE,suburb,Roseville,Ku-ring-gai / Willoughby,450-699,2004,25,950000,652000,1100000,678
+suburb:ROSEVILLE,suburb,Roseville,Ku-ring-gai / Willoughby,450-699,2005,33,920000,789000,1010000,664
+suburb:ROSEVILLE,suburb,Roseville,Ku-ring-gai / Willoughby,450-699,2006,25,890000,838000,1075000,645
+suburb:ROSEVILLE,suburb,Roseville,Ku-ring-gai / Willoughby,450-699,2007,33,1095000,870000,1350000,632
+suburb:ROSEVILLE,suburb,Roseville,Ku-ring-gai / Willoughby,450-699,2008,26,1032500,851250,1443750,637
+suburb:ROSEVILLE,suburb,Roseville,Ku-ring-gai / Willoughby,450-699,2009,50,1190250,1007500,1299975,658
+suburb:ROSEVILLE,suburb,Roseville,Ku-ring-gai / Willoughby,450-699,2010,30,1379000,1133250,1557500,634
+suburb:ROSEVILLE,suburb,Roseville,Ku-ring-gai / Willoughby,450-699,2011,30,1441000,1156250,1607500,667
+suburb:ROSEVILLE,suburb,Roseville,Ku-ring-gai / Willoughby,450-699,2012,38,1445000,1108750,1646500,647
+suburb:ROSEVILLE,suburb,Roseville,Ku-ring-gai / Willoughby,450-699,2013,49,1392800,1156500,1651000,639
+suburb:ROSEVILLE,suburb,Roseville,Ku-ring-gai / Willoughby,450-699,2014,54,1770000,1407694,2000000,645
+suburb:ROSEVILLE,suburb,Roseville,Ku-ring-gai / Willoughby,450-699,2015,43,2068000,1780500,2543500,635
+suburb:ROSEVILLE,suburb,Roseville,Ku-ring-gai / Willoughby,450-699,2016,29,2260000,1750000,2561518,628
+suburb:ROSEVILLE,suburb,Roseville,Ku-ring-gai / Willoughby,450-699,2017,16,2540000,2335000,2964722,678
+suburb:ROSEVILLE,suburb,Roseville,Ku-ring-gai / Willoughby,450-699,2018,21,2530000,2000000,2958000,620
+suburb:ROSEVILLE,suburb,Roseville,Ku-ring-gai / Willoughby,450-699,2019,33,2110000,1878000,2530000,635
+suburb:ROSEVILLE,suburb,Roseville,Ku-ring-gai / Willoughby,450-699,2020,27,2700000,2210000,2910000,678
+suburb:ROSEVILLE,suburb,Roseville,Ku-ring-gai / Willoughby,450-699,2021,40,3344000,3043500,3783500,635
+suburb:ROSEVILLE,suburb,Roseville,Ku-ring-gai / Willoughby,450-699,2022,17,3000000,2200000,3990000,659
+suburb:ROSEVILLE,suburb,Roseville,Ku-ring-gai / Willoughby,450-699,2023,32,3183333,2783250,3562500,635
+suburb:ROSEVILLE,suburb,Roseville,Ku-ring-gai / Willoughby,450-699,2024,20,3822500,2953000,4479500,654
+suburb:ROSEVILLE,suburb,Roseville,Ku-ring-gai / Willoughby,450-699,2025,29,3908000,2780000,4478000,658
+suburb:ROSEVILLE,suburb,Roseville,Ku-ring-gai / Willoughby,450-699,2026,9,3745000,3080000,6430351,625
+suburb:ROSEVILLE,suburb,Roseville,Ku-ring-gai / Willoughby,700-999,2001,75,840000,687500,952500,836
+suburb:ROSEVILLE,suburb,Roseville,Ku-ring-gai / Willoughby,700-999,2002,67,910000,752500,1154000,809
+suburb:ROSEVILLE,suburb,Roseville,Ku-ring-gai / Willoughby,700-999,2003,47,1160000,903750,1390000,860
+suburb:ROSEVILLE,suburb,Roseville,Ku-ring-gai / Willoughby,700-999,2004,45,1150000,925000,1325000,885
+suburb:ROSEVILLE,suburb,Roseville,Ku-ring-gai / Willoughby,700-999,2005,43,1210000,997500,1510000,858
+suburb:ROSEVILLE,suburb,Roseville,Ku-ring-gai / Willoughby,700-999,2006,56,1212500,957500,1485000,827
+suburb:ROSEVILLE,suburb,Roseville,Ku-ring-gai / Willoughby,700-999,2007,56,1270000,1075000,1582500,835
+suburb:ROSEVILLE,suburb,Roseville,Ku-ring-gai / Willoughby,700-999,2008,40,1365000,1080212,1640000,850
+suburb:ROSEVILLE,suburb,Roseville,Ku-ring-gai / Willoughby,700-999,2009,53,1480000,1200000,1790000,836
+suburb:ROSEVILLE,suburb,Roseville,Ku-ring-gai / Willoughby,700-999,2010,56,1498000,1318078,1800000,836
+suburb:ROSEVILLE,suburb,Roseville,Ku-ring-gai / Willoughby,700-999,2011,49,1625000,1197000,1780000,850
+suburb:ROSEVILLE,suburb,Roseville,Ku-ring-gai / Willoughby,700-999,2012,40,1591000,1339500,1905000,842
+suburb:ROSEVILLE,suburb,Roseville,Ku-ring-gai / Willoughby,700-999,2013,67,1600000,1322500,1936250,858
+suburb:ROSEVILLE,suburb,Roseville,Ku-ring-gai / Willoughby,700-999,2014,52,1950000,1595750,2296250,836
+suburb:ROSEVILLE,suburb,Roseville,Ku-ring-gai / Willoughby,700-999,2015,49,2125000,1820000,2700000,852
+suburb:ROSEVILLE,suburb,Roseville,Ku-ring-gai / Willoughby,700-999,2016,47,2475000,2005000,3012500,835
+suburb:ROSEVILLE,suburb,Roseville,Ku-ring-gai / Willoughby,700-999,2017,41,2802000,2500000,3480000,836
+suburb:ROSEVILLE,suburb,Roseville,Ku-ring-gai / Willoughby,700-999,2018,33,2750000,2225000,3560000,839
+suburb:ROSEVILLE,suburb,Roseville,Ku-ring-gai / Willoughby,700-999,2019,37,2720000,2260000,3120000,836
+suburb:ROSEVILLE,suburb,Roseville,Ku-ring-gai / Willoughby,700-999,2020,59,2700000,2290500,3089000,848
+suburb:ROSEVILLE,suburb,Roseville,Ku-ring-gai / Willoughby,700-999,2021,50,3805500,3117500,4562500,848
+suburb:ROSEVILLE,suburb,Roseville,Ku-ring-gai / Willoughby,700-999,2022,43,3580000,2835000,3975000,836
+suburb:ROSEVILLE,suburb,Roseville,Ku-ring-gai / Willoughby,700-999,2023,37,3760000,3420000,4900000,850
+suburb:ROSEVILLE,suburb,Roseville,Ku-ring-gai / Willoughby,700-999,2024,41,3925000,3000000,5232000,878
+suburb:ROSEVILLE,suburb,Roseville,Ku-ring-gai / Willoughby,700-999,2025,43,4010888,3611944,4530000,836
+suburb:ROSEVILLE,suburb,Roseville,Ku-ring-gai / Willoughby,700-999,2026,26,4200000,3361250,5517000,840
+suburb:ROSEVILLE,suburb,Roseville,Ku-ring-gai / Willoughby,1000-3999,2001,32,1337500,974000,1672500,1224
+suburb:ROSEVILLE,suburb,Roseville,Ku-ring-gai / Willoughby,1000-3999,2002,37,1280000,920000,1800000,1163
+suburb:ROSEVILLE,suburb,Roseville,Ku-ring-gai / Willoughby,1000-3999,2003,34,1557500,1175000,1833750,1214
+suburb:ROSEVILLE,suburb,Roseville,Ku-ring-gai / Willoughby,1000-3999,2004,24,1721250,1070000,2322500,1222
+suburb:ROSEVILLE,suburb,Roseville,Ku-ring-gai / Willoughby,1000-3999,2005,24,1965000,1292500,2583750,1278
+suburb:ROSEVILLE,suburb,Roseville,Ku-ring-gai / Willoughby,1000-3999,2006,30,1825000,1325000,2237500,1227
+suburb:ROSEVILLE,suburb,Roseville,Ku-ring-gai / Willoughby,1000-3999,2007,32,1462500,1185000,2362500,1164
+suburb:ROSEVILLE,suburb,Roseville,Ku-ring-gai / Willoughby,1000-3999,2008,20,1818000,1400000,2430000,1220
+suburb:ROSEVILLE,suburb,Roseville,Ku-ring-gai / Willoughby,1000-3999,2009,30,1895000,1426750,2287500,1210
+suburb:ROSEVILLE,suburb,Roseville,Ku-ring-gai / Willoughby,1000-3999,2010,36,1825000,1360000,2626750,1150
+suburb:ROSEVILLE,suburb,Roseville,Ku-ring-gai / Willoughby,1000-3999,2011,42,1875000,1405000,2523500,1214
+suburb:ROSEVILLE,suburb,Roseville,Ku-ring-gai / Willoughby,1000-3999,2012,28,2189375,1518875,2805000,1297
+suburb:ROSEVILLE,suburb,Roseville,Ku-ring-gai / Willoughby,1000-3999,2013,53,2050000,1550000,2800000,1226
+suburb:ROSEVILLE,suburb,Roseville,Ku-ring-gai / Willoughby,1000-3999,2014,30,2357500,1966250,3034500,1146
+suburb:ROSEVILLE,suburb,Roseville,Ku-ring-gai / Willoughby,1000-3999,2015,34,2802500,2341250,3877750,1164
+suburb:ROSEVILLE,suburb,Roseville,Ku-ring-gai / Willoughby,1000-3999,2016,30,2935000,2322000,4118750,1139
+suburb:ROSEVILLE,suburb,Roseville,Ku-ring-gai / Willoughby,1000-3999,2017,26,3411000,2685000,4487500,1198
+suburb:ROSEVILLE,suburb,Roseville,Ku-ring-gai / Willoughby,1000-3999,2018,23,3800000,2925000,4750500,1258
+suburb:ROSEVILLE,suburb,Roseville,Ku-ring-gai / Willoughby,1000-3999,2019,27,3500000,2401000,4482500,1265
+suburb:ROSEVILLE,suburb,Roseville,Ku-ring-gai / Willoughby,1000-3999,2020,29,4028000,3300000,5215000,1163
+suburb:ROSEVILLE,suburb,Roseville,Ku-ring-gai / Willoughby,1000-3999,2021,35,4650000,3971000,5550000,1265
+suburb:ROSEVILLE,suburb,Roseville,Ku-ring-gai / Willoughby,1000-3999,2022,28,4850000,3712500,7145000,1220
+suburb:ROSEVILLE,suburb,Roseville,Ku-ring-gai / Willoughby,1000-3999,2023,31,4750000,3475000,6450000,1220
+suburb:ROSEVILLE,suburb,Roseville,Ku-ring-gai / Willoughby,1000-3999,2024,22,4315000,3685000,5087500,1148
+suburb:ROSEVILLE,suburb,Roseville,Ku-ring-gai / Willoughby,1000-3999,2025,24,4380000,3713750,6735000,1156
+suburb:ROSEVILLE,suburb,Roseville,Ku-ring-gai / Willoughby,1000-3999,2026,12,5475000,5050000,6480000,1304
+suburb:ROSEVILLE,suburb,Roseville,Ku-ring-gai / Willoughby,4000+,2003,1,,,,
+suburb:ROSEVILLE,suburb,Roseville,Ku-ring-gai / Willoughby,4000+,2006,1,,,,
+suburb:ROSEVILLE,suburb,Roseville,Ku-ring-gai / Willoughby,4000+,2010,1,,,,
+suburb:ROSEVILLE,suburb,Roseville,Ku-ring-gai / Willoughby,4000+,2011,1,,,,
+suburb:ROSEVILLE,suburb,Roseville,Ku-ring-gai / Willoughby,4000+,2015,1,,,,
+suburb:ROSEVILLE,suburb,Roseville,Ku-ring-gai / Willoughby,4000+,2017,1,,,,
+suburb:ROSEVILLE,suburb,Roseville,Ku-ring-gai / Willoughby,4000+,2021,1,,,,
+suburb:ROSEVILLE,suburb,Roseville,Ku-ring-gai / Willoughby,4000+,2023,1,,,,
+suburb:ROSEVILLE,suburb,Roseville,Ku-ring-gai / Willoughby,4000+,2024,1,,,,
+suburb:ROSEVILLE,suburb,Roseville,Ku-ring-gai / Willoughby,4000+,2026,1,,,,
+
+area_id,quarter,index_nominal,index_real,lo95,hi95,pairs
+suburb:ROSEVILLE,2001-Q1,100.0,100.0,100.0,100.0,21
+suburb:ROSEVILLE,2001-Q2,104.6,103.8,94.2,115.3,22
+suburb:ROSEVILLE,2001-Q3,115.4,114.2,101.7,127.5,19
+suburb:ROSEVILLE,2001-Q4,106.9,104.9,95.8,118.1,21
+suburb:ROSEVILLE,2002-Q1,124.1,120.6,114.2,136.2,24
+suburb:ROSEVILLE,2002-Q2,125.6,121.2,113.8,138.1,19
+suburb:ROSEVILLE,2002-Q3,137.2,131.7,122.8,147.6,15
+suburb:ROSEVILLE,2002-Q4,132.1,126.0,119.5,144.4,22
+suburb:ROSEVILLE,2003-Q1,144.0,135.7,125.7,166.4,11
+suburb:ROSEVILLE,2003-Q2,135.4,127.6,124.5,148.7,29
+suburb:ROSEVILLE,2003-Q3,145.4,136.8,134.1,158.9,22
+suburb:ROSEVILLE,2003-Q4,153.3,143.0,138.8,166.3,24
+suburb:ROSEVILLE,2004-Q1,152.1,140.6,136.1,166.7,12
+suburb:ROSEVILLE,2004-Q2,153.8,141.7,134.3,166.5,18
+suburb:ROSEVILLE,2004-Q3,149.2,136.7,136.1,161.0,23
+suburb:ROSEVILLE,2004-Q4,150.7,137.1,136.8,164.0,20
+suburb:ROSEVILLE,2005-Q1,160.1,144.8,145.4,176.9,10
+suburb:ROSEVILLE,2005-Q2,145.3,130.7,134.8,157.9,21
+suburb:ROSEVILLE,2005-Q3,152.6,135.9,138.7,167.5,23
+suburb:ROSEVILLE,2005-Q4,141.5,125.5,127.8,156.1,23
+suburb:ROSEVILLE,2006-Q1,154.5,136.0,140.2,167.6,17
+suburb:ROSEVILLE,2006-Q2,154.7,134.0,141.1,166.8,19
+suburb:ROSEVILLE,2006-Q3,156.4,134.2,144.2,171.4,26
+suburb:ROSEVILLE,2006-Q4,166.9,143.5,153.2,179.1,34
+suburb:ROSEVILLE,2007-Q1,169.7,146.1,156.7,183.4,29
+suburb:ROSEVILLE,2007-Q2,165.2,140.7,149.4,180.6,28
+suburb:ROSEVILLE,2007-Q3,181.0,153.3,161.5,203.0,13
+suburb:ROSEVILLE,2007-Q4,188.0,157.9,173.0,203.4,25
+suburb:ROSEVILLE,2008-Q1,180.4,149.5,163.3,197.4,14
+suburb:ROSEVILLE,2008-Q2,198.3,161.8,168.7,221.2,11
+suburb:ROSEVILLE,2008-Q3,167.8,135.5,151.2,187.4,22
+suburb:ROSEVILLE,2008-Q4,164.8,133.4,149.2,180.5,19
+suburb:ROSEVILLE,2009-Q1,181.9,147.2,159.5,202.1,12
+suburb:ROSEVILLE,2009-Q2,171.6,138.2,156.7,184.3,31
+suburb:ROSEVILLE,2009-Q3,193.3,154.0,178.6,211.9,32
+suburb:ROSEVILLE,2009-Q4,200.3,158.6,183.9,216.8,40
+suburb:ROSEVILLE,2010-Q1,193.5,152.0,177.2,210.7,21
+suburb:ROSEVILLE,2010-Q2,202.9,158.9,183.1,226.5,22
+suburb:ROSEVILLE,2010-Q3,195.4,151.8,175.5,212.8,25
+suburb:ROSEVILLE,2010-Q4,188.6,146.0,169.1,206.0,20
+suburb:ROSEVILLE,2011-Q1,199.2,151.7,183.2,216.9,15
+suburb:ROSEVILLE,2011-Q2,198.4,149.7,182.5,214.4,35
+suburb:ROSEVILLE,2011-Q3,196.7,147.4,177.4,211.4,21
+suburb:ROSEVILLE,2011-Q4,191.0,143.2,178.2,204.5,37
+suburb:ROSEVILLE,2012-Q1,177.9,133.2,161.9,196.4,16
+suburb:ROSEVILLE,2012-Q2,207.8,154.7,186.8,226.3,21
+suburb:ROSEVILLE,2012-Q3,195.1,142.8,174.2,213.2,22
+suburb:ROSEVILLE,2012-Q4,198.8,145.4,178.1,223.5,17
+suburb:ROSEVILLE,2013-Q1,214.2,156.1,194.6,234.5,23
+suburb:ROSEVILLE,2013-Q2,200.6,145.5,185.5,216.8,36
+suburb:ROSEVILLE,2013-Q3,217.6,156.1,201.5,234.1,26
+suburb:ROSEVILLE,2013-Q4,231.2,164.8,211.0,251.5,36
+suburb:ROSEVILLE,2014-Q1,242.9,172.1,220.6,262.4,26
+suburb:ROSEVILLE,2014-Q2,237.4,167.6,216.5,267.8,27
+suburb:ROSEVILLE,2014-Q3,257.0,180.3,229.7,283.8,21
+suburb:ROSEVILLE,2014-Q4,247.1,173.1,227.6,267.2,37
+suburb:ROSEVILLE,2015-Q1,262.6,183.0,237.3,290.0,27
+suburb:ROSEVILLE,2015-Q2,293.3,202.6,270.9,322.8,21
+suburb:ROSEVILLE,2015-Q3,320.0,220.4,292.0,354.1,24
+suburb:ROSEVILLE,2015-Q4,297.2,204.2,270.6,322.8,32
+suburb:ROSEVILLE,2016-Q1,299.2,206.0,254.8,337.8,14
+suburb:ROSEVILLE,2016-Q2,313.4,214.6,278.3,351.8,8
+suburb:ROSEVILLE,2016-Q3,304.3,206.3,275.8,334.5,21
+suburb:ROSEVILLE,2016-Q4,373.3,251.8,339.7,415.0,21
+suburb:ROSEVILLE,2017-Q1,372.4,250.2,319.1,421.3,17
+suburb:ROSEVILLE,2017-Q2,384.2,257.5,347.9,425.5,19
+suburb:ROSEVILLE,2017-Q3,337.5,224.4,286.5,386.0,8
+suburb:ROSEVILLE,2017-Q4,339.2,224.0,300.6,385.9,13
+suburb:ROSEVILLE,2018-Q1,365.0,240.4,321.3,416.8,15
+suburb:ROSEVILLE,2018-Q2,358.9,235.5,332.4,386.0,16
+suburb:ROSEVILLE,2018-Q3,351.2,229.1,318.0,385.4,18
+suburb:ROSEVILLE,2018-Q4,375.3,243.7,334.8,425.7,7
+suburb:ROSEVILLE,2019-Q1,318.2,206.8,250.0,383.8,8
+suburb:ROSEVILLE,2019-Q2,333.0,215.0,306.7,366.5,13
+suburb:ROSEVILLE,2019-Q3,330.9,212.5,297.9,365.9,21
+suburb:ROSEVILLE,2019-Q4,364.8,233.1,333.9,396.4,21
+suburb:ROSEVILLE,2020-Q1,361.0,230.0,313.3,395.0,12
+suburb:ROSEVILLE,2020-Q2,357.7,233.4,316.9,407.8,14
+suburb:ROSEVILLE,2020-Q3,402.0,257.5,363.0,437.3,24
+suburb:ROSEVILLE,2020-Q4,363.9,230.6,337.4,395.9,37
+suburb:ROSEVILLE,2021-Q1,431.8,272.5,383.8,497.0,11
+suburb:ROSEVILLE,2021-Q2,483.0,302.8,441.0,527.8,25
+suburb:ROSEVILLE,2021-Q3,480.7,299.2,433.2,532.4,24
+suburb:ROSEVILLE,2021-Q4,502.4,309.1,455.4,550.6,26
+suburb:ROSEVILLE,2022-Q1,471.3,285.1,418.2,557.3,9
+suburb:ROSEVILLE,2022-Q2,468.6,278.9,419.1,511.5,11
+suburb:ROSEVILLE,2022-Q3,471.9,274.5,416.3,534.2,13
+suburb:ROSEVILLE,2022-Q4,458.3,261.9,411.6,516.8,24
+suburb:ROSEVILLE,2023-Q1,465.2,262.2,412.6,520.8,10
+suburb:ROSEVILLE,2023-Q2,535.5,299.1,486.2,581.0,11
+suburb:ROSEVILLE,2023-Q3,507.9,279.8,452.2,548.1,18
+suburb:ROSEVILLE,2023-Q4,463.0,254.0,425.8,512.2,24
+suburb:ROSEVILLE,2024-Q1,506.6,275.4,427.3,589.9,11
+suburb:ROSEVILLE,2024-Q2,541.7,291.3,479.9,607.7,14
+suburb:ROSEVILLE,2024-Q3,516.1,276.2,470.1,577.3,12
+suburb:ROSEVILLE,2024-Q4,548.9,293.9,492.9,596.6,19
+suburb:ROSEVILLE,2025-Q1,563.9,299.6,507.8,623.7,11
+suburb:ROSEVILLE,2025-Q2,509.6,268.9,451.1,562.3,13
+suburb:ROSEVILLE,2025-Q3,561.7,292.1,510.6,619.9,19
+suburb:ROSEVILLE,2025-Q4,591.8,306.4,500.9,711.1,8
+suburb:ROSEVILLE,2026-Q1,535.5,273.3,461.4,597.1,12
+suburb:ROSEVILLE,2026-Q2,548.0,277.8,445.6,643.3,6
+suburb:ROSEVILLE,2026-Q3,468.6,234.8,393.7,531.1,7

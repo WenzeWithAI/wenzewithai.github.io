@@ -1,0 +1,248 @@
+area_id,level,area,council,lot_band,year,sales,median_price,p25,p75,median_land_m2
+suburb:CHESTER HILL,suburb,Chester Hill,Canterbury-Bankstown / Cumberland,all,2001,171,270000,244500,301500,582
+suburb:CHESTER HILL,suburb,Chester Hill,Canterbury-Bankstown / Cumberland,all,2002,178,337000,295250,375000,601
+suburb:CHESTER HILL,suburb,Chester Hill,Canterbury-Bankstown / Cumberland,all,2003,166,390000,359000,434250,582
+suburb:CHESTER HILL,suburb,Chester Hill,Canterbury-Bankstown / Cumberland,all,2004,116,403250,365000,450000,569
+suburb:CHESTER HILL,suburb,Chester Hill,Canterbury-Bankstown / Cumberland,all,2005,96,381000,350000,418125,556
+suburb:CHESTER HILL,suburb,Chester Hill,Canterbury-Bankstown / Cumberland,all,2006,111,370000,341500,402500,551
+suburb:CHESTER HILL,suburb,Chester Hill,Canterbury-Bankstown / Cumberland,all,2007,131,360000,330000,395000,556
+suburb:CHESTER HILL,suburb,Chester Hill,Canterbury-Bankstown / Cumberland,all,2008,126,360000,330000,395000,556
+suburb:CHESTER HILL,suburb,Chester Hill,Canterbury-Bankstown / Cumberland,all,2009,167,390000,365000,430000,556
+suburb:CHESTER HILL,suburb,Chester Hill,Canterbury-Bankstown / Cumberland,all,2010,126,426500,387250,479525,553
+suburb:CHESTER HILL,suburb,Chester Hill,Canterbury-Bankstown / Cumberland,all,2011,159,450000,410000,487500,556
+suburb:CHESTER HILL,suburb,Chester Hill,Canterbury-Bankstown / Cumberland,all,2012,140,470000,427750,520750,564
+suburb:CHESTER HILL,suburb,Chester Hill,Canterbury-Bankstown / Cumberland,all,2013,167,535000,459500,601000,556
+suburb:CHESTER HILL,suburb,Chester Hill,Canterbury-Bankstown / Cumberland,all,2014,165,650000,597000,705000,556
+suburb:CHESTER HILL,suburb,Chester Hill,Canterbury-Bankstown / Cumberland,all,2015,165,770000,700000,857000,556
+suburb:CHESTER HILL,suburb,Chester Hill,Canterbury-Bankstown / Cumberland,all,2016,143,810000,757500,880000,556
+suburb:CHESTER HILL,suburb,Chester Hill,Canterbury-Bankstown / Cumberland,all,2017,128,860000,777750,916250,544
+suburb:CHESTER HILL,suburb,Chester Hill,Canterbury-Bankstown / Cumberland,all,2018,107,820000,750000,889000,551
+suburb:CHESTER HILL,suburb,Chester Hill,Canterbury-Bankstown / Cumberland,all,2019,115,795000,730000,891000,544
+suburb:CHESTER HILL,suburb,Chester Hill,Canterbury-Bankstown / Cumberland,all,2020,118,812500,750000,873750,553
+suburb:CHESTER HILL,suburb,Chester Hill,Canterbury-Bankstown / Cumberland,all,2021,178,940000,871000,1100750,544
+suburb:CHESTER HILL,suburb,Chester Hill,Canterbury-Bankstown / Cumberland,all,2022,144,1000000,900000,1140000,556
+suburb:CHESTER HILL,suburb,Chester Hill,Canterbury-Bankstown / Cumberland,all,2023,118,1075000,950250,1186250,556
+suburb:CHESTER HILL,suburb,Chester Hill,Canterbury-Bankstown / Cumberland,all,2024,155,1225000,1100000,1355000,535
+suburb:CHESTER HILL,suburb,Chester Hill,Canterbury-Bankstown / Cumberland,all,2025,143,1390000,1245000,1507000,550
+suburb:CHESTER HILL,suburb,Chester Hill,Canterbury-Bankstown / Cumberland,all,2026,96,1401000,1250000,1541250,540
+suburb:CHESTER HILL,suburb,Chester Hill,Canterbury-Bankstown / Cumberland,<250,2001,2,,,,
+suburb:CHESTER HILL,suburb,Chester Hill,Canterbury-Bankstown / Cumberland,<250,2002,3,,,,
+suburb:CHESTER HILL,suburb,Chester Hill,Canterbury-Bankstown / Cumberland,<250,2003,4,,,,
+suburb:CHESTER HILL,suburb,Chester Hill,Canterbury-Bankstown / Cumberland,<250,2005,1,,,,
+suburb:CHESTER HILL,suburb,Chester Hill,Canterbury-Bankstown / Cumberland,<250,2009,1,,,,
+suburb:CHESTER HILL,suburb,Chester Hill,Canterbury-Bankstown / Cumberland,<250,2010,4,,,,
+suburb:CHESTER HILL,suburb,Chester Hill,Canterbury-Bankstown / Cumberland,<250,2012,1,,,,
+suburb:CHESTER HILL,suburb,Chester Hill,Canterbury-Bankstown / Cumberland,<250,2013,1,,,,
+suburb:CHESTER HILL,suburb,Chester Hill,Canterbury-Bankstown / Cumberland,<250,2014,2,,,,
+suburb:CHESTER HILL,suburb,Chester Hill,Canterbury-Bankstown / Cumberland,<250,2015,1,,,,
+suburb:CHESTER HILL,suburb,Chester Hill,Canterbury-Bankstown / Cumberland,<250,2018,1,,,,
+suburb:CHESTER HILL,suburb,Chester Hill,Canterbury-Bankstown / Cumberland,<250,2019,1,,,,
+suburb:CHESTER HILL,suburb,Chester Hill,Canterbury-Bankstown / Cumberland,<250,2023,1,,,,
+suburb:CHESTER HILL,suburb,Chester Hill,Canterbury-Bankstown / Cumberland,<250,2025,1,,,,
+suburb:CHESTER HILL,suburb,Chester Hill,Canterbury-Bankstown / Cumberland,250-449,2001,3,,,,
+suburb:CHESTER HILL,suburb,Chester Hill,Canterbury-Bankstown / Cumberland,250-449,2002,5,388000,350000,398000,325
+suburb:CHESTER HILL,suburb,Chester Hill,Canterbury-Bankstown / Cumberland,250-449,2003,7,370000,285500,378500,336
+suburb:CHESTER HILL,suburb,Chester Hill,Canterbury-Bankstown / Cumberland,250-449,2004,12,408500,390000,431500,314
+suburb:CHESTER HILL,suburb,Chester Hill,Canterbury-Bankstown / Cumberland,250-449,2005,8,416250,403750,430000,318
+suburb:CHESTER HILL,suburb,Chester Hill,Canterbury-Bankstown / Cumberland,250-449,2006,11,400000,369500,407500,330
+suburb:CHESTER HILL,suburb,Chester Hill,Canterbury-Bankstown / Cumberland,250-449,2007,13,370000,345000,399800,286
+suburb:CHESTER HILL,suburb,Chester Hill,Canterbury-Bankstown / Cumberland,250-449,2008,17,385000,365000,393500,302
+suburb:CHESTER HILL,suburb,Chester Hill,Canterbury-Bankstown / Cumberland,250-449,2009,20,411500,395000,430000,302
+suburb:CHESTER HILL,suburb,Chester Hill,Canterbury-Bankstown / Cumberland,250-449,2010,11,440000,411500,469000,312
+suburb:CHESTER HILL,suburb,Chester Hill,Canterbury-Bankstown / Cumberland,250-449,2011,12,451500,397250,464000,306
+suburb:CHESTER HILL,suburb,Chester Hill,Canterbury-Bankstown / Cumberland,250-449,2012,11,465000,407500,481500,280
+suburb:CHESTER HILL,suburb,Chester Hill,Canterbury-Bankstown / Cumberland,250-449,2013,23,580000,526000,622500,308
+suburb:CHESTER HILL,suburb,Chester Hill,Canterbury-Bankstown / Cumberland,250-449,2014,21,630000,550000,650000,325
+suburb:CHESTER HILL,suburb,Chester Hill,Canterbury-Bankstown / Cumberland,250-449,2015,24,748750,692750,797000,301
+suburb:CHESTER HILL,suburb,Chester Hill,Canterbury-Bankstown / Cumberland,250-449,2016,20,780000,711625,860250,309
+suburb:CHESTER HILL,suburb,Chester Hill,Canterbury-Bankstown / Cumberland,250-449,2017,32,833500,759500,865000,307
+suburb:CHESTER HILL,suburb,Chester Hill,Canterbury-Bankstown / Cumberland,250-449,2018,17,825000,805000,860000,304
+suburb:CHESTER HILL,suburb,Chester Hill,Canterbury-Bankstown / Cumberland,250-449,2019,19,740000,705000,792500,305
+suburb:CHESTER HILL,suburb,Chester Hill,Canterbury-Bankstown / Cumberland,250-449,2020,28,811000,770000,852000,282
+suburb:CHESTER HILL,suburb,Chester Hill,Canterbury-Bankstown / Cumberland,250-449,2021,42,896000,831875,953750,319
+suburb:CHESTER HILL,suburb,Chester Hill,Canterbury-Bankstown / Cumberland,250-449,2022,25,1000000,900000,1140000,306
+suburb:CHESTER HILL,suburb,Chester Hill,Canterbury-Bankstown / Cumberland,250-449,2023,24,980000,900000,1120250,305
+suburb:CHESTER HILL,suburb,Chester Hill,Canterbury-Bankstown / Cumberland,250-449,2024,43,1160000,1040000,1307500,307
+suburb:CHESTER HILL,suburb,Chester Hill,Canterbury-Bankstown / Cumberland,250-449,2025,26,1305000,1206250,1491250,306
+suburb:CHESTER HILL,suburb,Chester Hill,Canterbury-Bankstown / Cumberland,250-449,2026,23,1360000,1248438,1505000,289
+suburb:CHESTER HILL,suburb,Chester Hill,Canterbury-Bankstown / Cumberland,450-699,2001,81,263000,239000,294100,563
+suburb:CHESTER HILL,suburb,Chester Hill,Canterbury-Bankstown / Cumberland,450-699,2002,67,332000,290000,368500,576
+suburb:CHESTER HILL,suburb,Chester Hill,Canterbury-Bankstown / Cumberland,450-699,2003,71,390000,356000,418250,563
+suburb:CHESTER HILL,suburb,Chester Hill,Canterbury-Bankstown / Cumberland,450-699,2004,48,412500,383750,462000,572
+suburb:CHESTER HILL,suburb,Chester Hill,Canterbury-Bankstown / Cumberland,450-699,2005,64,380000,349500,420000,556
+suburb:CHESTER HILL,suburb,Chester Hill,Canterbury-Bankstown / Cumberland,450-699,2006,83,361500,338000,392500,556
+suburb:CHESTER HILL,suburb,Chester Hill,Canterbury-Bankstown / Cumberland,450-699,2007,96,351500,326500,390000,556
+suburb:CHESTER HILL,suburb,Chester Hill,Canterbury-Bankstown / Cumberland,450-699,2008,88,354000,320000,388500,556
+suburb:CHESTER HILL,suburb,Chester Hill,Canterbury-Bankstown / Cumberland,450-699,2009,124,385000,358000,425250,556
+suburb:CHESTER HILL,suburb,Chester Hill,Canterbury-Bankstown / Cumberland,450-699,2010,93,426000,388000,480000,550
+suburb:CHESTER HILL,suburb,Chester Hill,Canterbury-Bankstown / Cumberland,450-699,2011,131,448000,410000,477500,556
+suburb:CHESTER HILL,suburb,Chester Hill,Canterbury-Bankstown / Cumberland,450-699,2012,103,465000,420000,510000,558
+suburb:CHESTER HILL,suburb,Chester Hill,Canterbury-Bankstown / Cumberland,450-699,2013,121,510000,450000,575000,556
+suburb:CHESTER HILL,suburb,Chester Hill,Canterbury-Bankstown / Cumberland,450-699,2014,118,652500,595500,695000,556
+suburb:CHESTER HILL,suburb,Chester Hill,Canterbury-Bankstown / Cumberland,450-699,2015,127,774000,700000,858500,556
+suburb:CHESTER HILL,suburb,Chester Hill,Canterbury-Bankstown / Cumberland,450-699,2016,112,810000,751500,876250,562
+suburb:CHESTER HILL,suburb,Chester Hill,Canterbury-Bankstown / Cumberland,450-699,2017,81,866000,790000,930000,556
+suburb:CHESTER HILL,suburb,Chester Hill,Canterbury-Bankstown / Cumberland,450-699,2018,75,808000,742500,885000,556
+suburb:CHESTER HILL,suburb,Chester Hill,Canterbury-Bankstown / Cumberland,450-699,2019,85,809950,735000,900000,556
+suburb:CHESTER HILL,suburb,Chester Hill,Canterbury-Bankstown / Cumberland,450-699,2020,74,810000,750000,869000,556
+suburb:CHESTER HILL,suburb,Chester Hill,Canterbury-Bankstown / Cumberland,450-699,2021,118,948500,878375,1123250,556
+suburb:CHESTER HILL,suburb,Chester Hill,Canterbury-Bankstown / Cumberland,450-699,2022,99,980000,892500,1103000,556
+suburb:CHESTER HILL,suburb,Chester Hill,Canterbury-Bankstown / Cumberland,450-699,2023,79,1075000,955500,1158250,556
+suburb:CHESTER HILL,suburb,Chester Hill,Canterbury-Bankstown / Cumberland,450-699,2024,93,1220000,1110000,1350000,544
+suburb:CHESTER HILL,suburb,Chester Hill,Canterbury-Bankstown / Cumberland,450-699,2025,104,1395000,1238250,1500750,556
+suburb:CHESTER HILL,suburb,Chester Hill,Canterbury-Bankstown / Cumberland,450-699,2026,67,1402000,1255000,1542500,556
+suburb:CHESTER HILL,suburb,Chester Hill,Canterbury-Bankstown / Cumberland,700-999,2001,12,280250,268750,291250,784
+suburb:CHESTER HILL,suburb,Chester Hill,Canterbury-Bankstown / Cumberland,700-999,2002,21,330000,318000,377000,727
+suburb:CHESTER HILL,suburb,Chester Hill,Canterbury-Bankstown / Cumberland,700-999,2003,18,430000,402750,490000,771
+suburb:CHESTER HILL,suburb,Chester Hill,Canterbury-Bankstown / Cumberland,700-999,2004,10,395000,355000,436250,732
+suburb:CHESTER HILL,suburb,Chester Hill,Canterbury-Bankstown / Cumberland,700-999,2005,7,390000,383750,425000,809
+suburb:CHESTER HILL,suburb,Chester Hill,Canterbury-Bankstown / Cumberland,700-999,2006,8,430000,405875,561000,765
+suburb:CHESTER HILL,suburb,Chester Hill,Canterbury-Bankstown / Cumberland,700-999,2007,12,387500,321500,430000,727
+suburb:CHESTER HILL,suburb,Chester Hill,Canterbury-Bankstown / Cumberland,700-999,2008,10,405500,350000,450125,765
+suburb:CHESTER HILL,suburb,Chester Hill,Canterbury-Bankstown / Cumberland,700-999,2009,16,430500,406875,483750,865
+suburb:CHESTER HILL,suburb,Chester Hill,Canterbury-Bankstown / Cumberland,700-999,2010,12,432500,383000,472500,734
+suburb:CHESTER HILL,suburb,Chester Hill,Canterbury-Bankstown / Cumberland,700-999,2011,16,511000,485500,537500,756
+suburb:CHESTER HILL,suburb,Chester Hill,Canterbury-Bankstown / Cumberland,700-999,2012,20,526250,451750,564250,796
+suburb:CHESTER HILL,suburb,Chester Hill,Canterbury-Bankstown / Cumberland,700-999,2013,16,555000,497500,631250,742
+suburb:CHESTER HILL,suburb,Chester Hill,Canterbury-Bankstown / Cumberland,700-999,2014,22,702500,645500,764500,771
+suburb:CHESTER HILL,suburb,Chester Hill,Canterbury-Bankstown / Cumberland,700-999,2015,10,845000,692250,941250,819
+suburb:CHESTER HILL,suburb,Chester Hill,Canterbury-Bankstown / Cumberland,700-999,2016,11,938000,850000,975000,778
+suburb:CHESTER HILL,suburb,Chester Hill,Canterbury-Bankstown / Cumberland,700-999,2017,13,875000,800000,1150000,778
+suburb:CHESTER HILL,suburb,Chester Hill,Canterbury-Bankstown / Cumberland,700-999,2018,12,900500,823750,950000,756
+suburb:CHESTER HILL,suburb,Chester Hill,Canterbury-Bankstown / Cumberland,700-999,2019,9,870000,820000,1135000,771
+suburb:CHESTER HILL,suburb,Chester Hill,Canterbury-Bankstown / Cumberland,700-999,2020,14,823750,732500,934250,775
+suburb:CHESTER HILL,suburb,Chester Hill,Canterbury-Bankstown / Cumberland,700-999,2021,15,1060000,975000,1158000,885
+suburb:CHESTER HILL,suburb,Chester Hill,Canterbury-Bankstown / Cumberland,700-999,2022,17,1155000,1000000,1280000,898
+suburb:CHESTER HILL,suburb,Chester Hill,Canterbury-Bankstown / Cumberland,700-999,2023,12,1327000,968750,1470000,857
+suburb:CHESTER HILL,suburb,Chester Hill,Canterbury-Bankstown / Cumberland,700-999,2024,16,1364500,1299375,1476250,756
+suburb:CHESTER HILL,suburb,Chester Hill,Canterbury-Bankstown / Cumberland,700-999,2025,7,1440000,1372500,1835000,841
+suburb:CHESTER HILL,suburb,Chester Hill,Canterbury-Bankstown / Cumberland,700-999,2026,5,1550000,1510000,1601000,743
+suburb:CHESTER HILL,suburb,Chester Hill,Canterbury-Bankstown / Cumberland,1000-3999,2001,2,,,,
+suburb:CHESTER HILL,suburb,Chester Hill,Canterbury-Bankstown / Cumberland,1000-3999,2002,2,,,,
+suburb:CHESTER HILL,suburb,Chester Hill,Canterbury-Bankstown / Cumberland,1000-3999,2003,1,,,,
+suburb:CHESTER HILL,suburb,Chester Hill,Canterbury-Bankstown / Cumberland,1000-3999,2004,1,,,,
+suburb:CHESTER HILL,suburb,Chester Hill,Canterbury-Bankstown / Cumberland,1000-3999,2005,1,,,,
+suburb:CHESTER HILL,suburb,Chester Hill,Canterbury-Bankstown / Cumberland,1000-3999,2007,1,,,,
+suburb:CHESTER HILL,suburb,Chester Hill,Canterbury-Bankstown / Cumberland,1000-3999,2008,5,380000,340000,395000,1043
+suburb:CHESTER HILL,suburb,Chester Hill,Canterbury-Bankstown / Cumberland,1000-3999,2009,2,,,,
+suburb:CHESTER HILL,suburb,Chester Hill,Canterbury-Bankstown / Cumberland,1000-3999,2010,4,,,,
+suburb:CHESTER HILL,suburb,Chester Hill,Canterbury-Bankstown / Cumberland,1000-3999,2012,5,750000,635000,850000,1201
+suburb:CHESTER HILL,suburb,Chester Hill,Canterbury-Bankstown / Cumberland,1000-3999,2013,6,807500,735000,844000,1388
+suburb:CHESTER HILL,suburb,Chester Hill,Canterbury-Bankstown / Cumberland,1000-3999,2014,2,,,,
+suburb:CHESTER HILL,suburb,Chester Hill,Canterbury-Bankstown / Cumberland,1000-3999,2015,3,,,,
+suburb:CHESTER HILL,suburb,Chester Hill,Canterbury-Bankstown / Cumberland,1000-3999,2017,2,,,,
+suburb:CHESTER HILL,suburb,Chester Hill,Canterbury-Bankstown / Cumberland,1000-3999,2018,1,,,,
+suburb:CHESTER HILL,suburb,Chester Hill,Canterbury-Bankstown / Cumberland,1000-3999,2019,1,,,,
+suburb:CHESTER HILL,suburb,Chester Hill,Canterbury-Bankstown / Cumberland,1000-3999,2020,2,,,,
+suburb:CHESTER HILL,suburb,Chester Hill,Canterbury-Bankstown / Cumberland,1000-3999,2021,3,,,,
+suburb:CHESTER HILL,suburb,Chester Hill,Canterbury-Bankstown / Cumberland,1000-3999,2022,2,,,,
+suburb:CHESTER HILL,suburb,Chester Hill,Canterbury-Bankstown / Cumberland,1000-3999,2023,1,,,,
+suburb:CHESTER HILL,suburb,Chester Hill,Canterbury-Bankstown / Cumberland,1000-3999,2024,3,,,,
+suburb:CHESTER HILL,suburb,Chester Hill,Canterbury-Bankstown / Cumberland,1000-3999,2025,5,1850000,1661000,2025000,1201
+suburb:CHESTER HILL,suburb,Chester Hill,Canterbury-Bankstown / Cumberland,4000+,2002,2,,,,
+suburb:CHESTER HILL,suburb,Chester Hill,Canterbury-Bankstown / Cumberland,4000+,2022,1,,,,
+
+area_id,quarter,index_nominal,index_real,lo95,hi95,pairs
+suburb:CHESTER HILL,2001-Q1,100.0,100.0,100.0,100.0,10
+suburb:CHESTER HILL,2001-Q2,99.2,98.5,84.8,115.5,24
+suburb:CHESTER HILL,2001-Q3,102.1,101.0,90.6,118.8,34
+suburb:CHESTER HILL,2001-Q4,113.4,111.2,101.9,129.4,26
+suburb:CHESTER HILL,2002-Q1,115.6,112.4,103.1,134.5,38
+suburb:CHESTER HILL,2002-Q2,117.3,113.3,102.9,134.4,21
+suburb:CHESTER HILL,2002-Q3,132.5,127.2,118.2,154.9,21
+suburb:CHESTER HILL,2002-Q4,140.5,134.1,124.4,164.4,24
+suburb:CHESTER HILL,2003-Q1,133.5,125.8,115.0,155.4,14
+suburb:CHESTER HILL,2003-Q2,143.1,134.9,126.0,164.4,33
+suburb:CHESTER HILL,2003-Q3,160.4,150.8,142.2,182.6,29
+suburb:CHESTER HILL,2003-Q4,162.7,151.9,146.7,188.8,25
+suburb:CHESTER HILL,2004-Q1,166.2,153.6,146.7,191.3,10
+suburb:CHESTER HILL,2004-Q2,158.8,146.2,141.5,183.4,22
+suburb:CHESTER HILL,2004-Q3,162.7,149.1,144.6,185.9,24
+suburb:CHESTER HILL,2004-Q4,155.8,141.7,137.8,183.4,25
+suburb:CHESTER HILL,2005-Q1,150.5,136.1,132.8,172.3,13
+suburb:CHESTER HILL,2005-Q2,140.4,126.2,123.0,163.4,22
+suburb:CHESTER HILL,2005-Q3,145.0,129.1,129.7,167.2,20
+suburb:CHESTER HILL,2005-Q4,149.0,132.2,131.2,171.1,14
+suburb:CHESTER HILL,2006-Q1,146.0,128.5,129.5,167.2,25
+suburb:CHESTER HILL,2006-Q2,143.6,124.3,127.2,166.8,13
+suburb:CHESTER HILL,2006-Q3,143.1,122.8,126.4,163.9,24
+suburb:CHESTER HILL,2006-Q4,132.5,114.0,118.5,153.7,32
+suburb:CHESTER HILL,2007-Q1,142.2,122.5,124.4,163.8,19
+suburb:CHESTER HILL,2007-Q2,141.8,120.8,126.9,159.2,34
+suburb:CHESTER HILL,2007-Q3,131.6,111.5,118.7,151.5,38
+suburb:CHESTER HILL,2007-Q4,142.4,119.6,124.9,168.8,18
+suburb:CHESTER HILL,2008-Q1,137.7,114.1,123.2,160.4,19
+suburb:CHESTER HILL,2008-Q2,143.5,117.2,128.3,166.1,34
+suburb:CHESTER HILL,2008-Q3,134.9,108.9,121.9,157.1,21
+suburb:CHESTER HILL,2008-Q4,144.0,116.6,127.6,169.6,21
+suburb:CHESTER HILL,2009-Q1,144.1,116.6,128.0,167.5,30
+suburb:CHESTER HILL,2009-Q2,147.1,118.5,130.8,168.7,40
+suburb:CHESTER HILL,2009-Q3,154.4,123.1,139.5,180.7,33
+suburb:CHESTER HILL,2009-Q4,154.5,122.4,137.8,176.2,29
+suburb:CHESTER HILL,2010-Q1,162.5,127.7,144.5,187.9,17
+suburb:CHESTER HILL,2010-Q2,163.0,127.6,146.0,186.6,27
+suburb:CHESTER HILL,2010-Q3,169.2,131.4,150.5,192.7,31
+suburb:CHESTER HILL,2010-Q4,171.3,132.6,151.1,198.7,26
+suburb:CHESTER HILL,2011-Q1,173.6,132.2,154.8,200.8,22
+suburb:CHESTER HILL,2011-Q2,175.1,132.1,153.5,200.0,23
+suburb:CHESTER HILL,2011-Q3,172.3,129.1,154.6,198.4,36
+suburb:CHESTER HILL,2011-Q4,181.1,135.8,162.7,209.4,44
+suburb:CHESTER HILL,2012-Q1,179.8,134.7,161.3,206.1,26
+suburb:CHESTER HILL,2012-Q2,182.1,135.6,161.1,210.6,20
+suburb:CHESTER HILL,2012-Q3,179.2,131.2,156.4,211.1,28
+suburb:CHESTER HILL,2012-Q4,186.6,136.5,164.1,211.0,22
+suburb:CHESTER HILL,2013-Q1,193.3,140.9,173.6,223.2,37
+suburb:CHESTER HILL,2013-Q2,194.0,140.7,170.6,224.1,27
+suburb:CHESTER HILL,2013-Q3,193.3,138.6,176.1,220.3,22
+suburb:CHESTER HILL,2013-Q4,218.2,155.5,193.6,249.5,40
+suburb:CHESTER HILL,2014-Q1,226.0,160.1,197.7,258.7,19
+suburb:CHESTER HILL,2014-Q2,248.0,175.0,221.0,288.5,31
+suburb:CHESTER HILL,2014-Q3,247.7,173.8,222.1,284.0,37
+suburb:CHESTER HILL,2014-Q4,253.9,177.8,226.2,298.5,31
+suburb:CHESTER HILL,2015-Q1,281.6,196.3,247.8,325.4,19
+suburb:CHESTER HILL,2015-Q2,304.0,210.0,270.1,350.4,24
+suburb:CHESTER HILL,2015-Q3,303.1,208.8,268.8,347.6,34
+suburb:CHESTER HILL,2015-Q4,302.0,207.5,268.9,356.6,26
+suburb:CHESTER HILL,2016-Q1,279.8,192.7,246.0,327.6,13
+suburb:CHESTER HILL,2016-Q2,299.5,205.1,269.9,350.4,22
+suburb:CHESTER HILL,2016-Q3,317.4,215.1,276.0,362.9,30
+suburb:CHESTER HILL,2016-Q4,310.0,209.1,279.9,356.9,30
+suburb:CHESTER HILL,2017-Q1,332.4,223.3,293.8,396.0,20
+suburb:CHESTER HILL,2017-Q2,312.1,209.1,280.3,362.0,25
+suburb:CHESTER HILL,2017-Q3,320.9,213.4,279.7,377.4,14
+suburb:CHESTER HILL,2017-Q4,313.9,207.3,275.7,372.3,15
+suburb:CHESTER HILL,2018-Q1,329.9,217.3,298.4,374.6,13
+suburb:CHESTER HILL,2018-Q2,307.2,201.5,275.7,360.3,23
+suburb:CHESTER HILL,2018-Q3,301.8,196.9,264.0,345.5,20
+suburb:CHESTER HILL,2018-Q4,280.8,182.3,242.0,328.6,4
+suburb:CHESTER HILL,2019-Q1,302.6,196.6,257.3,358.6,13
+suburb:CHESTER HILL,2019-Q2,284.2,183.5,247.8,331.7,13
+suburb:CHESTER HILL,2019-Q3,329.1,211.4,272.6,401.4,13
+suburb:CHESTER HILL,2019-Q4,319.2,203.9,286.9,368.7,21
+suburb:CHESTER HILL,2020-Q1,321.9,205.1,291.2,378.9,17
+suburb:CHESTER HILL,2020-Q2,321.2,209.6,282.4,372.0,17
+suburb:CHESTER HILL,2020-Q3,293.7,188.2,259.6,347.4,18
+suburb:CHESTER HILL,2020-Q4,308.6,195.6,268.7,362.7,7
+suburb:CHESTER HILL,2021-Q1,345.3,217.9,304.9,398.1,28
+suburb:CHESTER HILL,2021-Q2,365.5,229.1,328.2,413.5,39
+suburb:CHESTER HILL,2021-Q3,382.3,238.0,334.5,449.2,16
+suburb:CHESTER HILL,2021-Q4,398.4,245.1,354.2,458.6,29
+suburb:CHESTER HILL,2022-Q1,395.0,239.0,343.7,465.9,21
+suburb:CHESTER HILL,2022-Q2,386.3,229.9,339.8,444.8,22
+suburb:CHESTER HILL,2022-Q3,377.1,219.4,334.1,439.0,13
+suburb:CHESTER HILL,2022-Q4,363.3,207.6,325.1,422.4,22
+suburb:CHESTER HILL,2023-Q1,381.4,215.0,327.3,441.8,15
+suburb:CHESTER HILL,2023-Q2,404.5,225.9,362.1,468.9,22
+suburb:CHESTER HILL,2023-Q3,423.2,233.1,376.5,496.4,11
+suburb:CHESTER HILL,2023-Q4,423.7,232.4,372.6,503.0,17
+suburb:CHESTER HILL,2024-Q1,453.4,246.4,408.4,522.6,21
+suburb:CHESTER HILL,2024-Q2,452.8,243.5,395.6,519.3,18
+suburb:CHESTER HILL,2024-Q3,478.6,256.1,432.9,552.0,29
+suburb:CHESTER HILL,2024-Q4,458.0,245.3,409.2,537.3,19
+suburb:CHESTER HILL,2025-Q1,487.9,259.1,426.7,588.2,13
+suburb:CHESTER HILL,2025-Q2,514.4,271.4,454.4,598.9,16
+suburb:CHESTER HILL,2025-Q3,493.6,256.7,421.3,576.6,11
+suburb:CHESTER HILL,2025-Q4,551.5,285.5,495.2,644.4,18
+suburb:CHESTER HILL,2026-Q1,527.8,269.4,470.3,614.8,15
+suburb:CHESTER HILL,2026-Q2,512.7,259.9,451.5,588.8,20
+suburb:CHESTER HILL,2026-Q3,491.4,246.2,415.5,590.6,11

@@ -1,0 +1,210 @@
+area_id,level,area,council,lot_band,year,sales,median_price,p25,p75,median_land_m2
+suburb:PADDINGTON,suburb,Paddington,Woollahra / City of Sydney,all,2001,319,750000,584500,950000,128
+suburb:PADDINGTON,suburb,Paddington,Woollahra / City of Sydney,all,2002,336,862500,670000,1200000,126
+suburb:PADDINGTON,suburb,Paddington,Woollahra / City of Sydney,all,2003,264,1012500,790125,1382500,126
+suburb:PADDINGTON,suburb,Paddington,Woollahra / City of Sydney,all,2004,220,1070000,836688,1422500,131
+suburb:PADDINGTON,suburb,Paddington,Woollahra / City of Sydney,all,2005,232,1017500,813750,1355000,127
+suburb:PADDINGTON,suburb,Paddington,Woollahra / City of Sydney,all,2006,260,1147500,850000,1518950,133
+suburb:PADDINGTON,suburb,Paddington,Woollahra / City of Sydney,all,2007,292,1265000,920000,1650000,126
+suburb:PADDINGTON,suburb,Paddington,Woollahra / City of Sydney,all,2008,241,1250500,900000,1660000,120
+suburb:PADDINGTON,suburb,Paddington,Woollahra / City of Sydney,all,2009,273,1315000,960000,1780000,128
+suburb:PADDINGTON,suburb,Paddington,Woollahra / City of Sydney,all,2010,257,1500000,1165000,1875000,126
+suburb:PADDINGTON,suburb,Paddington,Woollahra / City of Sydney,all,2011,241,1380000,1070000,1770000,122
+suburb:PADDINGTON,suburb,Paddington,Woollahra / City of Sydney,all,2012,216,1350500,1023750,1676250,126
+suburb:PADDINGTON,suburb,Paddington,Woollahra / City of Sydney,all,2013,287,1550000,1231250,1977000,126
+suburb:PADDINGTON,suburb,Paddington,Woollahra / City of Sydney,all,2014,286,1601250,1302000,2117500,126
+suburb:PADDINGTON,suburb,Paddington,Woollahra / City of Sydney,all,2015,283,1750000,1410556,2250000,125
+suburb:PADDINGTON,suburb,Paddington,Woollahra / City of Sydney,all,2016,222,2137500,1638750,2900000,126
+suburb:PADDINGTON,suburb,Paddington,Woollahra / City of Sydney,all,2017,219,2280000,1899000,2825000,122
+suburb:PADDINGTON,suburb,Paddington,Woollahra / City of Sydney,all,2018,211,2400000,1805000,3100000,120
+suburb:PADDINGTON,suburb,Paddington,Woollahra / City of Sydney,all,2019,203,2300000,1772500,2907500,126
+suburb:PADDINGTON,suburb,Paddington,Woollahra / City of Sydney,all,2020,240,2513500,1818750,3162500,120
+suburb:PADDINGTON,suburb,Paddington,Woollahra / City of Sydney,all,2021,284,3230000,2568750,4184250,126
+suburb:PADDINGTON,suburb,Paddington,Woollahra / City of Sydney,all,2022,211,3075000,2400000,3952500,122
+suburb:PADDINGTON,suburb,Paddington,Woollahra / City of Sydney,all,2023,216,3165000,2445000,4000000,124
+suburb:PADDINGTON,suburb,Paddington,Woollahra / City of Sydney,all,2024,237,3285000,2560000,4400000,120
+suburb:PADDINGTON,suburb,Paddington,Woollahra / City of Sydney,all,2025,264,3667500,2850000,4962500,133
+suburb:PADDINGTON,suburb,Paddington,Woollahra / City of Sydney,all,2026,130,3300000,2400000,4520000,118
+suburb:PADDINGTON,suburb,Paddington,Woollahra / City of Sydney,<250,2001,200,733750,579000,921250,120
+suburb:PADDINGTON,suburb,Paddington,Woollahra / City of Sydney,<250,2002,217,850000,650000,1165000,124
+suburb:PADDINGTON,suburb,Paddington,Woollahra / City of Sydney,<250,2003,165,985000,775000,1300000,120
+suburb:PADDINGTON,suburb,Paddington,Woollahra / City of Sydney,<250,2004,142,1037500,828125,1353000,126
+suburb:PADDINGTON,suburb,Paddington,Woollahra / City of Sydney,<250,2005,177,990000,810000,1330000,126
+suburb:PADDINGTON,suburb,Paddington,Woollahra / City of Sydney,<250,2006,237,1135000,850000,1501000,128
+suburb:PADDINGTON,suburb,Paddington,Woollahra / City of Sydney,<250,2007,271,1250000,915000,1587500,124
+suburb:PADDINGTON,suburb,Paddington,Woollahra / City of Sydney,<250,2008,226,1250000,891250,1618750,120
+suburb:PADDINGTON,suburb,Paddington,Woollahra / City of Sydney,<250,2009,252,1260000,937250,1622500,126
+suburb:PADDINGTON,suburb,Paddington,Woollahra / City of Sydney,<250,2010,239,1400000,1135000,1795500,126
+suburb:PADDINGTON,suburb,Paddington,Woollahra / City of Sydney,<250,2011,230,1370000,1052000,1725000,120
+suburb:PADDINGTON,suburb,Paddington,Woollahra / City of Sydney,<250,2012,203,1310000,1006250,1637500,120
+suburb:PADDINGTON,suburb,Paddington,Woollahra / City of Sydney,<250,2013,271,1500000,1200000,1892500,126
+suburb:PADDINGTON,suburb,Paddington,Woollahra / City of Sydney,<250,2014,268,1572500,1297500,2010000,121
+suburb:PADDINGTON,suburb,Paddington,Woollahra / City of Sydney,<250,2015,266,1700000,1400000,2120000,120
+suburb:PADDINGTON,suburb,Paddington,Woollahra / City of Sydney,<250,2016,213,2070000,1620000,2800000,126
+suburb:PADDINGTON,suburb,Paddington,Woollahra / City of Sydney,<250,2017,210,2250000,1890250,2773750,120
+suburb:PADDINGTON,suburb,Paddington,Woollahra / City of Sydney,<250,2018,196,2302500,1783750,2925000,120
+suburb:PADDINGTON,suburb,Paddington,Woollahra / City of Sydney,<250,2019,191,2265000,1755500,2860000,120
+suburb:PADDINGTON,suburb,Paddington,Woollahra / City of Sydney,<250,2020,234,2500000,1811250,3050000,120
+suburb:PADDINGTON,suburb,Paddington,Woollahra / City of Sydney,<250,2021,273,3200000,2520000,3950000,123
+suburb:PADDINGTON,suburb,Paddington,Woollahra / City of Sydney,<250,2022,201,3000000,2370000,3920000,120
+suburb:PADDINGTON,suburb,Paddington,Woollahra / City of Sydney,<250,2023,211,3150000,2420000,3950000,120
+suburb:PADDINGTON,suburb,Paddington,Woollahra / City of Sydney,<250,2024,226,3212500,2535000,4118750,120
+suburb:PADDINGTON,suburb,Paddington,Woollahra / City of Sydney,<250,2025,248,3600000,2821250,4651250,126
+suburb:PADDINGTON,suburb,Paddington,Woollahra / City of Sydney,<250,2026,127,3250000,2392500,4400000,116
+suburb:PADDINGTON,suburb,Paddington,Woollahra / City of Sydney,250-449,2001,15,1100000,901500,1440000,302
+suburb:PADDINGTON,suburb,Paddington,Woollahra / City of Sydney,250-449,2002,8,1585000,1114450,2393750,332
+suburb:PADDINGTON,suburb,Paddington,Woollahra / City of Sydney,250-449,2003,13,1800000,1700000,2597500,368
+suburb:PADDINGTON,suburb,Paddington,Woollahra / City of Sydney,250-449,2004,9,1685000,1250000,2860000,291
+suburb:PADDINGTON,suburb,Paddington,Woollahra / City of Sydney,250-449,2005,6,1450000,817500,1685000,290
+suburb:PADDINGTON,suburb,Paddington,Woollahra / City of Sydney,250-449,2006,10,3075000,1292500,4087500,315
+suburb:PADDINGTON,suburb,Paddington,Woollahra / City of Sydney,250-449,2007,7,2500000,1905000,3300000,304
+suburb:PADDINGTON,suburb,Paddington,Woollahra / City of Sydney,250-449,2008,7,2227500,1812500,3125000,272
+suburb:PADDINGTON,suburb,Paddington,Woollahra / City of Sydney,250-449,2009,20,3050000,2196875,3537500,300
+suburb:PADDINGTON,suburb,Paddington,Woollahra / City of Sydney,250-449,2010,13,3850000,1815000,4750000,303
+suburb:PADDINGTON,suburb,Paddington,Woollahra / City of Sydney,250-449,2011,11,2300000,1750000,2462500,282
+suburb:PADDINGTON,suburb,Paddington,Woollahra / City of Sydney,250-449,2012,12,2132500,1617500,3106250,303
+suburb:PADDINGTON,suburb,Paddington,Woollahra / City of Sydney,250-449,2013,15,2800000,2330000,3000000,298
+suburb:PADDINGTON,suburb,Paddington,Woollahra / City of Sydney,250-449,2014,17,2700000,2330000,3275000,316
+suburb:PADDINGTON,suburb,Paddington,Woollahra / City of Sydney,250-449,2015,16,4500000,3701250,6087500,302
+suburb:PADDINGTON,suburb,Paddington,Woollahra / City of Sydney,250-449,2016,8,4300000,3257500,5137500,313
+suburb:PADDINGTON,suburb,Paddington,Woollahra / City of Sydney,250-449,2017,8,5075000,4150000,6450000,281
+suburb:PADDINGTON,suburb,Paddington,Woollahra / City of Sydney,250-449,2018,14,4610000,4075000,5906250,297
+suburb:PADDINGTON,suburb,Paddington,Woollahra / City of Sydney,250-449,2019,11,4725000,2827500,6592000,322
+suburb:PADDINGTON,suburb,Paddington,Woollahra / City of Sydney,250-449,2020,6,6400000,4893750,6665000,299
+suburb:PADDINGTON,suburb,Paddington,Woollahra / City of Sydney,250-449,2021,10,8403500,6881250,8887500,307
+suburb:PADDINGTON,suburb,Paddington,Woollahra / City of Sydney,250-449,2022,10,4750000,3328750,7782500,329
+suburb:PADDINGTON,suburb,Paddington,Woollahra / City of Sydney,250-449,2023,5,8750000,4570000,9000000,272
+suburb:PADDINGTON,suburb,Paddington,Woollahra / City of Sydney,250-449,2024,9,8050000,5300000,10000000,300
+suburb:PADDINGTON,suburb,Paddington,Woollahra / City of Sydney,250-449,2025,13,9300000,5050000,11500000,286
+suburb:PADDINGTON,suburb,Paddington,Woollahra / City of Sydney,250-449,2026,3,,,,
+suburb:PADDINGTON,suburb,Paddington,Woollahra / City of Sydney,450-699,2002,1,,,,
+suburb:PADDINGTON,suburb,Paddington,Woollahra / City of Sydney,450-699,2003,1,,,,
+suburb:PADDINGTON,suburb,Paddington,Woollahra / City of Sydney,450-699,2004,1,,,,
+suburb:PADDINGTON,suburb,Paddington,Woollahra / City of Sydney,450-699,2006,2,,,,
+suburb:PADDINGTON,suburb,Paddington,Woollahra / City of Sydney,450-699,2007,4,,,,
+suburb:PADDINGTON,suburb,Paddington,Woollahra / City of Sydney,450-699,2008,1,,,,
+suburb:PADDINGTON,suburb,Paddington,Woollahra / City of Sydney,450-699,2009,1,,,,
+suburb:PADDINGTON,suburb,Paddington,Woollahra / City of Sydney,450-699,2010,1,,,,
+suburb:PADDINGTON,suburb,Paddington,Woollahra / City of Sydney,450-699,2012,1,,,,
+suburb:PADDINGTON,suburb,Paddington,Woollahra / City of Sydney,450-699,2013,1,,,,
+suburb:PADDINGTON,suburb,Paddington,Woollahra / City of Sydney,450-699,2014,1,,,,
+suburb:PADDINGTON,suburb,Paddington,Woollahra / City of Sydney,450-699,2015,1,,,,
+suburb:PADDINGTON,suburb,Paddington,Woollahra / City of Sydney,450-699,2016,1,,,,
+suburb:PADDINGTON,suburb,Paddington,Woollahra / City of Sydney,450-699,2017,1,,,,
+suburb:PADDINGTON,suburb,Paddington,Woollahra / City of Sydney,450-699,2018,1,,,,
+suburb:PADDINGTON,suburb,Paddington,Woollahra / City of Sydney,450-699,2019,1,,,,
+suburb:PADDINGTON,suburb,Paddington,Woollahra / City of Sydney,450-699,2021,1,,,,
+suburb:PADDINGTON,suburb,Paddington,Woollahra / City of Sydney,450-699,2024,2,,,,
+suburb:PADDINGTON,suburb,Paddington,Woollahra / City of Sydney,450-699,2025,3,,,,
+suburb:PADDINGTON,suburb,Paddington,Woollahra / City of Sydney,700-999,2003,1,,,,
+suburb:PADDINGTON,suburb,Paddington,Woollahra / City of Sydney,700-999,2005,1,,,,
+suburb:PADDINGTON,suburb,Paddington,Woollahra / City of Sydney,1000-3999,2001,1,,,,
+suburb:PADDINGTON,suburb,Paddington,Woollahra / City of Sydney,4000+,2001,1,,,,
+suburb:PADDINGTON,suburb,Paddington,Woollahra / City of Sydney,4000+,2003,1,,,,
+suburb:PADDINGTON,suburb,Paddington,Woollahra / City of Sydney,4000+,2004,1,,,,
+suburb:PADDINGTON,suburb,Paddington,Woollahra / City of Sydney,4000+,2006,1,,,,
+
+area_id,quarter,index_nominal,index_real,lo95,hi95,pairs
+suburb:PADDINGTON,2001-Q1,100.0,100.0,100.0,100.0,36
+suburb:PADDINGTON,2001-Q2,107.4,106.5,99.5,114.0,57
+suburb:PADDINGTON,2001-Q3,114.4,113.2,106.5,123.5,57
+suburb:PADDINGTON,2001-Q4,118.3,116.1,109.9,125.9,56
+suburb:PADDINGTON,2002-Q1,119.4,116.1,110.5,127.7,42
+suburb:PADDINGTON,2002-Q2,129.4,124.9,120.0,138.2,64
+suburb:PADDINGTON,2002-Q3,132.9,127.6,123.1,143.4,60
+suburb:PADDINGTON,2002-Q4,135.5,129.3,126.9,146.4,67
+suburb:PADDINGTON,2003-Q1,133.3,125.7,123.0,145.6,25
+suburb:PADDINGTON,2003-Q2,146.8,138.3,135.6,156.8,61
+suburb:PADDINGTON,2003-Q3,150.1,141.2,139.9,161.6,64
+suburb:PADDINGTON,2003-Q4,148.2,138.3,137.6,159.3,56
+suburb:PADDINGTON,2004-Q1,150.4,139.0,138.8,161.5,43
+suburb:PADDINGTON,2004-Q2,144.6,133.2,133.8,154.4,62
+suburb:PADDINGTON,2004-Q3,150.5,137.9,137.9,163.1,38
+suburb:PADDINGTON,2004-Q4,155.5,141.4,142.6,169.3,53
+suburb:PADDINGTON,2005-Q1,145.3,131.4,135.0,154.4,42
+suburb:PADDINGTON,2005-Q2,145.3,130.7,134.3,155.5,49
+suburb:PADDINGTON,2005-Q3,148.0,131.8,138.6,160.1,70
+suburb:PADDINGTON,2005-Q4,153.4,136.1,142.5,163.2,52
+suburb:PADDINGTON,2006-Q1,157.1,138.3,145.5,169.0,38
+suburb:PADDINGTON,2006-Q2,157.5,136.5,146.7,168.3,62
+suburb:PADDINGTON,2006-Q3,165.7,142.2,152.0,178.0,61
+suburb:PADDINGTON,2006-Q4,165.3,142.2,154.0,175.9,75
+suburb:PADDINGTON,2007-Q1,170.7,147.0,157.1,182.9,54
+suburb:PADDINGTON,2007-Q2,175.3,149.2,162.7,190.4,78
+suburb:PADDINGTON,2007-Q3,184.4,156.2,171.5,198.2,98
+suburb:PADDINGTON,2007-Q4,185.9,156.2,172.7,200.9,69
+suburb:PADDINGTON,2008-Q1,188.0,155.8,175.3,204.3,55
+suburb:PADDINGTON,2008-Q2,183.2,149.6,169.4,196.3,71
+suburb:PADDINGTON,2008-Q3,186.8,150.9,173.2,202.5,70
+suburb:PADDINGTON,2008-Q4,169.9,137.5,156.9,185.6,57
+suburb:PADDINGTON,2009-Q1,174.1,140.8,161.6,185.2,40
+suburb:PADDINGTON,2009-Q2,178.5,143.8,166.6,190.1,102
+suburb:PADDINGTON,2009-Q3,198.3,158.0,183.4,215.7,60
+suburb:PADDINGTON,2009-Q4,205.8,163.1,192.3,221.2,107
+suburb:PADDINGTON,2010-Q1,207.0,162.7,192.8,221.3,60
+suburb:PADDINGTON,2010-Q2,209.6,164.1,196.3,224.3,78
+suburb:PADDINGTON,2010-Q3,205.9,159.9,192.6,219.5,58
+suburb:PADDINGTON,2010-Q4,199.1,154.1,185.0,214.2,72
+suburb:PADDINGTON,2011-Q1,194.3,148.0,179.3,210.0,62
+suburb:PADDINGTON,2011-Q2,196.9,148.6,184.0,211.3,59
+suburb:PADDINGTON,2011-Q3,198.3,148.6,184.6,212.9,59
+suburb:PADDINGTON,2011-Q4,194.1,145.5,180.2,207.8,83
+suburb:PADDINGTON,2012-Q1,194.3,145.6,178.2,210.2,45
+suburb:PADDINGTON,2012-Q2,205.6,153.1,190.0,220.5,60
+suburb:PADDINGTON,2012-Q3,189.3,138.6,174.6,201.2,70
+suburb:PADDINGTON,2012-Q4,195.7,143.2,179.6,214.9,58
+suburb:PADDINGTON,2013-Q1,205.2,149.6,191.0,222.0,47
+suburb:PADDINGTON,2013-Q2,210.7,152.8,197.4,226.6,73
+suburb:PADDINGTON,2013-Q3,217.6,156.0,201.5,232.5,86
+suburb:PADDINGTON,2013-Q4,223.7,159.5,208.7,240.7,97
+suburb:PADDINGTON,2014-Q1,227.9,161.5,212.1,245.4,55
+suburb:PADDINGTON,2014-Q2,232.8,164.3,215.4,248.9,80
+suburb:PADDINGTON,2014-Q3,229.7,161.2,213.4,246.3,75
+suburb:PADDINGTON,2014-Q4,231.1,161.9,216.0,244.3,103
+suburb:PADDINGTON,2015-Q1,246.5,171.8,230.0,265.6,75
+suburb:PADDINGTON,2015-Q2,259.4,179.2,241.6,281.7,81
+suburb:PADDINGTON,2015-Q3,269.1,185.4,249.7,289.7,65
+suburb:PADDINGTON,2015-Q4,270.4,185.8,251.6,291.1,74
+suburb:PADDINGTON,2016-Q1,278.7,191.9,256.5,298.9,53
+suburb:PADDINGTON,2016-Q2,289.9,198.5,270.6,310.2,69
+suburb:PADDINGTON,2016-Q3,314.0,212.8,289.7,336.8,43
+suburb:PADDINGTON,2016-Q4,316.3,213.3,296.0,339.2,70
+suburb:PADDINGTON,2017-Q1,345.2,232.0,316.8,372.8,71
+suburb:PADDINGTON,2017-Q2,349.9,234.4,323.6,381.7,71
+suburb:PADDINGTON,2017-Q3,339.2,225.5,318.1,363.3,57
+suburb:PADDINGTON,2017-Q4,336.1,222.0,313.4,362.3,39
+suburb:PADDINGTON,2018-Q1,349.7,230.3,325.9,379.6,63
+suburb:PADDINGTON,2018-Q2,339.7,222.9,317.4,365.4,59
+suburb:PADDINGTON,2018-Q3,334.0,217.9,309.4,361.0,46
+suburb:PADDINGTON,2018-Q4,327.1,212.3,302.7,348.1,41
+suburb:PADDINGTON,2019-Q1,309.3,201.0,286.7,332.1,37
+suburb:PADDINGTON,2019-Q2,313.1,202.1,291.8,338.6,46
+suburb:PADDINGTON,2019-Q3,351.6,225.8,325.9,378.1,52
+suburb:PADDINGTON,2019-Q4,361.8,231.1,338.5,384.7,63
+suburb:PADDINGTON,2020-Q1,376.6,240.0,353.6,406.1,50
+suburb:PADDINGTON,2020-Q2,355.9,232.2,331.0,379.7,65
+suburb:PADDINGTON,2020-Q3,363.9,233.1,341.9,390.0,53
+suburb:PADDINGTON,2020-Q4,380.9,241.4,353.2,411.1,81
+suburb:PADDINGTON,2021-Q1,438.4,276.7,405.3,473.5,64
+suburb:PADDINGTON,2021-Q2,454.3,284.8,419.7,487.5,58
+suburb:PADDINGTON,2021-Q3,481.4,299.7,445.7,517.3,65
+suburb:PADDINGTON,2021-Q4,479.4,295.0,450.5,517.1,68
+suburb:PADDINGTON,2022-Q1,491.3,297.3,456.1,524.6,51
+suburb:PADDINGTON,2022-Q2,465.6,277.1,429.2,502.6,44
+suburb:PADDINGTON,2022-Q3,425.9,247.7,393.8,457.3,51
+suburb:PADDINGTON,2022-Q4,437.7,250.1,406.7,469.9,34
+suburb:PADDINGTON,2023-Q1,450.9,254.1,416.0,486.0,39
+suburb:PADDINGTON,2023-Q2,468.8,261.9,435.9,500.7,44
+suburb:PADDINGTON,2023-Q3,494.5,272.4,455.9,534.5,49
+suburb:PADDINGTON,2023-Q4,487.5,267.4,454.4,526.9,38
+suburb:PADDINGTON,2024-Q1,504.5,274.2,466.9,545.2,53
+suburb:PADDINGTON,2024-Q2,524.0,281.7,483.0,561.3,43
+suburb:PADDINGTON,2024-Q3,511.4,273.7,476.3,559.0,40
+suburb:PADDINGTON,2024-Q4,513.1,274.8,477.9,557.4,36
+suburb:PADDINGTON,2025-Q1,507.9,269.8,469.5,546.1,46
+suburb:PADDINGTON,2025-Q2,526.4,277.7,490.6,571.1,41
+suburb:PADDINGTON,2025-Q3,534.3,277.8,493.0,578.7,48
+suburb:PADDINGTON,2025-Q4,545.2,282.2,507.7,592.5,44
+suburb:PADDINGTON,2026-Q1,553.1,282.3,509.2,605.7,37
+suburb:PADDINGTON,2026-Q2,521.7,264.5,482.7,559.6,23
+suburb:PADDINGTON,2026-Q3,478.8,239.9,439.8,523.8,21

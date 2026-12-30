@@ -1,0 +1,282 @@
+area_id,level,area,council,lot_band,year,sales,median_price,p25,p75,median_land_m2
+suburb:BAULKHAM HILLS,suburb,Baulkham Hills,The Hills / City of Parramatta,all,2001,647,370000,330500,424000,714
+suburb:BAULKHAM HILLS,suburb,Baulkham Hills,The Hills / City of Parramatta,all,2002,756,446000,400000,505000,721
+suburb:BAULKHAM HILLS,suburb,Baulkham Hills,The Hills / City of Parramatta,all,2003,564,510000,462500,565000,727
+suburb:BAULKHAM HILLS,suburb,Baulkham Hills,The Hills / City of Parramatta,all,2004,390,525000,485000,581500,714
+suburb:BAULKHAM HILLS,suburb,Baulkham Hills,The Hills / City of Parramatta,all,2005,378,496000,446000,540000,714
+suburb:BAULKHAM HILLS,suburb,Baulkham Hills,The Hills / City of Parramatta,all,2006,406,492750,448906,543875,705
+suburb:BAULKHAM HILLS,suburb,Baulkham Hills,The Hills / City of Parramatta,all,2007,494,518000,468625,575000,714
+suburb:BAULKHAM HILLS,suburb,Baulkham Hills,The Hills / City of Parramatta,all,2008,360,523750,474500,567250,714
+suburb:BAULKHAM HILLS,suburb,Baulkham Hills,The Hills / City of Parramatta,all,2009,458,556500,500000,618250,714
+suburb:BAULKHAM HILLS,suburb,Baulkham Hills,The Hills / City of Parramatta,all,2010,403,620000,565000,680000,721
+suburb:BAULKHAM HILLS,suburb,Baulkham Hills,The Hills / City of Parramatta,all,2011,388,627250,583750,683500,727
+suburb:BAULKHAM HILLS,suburb,Baulkham Hills,The Hills / City of Parramatta,all,2012,398,640000,600000,714250,714
+suburb:BAULKHAM HILLS,suburb,Baulkham Hills,The Hills / City of Parramatta,all,2013,555,735000,670000,822750,702
+suburb:BAULKHAM HILLS,suburb,Baulkham Hills,The Hills / City of Parramatta,all,2014,454,890000,817750,963750,727
+suburb:BAULKHAM HILLS,suburb,Baulkham Hills,The Hills / City of Parramatta,all,2015,455,1081000,960000,1205500,715
+suburb:BAULKHAM HILLS,suburb,Baulkham Hills,The Hills / City of Parramatta,all,2016,372,1100000,992625,1210000,726
+suburb:BAULKHAM HILLS,suburb,Baulkham Hills,The Hills / City of Parramatta,all,2017,362,1221000,1140500,1320750,714
+suburb:BAULKHAM HILLS,suburb,Baulkham Hills,The Hills / City of Parramatta,all,2018,287,1125000,1000000,1264000,727
+suburb:BAULKHAM HILLS,suburb,Baulkham Hills,The Hills / City of Parramatta,all,2019,354,1135000,1000000,1280000,714
+suburb:BAULKHAM HILLS,suburb,Baulkham Hills,The Hills / City of Parramatta,all,2020,374,1230000,1116250,1350750,708
+suburb:BAULKHAM HILLS,suburb,Baulkham Hills,The Hills / City of Parramatta,all,2021,411,1615000,1427500,1787500,721
+suburb:BAULKHAM HILLS,suburb,Baulkham Hills,The Hills / City of Parramatta,all,2022,324,1670000,1510000,1862500,743
+suburb:BAULKHAM HILLS,suburb,Baulkham Hills,The Hills / City of Parramatta,all,2023,323,1768000,1600000,1950000,714
+suburb:BAULKHAM HILLS,suburb,Baulkham Hills,The Hills / City of Parramatta,all,2024,349,1904000,1725000,2175000,727
+suburb:BAULKHAM HILLS,suburb,Baulkham Hills,The Hills / City of Parramatta,all,2025,427,1960000,1757000,2221500,714
+suburb:BAULKHAM HILLS,suburb,Baulkham Hills,The Hills / City of Parramatta,all,2026,215,1850000,1680000,2070000,723
+suburb:BAULKHAM HILLS,suburb,Baulkham Hills,The Hills / City of Parramatta,<250,2001,4,,,,
+suburb:BAULKHAM HILLS,suburb,Baulkham Hills,The Hills / City of Parramatta,<250,2002,11,459000,357000,464500,233
+suburb:BAULKHAM HILLS,suburb,Baulkham Hills,The Hills / City of Parramatta,<250,2003,6,552500,537500,560000,231
+suburb:BAULKHAM HILLS,suburb,Baulkham Hills,The Hills / City of Parramatta,<250,2004,4,,,,
+suburb:BAULKHAM HILLS,suburb,Baulkham Hills,The Hills / City of Parramatta,<250,2005,1,,,,
+suburb:BAULKHAM HILLS,suburb,Baulkham Hills,The Hills / City of Parramatta,<250,2006,2,,,,
+suburb:BAULKHAM HILLS,suburb,Baulkham Hills,The Hills / City of Parramatta,<250,2007,7,416000,399500,435000,232
+suburb:BAULKHAM HILLS,suburb,Baulkham Hills,The Hills / City of Parramatta,<250,2008,5,400000,399000,436500,236
+suburb:BAULKHAM HILLS,suburb,Baulkham Hills,The Hills / City of Parramatta,<250,2009,5,670000,480000,705000,196
+suburb:BAULKHAM HILLS,suburb,Baulkham Hills,The Hills / City of Parramatta,<250,2010,4,,,,
+suburb:BAULKHAM HILLS,suburb,Baulkham Hills,The Hills / City of Parramatta,<250,2011,10,769500,542000,795000,233
+suburb:BAULKHAM HILLS,suburb,Baulkham Hills,The Hills / City of Parramatta,<250,2012,6,699500,546250,789000,241
+suburb:BAULKHAM HILLS,suburb,Baulkham Hills,The Hills / City of Parramatta,<250,2013,31,840000,795000,845000,231
+suburb:BAULKHAM HILLS,suburb,Baulkham Hills,The Hills / City of Parramatta,<250,2014,5,735000,435000,761000,232
+suburb:BAULKHAM HILLS,suburb,Baulkham Hills,The Hills / City of Parramatta,<250,2015,7,870000,730000,1050000,232
+suburb:BAULKHAM HILLS,suburb,Baulkham Hills,The Hills / City of Parramatta,<250,2016,10,837500,685000,1125250,223
+suburb:BAULKHAM HILLS,suburb,Baulkham Hills,The Hills / City of Parramatta,<250,2017,8,1221250,1101250,1318750,241
+suburb:BAULKHAM HILLS,suburb,Baulkham Hills,The Hills / City of Parramatta,<250,2018,2,,,,
+suburb:BAULKHAM HILLS,suburb,Baulkham Hills,The Hills / City of Parramatta,<250,2019,14,1020000,991250,1082222,232
+suburb:BAULKHAM HILLS,suburb,Baulkham Hills,The Hills / City of Parramatta,<250,2020,18,1177500,1097375,1237500,240
+suburb:BAULKHAM HILLS,suburb,Baulkham Hills,The Hills / City of Parramatta,<250,2021,16,1320000,1224000,1365000,240
+suburb:BAULKHAM HILLS,suburb,Baulkham Hills,The Hills / City of Parramatta,<250,2022,8,1446000,1344800,1526250,227
+suburb:BAULKHAM HILLS,suburb,Baulkham Hills,The Hills / City of Parramatta,<250,2023,8,1435000,1352500,1501750,222
+suburb:BAULKHAM HILLS,suburb,Baulkham Hills,The Hills / City of Parramatta,<250,2024,11,1510000,1501500,1555000,227
+suburb:BAULKHAM HILLS,suburb,Baulkham Hills,The Hills / City of Parramatta,<250,2025,8,1647500,1608750,1677875,233
+suburb:BAULKHAM HILLS,suburb,Baulkham Hills,The Hills / City of Parramatta,<250,2026,4,,,,
+suburb:BAULKHAM HILLS,suburb,Baulkham Hills,The Hills / City of Parramatta,250-449,2001,40,337500,308375,371488,314
+suburb:BAULKHAM HILLS,suburb,Baulkham Hills,The Hills / City of Parramatta,250-449,2002,49,399950,355000,460000,327
+suburb:BAULKHAM HILLS,suburb,Baulkham Hills,The Hills / City of Parramatta,250-449,2003,30,433500,395000,535750,344
+suburb:BAULKHAM HILLS,suburb,Baulkham Hills,The Hills / City of Parramatta,250-449,2004,14,470000,400000,516500,317
+suburb:BAULKHAM HILLS,suburb,Baulkham Hills,The Hills / City of Parramatta,250-449,2005,11,432000,402500,455000,289
+suburb:BAULKHAM HILLS,suburb,Baulkham Hills,The Hills / City of Parramatta,250-449,2006,23,425000,411000,438500,357
+suburb:BAULKHAM HILLS,suburb,Baulkham Hills,The Hills / City of Parramatta,250-449,2007,40,455500,423750,485750,344
+suburb:BAULKHAM HILLS,suburb,Baulkham Hills,The Hills / City of Parramatta,250-449,2008,29,460000,440000,505000,308
+suburb:BAULKHAM HILLS,suburb,Baulkham Hills,The Hills / City of Parramatta,250-449,2009,31,500000,462500,730000,322
+suburb:BAULKHAM HILLS,suburb,Baulkham Hills,The Hills / City of Parramatta,250-449,2010,16,547676,530000,613125,308
+suburb:BAULKHAM HILLS,suburb,Baulkham Hills,The Hills / City of Parramatta,250-449,2011,17,542500,535000,591000,304
+suburb:BAULKHAM HILLS,suburb,Baulkham Hills,The Hills / City of Parramatta,250-449,2012,27,620000,559000,880000,338
+suburb:BAULKHAM HILLS,suburb,Baulkham Hills,The Hills / City of Parramatta,250-449,2013,58,847500,645000,899000,284
+suburb:BAULKHAM HILLS,suburb,Baulkham Hills,The Hills / City of Parramatta,250-449,2014,24,801250,763000,1102750,303
+suburb:BAULKHAM HILLS,suburb,Baulkham Hills,The Hills / City of Parramatta,250-449,2015,22,932500,801250,1177500,304
+suburb:BAULKHAM HILLS,suburb,Baulkham Hills,The Hills / City of Parramatta,250-449,2016,14,872504,842750,952000,340
+suburb:BAULKHAM HILLS,suburb,Baulkham Hills,The Hills / City of Parramatta,250-449,2017,15,1105000,910750,1262500,304
+suburb:BAULKHAM HILLS,suburb,Baulkham Hills,The Hills / City of Parramatta,250-449,2018,21,1015000,889000,1150000,305
+suburb:BAULKHAM HILLS,suburb,Baulkham Hills,The Hills / City of Parramatta,250-449,2019,18,926000,861250,1095000,309
+suburb:BAULKHAM HILLS,suburb,Baulkham Hills,The Hills / City of Parramatta,250-449,2020,29,1011000,925000,1120000,321
+suburb:BAULKHAM HILLS,suburb,Baulkham Hills,The Hills / City of Parramatta,250-449,2021,29,1280000,1130000,1412000,313
+suburb:BAULKHAM HILLS,suburb,Baulkham Hills,The Hills / City of Parramatta,250-449,2022,14,1335500,1228750,1459500,319
+suburb:BAULKHAM HILLS,suburb,Baulkham Hills,The Hills / City of Parramatta,250-449,2023,29,1447000,1322500,1575000,305
+suburb:BAULKHAM HILLS,suburb,Baulkham Hills,The Hills / City of Parramatta,250-449,2024,24,1472500,1419125,1633000,304
+suburb:BAULKHAM HILLS,suburb,Baulkham Hills,The Hills / City of Parramatta,250-449,2025,25,1540000,1410000,1680000,322
+suburb:BAULKHAM HILLS,suburb,Baulkham Hills,The Hills / City of Parramatta,250-449,2026,15,1425000,1355000,1620000,322
+suburb:BAULKHAM HILLS,suburb,Baulkham Hills,The Hills / City of Parramatta,450-699,2001,192,356500,320000,380000,696
+suburb:BAULKHAM HILLS,suburb,Baulkham Hills,The Hills / City of Parramatta,450-699,2002,200,420000,376375,455000,696
+suburb:BAULKHAM HILLS,suburb,Baulkham Hills,The Hills / City of Parramatta,450-699,2003,156,481000,449725,530500,696
+suburb:BAULKHAM HILLS,suburb,Baulkham Hills,The Hills / City of Parramatta,450-699,2004,113,504000,480000,540000,696
+suburb:BAULKHAM HILLS,suburb,Baulkham Hills,The Hills / City of Parramatta,450-699,2005,119,480000,440000,510000,696
+suburb:BAULKHAM HILLS,suburb,Baulkham Hills,The Hills / City of Parramatta,450-699,2006,138,478000,445000,515750,696
+suburb:BAULKHAM HILLS,suburb,Baulkham Hills,The Hills / City of Parramatta,450-699,2007,138,505000,471250,534250,696
+suburb:BAULKHAM HILLS,suburb,Baulkham Hills,The Hills / City of Parramatta,450-699,2008,116,506500,459500,536248,696
+suburb:BAULKHAM HILLS,suburb,Baulkham Hills,The Hills / City of Parramatta,450-699,2009,149,535000,500000,575000,696
+suburb:BAULKHAM HILLS,suburb,Baulkham Hills,The Hills / City of Parramatta,450-699,2010,127,595000,550000,648750,696
+suburb:BAULKHAM HILLS,suburb,Baulkham Hills,The Hills / City of Parramatta,450-699,2011,117,616000,584000,655000,696
+suburb:BAULKHAM HILLS,suburb,Baulkham Hills,The Hills / City of Parramatta,450-699,2012,130,625000,589850,658750,696
+suburb:BAULKHAM HILLS,suburb,Baulkham Hills,The Hills / City of Parramatta,450-699,2013,164,692666,650000,751500,696
+suburb:BAULKHAM HILLS,suburb,Baulkham Hills,The Hills / City of Parramatta,450-699,2014,148,858000,789070,916250,696
+suburb:BAULKHAM HILLS,suburb,Baulkham Hills,The Hills / City of Parramatta,450-699,2015,142,1047500,945500,1175000,696
+suburb:BAULKHAM HILLS,suburb,Baulkham Hills,The Hills / City of Parramatta,450-699,2016,125,1075000,980000,1160000,696
+suburb:BAULKHAM HILLS,suburb,Baulkham Hills,The Hills / City of Parramatta,450-699,2017,118,1189000,1100250,1258750,696
+suburb:BAULKHAM HILLS,suburb,Baulkham Hills,The Hills / City of Parramatta,450-699,2018,83,1063000,975500,1197500,696
+suburb:BAULKHAM HILLS,suburb,Baulkham Hills,The Hills / City of Parramatta,450-699,2019,113,1075000,960000,1221000,696
+suburb:BAULKHAM HILLS,suburb,Baulkham Hills,The Hills / City of Parramatta,450-699,2020,107,1204000,1115500,1315000,696
+suburb:BAULKHAM HILLS,suburb,Baulkham Hills,The Hills / City of Parramatta,450-699,2021,115,1600000,1487500,1728000,696
+suburb:BAULKHAM HILLS,suburb,Baulkham Hills,The Hills / City of Parramatta,450-699,2022,87,1605000,1457500,1722500,696
+suburb:BAULKHAM HILLS,suburb,Baulkham Hills,The Hills / City of Parramatta,450-699,2023,89,1760000,1662000,1900000,696
+suburb:BAULKHAM HILLS,suburb,Baulkham Hills,The Hills / City of Parramatta,450-699,2024,94,1875000,1742500,2040000,696
+suburb:BAULKHAM HILLS,suburb,Baulkham Hills,The Hills / City of Parramatta,450-699,2025,131,1884000,1746944,2066250,696
+suburb:BAULKHAM HILLS,suburb,Baulkham Hills,The Hills / City of Parramatta,450-699,2026,61,1800000,1690000,1973000,696
+suburb:BAULKHAM HILLS,suburb,Baulkham Hills,The Hills / City of Parramatta,700-999,2001,329,387000,344000,450000,759
+suburb:BAULKHAM HILLS,suburb,Baulkham Hills,The Hills / City of Parramatta,700-999,2002,353,462500,415000,532500,771
+suburb:BAULKHAM HILLS,suburb,Baulkham Hills,The Hills / City of Parramatta,700-999,2003,275,520000,472750,585000,765
+suburb:BAULKHAM HILLS,suburb,Baulkham Hills,The Hills / City of Parramatta,700-999,2004,203,546000,497000,612500,752
+suburb:BAULKHAM HILLS,suburb,Baulkham Hills,The Hills / City of Parramatta,700-999,2005,203,510000,450000,566750,765
+suburb:BAULKHAM HILLS,suburb,Baulkham Hills,The Hills / City of Parramatta,700-999,2006,197,510000,470000,558000,752
+suburb:BAULKHAM HILLS,suburb,Baulkham Hills,The Hills / City of Parramatta,700-999,2007,261,540000,488000,602000,765
+suburb:BAULKHAM HILLS,suburb,Baulkham Hills,The Hills / City of Parramatta,700-999,2008,178,541000,497625,589375,757
+suburb:BAULKHAM HILLS,suburb,Baulkham Hills,The Hills / City of Parramatta,700-999,2009,252,564500,515750,625000,752
+suburb:BAULKHAM HILLS,suburb,Baulkham Hills,The Hills / City of Parramatta,700-999,2010,229,636000,585000,700000,761
+suburb:BAULKHAM HILLS,suburb,Baulkham Hills,The Hills / City of Parramatta,700-999,2011,222,630250,585000,685000,773
+suburb:BAULKHAM HILLS,suburb,Baulkham Hills,The Hills / City of Parramatta,700-999,2012,209,651000,600000,719000,768
+suburb:BAULKHAM HILLS,suburb,Baulkham Hills,The Hills / City of Parramatta,700-999,2013,269,740000,675000,815000,784
+suburb:BAULKHAM HILLS,suburb,Baulkham Hills,The Hills / City of Parramatta,700-999,2014,248,901500,840000,986250,775
+suburb:BAULKHAM HILLS,suburb,Baulkham Hills,The Hills / City of Parramatta,700-999,2015,254,1100000,985000,1233750,764
+suburb:BAULKHAM HILLS,suburb,Baulkham Hills,The Hills / City of Parramatta,700-999,2016,205,1150000,1040000,1240000,779
+suburb:BAULKHAM HILLS,suburb,Baulkham Hills,The Hills / City of Parramatta,700-999,2017,206,1250000,1150000,1348500,771
+suburb:BAULKHAM HILLS,suburb,Baulkham Hills,The Hills / City of Parramatta,700-999,2018,165,1172000,1025000,1300000,771
+suburb:BAULKHAM HILLS,suburb,Baulkham Hills,The Hills / City of Parramatta,700-999,2019,192,1200000,1040000,1335000,769
+suburb:BAULKHAM HILLS,suburb,Baulkham Hills,The Hills / City of Parramatta,700-999,2020,208,1280000,1150000,1375250,754
+suburb:BAULKHAM HILLS,suburb,Baulkham Hills,The Hills / City of Parramatta,700-999,2021,228,1680000,1517250,1851250,765
+suburb:BAULKHAM HILLS,suburb,Baulkham Hills,The Hills / City of Parramatta,700-999,2022,192,1750000,1571500,1903500,768
+suburb:BAULKHAM HILLS,suburb,Baulkham Hills,The Hills / City of Parramatta,700-999,2023,179,1810000,1622500,1983000,760
+suburb:BAULKHAM HILLS,suburb,Baulkham Hills,The Hills / City of Parramatta,700-999,2024,204,1970000,1777500,2200000,772
+suburb:BAULKHAM HILLS,suburb,Baulkham Hills,The Hills / City of Parramatta,700-999,2025,235,2020000,1841000,2297500,761
+suburb:BAULKHAM HILLS,suburb,Baulkham Hills,The Hills / City of Parramatta,700-999,2026,125,1930000,1741000,2150000,755
+suburb:BAULKHAM HILLS,suburb,Baulkham Hills,The Hills / City of Parramatta,1000-3999,2001,33,425000,375000,510000,1189
+suburb:BAULKHAM HILLS,suburb,Baulkham Hills,The Hills / City of Parramatta,1000-3999,2002,51,530000,472500,653000,1256
+suburb:BAULKHAM HILLS,suburb,Baulkham Hills,The Hills / City of Parramatta,1000-3999,2003,37,630000,540000,750000,1093
+suburb:BAULKHAM HILLS,suburb,Baulkham Hills,The Hills / City of Parramatta,1000-3999,2004,23,560000,522500,638250,1109
+suburb:BAULKHAM HILLS,suburb,Baulkham Hills,The Hills / City of Parramatta,1000-3999,2005,21,532000,495000,600000,1081
+suburb:BAULKHAM HILLS,suburb,Baulkham Hills,The Hills / City of Parramatta,1000-3999,2006,19,500000,431000,590000,1144
+suburb:BAULKHAM HILLS,suburb,Baulkham Hills,The Hills / City of Parramatta,1000-3999,2007,14,585500,536000,674500,1098
+suburb:BAULKHAM HILLS,suburb,Baulkham Hills,The Hills / City of Parramatta,1000-3999,2008,28,536000,487500,616250,1052
+suburb:BAULKHAM HILLS,suburb,Baulkham Hills,The Hills / City of Parramatta,1000-3999,2009,19,660000,565000,707500,1181
+suburb:BAULKHAM HILLS,suburb,Baulkham Hills,The Hills / City of Parramatta,1000-3999,2010,27,665000,639500,728750,1257
+suburb:BAULKHAM HILLS,suburb,Baulkham Hills,The Hills / City of Parramatta,1000-3999,2011,20,664000,633750,750000,1142
+suburb:BAULKHAM HILLS,suburb,Baulkham Hills,The Hills / City of Parramatta,1000-3999,2012,24,750000,645625,825000,1158
+suburb:BAULKHAM HILLS,suburb,Baulkham Hills,The Hills / City of Parramatta,1000-3999,2013,29,780000,723000,850000,1153
+suburb:BAULKHAM HILLS,suburb,Baulkham Hills,The Hills / City of Parramatta,1000-3999,2014,28,930000,857750,1063913,1062
+suburb:BAULKHAM HILLS,suburb,Baulkham Hills,The Hills / City of Parramatta,1000-3999,2015,24,1126250,1045000,1260000,1144
+suburb:BAULKHAM HILLS,suburb,Baulkham Hills,The Hills / City of Parramatta,1000-3999,2016,17,1200000,1120000,1600000,1170
+suburb:BAULKHAM HILLS,suburb,Baulkham Hills,The Hills / City of Parramatta,1000-3999,2017,13,1352000,1265000,1455000,1125
+suburb:BAULKHAM HILLS,suburb,Baulkham Hills,The Hills / City of Parramatta,1000-3999,2018,16,1315000,1065000,1520750,1072
+suburb:BAULKHAM HILLS,suburb,Baulkham Hills,The Hills / City of Parramatta,1000-3999,2019,17,1355000,1100000,1410000,1088
+suburb:BAULKHAM HILLS,suburb,Baulkham Hills,The Hills / City of Parramatta,1000-3999,2020,11,1350000,1263500,1428000,1227
+suburb:BAULKHAM HILLS,suburb,Baulkham Hills,The Hills / City of Parramatta,1000-3999,2021,21,1715000,1615000,1940000,1075
+suburb:BAULKHAM HILLS,suburb,Baulkham Hills,The Hills / City of Parramatta,1000-3999,2022,20,1812500,1587500,1936750,1138
+suburb:BAULKHAM HILLS,suburb,Baulkham Hills,The Hills / City of Parramatta,1000-3999,2023,16,1991000,1859000,2162500,1105
+suburb:BAULKHAM HILLS,suburb,Baulkham Hills,The Hills / City of Parramatta,1000-3999,2024,14,2425000,2167472,2537500,1128
+suburb:BAULKHAM HILLS,suburb,Baulkham Hills,The Hills / City of Parramatta,1000-3999,2025,28,2228000,1975000,2455000,1069
+suburb:BAULKHAM HILLS,suburb,Baulkham Hills,The Hills / City of Parramatta,1000-3999,2026,10,1975000,1866250,2642500,1108
+suburb:BAULKHAM HILLS,suburb,Baulkham Hills,The Hills / City of Parramatta,4000+,2001,5,375000,337000,800000,15900
+suburb:BAULKHAM HILLS,suburb,Baulkham Hills,The Hills / City of Parramatta,4000+,2002,4,,,,
+suburb:BAULKHAM HILLS,suburb,Baulkham Hills,The Hills / City of Parramatta,4000+,2003,1,,,,
+suburb:BAULKHAM HILLS,suburb,Baulkham Hills,The Hills / City of Parramatta,4000+,2004,1,,,,
+suburb:BAULKHAM HILLS,suburb,Baulkham Hills,The Hills / City of Parramatta,4000+,2006,3,,,,
+suburb:BAULKHAM HILLS,suburb,Baulkham Hills,The Hills / City of Parramatta,4000+,2007,3,,,,
+suburb:BAULKHAM HILLS,suburb,Baulkham Hills,The Hills / City of Parramatta,4000+,2008,3,,,,
+suburb:BAULKHAM HILLS,suburb,Baulkham Hills,The Hills / City of Parramatta,4000+,2009,1,,,,
+suburb:BAULKHAM HILLS,suburb,Baulkham Hills,The Hills / City of Parramatta,4000+,2011,2,,,,
+suburb:BAULKHAM HILLS,suburb,Baulkham Hills,The Hills / City of Parramatta,4000+,2012,2,,,,
+suburb:BAULKHAM HILLS,suburb,Baulkham Hills,The Hills / City of Parramatta,4000+,2013,4,,,,
+suburb:BAULKHAM HILLS,suburb,Baulkham Hills,The Hills / City of Parramatta,4000+,2014,1,,,,
+suburb:BAULKHAM HILLS,suburb,Baulkham Hills,The Hills / City of Parramatta,4000+,2015,6,4890625,4078438,6466875,10100
+suburb:BAULKHAM HILLS,suburb,Baulkham Hills,The Hills / City of Parramatta,4000+,2016,1,,,,
+suburb:BAULKHAM HILLS,suburb,Baulkham Hills,The Hills / City of Parramatta,4000+,2017,2,,,,
+suburb:BAULKHAM HILLS,suburb,Baulkham Hills,The Hills / City of Parramatta,4000+,2020,1,,,,
+suburb:BAULKHAM HILLS,suburb,Baulkham Hills,The Hills / City of Parramatta,4000+,2021,2,,,,
+suburb:BAULKHAM HILLS,suburb,Baulkham Hills,The Hills / City of Parramatta,4000+,2022,3,,,,
+suburb:BAULKHAM HILLS,suburb,Baulkham Hills,The Hills / City of Parramatta,4000+,2023,2,,,,
+suburb:BAULKHAM HILLS,suburb,Baulkham Hills,The Hills / City of Parramatta,4000+,2024,2,,,,
+
+area_id,quarter,index_nominal,index_real,lo95,hi95,pairs
+suburb:BAULKHAM HILLS,2001-Q1,100.0,100.0,100.0,100.0,82
+suburb:BAULKHAM HILLS,2001-Q2,103.8,103.0,100.3,107.5,95
+suburb:BAULKHAM HILLS,2001-Q3,106.7,105.5,103.4,110.2,96
+suburb:BAULKHAM HILLS,2001-Q4,112.4,110.3,109.0,116.9,97
+suburb:BAULKHAM HILLS,2002-Q1,117.9,114.5,113.7,123.2,112
+suburb:BAULKHAM HILLS,2002-Q2,125.5,121.1,121.5,130.6,115
+suburb:BAULKHAM HILLS,2002-Q3,129.4,124.3,125.3,134.7,119
+suburb:BAULKHAM HILLS,2002-Q4,136.5,130.2,132.8,141.5,85
+suburb:BAULKHAM HILLS,2003-Q1,136.2,128.4,132.3,141.2,90
+suburb:BAULKHAM HILLS,2003-Q2,142.9,134.7,138.6,148.1,112
+suburb:BAULKHAM HILLS,2003-Q3,146.9,138.1,142.5,152.5,118
+suburb:BAULKHAM HILLS,2003-Q4,156.5,146.1,151.7,162.2,64
+suburb:BAULKHAM HILLS,2004-Q1,156.7,144.8,149.7,162.5,76
+suburb:BAULKHAM HILLS,2004-Q2,153.3,141.2,146.4,161.3,67
+suburb:BAULKHAM HILLS,2004-Q3,146.7,134.5,141.6,152.5,55
+suburb:BAULKHAM HILLS,2004-Q4,147.6,134.2,142.3,152.1,71
+suburb:BAULKHAM HILLS,2005-Q1,147.6,133.4,143.0,154.2,67
+suburb:BAULKHAM HILLS,2005-Q2,144.6,130.1,140.3,150.5,66
+suburb:BAULKHAM HILLS,2005-Q3,142.7,127.1,137.5,148.2,72
+suburb:BAULKHAM HILLS,2005-Q4,141.8,125.8,136.4,146.8,69
+suburb:BAULKHAM HILLS,2006-Q1,143.2,126.1,138.2,148.5,91
+suburb:BAULKHAM HILLS,2006-Q2,143.4,124.2,138.5,148.6,84
+suburb:BAULKHAM HILLS,2006-Q3,144.6,124.1,139.7,150.1,70
+suburb:BAULKHAM HILLS,2006-Q4,146.2,125.7,142.2,152.6,77
+suburb:BAULKHAM HILLS,2007-Q1,146.0,125.7,141.2,152.1,117
+suburb:BAULKHAM HILLS,2007-Q2,146.4,124.6,142.4,151.2,101
+suburb:BAULKHAM HILLS,2007-Q3,154.3,130.7,148.8,160.8,88
+suburb:BAULKHAM HILLS,2007-Q4,156.9,131.8,152.5,162.5,91
+suburb:BAULKHAM HILLS,2008-Q1,152.5,126.4,148.6,158.2,69
+suburb:BAULKHAM HILLS,2008-Q2,150.3,122.7,145.8,155.6,74
+suburb:BAULKHAM HILLS,2008-Q3,146.3,118.2,141.3,152.0,88
+suburb:BAULKHAM HILLS,2008-Q4,149.7,121.2,145.4,155.8,84
+suburb:BAULKHAM HILLS,2009-Q1,155.0,125.4,150.7,160.3,74
+suburb:BAULKHAM HILLS,2009-Q2,157.4,126.9,152.6,163.1,108
+suburb:BAULKHAM HILLS,2009-Q3,165.8,132.2,161.0,171.5,110
+suburb:BAULKHAM HILLS,2009-Q4,170.1,134.7,164.9,176.6,74
+suburb:BAULKHAM HILLS,2010-Q1,172.7,135.7,167.5,179.0,74
+suburb:BAULKHAM HILLS,2010-Q2,184.0,144.1,177.1,190.7,76
+suburb:BAULKHAM HILLS,2010-Q3,176.8,137.3,171.6,184.7,83
+suburb:BAULKHAM HILLS,2010-Q4,181.0,140.1,175.1,187.6,87
+suburb:BAULKHAM HILLS,2011-Q1,182.2,138.8,176.9,189.4,69
+suburb:BAULKHAM HILLS,2011-Q2,181.1,136.6,175.2,187.3,80
+suburb:BAULKHAM HILLS,2011-Q3,179.1,134.2,173.5,185.9,87
+suburb:BAULKHAM HILLS,2011-Q4,181.0,135.7,175.5,189.3,75
+suburb:BAULKHAM HILLS,2012-Q1,184.5,138.2,178.3,191.9,67
+suburb:BAULKHAM HILLS,2012-Q2,185.5,138.1,179.6,193.3,78
+suburb:BAULKHAM HILLS,2012-Q3,185.0,135.5,178.9,192.0,71
+suburb:BAULKHAM HILLS,2012-Q4,190.5,139.3,183.6,198.9,81
+suburb:BAULKHAM HILLS,2013-Q1,196.8,143.4,190.0,202.8,87
+suburb:BAULKHAM HILLS,2013-Q2,202.4,146.8,195.5,210.2,97
+suburb:BAULKHAM HILLS,2013-Q3,216.8,155.4,209.5,225.6,111
+suburb:BAULKHAM HILLS,2013-Q4,223.6,159.4,216.4,233.7,101
+suburb:BAULKHAM HILLS,2014-Q1,234.1,165.8,227.3,243.6,82
+suburb:BAULKHAM HILLS,2014-Q2,245.7,173.4,237.6,255.1,85
+suburb:BAULKHAM HILLS,2014-Q3,259.0,181.8,250.8,269.8,100
+suburb:BAULKHAM HILLS,2014-Q4,269.2,188.6,261.4,278.2,99
+suburb:BAULKHAM HILLS,2015-Q1,275.4,191.9,263.0,287.3,72
+suburb:BAULKHAM HILLS,2015-Q2,313.5,216.5,299.7,327.8,83
+suburb:BAULKHAM HILLS,2015-Q3,317.8,218.9,307.1,329.5,91
+suburb:BAULKHAM HILLS,2015-Q4,299.8,206.0,288.3,310.9,75
+suburb:BAULKHAM HILLS,2016-Q1,309.6,213.1,295.6,324.8,59
+suburb:BAULKHAM HILLS,2016-Q2,303.6,207.9,291.4,318.6,49
+suburb:BAULKHAM HILLS,2016-Q3,318.4,215.8,305.0,333.2,76
+suburb:BAULKHAM HILLS,2016-Q4,339.1,228.7,328.6,352.7,79
+suburb:BAULKHAM HILLS,2017-Q1,348.3,234.0,335.5,365.9,54
+suburb:BAULKHAM HILLS,2017-Q2,352.6,236.3,339.7,367.5,68
+suburb:BAULKHAM HILLS,2017-Q3,351.5,233.7,339.6,364.5,73
+suburb:BAULKHAM HILLS,2017-Q4,342.5,226.2,331.3,354.2,69
+suburb:BAULKHAM HILLS,2018-Q1,335.7,221.1,322.2,354.9,43
+suburb:BAULKHAM HILLS,2018-Q2,333.0,218.5,314.2,350.0,47
+suburb:BAULKHAM HILLS,2018-Q3,322.9,210.7,307.6,342.8,47
+suburb:BAULKHAM HILLS,2018-Q4,308.7,200.4,292.9,325.1,51
+suburb:BAULKHAM HILLS,2019-Q1,291.1,189.1,280.8,305.5,34
+suburb:BAULKHAM HILLS,2019-Q2,304.2,196.4,291.3,322.9,49
+suburb:BAULKHAM HILLS,2019-Q3,345.1,221.6,333.7,360.3,60
+suburb:BAULKHAM HILLS,2019-Q4,361.9,231.2,351.1,378.5,71
+suburb:BAULKHAM HILLS,2020-Q1,362.3,230.8,346.4,377.3,57
+suburb:BAULKHAM HILLS,2020-Q2,339.6,221.6,322.5,354.3,45
+suburb:BAULKHAM HILLS,2020-Q3,353.5,226.5,338.1,370.0,60
+suburb:BAULKHAM HILLS,2020-Q4,371.6,235.5,359.2,383.3,74
+suburb:BAULKHAM HILLS,2021-Q1,413.0,260.7,397.1,428.7,46
+suburb:BAULKHAM HILLS,2021-Q2,449.7,281.9,434.4,467.6,78
+suburb:BAULKHAM HILLS,2021-Q3,465.5,289.7,446.7,488.7,63
+suburb:BAULKHAM HILLS,2021-Q4,493.3,303.5,475.8,513.8,72
+suburb:BAULKHAM HILLS,2022-Q1,508.7,307.8,478.6,538.8,40
+suburb:BAULKHAM HILLS,2022-Q2,490.1,291.7,471.3,511.1,53
+suburb:BAULKHAM HILLS,2022-Q3,469.4,273.0,444.3,494.7,46
+suburb:BAULKHAM HILLS,2022-Q4,471.8,269.7,452.8,493.6,51
+suburb:BAULKHAM HILLS,2023-Q1,489.3,275.8,461.2,516.2,37
+suburb:BAULKHAM HILLS,2023-Q2,507.5,283.4,486.8,533.6,52
+suburb:BAULKHAM HILLS,2023-Q3,541.7,298.4,514.8,572.5,52
+suburb:BAULKHAM HILLS,2023-Q4,535.1,293.5,513.3,563.6,52
+suburb:BAULKHAM HILLS,2024-Q1,549.5,298.7,524.7,582.7,42
+suburb:BAULKHAM HILLS,2024-Q2,532.1,286.1,503.4,559.3,42
+suburb:BAULKHAM HILLS,2024-Q3,546.6,292.5,525.0,572.1,57
+suburb:BAULKHAM HILLS,2024-Q4,554.4,296.9,534.5,579.1,58
+suburb:BAULKHAM HILLS,2025-Q1,556.7,295.7,533.6,581.2,57
+suburb:BAULKHAM HILLS,2025-Q2,568.3,299.9,539.6,598.5,55
+suburb:BAULKHAM HILLS,2025-Q3,595.4,309.6,571.4,623.1,78
+suburb:BAULKHAM HILLS,2025-Q4,601.0,311.1,577.5,625.0,53
+suburb:BAULKHAM HILLS,2026-Q1,588.3,300.2,560.9,618.8,39
+suburb:BAULKHAM HILLS,2026-Q2,546.0,276.8,524.1,570.3,45
+suburb:BAULKHAM HILLS,2026-Q3,517.0,259.0,496.0,541.5,34

@@ -1,0 +1,255 @@
+area_id,level,area,council,lot_band,year,sales,median_price,p25,p75,median_land_m2
+suburb:SANS SOUCI,suburb,Sans Souci,Bayside / Georges River,all,2001,135,563000,477500,736000,503
+suburb:SANS SOUCI,suburb,Sans Souci,Bayside / Georges River,all,2002,145,705000,595000,862000,504
+suburb:SANS SOUCI,suburb,Sans Souci,Bayside / Georges River,all,2003,133,780000,695000,900000,465
+suburb:SANS SOUCI,suburb,Sans Souci,Bayside / Georges River,all,2004,93,750000,650000,930000,423
+suburb:SANS SOUCI,suburb,Sans Souci,Bayside / Georges River,all,2005,102,750000,653750,891625,474
+suburb:SANS SOUCI,suburb,Sans Souci,Bayside / Georges River,all,2006,94,677750,602500,827500,523
+suburb:SANS SOUCI,suburb,Sans Souci,Bayside / Georges River,all,2007,105,700000,580000,830000,487
+suburb:SANS SOUCI,suburb,Sans Souci,Bayside / Georges River,all,2008,101,740000,620000,900000,512
+suburb:SANS SOUCI,suburb,Sans Souci,Bayside / Georges River,all,2009,122,780000,670000,938750,532
+suburb:SANS SOUCI,suburb,Sans Souci,Bayside / Georges River,all,2010,103,885000,772500,1162500,534
+suburb:SANS SOUCI,suburb,Sans Souci,Bayside / Georges River,all,2011,97,910000,787000,1110000,524
+suburb:SANS SOUCI,suburb,Sans Souci,Bayside / Georges River,all,2012,86,840000,746250,1015000,525
+suburb:SANS SOUCI,suburb,Sans Souci,Bayside / Georges River,all,2013,106,1100000,902875,1365000,570
+suburb:SANS SOUCI,suburb,Sans Souci,Bayside / Georges River,all,2014,113,1175000,900000,1547000,548
+suburb:SANS SOUCI,suburb,Sans Souci,Bayside / Georges River,all,2015,104,1458000,1206250,1863750,563
+suburb:SANS SOUCI,suburb,Sans Souci,Bayside / Georges River,all,2016,93,1610000,1330000,2100000,550
+suburb:SANS SOUCI,suburb,Sans Souci,Bayside / Georges River,all,2017,79,1500000,1387500,1852500,531
+suburb:SANS SOUCI,suburb,Sans Souci,Bayside / Georges River,all,2018,85,1510000,1205000,1800000,506
+suburb:SANS SOUCI,suburb,Sans Souci,Bayside / Georges River,all,2019,81,1452500,1175000,1850000,503
+suburb:SANS SOUCI,suburb,Sans Souci,Bayside / Georges River,all,2020,89,1595000,1350000,1940000,569
+suburb:SANS SOUCI,suburb,Sans Souci,Bayside / Georges River,all,2021,136,2095000,1702500,2682750,553
+suburb:SANS SOUCI,suburb,Sans Souci,Bayside / Georges River,all,2022,85,2075000,1720000,2600000,531
+suburb:SANS SOUCI,suburb,Sans Souci,Bayside / Georges River,all,2023,81,2200000,1651000,2800000,505
+suburb:SANS SOUCI,suburb,Sans Souci,Bayside / Georges River,all,2024,92,2270000,1812500,2928750,518
+suburb:SANS SOUCI,suburb,Sans Souci,Bayside / Georges River,all,2025,106,2715000,2250000,3380999,535
+suburb:SANS SOUCI,suburb,Sans Souci,Bayside / Georges River,all,2026,42,2137500,1850000,3025000,532
+suburb:SANS SOUCI,suburb,Sans Souci,Bayside / Georges River,<250,2001,2,,,,
+suburb:SANS SOUCI,suburb,Sans Souci,Bayside / Georges River,<250,2002,3,,,,
+suburb:SANS SOUCI,suburb,Sans Souci,Bayside / Georges River,<250,2003,1,,,,
+suburb:SANS SOUCI,suburb,Sans Souci,Bayside / Georges River,<250,2004,2,,,,
+suburb:SANS SOUCI,suburb,Sans Souci,Bayside / Georges River,<250,2005,2,,,,
+suburb:SANS SOUCI,suburb,Sans Souci,Bayside / Georges River,<250,2006,1,,,,
+suburb:SANS SOUCI,suburb,Sans Souci,Bayside / Georges River,<250,2007,1,,,,
+suburb:SANS SOUCI,suburb,Sans Souci,Bayside / Georges River,<250,2009,1,,,,
+suburb:SANS SOUCI,suburb,Sans Souci,Bayside / Georges River,<250,2010,1,,,,
+suburb:SANS SOUCI,suburb,Sans Souci,Bayside / Georges River,<250,2011,4,,,,
+suburb:SANS SOUCI,suburb,Sans Souci,Bayside / Georges River,<250,2012,2,,,,
+suburb:SANS SOUCI,suburb,Sans Souci,Bayside / Georges River,<250,2013,1,,,,
+suburb:SANS SOUCI,suburb,Sans Souci,Bayside / Georges River,<250,2014,1,,,,
+suburb:SANS SOUCI,suburb,Sans Souci,Bayside / Georges River,<250,2016,1,,,,
+suburb:SANS SOUCI,suburb,Sans Souci,Bayside / Georges River,<250,2019,2,,,,
+suburb:SANS SOUCI,suburb,Sans Souci,Bayside / Georges River,<250,2020,2,,,,
+suburb:SANS SOUCI,suburb,Sans Souci,Bayside / Georges River,<250,2021,1,,,,
+suburb:SANS SOUCI,suburb,Sans Souci,Bayside / Georges River,<250,2022,1,,,,
+suburb:SANS SOUCI,suburb,Sans Souci,Bayside / Georges River,<250,2023,2,,,,
+suburb:SANS SOUCI,suburb,Sans Souci,Bayside / Georges River,<250,2024,2,,,,
+suburb:SANS SOUCI,suburb,Sans Souci,Bayside / Georges River,250-449,2001,16,546000,478000,667500,376
+suburb:SANS SOUCI,suburb,Sans Souci,Bayside / Georges River,250-449,2002,19,600000,564000,658000,405
+suburb:SANS SOUCI,suburb,Sans Souci,Bayside / Georges River,250-449,2003,27,730000,641000,805000,364
+suburb:SANS SOUCI,suburb,Sans Souci,Bayside / Georges River,250-449,2004,27,698000,595000,764500,367
+suburb:SANS SOUCI,suburb,Sans Souci,Bayside / Georges River,250-449,2005,26,672750,604500,765000,327
+suburb:SANS SOUCI,suburb,Sans Souci,Bayside / Georges River,250-449,2006,26,697500,610000,760625,372
+suburb:SANS SOUCI,suburb,Sans Souci,Bayside / Georges River,250-449,2007,34,622500,540000,720000,373
+suburb:SANS SOUCI,suburb,Sans Souci,Bayside / Georges River,250-449,2008,34,648000,592875,747500,367
+suburb:SANS SOUCI,suburb,Sans Souci,Bayside / Georges River,250-449,2009,38,716250,650000,784000,383
+suburb:SANS SOUCI,suburb,Sans Souci,Bayside / Georges River,250-449,2010,30,789000,715500,878750,367
+suburb:SANS SOUCI,suburb,Sans Souci,Bayside / Georges River,250-449,2011,34,828750,759125,910000,351
+suburb:SANS SOUCI,suburb,Sans Souci,Bayside / Georges River,250-449,2012,31,785000,676500,862500,365
+suburb:SANS SOUCI,suburb,Sans Souci,Bayside / Georges River,250-449,2013,26,911000,715000,1187500,411
+suburb:SANS SOUCI,suburb,Sans Souci,Bayside / Georges River,250-449,2014,26,905000,842500,1282500,378
+suburb:SANS SOUCI,suburb,Sans Souci,Bayside / Georges River,250-449,2015,27,1225000,930000,1461000,400
+suburb:SANS SOUCI,suburb,Sans Souci,Bayside / Georges River,250-449,2016,27,1233000,1150000,1530000,392
+suburb:SANS SOUCI,suburb,Sans Souci,Bayside / Georges River,250-449,2017,25,1428000,1340000,1725000,407
+suburb:SANS SOUCI,suburb,Sans Souci,Bayside / Georges River,250-449,2018,31,1250000,1127500,1782500,410
+suburb:SANS SOUCI,suburb,Sans Souci,Bayside / Georges River,250-449,2019,27,1300000,1122500,1530000,405
+suburb:SANS SOUCI,suburb,Sans Souci,Bayside / Georges River,250-449,2020,21,1450000,1275000,1665000,372
+suburb:SANS SOUCI,suburb,Sans Souci,Bayside / Georges River,250-449,2021,38,1765000,1600000,2246250,383
+suburb:SANS SOUCI,suburb,Sans Souci,Bayside / Georges River,250-449,2022,28,1720000,1548750,1955000,378
+suburb:SANS SOUCI,suburb,Sans Souci,Bayside / Georges River,250-449,2023,28,1785000,1593750,2570000,381
+suburb:SANS SOUCI,suburb,Sans Souci,Bayside / Georges River,250-449,2024,22,1903500,1550000,2517500,396
+suburb:SANS SOUCI,suburb,Sans Souci,Bayside / Georges River,250-449,2025,32,2315000,1928750,3202500,400
+suburb:SANS SOUCI,suburb,Sans Souci,Bayside / Georges River,250-449,2026,17,1850000,1750000,2215000,405
+suburb:SANS SOUCI,suburb,Sans Souci,Bayside / Georges River,450-699,2001,32,570000,501625,797000,522
+suburb:SANS SOUCI,suburb,Sans Souci,Bayside / Georges River,450-699,2002,22,724000,622500,818750,580
+suburb:SANS SOUCI,suburb,Sans Souci,Bayside / Georges River,450-699,2003,18,830000,718000,971250,591
+suburb:SANS SOUCI,suburb,Sans Souci,Bayside / Georges River,450-699,2004,17,830000,670000,930000,488
+suburb:SANS SOUCI,suburb,Sans Souci,Bayside / Georges River,450-699,2005,43,760000,667500,1050000,546
+suburb:SANS SOUCI,suburb,Sans Souci,Bayside / Georges River,450-699,2006,48,667500,597500,848125,555
+suburb:SANS SOUCI,suburb,Sans Souci,Bayside / Georges River,450-699,2007,57,728000,616000,870000,518
+suburb:SANS SOUCI,suburb,Sans Souci,Bayside / Georges River,450-699,2008,47,790000,650000,970000,549
+suburb:SANS SOUCI,suburb,Sans Souci,Bayside / Georges River,450-699,2009,65,810000,710000,965000,582
+suburb:SANS SOUCI,suburb,Sans Souci,Bayside / Georges River,450-699,2010,53,930000,830000,1175000,585
+suburb:SANS SOUCI,suburb,Sans Souci,Bayside / Georges River,450-699,2011,45,950000,795000,1140000,594
+suburb:SANS SOUCI,suburb,Sans Souci,Bayside / Georges River,450-699,2012,39,870000,757500,1015000,576
+suburb:SANS SOUCI,suburb,Sans Souci,Bayside / Georges River,450-699,2013,55,1110000,963000,1335000,576
+suburb:SANS SOUCI,suburb,Sans Souci,Bayside / Georges River,450-699,2014,60,1132500,950750,1474500,552
+suburb:SANS SOUCI,suburb,Sans Souci,Bayside / Georges River,450-699,2015,50,1448000,1242500,1793750,563
+suburb:SANS SOUCI,suburb,Sans Souci,Bayside / Georges River,450-699,2016,44,1632500,1411250,2100000,576
+suburb:SANS SOUCI,suburb,Sans Souci,Bayside / Georges River,450-699,2017,43,1500000,1387500,1800000,563
+suburb:SANS SOUCI,suburb,Sans Souci,Bayside / Georges River,450-699,2018,48,1555000,1350250,1705000,548
+suburb:SANS SOUCI,suburb,Sans Souci,Bayside / Georges River,450-699,2019,40,1463750,1201250,1802500,556
+suburb:SANS SOUCI,suburb,Sans Souci,Bayside / Georges River,450-699,2020,46,1590000,1313375,1843750,583
+suburb:SANS SOUCI,suburb,Sans Souci,Bayside / Georges River,450-699,2021,72,2095500,1702500,2578750,580
+suburb:SANS SOUCI,suburb,Sans Souci,Bayside / Georges River,450-699,2022,46,2255000,1935000,2600750,601
+suburb:SANS SOUCI,suburb,Sans Souci,Bayside / Georges River,450-699,2023,44,2300000,1802500,2629500,566
+suburb:SANS SOUCI,suburb,Sans Souci,Bayside / Georges River,450-699,2024,48,2260000,1822500,2602500,528
+suburb:SANS SOUCI,suburb,Sans Souci,Bayside / Georges River,450-699,2025,53,2700000,2300000,3215000,572
+suburb:SANS SOUCI,suburb,Sans Souci,Bayside / Georges River,450-699,2026,18,2475000,2016500,3137500,586
+suburb:SANS SOUCI,suburb,Sans Souci,Bayside / Georges River,700-999,2001,7,670000,555000,757500,752
+suburb:SANS SOUCI,suburb,Sans Souci,Bayside / Georges River,700-999,2002,10,1185000,793750,1382000,824
+suburb:SANS SOUCI,suburb,Sans Souci,Bayside / Georges River,700-999,2003,6,1267500,884000,1641250,819
+suburb:SANS SOUCI,suburb,Sans Souci,Bayside / Georges River,700-999,2004,4,,,,
+suburb:SANS SOUCI,suburb,Sans Souci,Bayside / Georges River,700-999,2005,8,1032500,831250,1162500,822
+suburb:SANS SOUCI,suburb,Sans Souci,Bayside / Georges River,700-999,2006,5,850000,643500,888500,743
+suburb:SANS SOUCI,suburb,Sans Souci,Bayside / Georges River,700-999,2007,11,950000,653000,1096250,841
+suburb:SANS SOUCI,suburb,Sans Souci,Bayside / Georges River,700-999,2008,14,962250,787500,1222500,790
+suburb:SANS SOUCI,suburb,Sans Souci,Bayside / Georges River,700-999,2009,14,811500,766500,1005000,765
+suburb:SANS SOUCI,suburb,Sans Souci,Bayside / Georges River,700-999,2010,14,957500,878750,1303750,822
+suburb:SANS SOUCI,suburb,Sans Souci,Bayside / Georges River,700-999,2011,9,1125000,975000,1335000,835
+suburb:SANS SOUCI,suburb,Sans Souci,Bayside / Georges River,700-999,2012,10,1136000,860000,1358750,882
+suburb:SANS SOUCI,suburb,Sans Souci,Bayside / Georges River,700-999,2013,16,1275000,1017375,1536500,788
+suburb:SANS SOUCI,suburb,Sans Souci,Bayside / Georges River,700-999,2014,23,1525000,1300000,1951000,817
+suburb:SANS SOUCI,suburb,Sans Souci,Bayside / Georges River,700-999,2015,21,1700000,1434000,2150000,802
+suburb:SANS SOUCI,suburb,Sans Souci,Bayside / Georges River,700-999,2016,17,1900000,1720000,2385000,835
+suburb:SANS SOUCI,suburb,Sans Souci,Bayside / Georges River,700-999,2017,9,1744000,1581000,2000000,835
+suburb:SANS SOUCI,suburb,Sans Souci,Bayside / Georges River,700-999,2018,4,,,,
+suburb:SANS SOUCI,suburb,Sans Souci,Bayside / Georges River,700-999,2019,10,1910000,1665000,2215000,759
+suburb:SANS SOUCI,suburb,Sans Souci,Bayside / Georges River,700-999,2020,15,1940000,1817500,2387500,816
+suburb:SANS SOUCI,suburb,Sans Souci,Bayside / Georges River,700-999,2021,19,3010000,2640000,3330000,860
+suburb:SANS SOUCI,suburb,Sans Souci,Bayside / Georges River,700-999,2022,7,2855000,2745000,3387500,841
+suburb:SANS SOUCI,suburb,Sans Souci,Bayside / Georges River,700-999,2023,6,3081500,2981250,3565750,816
+suburb:SANS SOUCI,suburb,Sans Souci,Bayside / Georges River,700-999,2024,14,3557500,2820000,4388750,819
+suburb:SANS SOUCI,suburb,Sans Souci,Bayside / Georges River,700-999,2025,15,2850000,2475500,3451000,835
+suburb:SANS SOUCI,suburb,Sans Souci,Bayside / Georges River,700-999,2026,7,2480000,2225000,3460944,778
+suburb:SANS SOUCI,suburb,Sans Souci,Bayside / Georges River,1000-3999,2001,3,,,,
+suburb:SANS SOUCI,suburb,Sans Souci,Bayside / Georges River,1000-3999,2002,4,,,,
+suburb:SANS SOUCI,suburb,Sans Souci,Bayside / Georges River,1000-3999,2003,3,,,,
+suburb:SANS SOUCI,suburb,Sans Souci,Bayside / Georges River,1000-3999,2005,1,,,,
+suburb:SANS SOUCI,suburb,Sans Souci,Bayside / Georges River,1000-3999,2006,1,,,,
+suburb:SANS SOUCI,suburb,Sans Souci,Bayside / Georges River,1000-3999,2007,2,,,,
+suburb:SANS SOUCI,suburb,Sans Souci,Bayside / Georges River,1000-3999,2008,2,,,,
+suburb:SANS SOUCI,suburb,Sans Souci,Bayside / Georges River,1000-3999,2009,4,,,,
+suburb:SANS SOUCI,suburb,Sans Souci,Bayside / Georges River,1000-3999,2010,4,,,,
+suburb:SANS SOUCI,suburb,Sans Souci,Bayside / Georges River,1000-3999,2011,5,1560000,1500000,1880000,1100
+suburb:SANS SOUCI,suburb,Sans Souci,Bayside / Georges River,1000-3999,2012,4,,,,
+suburb:SANS SOUCI,suburb,Sans Souci,Bayside / Georges River,1000-3999,2013,8,1825000,1122500,3093750,1198
+suburb:SANS SOUCI,suburb,Sans Souci,Bayside / Georges River,1000-3999,2014,3,,,,
+suburb:SANS SOUCI,suburb,Sans Souci,Bayside / Georges River,1000-3999,2015,6,2702500,2618750,2970000,1151
+suburb:SANS SOUCI,suburb,Sans Souci,Bayside / Georges River,1000-3999,2016,4,,,,
+suburb:SANS SOUCI,suburb,Sans Souci,Bayside / Georges River,1000-3999,2017,1,,,,
+suburb:SANS SOUCI,suburb,Sans Souci,Bayside / Georges River,1000-3999,2018,2,,,,
+suburb:SANS SOUCI,suburb,Sans Souci,Bayside / Georges River,1000-3999,2019,2,,,,
+suburb:SANS SOUCI,suburb,Sans Souci,Bayside / Georges River,1000-3999,2020,5,2305000,2250000,2562000,1024
+suburb:SANS SOUCI,suburb,Sans Souci,Bayside / Georges River,1000-3999,2021,6,4562500,3645000,4778750,1027
+suburb:SANS SOUCI,suburb,Sans Souci,Bayside / Georges River,1000-3999,2022,3,,,,
+suburb:SANS SOUCI,suburb,Sans Souci,Bayside / Georges River,1000-3999,2023,1,,,,
+suburb:SANS SOUCI,suburb,Sans Souci,Bayside / Georges River,1000-3999,2024,6,3353000,2251250,4457750,1021
+suburb:SANS SOUCI,suburb,Sans Souci,Bayside / Georges River,1000-3999,2025,6,5200500,4115250,5887500,1062
+suburb:SANS SOUCI,suburb,Sans Souci,Bayside / Georges River,4000+,2003,1,,,,
+
+area_id,quarter,index_nominal,index_real,lo95,hi95,pairs
+suburb:SANS SOUCI,2001-Q1,100.0,100.0,100.0,100.0,9
+suburb:SANS SOUCI,2001-Q2,103.2,102.4,91.1,115.2,16
+suburb:SANS SOUCI,2001-Q3,111.0,109.8,98.9,125.1,11
+suburb:SANS SOUCI,2001-Q4,116.8,114.6,103.7,132.8,21
+suburb:SANS SOUCI,2002-Q1,127.4,123.8,113.6,140.6,8
+suburb:SANS SOUCI,2002-Q2,133.3,128.7,119.7,150.4,13
+suburb:SANS SOUCI,2002-Q3,133.2,127.9,115.9,151.9,14
+suburb:SANS SOUCI,2002-Q4,144.6,137.9,127.3,161.1,23
+suburb:SANS SOUCI,2003-Q1,142.6,134.4,125.2,161.8,15
+suburb:SANS SOUCI,2003-Q2,151.4,142.7,135.6,169.0,22
+suburb:SANS SOUCI,2003-Q3,174.4,164.1,154.0,198.7,12
+suburb:SANS SOUCI,2003-Q4,184.9,172.6,163.9,206.6,15
+suburb:SANS SOUCI,2004-Q1,159.7,147.6,142.7,181.7,16
+suburb:SANS SOUCI,2004-Q2,159.3,146.7,139.4,179.8,14
+suburb:SANS SOUCI,2004-Q3,153.1,140.3,134.7,170.7,16
+suburb:SANS SOUCI,2004-Q4,161.4,146.8,144.1,184.2,11
+suburb:SANS SOUCI,2005-Q1,150.9,136.5,134.0,171.3,17
+suburb:SANS SOUCI,2005-Q2,158.0,142.0,139.2,176.8,16
+suburb:SANS SOUCI,2005-Q3,157.8,140.6,138.9,184.0,8
+suburb:SANS SOUCI,2005-Q4,161.5,143.3,144.6,180.1,16
+suburb:SANS SOUCI,2006-Q1,147.3,129.7,132.9,161.5,16
+suburb:SANS SOUCI,2006-Q2,144.3,125.0,128.3,162.3,21
+suburb:SANS SOUCI,2006-Q3,135.8,116.6,117.1,156.3,10
+suburb:SANS SOUCI,2006-Q4,150.1,129.0,130.1,169.5,11
+suburb:SANS SOUCI,2007-Q1,148.4,127.8,126.1,175.8,6
+suburb:SANS SOUCI,2007-Q2,138.3,117.8,119.7,156.4,19
+suburb:SANS SOUCI,2007-Q3,153.0,129.6,131.3,175.5,15
+suburb:SANS SOUCI,2007-Q4,164.9,138.5,148.6,182.9,20
+suburb:SANS SOUCI,2008-Q1,151.2,125.3,130.5,170.0,10
+suburb:SANS SOUCI,2008-Q2,159.2,129.9,143.0,178.3,23
+suburb:SANS SOUCI,2008-Q3,164.2,132.6,143.7,181.9,17
+suburb:SANS SOUCI,2008-Q4,153.0,123.8,137.6,172.3,18
+suburb:SANS SOUCI,2009-Q1,155.9,126.1,136.9,178.5,14
+suburb:SANS SOUCI,2009-Q2,154.4,124.4,137.2,174.0,19
+suburb:SANS SOUCI,2009-Q3,160.7,128.1,143.2,180.7,17
+suburb:SANS SOUCI,2009-Q4,167.2,132.4,147.7,190.9,14
+suburb:SANS SOUCI,2010-Q1,183.1,143.9,160.8,209.0,15
+suburb:SANS SOUCI,2010-Q2,192.2,150.5,170.6,218.9,14
+suburb:SANS SOUCI,2010-Q3,181.0,140.6,153.2,206.8,12
+suburb:SANS SOUCI,2010-Q4,184.1,142.5,164.8,202.5,17
+suburb:SANS SOUCI,2011-Q1,189.6,144.4,168.5,210.8,13
+suburb:SANS SOUCI,2011-Q2,195.3,147.4,172.8,222.3,18
+suburb:SANS SOUCI,2011-Q3,189.3,141.8,169.5,207.6,13
+suburb:SANS SOUCI,2011-Q4,183.9,137.9,166.0,206.5,22
+suburb:SANS SOUCI,2012-Q1,196.0,146.8,172.1,217.8,14
+suburb:SANS SOUCI,2012-Q2,188.1,140.1,166.2,212.1,8
+suburb:SANS SOUCI,2012-Q3,183.0,134.0,162.3,205.7,14
+suburb:SANS SOUCI,2012-Q4,188.2,137.6,160.3,216.5,13
+suburb:SANS SOUCI,2013-Q1,202.6,147.7,178.2,236.2,14
+suburb:SANS SOUCI,2013-Q2,218.0,158.2,194.1,254.3,18
+suburb:SANS SOUCI,2013-Q3,209.0,149.9,185.7,235.6,15
+suburb:SANS SOUCI,2013-Q4,219.3,156.3,194.5,252.3,14
+suburb:SANS SOUCI,2014-Q1,236.8,167.7,213.3,268.7,16
+suburb:SANS SOUCI,2014-Q2,223.6,157.8,194.4,255.5,18
+suburb:SANS SOUCI,2014-Q3,242.5,170.1,214.0,272.4,11
+suburb:SANS SOUCI,2014-Q4,263.8,184.8,235.7,307.4,17
+suburb:SANS SOUCI,2015-Q1,266.8,185.9,237.8,299.3,21
+suburb:SANS SOUCI,2015-Q2,287.0,198.2,247.9,339.5,10
+suburb:SANS SOUCI,2015-Q3,320.8,220.9,272.2,380.1,11
+suburb:SANS SOUCI,2015-Q4,286.0,196.5,252.7,320.4,27
+suburb:SANS SOUCI,2016-Q1,293.2,201.9,240.1,386.2,4
+suburb:SANS SOUCI,2016-Q2,282.7,193.6,254.1,315.6,22
+suburb:SANS SOUCI,2016-Q3,304.8,206.6,267.2,336.5,18
+suburb:SANS SOUCI,2016-Q4,305.8,206.2,273.8,344.6,25
+suburb:SANS SOUCI,2017-Q1,314.4,211.2,277.0,366.1,12
+suburb:SANS SOUCI,2017-Q2,316.8,212.3,277.9,356.6,15
+suburb:SANS SOUCI,2017-Q3,322.4,214.3,273.0,386.7,7
+suburb:SANS SOUCI,2017-Q4,337.9,223.2,295.4,384.0,13
+suburb:SANS SOUCI,2018-Q1,324.2,213.5,289.5,365.8,19
+suburb:SANS SOUCI,2018-Q2,293.9,192.9,260.3,329.7,12
+suburb:SANS SOUCI,2018-Q3,319.1,208.2,282.3,355.4,15
+suburb:SANS SOUCI,2018-Q4,270.4,175.6,231.5,311.1,12
+suburb:SANS SOUCI,2019-Q1,269.9,175.3,237.6,314.3,15
+suburb:SANS SOUCI,2019-Q2,266.7,172.2,236.6,300.1,15
+suburb:SANS SOUCI,2019-Q3,315.5,202.6,277.7,360.5,12
+suburb:SANS SOUCI,2019-Q4,323.9,206.9,282.7,378.2,8
+suburb:SANS SOUCI,2020-Q1,303.6,193.5,271.8,345.0,11
+suburb:SANS SOUCI,2020-Q2,333.6,217.7,296.3,381.3,16
+suburb:SANS SOUCI,2020-Q3,317.0,203.1,274.4,368.9,9
+suburb:SANS SOUCI,2020-Q4,327.2,207.4,287.0,368.9,14
+suburb:SANS SOUCI,2021-Q1,370.3,233.7,325.8,421.1,22
+suburb:SANS SOUCI,2021-Q2,389.7,244.3,340.6,437.0,18
+suburb:SANS SOUCI,2021-Q3,433.8,270.0,381.1,502.2,27
+suburb:SANS SOUCI,2021-Q4,446.6,274.8,407.8,498.3,20
+suburb:SANS SOUCI,2022-Q1,433.2,262.1,377.2,493.9,7
+suburb:SANS SOUCI,2022-Q2,436.8,260.0,388.5,500.5,13
+suburb:SANS SOUCI,2022-Q3,442.5,257.4,372.2,516.7,6
+suburb:SANS SOUCI,2022-Q4,435.1,248.7,376.9,494.7,15
+suburb:SANS SOUCI,2023-Q1,382.3,215.5,329.9,431.8,10
+suburb:SANS SOUCI,2023-Q2,423.5,236.5,378.0,482.3,10
+suburb:SANS SOUCI,2023-Q3,466.3,256.9,348.4,613.1,4
+suburb:SANS SOUCI,2023-Q4,413.0,226.6,357.7,470.0,9
+suburb:SANS SOUCI,2024-Q1,489.9,266.3,425.8,580.4,13
+suburb:SANS SOUCI,2024-Q2,480.7,258.5,420.5,550.9,9
+suburb:SANS SOUCI,2024-Q3,468.8,250.9,414.5,539.5,15
+suburb:SANS SOUCI,2024-Q4,452.4,242.2,338.7,595.6,4
+suburb:SANS SOUCI,2025-Q1,465.4,247.2,407.2,541.6,14
+suburb:SANS SOUCI,2025-Q2,506.6,267.3,414.2,583.6,8
+suburb:SANS SOUCI,2025-Q3,513.6,267.1,445.3,592.7,12
+suburb:SANS SOUCI,2025-Q4,510.9,264.5,437.9,606.3,11
+suburb:SANS SOUCI,2026-Q1,453.0,231.2,395.6,526.3,9
+suburb:SANS SOUCI,2026-Q2,460.9,233.7,411.2,518.5,8
+suburb:SANS SOUCI,2026-Q3,501.0,251.0,363.1,665.3,2

@@ -1,0 +1,254 @@
+area_id,level,area,council,lot_band,year,sales,median_price,p25,p75,median_land_m2
+suburb:CROMER,suburb,Cromer,Northern Beaches,all,2001,104,492500,450000,547500,575
+suburb:CROMER,suburb,Cromer,Northern Beaches,all,2002,121,619000,550000,700000,575
+suburb:CROMER,suburb,Cromer,Northern Beaches,all,2003,102,690025,640250,762500,569
+suburb:CROMER,suburb,Cromer,Northern Beaches,all,2004,78,688250,630000,761250,588
+suburb:CROMER,suburb,Cromer,Northern Beaches,all,2005,68,696250,623250,788750,594
+suburb:CROMER,suburb,Cromer,Northern Beaches,all,2006,91,705000,630500,780000,604
+suburb:CROMER,suburb,Cromer,Northern Beaches,all,2007,108,735000,679750,831250,601
+suburb:CROMER,suburb,Cromer,Northern Beaches,all,2008,78,755000,671250,846500,579
+suburb:CROMER,suburb,Cromer,Northern Beaches,all,2009,79,765000,717500,841000,582
+suburb:CROMER,suburb,Cromer,Northern Beaches,all,2010,78,865350,788500,975400,609
+suburb:CROMER,suburb,Cromer,Northern Beaches,all,2011,90,838750,760000,920000,624
+suburb:CROMER,suburb,Cromer,Northern Beaches,all,2012,72,855000,764375,921250,621
+suburb:CROMER,suburb,Cromer,Northern Beaches,all,2013,84,913500,840083,993500,601
+suburb:CROMER,suburb,Cromer,Northern Beaches,all,2014,99,1056000,942500,1205000,626
+suburb:CROMER,suburb,Cromer,Northern Beaches,all,2015,73,1301000,1150000,1435000,575
+suburb:CROMER,suburb,Cromer,Northern Beaches,all,2016,95,1410000,1287500,1568500,588
+suburb:CROMER,suburb,Cromer,Northern Beaches,all,2017,96,1628000,1460000,2012500,556
+suburb:CROMER,suburb,Cromer,Northern Beaches,all,2018,86,1465000,1287500,1793750,582
+suburb:CROMER,suburb,Cromer,Northern Beaches,all,2019,66,1500500,1300000,1686250,579
+suburb:CROMER,suburb,Cromer,Northern Beaches,all,2020,92,1682500,1482500,1801250,609
+suburb:CROMER,suburb,Cromer,Northern Beaches,all,2021,94,2300000,1925625,2515000,591
+suburb:CROMER,suburb,Cromer,Northern Beaches,all,2022,72,2105000,1865000,2462125,594
+suburb:CROMER,suburb,Cromer,Northern Beaches,all,2023,68,2087500,1895000,2380750,572
+suburb:CROMER,suburb,Cromer,Northern Beaches,all,2024,73,2300000,2125000,2585000,582
+suburb:CROMER,suburb,Cromer,Northern Beaches,all,2025,83,2460000,2150000,2850000,600
+suburb:CROMER,suburb,Cromer,Northern Beaches,all,2026,52,2322500,2082500,2831250,581
+suburb:CROMER,suburb,Cromer,Northern Beaches,<250,2001,1,,,,
+suburb:CROMER,suburb,Cromer,Northern Beaches,<250,2002,2,,,,
+suburb:CROMER,suburb,Cromer,Northern Beaches,<250,2003,1,,,,
+suburb:CROMER,suburb,Cromer,Northern Beaches,<250,2006,1,,,,
+suburb:CROMER,suburb,Cromer,Northern Beaches,<250,2008,1,,,,
+suburb:CROMER,suburb,Cromer,Northern Beaches,<250,2010,1,,,,
+suburb:CROMER,suburb,Cromer,Northern Beaches,<250,2013,1,,,,
+suburb:CROMER,suburb,Cromer,Northern Beaches,<250,2014,1,,,,
+suburb:CROMER,suburb,Cromer,Northern Beaches,<250,2017,1,,,,
+suburb:CROMER,suburb,Cromer,Northern Beaches,<250,2023,1,,,,
+suburb:CROMER,suburb,Cromer,Northern Beaches,<250,2026,1,,,,
+suburb:CROMER,suburb,Cromer,Northern Beaches,250-449,2001,14,437500,405500,475000,309
+suburb:CROMER,suburb,Cromer,Northern Beaches,250-449,2002,16,524500,466625,552500,321
+suburb:CROMER,suburb,Cromer,Northern Beaches,250-449,2003,12,583500,528750,606750,324
+suburb:CROMER,suburb,Cromer,Northern Beaches,250-449,2004,6,583750,559375,621250,344
+suburb:CROMER,suburb,Cromer,Northern Beaches,250-449,2005,5,580000,575000,640000,347
+suburb:CROMER,suburb,Cromer,Northern Beaches,250-449,2006,9,585000,570000,621473,348
+suburb:CROMER,suburb,Cromer,Northern Beaches,250-449,2007,11,650000,597750,702500,312
+suburb:CROMER,suburb,Cromer,Northern Beaches,250-449,2008,9,645000,580000,655000,273
+suburb:CROMER,suburb,Cromer,Northern Beaches,250-449,2009,10,682000,679250,685750,344
+suburb:CROMER,suburb,Cromer,Northern Beaches,250-449,2010,11,710000,660375,758750,346
+suburb:CROMER,suburb,Cromer,Northern Beaches,250-449,2011,10,713000,683250,744625,338
+suburb:CROMER,suburb,Cromer,Northern Beaches,250-449,2012,9,730000,720000,740000,288
+suburb:CROMER,suburb,Cromer,Northern Beaches,250-449,2013,8,798260,778058,851250,330
+suburb:CROMER,suburb,Cromer,Northern Beaches,250-449,2014,9,843000,835000,846500,281
+suburb:CROMER,suburb,Cromer,Northern Beaches,250-449,2015,10,1066500,1050000,1155000,316
+suburb:CROMER,suburb,Cromer,Northern Beaches,250-449,2016,17,1310000,1225000,1900000,329
+suburb:CROMER,suburb,Cromer,Northern Beaches,250-449,2017,29,2050000,1330000,2100000,349
+suburb:CROMER,suburb,Cromer,Northern Beaches,250-449,2018,13,1350000,1280000,1975000,353
+suburb:CROMER,suburb,Cromer,Northern Beaches,250-449,2019,5,1292500,1200000,1540000,311
+suburb:CROMER,suburb,Cromer,Northern Beaches,250-449,2020,15,1430000,1347500,1927500,316
+suburb:CROMER,suburb,Cromer,Northern Beaches,250-449,2021,14,1780000,1706250,1964375,308
+suburb:CROMER,suburb,Cromer,Northern Beaches,250-449,2022,6,1760000,1645000,1856250,356
+suburb:CROMER,suburb,Cromer,Northern Beaches,250-449,2023,7,1800000,1730000,1875000,353
+suburb:CROMER,suburb,Cromer,Northern Beaches,250-449,2024,7,2025000,1740000,2252500,296
+suburb:CROMER,suburb,Cromer,Northern Beaches,250-449,2025,15,2070000,1977500,2600000,321
+suburb:CROMER,suburb,Cromer,Northern Beaches,250-449,2026,6,2070000,1863750,2156250,334
+suburb:CROMER,suburb,Cromer,Northern Beaches,450-699,2001,51,515000,480500,560000,570
+suburb:CROMER,suburb,Cromer,Northern Beaches,450-699,2002,59,625000,564000,697000,569
+suburb:CROMER,suburb,Cromer,Northern Beaches,450-699,2003,50,693500,662250,768750,569
+suburb:CROMER,suburb,Cromer,Northern Beaches,450-699,2004,41,690000,650000,740000,575
+suburb:CROMER,suburb,Cromer,Northern Beaches,450-699,2005,39,695000,621500,757000,563
+suburb:CROMER,suburb,Cromer,Northern Beaches,450-699,2006,57,695000,630000,750000,588
+suburb:CROMER,suburb,Cromer,Northern Beaches,450-699,2007,66,727500,679250,812962,579
+suburb:CROMER,suburb,Cromer,Northern Beaches,450-699,2008,45,745000,680000,805000,563
+suburb:CROMER,suburb,Cromer,Northern Beaches,450-699,2009,45,785000,741000,850000,575
+suburb:CROMER,suburb,Cromer,Northern Beaches,450-699,2010,43,871000,827500,970000,578
+suburb:CROMER,suburb,Cromer,Northern Beaches,450-699,2011,56,833750,761842,896250,598
+suburb:CROMER,suburb,Cromer,Northern Beaches,450-699,2012,42,860000,780250,917500,588
+suburb:CROMER,suburb,Cromer,Northern Beaches,450-699,2013,48,905500,850000,952500,582
+suburb:CROMER,suburb,Cromer,Northern Beaches,450-699,2014,55,1025000,960250,1117500,582
+suburb:CROMER,suburb,Cromer,Northern Beaches,450-699,2015,40,1301500,1196500,1390000,563
+suburb:CROMER,suburb,Cromer,Northern Beaches,450-699,2016,54,1401050,1300000,1508000,569
+suburb:CROMER,suburb,Cromer,Northern Beaches,450-699,2017,39,1533000,1447500,1650000,556
+suburb:CROMER,suburb,Cromer,Northern Beaches,450-699,2018,54,1429000,1281250,1600000,570
+suburb:CROMER,suburb,Cromer,Northern Beaches,450-699,2019,45,1480000,1315000,1650000,563
+suburb:CROMER,suburb,Cromer,Northern Beaches,450-699,2020,55,1690000,1573000,1802500,601
+suburb:CROMER,suburb,Cromer,Northern Beaches,450-699,2021,53,2341000,2005000,2520000,563
+suburb:CROMER,suburb,Cromer,Northern Beaches,450-699,2022,47,2100000,1842500,2387500,563
+suburb:CROMER,suburb,Cromer,Northern Beaches,450-699,2023,46,2100000,1914000,2380000,563
+suburb:CROMER,suburb,Cromer,Northern Beaches,450-699,2024,45,2300000,2155000,2560000,563
+suburb:CROMER,suburb,Cromer,Northern Beaches,450-699,2025,45,2450000,2287000,2770000,575
+suburb:CROMER,suburb,Cromer,Northern Beaches,450-699,2026,31,2325000,2106072,2755000,563
+suburb:CROMER,suburb,Cromer,Northern Beaches,700-999,2001,13,485000,468000,524000,784
+suburb:CROMER,suburb,Cromer,Northern Beaches,700-999,2002,21,655000,615000,750000,822
+suburb:CROMER,suburb,Cromer,Northern Beaches,700-999,2003,12,831500,705000,925000,893
+suburb:CROMER,suburb,Cromer,Northern Beaches,700-999,2004,8,655000,591250,750000,781
+suburb:CROMER,suburb,Cromer,Northern Beaches,700-999,2005,14,785000,705125,825000,744
+suburb:CROMER,suburb,Cromer,Northern Beaches,700-999,2006,12,691750,672875,716875,799
+suburb:CROMER,suburb,Cromer,Northern Beaches,700-999,2007,20,810000,729000,886275,830
+suburb:CROMER,suburb,Cromer,Northern Beaches,700-999,2008,14,849500,767500,921250,777
+suburb:CROMER,suburb,Cromer,Northern Beaches,700-999,2009,18,762500,742500,818750,781
+suburb:CROMER,suburb,Cromer,Northern Beaches,700-999,2010,14,898000,831250,1072500,800
+suburb:CROMER,suburb,Cromer,Northern Beaches,700-999,2011,18,904500,808500,1101250,756
+suburb:CROMER,suburb,Cromer,Northern Beaches,700-999,2012,16,860250,834525,961250,787
+suburb:CROMER,suburb,Cromer,Northern Beaches,700-999,2013,16,972500,895872,1091250,781
+suburb:CROMER,suburb,Cromer,Northern Beaches,700-999,2014,22,1138750,1024000,1268750,828
+suburb:CROMER,suburb,Cromer,Northern Beaches,700-999,2015,12,1305500,1157500,1456250,775
+suburb:CROMER,suburb,Cromer,Northern Beaches,700-999,2016,17,1431000,1345000,1745000,828
+suburb:CROMER,suburb,Cromer,Northern Beaches,700-999,2017,14,1677500,1605000,1874000,784
+suburb:CROMER,suburb,Cromer,Northern Beaches,700-999,2018,8,1560000,1298750,1830000,762
+suburb:CROMER,suburb,Cromer,Northern Beaches,700-999,2019,11,1643500,1366250,1860000,779
+suburb:CROMER,suburb,Cromer,Northern Beaches,700-999,2020,16,1717500,1557500,1780000,782
+suburb:CROMER,suburb,Cromer,Northern Beaches,700-999,2021,19,2300000,2212500,2615000,822
+suburb:CROMER,suburb,Cromer,Northern Beaches,700-999,2022,9,2290000,2045000,2520000,847
+suburb:CROMER,suburb,Cromer,Northern Beaches,700-999,2023,10,2232500,1968750,2390000,768
+suburb:CROMER,suburb,Cromer,Northern Beaches,700-999,2024,12,2415000,2043750,2785000,809
+suburb:CROMER,suburb,Cromer,Northern Beaches,700-999,2025,17,2750000,2386000,3125000,809
+suburb:CROMER,suburb,Cromer,Northern Beaches,700-999,2026,10,2580000,2237500,2893750,787
+suburb:CROMER,suburb,Cromer,Northern Beaches,1000-3999,2001,4,,,,
+suburb:CROMER,suburb,Cromer,Northern Beaches,1000-3999,2002,6,937250,816250,975375,1024
+suburb:CROMER,suburb,Cromer,Northern Beaches,1000-3999,2003,6,750000,700000,792500,1088
+suburb:CROMER,suburb,Cromer,Northern Beaches,1000-3999,2004,4,,,,
+suburb:CROMER,suburb,Cromer,Northern Beaches,1000-3999,2005,4,,,,
+suburb:CROMER,suburb,Cromer,Northern Beaches,1000-3999,2006,10,942500,836250,975750,1014
+suburb:CROMER,suburb,Cromer,Northern Beaches,1000-3999,2007,10,922500,760000,1150000,1012
+suburb:CROMER,suburb,Cromer,Northern Beaches,1000-3999,2008,7,850000,766250,1007500,1012
+suburb:CROMER,suburb,Cromer,Northern Beaches,1000-3999,2009,5,925000,760000,940000,1012
+suburb:CROMER,suburb,Cromer,Northern Beaches,1000-3999,2010,7,985000,933600,1440000,1056
+suburb:CROMER,suburb,Cromer,Northern Beaches,1000-3999,2011,6,917500,851250,1032500,1012
+suburb:CROMER,suburb,Cromer,Northern Beaches,1000-3999,2012,5,1008000,1007000,1020000,1012
+suburb:CROMER,suburb,Cromer,Northern Beaches,1000-3999,2013,11,980000,901385,1070000,1012
+suburb:CROMER,suburb,Cromer,Northern Beaches,1000-3999,2014,12,1243572,1167500,1461250,1037
+suburb:CROMER,suburb,Cromer,Northern Beaches,1000-3999,2015,10,1645000,1460000,1768750,1012
+suburb:CROMER,suburb,Cromer,Northern Beaches,1000-3999,2016,7,1515000,1460500,1550000,1012
+suburb:CROMER,suburb,Cromer,Northern Beaches,1000-3999,2017,12,1860000,1615000,2123750,1012
+suburb:CROMER,suburb,Cromer,Northern Beaches,1000-3999,2018,11,1850000,1550000,2195000,1012
+suburb:CROMER,suburb,Cromer,Northern Beaches,1000-3999,2019,5,1800000,1300000,1900000,1012
+suburb:CROMER,suburb,Cromer,Northern Beaches,1000-3999,2020,6,1705000,1525000,1960000,1012
+suburb:CROMER,suburb,Cromer,Northern Beaches,1000-3999,2021,8,2395000,2300000,2610000,1012
+suburb:CROMER,suburb,Cromer,Northern Beaches,1000-3999,2022,10,2375000,2057500,2766250,1012
+suburb:CROMER,suburb,Cromer,Northern Beaches,1000-3999,2023,4,,,,
+suburb:CROMER,suburb,Cromer,Northern Beaches,1000-3999,2024,9,2425000,2175000,2820000,1012
+suburb:CROMER,suburb,Cromer,Northern Beaches,1000-3999,2025,6,2610000,2397500,2717500,1012
+suburb:CROMER,suburb,Cromer,Northern Beaches,1000-3999,2026,4,,,,
+suburb:CROMER,suburb,Cromer,Northern Beaches,4000+,2001,1,,,,
+suburb:CROMER,suburb,Cromer,Northern Beaches,4000+,2006,1,,,,
+suburb:CROMER,suburb,Cromer,Northern Beaches,4000+,2007,1,,,,
+suburb:CROMER,suburb,Cromer,Northern Beaches,4000+,2008,2,,,,
+suburb:CROMER,suburb,Cromer,Northern Beaches,4000+,2010,1,,,,
+suburb:CROMER,suburb,Cromer,Northern Beaches,4000+,2015,1,,,,
+suburb:CROMER,suburb,Cromer,Northern Beaches,4000+,2017,1,,,,
+
+area_id,quarter,index_nominal,index_real,lo95,hi95,pairs
+suburb:CROMER,2001-Q1,100.0,100.0,100.0,100.0,16
+suburb:CROMER,2001-Q2,93.7,93.0,86.7,101.7,23
+suburb:CROMER,2001-Q3,103.8,102.7,96.7,112.8,15
+suburb:CROMER,2001-Q4,102.9,100.9,93.6,110.7,20
+suburb:CROMER,2002-Q1,118.9,115.5,110.9,127.5,21
+suburb:CROMER,2002-Q2,119.0,114.9,109.7,126.7,18
+suburb:CROMER,2002-Q3,122.8,117.9,111.7,133.5,30
+suburb:CROMER,2002-Q4,127.7,121.9,117.0,138.8,11
+suburb:CROMER,2003-Q1,127.5,120.2,119.6,137.2,21
+suburb:CROMER,2003-Q2,132.8,125.1,124.4,142.7,23
+suburb:CROMER,2003-Q3,136.1,128.0,126.5,150.7,14
+suburb:CROMER,2003-Q4,140.2,130.8,129.3,153.9,12
+suburb:CROMER,2004-Q1,141.7,130.9,131.8,154.0,10
+suburb:CROMER,2004-Q2,141.2,130.1,132.3,151.8,20
+suburb:CROMER,2004-Q3,139.7,128.1,130.3,150.6,19
+suburb:CROMER,2004-Q4,137.6,125.1,128.7,147.4,19
+suburb:CROMER,2005-Q1,135.6,122.6,123.0,147.6,11
+suburb:CROMER,2005-Q2,131.2,117.9,117.0,144.1,12
+suburb:CROMER,2005-Q3,140.5,125.1,128.6,154.2,13
+suburb:CROMER,2005-Q4,137.6,122.1,128.7,148.0,18
+suburb:CROMER,2006-Q1,141.9,124.9,128.4,155.5,7
+suburb:CROMER,2006-Q2,146.1,126.5,138.8,158.0,9
+suburb:CROMER,2006-Q3,139.5,119.7,129.0,153.3,20
+suburb:CROMER,2006-Q4,138.6,119.2,129.1,150.3,25
+suburb:CROMER,2007-Q1,144.7,124.6,133.6,155.4,18
+suburb:CROMER,2007-Q2,141.6,120.6,132.4,153.4,19
+suburb:CROMER,2007-Q3,151.7,128.5,141.7,162.3,19
+suburb:CROMER,2007-Q4,153.0,128.5,140.4,164.4,15
+suburb:CROMER,2008-Q1,158.4,131.3,146.9,170.7,19
+suburb:CROMER,2008-Q2,151.1,123.4,134.5,166.2,10
+suburb:CROMER,2008-Q3,157.1,126.9,144.1,170.1,21
+suburb:CROMER,2008-Q4,154.2,124.8,143.2,166.9,14
+suburb:CROMER,2009-Q1,156.6,126.7,146.6,168.0,24
+suburb:CROMER,2009-Q2,151.2,121.8,140.7,161.3,14
+suburb:CROMER,2009-Q3,160.6,128.0,149.1,173.8,12
+suburb:CROMER,2009-Q4,164.3,130.2,151.3,176.7,12
+suburb:CROMER,2010-Q1,165.9,130.3,151.8,177.6,18
+suburb:CROMER,2010-Q2,174.3,136.5,162.3,187.5,16
+suburb:CROMER,2010-Q3,169.8,131.9,152.4,188.9,10
+suburb:CROMER,2010-Q4,168.2,130.2,157.0,181.2,24
+suburb:CROMER,2011-Q1,166.7,127.0,152.5,181.2,15
+suburb:CROMER,2011-Q2,174.2,131.4,159.5,191.4,18
+suburb:CROMER,2011-Q3,161.9,121.3,150.2,174.1,18
+suburb:CROMER,2011-Q4,162.0,121.5,151.9,172.1,20
+suburb:CROMER,2012-Q1,163.6,122.5,152.8,176.2,14
+suburb:CROMER,2012-Q2,168.1,125.2,153.1,185.8,8
+suburb:CROMER,2012-Q3,176.0,128.9,161.9,189.4,11
+suburb:CROMER,2012-Q4,177.9,130.1,163.6,192.9,14
+suburb:CROMER,2013-Q1,174.6,127.3,161.5,190.1,9
+suburb:CROMER,2013-Q2,177.4,128.7,163.6,190.2,18
+suburb:CROMER,2013-Q3,186.3,133.6,175.7,200.5,20
+suburb:CROMER,2013-Q4,199.3,142.0,184.9,216.0,21
+suburb:CROMER,2014-Q1,196.5,139.2,183.9,211.7,22
+suburb:CROMER,2014-Q2,201.7,142.3,180.7,220.0,15
+suburb:CROMER,2014-Q3,220.0,154.4,205.3,235.3,17
+suburb:CROMER,2014-Q4,224.0,156.9,209.3,239.5,15
+suburb:CROMER,2015-Q1,238.0,165.9,211.6,259.2,8
+suburb:CROMER,2015-Q2,245.9,169.8,217.1,275.9,10
+suburb:CROMER,2015-Q3,271.9,187.3,251.9,294.7,12
+suburb:CROMER,2015-Q4,251.7,173.0,233.0,272.9,19
+suburb:CROMER,2016-Q1,260.9,179.6,242.3,280.6,17
+suburb:CROMER,2016-Q2,270.9,185.5,241.4,309.4,11
+suburb:CROMER,2016-Q3,290.9,197.2,272.6,313.1,23
+suburb:CROMER,2016-Q4,300.2,202.4,281.5,320.6,25
+suburb:CROMER,2017-Q1,315.4,211.9,295.9,344.0,14
+suburb:CROMER,2017-Q2,316.7,212.2,290.8,342.6,11
+suburb:CROMER,2017-Q3,287.7,191.3,256.5,319.2,13
+suburb:CROMER,2017-Q4,327.3,216.2,301.2,355.6,22
+suburb:CROMER,2018-Q1,359.3,236.7,301.5,420.5,7
+suburb:CROMER,2018-Q2,316.3,207.6,291.0,342.5,18
+suburb:CROMER,2018-Q3,270.5,176.5,249.7,290.1,17
+suburb:CROMER,2018-Q4,267.7,173.8,243.6,299.3,12
+suburb:CROMER,2019-Q1,266.0,172.8,246.5,287.1,14
+suburb:CROMER,2019-Q2,284.1,183.4,248.7,337.1,9
+suburb:CROMER,2019-Q3,305.0,195.9,273.5,333.9,12
+suburb:CROMER,2019-Q4,317.6,202.9,292.8,344.5,19
+suburb:CROMER,2020-Q1,312.2,199.0,285.6,343.9,13
+suburb:CROMER,2020-Q2,316.4,206.5,293.1,343.1,12
+suburb:CROMER,2020-Q3,337.5,216.2,315.3,365.0,18
+suburb:CROMER,2020-Q4,346.5,219.7,319.9,372.2,28
+suburb:CROMER,2021-Q1,419.1,264.5,386.1,463.2,13
+suburb:CROMER,2021-Q2,444.8,278.8,407.7,477.9,14
+suburb:CROMER,2021-Q3,472.0,293.8,426.9,527.7,17
+suburb:CROMER,2021-Q4,481.2,296.1,443.1,515.5,21
+suburb:CROMER,2022-Q1,526.3,318.4,471.2,585.0,6
+suburb:CROMER,2022-Q2,462.3,275.2,426.7,498.4,13
+suburb:CROMER,2022-Q3,450.8,262.2,414.7,480.1,6
+suburb:CROMER,2022-Q4,414.6,236.9,377.0,442.2,12
+suburb:CROMER,2023-Q1,454.6,256.2,405.1,502.2,14
+suburb:CROMER,2023-Q2,417.8,233.4,382.4,458.7,3
+suburb:CROMER,2023-Q3,455.7,251.0,417.3,488.3,11
+suburb:CROMER,2023-Q4,461.3,253.0,415.8,514.8,15
+suburb:CROMER,2024-Q1,479.0,260.3,427.1,561.9,6
+suburb:CROMER,2024-Q2,465.0,250.0,414.0,523.0,15
+suburb:CROMER,2024-Q3,470.3,251.7,427.2,518.0,6
+suburb:CROMER,2024-Q4,490.7,262.8,451.0,551.9,11
+suburb:CROMER,2025-Q1,471.9,250.7,425.3,523.9,10
+suburb:CROMER,2025-Q2,545.0,287.6,500.1,592.6,11
+suburb:CROMER,2025-Q3,500.2,260.2,451.0,542.4,15
+suburb:CROMER,2025-Q4,533.9,276.4,489.1,577.2,11
+suburb:CROMER,2026-Q1,500.2,255.3,462.3,539.3,15
+suburb:CROMER,2026-Q2,496.2,251.6,456.4,534.7,16
+suburb:CROMER,2026-Q3,465.8,233.4,387.9,517.5,4

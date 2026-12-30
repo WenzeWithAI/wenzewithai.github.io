@@ -1,0 +1,27 @@
+area_id,level,area,council,lot_band,year,sales,median_price,p25,p75,median_land_m2
+suburb:NIRIMBA FIELDS,suburb,Nirimba Fields,Blacktown,all,2020,41,451900,442400,486400,300
+suburb:NIRIMBA FIELDS,suburb,Nirimba Fields,Blacktown,all,2021,25,719000,679900,1010000,300
+suburb:NIRIMBA FIELDS,suburb,Nirimba Fields,Blacktown,all,2022,48,917500,775250,1099992,280
+suburb:NIRIMBA FIELDS,suburb,Nirimba Fields,Blacktown,all,2023,28,970000,774000,1262750,300
+suburb:NIRIMBA FIELDS,suburb,Nirimba Fields,Blacktown,all,2024,35,840000,780000,1392500,300
+suburb:NIRIMBA FIELDS,suburb,Nirimba Fields,Blacktown,all,2025,43,1315000,1197500,1460000,291
+suburb:NIRIMBA FIELDS,suburb,Nirimba Fields,Blacktown,all,2026,36,1480000,1353750,1591000,300
+suburb:NIRIMBA FIELDS,suburb,Nirimba Fields,Blacktown,<250,2022,2,,,,
+suburb:NIRIMBA FIELDS,suburb,Nirimba Fields,Blacktown,<250,2024,1,,,,
+suburb:NIRIMBA FIELDS,suburb,Nirimba Fields,Blacktown,<250,2026,2,,,,
+suburb:NIRIMBA FIELDS,suburb,Nirimba Fields,Blacktown,250-449,2020,40,450900,437900,486100,300
+suburb:NIRIMBA FIELDS,suburb,Nirimba Fields,Blacktown,250-449,2021,23,690000,679900,879995,280
+suburb:NIRIMBA FIELDS,suburb,Nirimba Fields,Blacktown,250-449,2022,43,915000,779500,1089995,280
+suburb:NIRIMBA FIELDS,suburb,Nirimba Fields,Blacktown,250-449,2023,27,910000,771000,1250000,300
+suburb:NIRIMBA FIELDS,suburb,Nirimba Fields,Blacktown,250-449,2024,34,1020000,780000,1403750,300
+suburb:NIRIMBA FIELDS,suburb,Nirimba Fields,Blacktown,250-449,2025,42,1305500,1191250,1460000,288
+suburb:NIRIMBA FIELDS,suburb,Nirimba Fields,Blacktown,250-449,2026,31,1480000,1357500,1565000,300
+suburb:NIRIMBA FIELDS,suburb,Nirimba Fields,Blacktown,450-699,2020,1,,,,
+suburb:NIRIMBA FIELDS,suburb,Nirimba Fields,Blacktown,450-699,2021,2,,,,
+suburb:NIRIMBA FIELDS,suburb,Nirimba Fields,Blacktown,450-699,2022,2,,,,
+suburb:NIRIMBA FIELDS,suburb,Nirimba Fields,Blacktown,450-699,2023,1,,,,
+suburb:NIRIMBA FIELDS,suburb,Nirimba Fields,Blacktown,450-699,2025,1,,,,
+suburb:NIRIMBA FIELDS,suburb,Nirimba Fields,Blacktown,450-699,2026,3,,,,
+suburb:NIRIMBA FIELDS,suburb,Nirimba Fields,Blacktown,700-999,2022,1,,,,
+
+area_id,quarter,index_nominal,index_real,lo95,hi95,pairs

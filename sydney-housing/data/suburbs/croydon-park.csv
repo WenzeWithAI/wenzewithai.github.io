@@ -1,0 +1,252 @@
+area_id,level,area,council,lot_band,year,sales,median_price,p25,p75,median_land_m2
+suburb:CROYDON PARK,suburb,Croydon Park,Burwood / Canterbury-Bankstown,all,2001,128,403500,348875,463000,410
+suburb:CROYDON PARK,suburb,Croydon Park,Burwood / Canterbury-Bankstown,all,2002,135,479600,405000,578000,393
+suburb:CROYDON PARK,suburb,Croydon Park,Burwood / Canterbury-Bankstown,all,2003,114,569000,513125,675000,411
+suburb:CROYDON PARK,suburb,Croydon Park,Burwood / Canterbury-Bankstown,all,2004,98,570000,501000,677250,455
+suburb:CROYDON PARK,suburb,Croydon Park,Burwood / Canterbury-Bankstown,all,2005,79,565000,461750,649000,446
+suburb:CROYDON PARK,suburb,Croydon Park,Burwood / Canterbury-Bankstown,all,2006,108,560000,506250,670000,455
+suburb:CROYDON PARK,suburb,Croydon Park,Burwood / Canterbury-Bankstown,all,2007,117,600000,510000,690000,436
+suburb:CROYDON PARK,suburb,Croydon Park,Burwood / Canterbury-Bankstown,all,2008,98,616750,521750,748750,458
+suburb:CROYDON PARK,suburb,Croydon Park,Burwood / Canterbury-Bankstown,all,2009,117,680000,590000,835000,458
+suburb:CROYDON PARK,suburb,Croydon Park,Burwood / Canterbury-Bankstown,all,2010,115,745000,658500,930000,458
+suburb:CROYDON PARK,suburb,Croydon Park,Burwood / Canterbury-Bankstown,all,2011,78,747500,670000,885250,436
+suburb:CROYDON PARK,suburb,Croydon Park,Burwood / Canterbury-Bankstown,all,2012,89,738000,650000,860000,461
+suburb:CROYDON PARK,suburb,Croydon Park,Burwood / Canterbury-Bankstown,all,2013,112,861000,733750,1101250,460
+suburb:CROYDON PARK,suburb,Croydon Park,Burwood / Canterbury-Bankstown,all,2014,105,1062000,865000,1370000,462
+suburb:CROYDON PARK,suburb,Croydon Park,Burwood / Canterbury-Bankstown,all,2015,94,1293000,1053750,1547875,460
+suburb:CROYDON PARK,suburb,Croydon Park,Burwood / Canterbury-Bankstown,all,2016,80,1260250,1107500,1522500,447
+suburb:CROYDON PARK,suburb,Croydon Park,Burwood / Canterbury-Bankstown,all,2017,74,1515000,1250250,1826250,443
+suburb:CROYDON PARK,suburb,Croydon Park,Burwood / Canterbury-Bankstown,all,2018,57,1350000,1150000,1590000,460
+suburb:CROYDON PARK,suburb,Croydon Park,Burwood / Canterbury-Bankstown,all,2019,78,1287500,1041666,1636250,481
+suburb:CROYDON PARK,suburb,Croydon Park,Burwood / Canterbury-Bankstown,all,2020,59,1360000,1095000,1627500,446
+suburb:CROYDON PARK,suburb,Croydon Park,Burwood / Canterbury-Bankstown,all,2021,105,1820000,1505000,2265000,462
+suburb:CROYDON PARK,suburb,Croydon Park,Burwood / Canterbury-Bankstown,all,2022,85,1775000,1520000,2010000,460
+suburb:CROYDON PARK,suburb,Croydon Park,Burwood / Canterbury-Bankstown,all,2023,70,1882000,1562875,2310000,458
+suburb:CROYDON PARK,suburb,Croydon Park,Burwood / Canterbury-Bankstown,all,2024,82,2072500,1780000,2566250,450
+suburb:CROYDON PARK,suburb,Croydon Park,Burwood / Canterbury-Bankstown,all,2025,90,2200000,1802500,2752000,460
+suburb:CROYDON PARK,suburb,Croydon Park,Burwood / Canterbury-Bankstown,all,2026,55,2175000,1765500,2645000,455
+suburb:CROYDON PARK,suburb,Croydon Park,Burwood / Canterbury-Bankstown,<250,2001,5,352500,310000,436000,238
+suburb:CROYDON PARK,suburb,Croydon Park,Burwood / Canterbury-Bankstown,<250,2002,5,440500,355000,490000,198
+suburb:CROYDON PARK,suburb,Croydon Park,Burwood / Canterbury-Bankstown,<250,2003,8,415000,338750,583750,205
+suburb:CROYDON PARK,suburb,Croydon Park,Burwood / Canterbury-Bankstown,<250,2004,2,,,,
+suburb:CROYDON PARK,suburb,Croydon Park,Burwood / Canterbury-Bankstown,<250,2005,2,,,,
+suburb:CROYDON PARK,suburb,Croydon Park,Burwood / Canterbury-Bankstown,<250,2006,6,481500,422750,524500,192
+suburb:CROYDON PARK,suburb,Croydon Park,Burwood / Canterbury-Bankstown,<250,2007,8,530500,486250,593125,241
+suburb:CROYDON PARK,suburb,Croydon Park,Burwood / Canterbury-Bankstown,<250,2008,1,,,,
+suburb:CROYDON PARK,suburb,Croydon Park,Burwood / Canterbury-Bankstown,<250,2009,6,516500,432250,648750,229
+suburb:CROYDON PARK,suburb,Croydon Park,Burwood / Canterbury-Bankstown,<250,2010,5,720000,604500,726000,230
+suburb:CROYDON PARK,suburb,Croydon Park,Burwood / Canterbury-Bankstown,<250,2011,4,,,,
+suburb:CROYDON PARK,suburb,Croydon Park,Burwood / Canterbury-Bankstown,<250,2012,4,,,,
+suburb:CROYDON PARK,suburb,Croydon Park,Burwood / Canterbury-Bankstown,<250,2013,5,730000,652500,756000,208
+suburb:CROYDON PARK,suburb,Croydon Park,Burwood / Canterbury-Bankstown,<250,2014,1,,,,
+suburb:CROYDON PARK,suburb,Croydon Park,Burwood / Canterbury-Bankstown,<250,2015,2,,,,
+suburb:CROYDON PARK,suburb,Croydon Park,Burwood / Canterbury-Bankstown,<250,2016,3,,,,
+suburb:CROYDON PARK,suburb,Croydon Park,Burwood / Canterbury-Bankstown,<250,2017,2,,,,
+suburb:CROYDON PARK,suburb,Croydon Park,Burwood / Canterbury-Bankstown,<250,2018,1,,,,
+suburb:CROYDON PARK,suburb,Croydon Park,Burwood / Canterbury-Bankstown,<250,2019,1,,,,
+suburb:CROYDON PARK,suburb,Croydon Park,Burwood / Canterbury-Bankstown,<250,2020,1,,,,
+suburb:CROYDON PARK,suburb,Croydon Park,Burwood / Canterbury-Bankstown,<250,2021,3,,,,
+suburb:CROYDON PARK,suburb,Croydon Park,Burwood / Canterbury-Bankstown,<250,2022,3,,,,
+suburb:CROYDON PARK,suburb,Croydon Park,Burwood / Canterbury-Bankstown,<250,2023,1,,,,
+suburb:CROYDON PARK,suburb,Croydon Park,Burwood / Canterbury-Bankstown,<250,2024,4,,,,
+suburb:CROYDON PARK,suburb,Croydon Park,Burwood / Canterbury-Bankstown,<250,2026,3,,,,
+suburb:CROYDON PARK,suburb,Croydon Park,Burwood / Canterbury-Bankstown,250-449,2001,18,362000,340000,397750,340
+suburb:CROYDON PARK,suburb,Croydon Park,Burwood / Canterbury-Bankstown,250-449,2002,27,435500,400000,503500,332
+suburb:CROYDON PARK,suburb,Croydon Park,Burwood / Canterbury-Bankstown,250-449,2003,20,550000,483500,567500,364
+suburb:CROYDON PARK,suburb,Croydon Park,Burwood / Canterbury-Bankstown,250-449,2004,15,500000,485000,567500,365
+suburb:CROYDON PARK,suburb,Croydon Park,Burwood / Canterbury-Bankstown,250-449,2005,28,481250,437500,512282,374
+suburb:CROYDON PARK,suburb,Croydon Park,Burwood / Canterbury-Bankstown,250-449,2006,32,542000,498000,605000,384
+suburb:CROYDON PARK,suburb,Croydon Park,Burwood / Canterbury-Bankstown,250-449,2007,38,545000,496375,645875,358
+suburb:CROYDON PARK,suburb,Croydon Park,Burwood / Canterbury-Bankstown,250-449,2008,32,560750,504000,616375,353
+suburb:CROYDON PARK,suburb,Croydon Park,Burwood / Canterbury-Bankstown,250-449,2009,48,600000,568750,730125,379
+suburb:CROYDON PARK,suburb,Croydon Park,Burwood / Canterbury-Bankstown,250-449,2010,47,680000,606000,743000,354
+suburb:CROYDON PARK,suburb,Croydon Park,Burwood / Canterbury-Bankstown,250-449,2011,37,727000,650000,770000,388
+suburb:CROYDON PARK,suburb,Croydon Park,Burwood / Canterbury-Bankstown,250-449,2012,37,720000,645000,780000,386
+suburb:CROYDON PARK,suburb,Croydon Park,Burwood / Canterbury-Bankstown,250-449,2013,46,786000,702500,869500,374
+suburb:CROYDON PARK,suburb,Croydon Park,Burwood / Canterbury-Bankstown,250-449,2014,46,911500,813500,1068750,371
+suburb:CROYDON PARK,suburb,Croydon Park,Burwood / Canterbury-Bankstown,250-449,2015,34,1182500,988250,1390000,375
+suburb:CROYDON PARK,suburb,Croydon Park,Burwood / Canterbury-Bankstown,250-449,2016,38,1200000,1008750,1301500,367
+suburb:CROYDON PARK,suburb,Croydon Park,Burwood / Canterbury-Bankstown,250-449,2017,38,1306250,1185000,1562500,386
+suburb:CROYDON PARK,suburb,Croydon Park,Burwood / Canterbury-Bankstown,250-449,2018,24,1161250,1107500,1419000,348
+suburb:CROYDON PARK,suburb,Croydon Park,Burwood / Canterbury-Bankstown,250-449,2019,28,1062500,970000,1255000,367
+suburb:CROYDON PARK,suburb,Croydon Park,Burwood / Canterbury-Bankstown,250-449,2020,29,1210000,1020000,1465000,348
+suburb:CROYDON PARK,suburb,Croydon Park,Burwood / Canterbury-Bankstown,250-449,2021,40,1561500,1408250,1854250,371
+suburb:CROYDON PARK,suburb,Croydon Park,Burwood / Canterbury-Bankstown,250-449,2022,28,1522500,1366500,1678750,390
+suburb:CROYDON PARK,suburb,Croydon Park,Burwood / Canterbury-Bankstown,250-449,2023,31,1550500,1450000,1889500,379
+suburb:CROYDON PARK,suburb,Croydon Park,Burwood / Canterbury-Bankstown,250-449,2024,37,1855000,1750000,2265000,348
+suburb:CROYDON PARK,suburb,Croydon Park,Burwood / Canterbury-Bankstown,250-449,2025,39,1915000,1692500,2265000,386
+suburb:CROYDON PARK,suburb,Croydon Park,Burwood / Canterbury-Bankstown,250-449,2026,23,1980000,1688000,2361066,386
+suburb:CROYDON PARK,suburb,Croydon Park,Burwood / Canterbury-Bankstown,450-699,2001,18,440000,368500,495750,484
+suburb:CROYDON PARK,suburb,Croydon Park,Burwood / Canterbury-Bankstown,450-699,2002,15,450000,397500,622500,556
+suburb:CROYDON PARK,suburb,Croydon Park,Burwood / Canterbury-Bankstown,450-699,2003,17,665000,549000,714000,493
+suburb:CROYDON PARK,suburb,Croydon Park,Burwood / Canterbury-Bankstown,450-699,2004,16,586116,518750,646250,496
+suburb:CROYDON PARK,suburb,Croydon Park,Burwood / Canterbury-Bankstown,450-699,2005,22,618500,566250,676750,504
+suburb:CROYDON PARK,suburb,Croydon Park,Burwood / Canterbury-Bankstown,450-699,2006,37,590000,530000,746000,493
+suburb:CROYDON PARK,suburb,Croydon Park,Burwood / Canterbury-Bankstown,450-699,2007,35,663000,561000,770000,523
+suburb:CROYDON PARK,suburb,Croydon Park,Burwood / Canterbury-Bankstown,450-699,2008,35,677500,558250,760000,506
+suburb:CROYDON PARK,suburb,Croydon Park,Burwood / Canterbury-Bankstown,450-699,2009,53,761500,660000,866000,518
+suburb:CROYDON PARK,suburb,Croydon Park,Burwood / Canterbury-Bankstown,450-699,2010,55,878000,738500,1100550,542
+suburb:CROYDON PARK,suburb,Croydon Park,Burwood / Canterbury-Bankstown,450-699,2011,31,845000,715000,907500,538
+suburb:CROYDON PARK,suburb,Croydon Park,Burwood / Canterbury-Bankstown,450-699,2012,44,753000,653250,936250,519
+suburb:CROYDON PARK,suburb,Croydon Park,Burwood / Canterbury-Bankstown,450-699,2013,55,986000,797500,1260000,544
+suburb:CROYDON PARK,suburb,Croydon Park,Burwood / Canterbury-Bankstown,450-699,2014,53,1270000,992000,1435000,531
+suburb:CROYDON PARK,suburb,Croydon Park,Burwood / Canterbury-Bankstown,450-699,2015,55,1400000,1081250,1615000,506
+suburb:CROYDON PARK,suburb,Croydon Park,Burwood / Canterbury-Bankstown,450-699,2016,37,1448000,1230000,1625000,543
+suburb:CROYDON PARK,suburb,Croydon Park,Burwood / Canterbury-Bankstown,450-699,2017,29,1815000,1515000,1988000,525
+suburb:CROYDON PARK,suburb,Croydon Park,Burwood / Canterbury-Bankstown,450-699,2018,31,1500000,1274250,1900000,500
+suburb:CROYDON PARK,suburb,Croydon Park,Burwood / Canterbury-Bankstown,450-699,2019,42,1387500,1213000,1787500,525
+suburb:CROYDON PARK,suburb,Croydon Park,Burwood / Canterbury-Bankstown,450-699,2020,27,1447000,1248500,1805000,557
+suburb:CROYDON PARK,suburb,Croydon Park,Burwood / Canterbury-Bankstown,450-699,2021,55,1981000,1728000,2360000,538
+suburb:CROYDON PARK,suburb,Croydon Park,Burwood / Canterbury-Bankstown,450-699,2022,50,1876500,1692500,2210000,508
+suburb:CROYDON PARK,suburb,Croydon Park,Burwood / Canterbury-Bankstown,450-699,2023,34,2160500,1825250,2428250,544
+suburb:CROYDON PARK,suburb,Croydon Park,Burwood / Canterbury-Bankstown,450-699,2024,39,2398888,2011250,2662500,546
+suburb:CROYDON PARK,suburb,Croydon Park,Burwood / Canterbury-Bankstown,450-699,2025,46,2420000,1975000,2865250,506
+suburb:CROYDON PARK,suburb,Croydon Park,Burwood / Canterbury-Bankstown,450-699,2026,28,2390000,1834416,3000000,551
+suburb:CROYDON PARK,suburb,Croydon Park,Burwood / Canterbury-Bankstown,700-999,2001,2,,,,
+suburb:CROYDON PARK,suburb,Croydon Park,Burwood / Canterbury-Bankstown,700-999,2002,5,595000,500000,721000,765
+suburb:CROYDON PARK,suburb,Croydon Park,Burwood / Canterbury-Bankstown,700-999,2003,1,,,,
+suburb:CROYDON PARK,suburb,Croydon Park,Burwood / Canterbury-Bankstown,700-999,2004,1,,,,
+suburb:CROYDON PARK,suburb,Croydon Park,Burwood / Canterbury-Bankstown,700-999,2005,2,,,,
+suburb:CROYDON PARK,suburb,Croydon Park,Burwood / Canterbury-Bankstown,700-999,2006,1,,,,
+suburb:CROYDON PARK,suburb,Croydon Park,Burwood / Canterbury-Bankstown,700-999,2007,2,,,,
+suburb:CROYDON PARK,suburb,Croydon Park,Burwood / Canterbury-Bankstown,700-999,2008,3,,,,
+suburb:CROYDON PARK,suburb,Croydon Park,Burwood / Canterbury-Bankstown,700-999,2009,5,875000,770000,930000,762
+suburb:CROYDON PARK,suburb,Croydon Park,Burwood / Canterbury-Bankstown,700-999,2010,5,950000,930000,970000,835
+suburb:CROYDON PARK,suburb,Croydon Park,Burwood / Canterbury-Bankstown,700-999,2011,4,,,,
+suburb:CROYDON PARK,suburb,Croydon Park,Burwood / Canterbury-Bankstown,700-999,2012,2,,,,
+suburb:CROYDON PARK,suburb,Croydon Park,Burwood / Canterbury-Bankstown,700-999,2013,5,965000,817000,1224000,740
+suburb:CROYDON PARK,suburb,Croydon Park,Burwood / Canterbury-Bankstown,700-999,2014,4,,,,
+suburb:CROYDON PARK,suburb,Croydon Park,Burwood / Canterbury-Bankstown,700-999,2015,3,,,,
+suburb:CROYDON PARK,suburb,Croydon Park,Burwood / Canterbury-Bankstown,700-999,2016,2,,,,
+suburb:CROYDON PARK,suburb,Croydon Park,Burwood / Canterbury-Bankstown,700-999,2017,4,,,,
+suburb:CROYDON PARK,suburb,Croydon Park,Burwood / Canterbury-Bankstown,700-999,2019,4,,,,
+suburb:CROYDON PARK,suburb,Croydon Park,Burwood / Canterbury-Bankstown,700-999,2020,1,,,,
+suburb:CROYDON PARK,suburb,Croydon Park,Burwood / Canterbury-Bankstown,700-999,2021,6,2290000,2220000,2382500,805
+suburb:CROYDON PARK,suburb,Croydon Park,Burwood / Canterbury-Bankstown,700-999,2022,4,,,,
+suburb:CROYDON PARK,suburb,Croydon Park,Burwood / Canterbury-Bankstown,700-999,2023,4,,,,
+suburb:CROYDON PARK,suburb,Croydon Park,Burwood / Canterbury-Bankstown,700-999,2025,1,,,,
+suburb:CROYDON PARK,suburb,Croydon Park,Burwood / Canterbury-Bankstown,1000-3999,2004,1,,,,
+suburb:CROYDON PARK,suburb,Croydon Park,Burwood / Canterbury-Bankstown,1000-3999,2005,1,,,,
+suburb:CROYDON PARK,suburb,Croydon Park,Burwood / Canterbury-Bankstown,1000-3999,2007,4,,,,
+suburb:CROYDON PARK,suburb,Croydon Park,Burwood / Canterbury-Bankstown,1000-3999,2008,1,,,,
+suburb:CROYDON PARK,suburb,Croydon Park,Burwood / Canterbury-Bankstown,1000-3999,2009,1,,,,
+suburb:CROYDON PARK,suburb,Croydon Park,Burwood / Canterbury-Bankstown,1000-3999,2010,2,,,,
+suburb:CROYDON PARK,suburb,Croydon Park,Burwood / Canterbury-Bankstown,1000-3999,2011,1,,,,
+suburb:CROYDON PARK,suburb,Croydon Park,Burwood / Canterbury-Bankstown,1000-3999,2012,1,,,,
+suburb:CROYDON PARK,suburb,Croydon Park,Burwood / Canterbury-Bankstown,1000-3999,2013,1,,,,
+suburb:CROYDON PARK,suburb,Croydon Park,Burwood / Canterbury-Bankstown,1000-3999,2014,1,,,,
+suburb:CROYDON PARK,suburb,Croydon Park,Burwood / Canterbury-Bankstown,1000-3999,2017,1,,,,
+suburb:CROYDON PARK,suburb,Croydon Park,Burwood / Canterbury-Bankstown,1000-3999,2018,1,,,,
+suburb:CROYDON PARK,suburb,Croydon Park,Burwood / Canterbury-Bankstown,1000-3999,2019,3,,,,
+suburb:CROYDON PARK,suburb,Croydon Park,Burwood / Canterbury-Bankstown,1000-3999,2020,1,,,,
+suburb:CROYDON PARK,suburb,Croydon Park,Burwood / Canterbury-Bankstown,1000-3999,2021,1,,,,
+suburb:CROYDON PARK,suburb,Croydon Park,Burwood / Canterbury-Bankstown,1000-3999,2024,2,,,,
+suburb:CROYDON PARK,suburb,Croydon Park,Burwood / Canterbury-Bankstown,1000-3999,2025,4,,,,
+suburb:CROYDON PARK,suburb,Croydon Park,Burwood / Canterbury-Bankstown,1000-3999,2026,1,,,,
+suburb:CROYDON PARK,suburb,Croydon Park,Burwood / Canterbury-Bankstown,4000+,2001,1,,,,
+suburb:CROYDON PARK,suburb,Croydon Park,Burwood / Canterbury-Bankstown,4000+,2006,1,,,,
+suburb:CROYDON PARK,suburb,Croydon Park,Burwood / Canterbury-Bankstown,4000+,2009,1,,,,
+
+area_id,quarter,index_nominal,index_real,lo95,hi95,pairs
+suburb:CROYDON PARK,2001-Q1,100.0,100.0,100.0,100.0,10
+suburb:CROYDON PARK,2001-Q2,99.5,98.7,91.2,107.0,23
+suburb:CROYDON PARK,2001-Q3,107.2,106.1,95.8,117.5,16
+suburb:CROYDON PARK,2001-Q4,109.5,107.4,98.7,117.6,21
+suburb:CROYDON PARK,2002-Q1,123.8,120.3,112.2,133.9,17
+suburb:CROYDON PARK,2002-Q2,128.9,124.4,115.7,140.8,27
+suburb:CROYDON PARK,2002-Q3,134.4,129.1,121.7,142.6,13
+suburb:CROYDON PARK,2002-Q4,147.0,140.3,132.2,159.1,11
+suburb:CROYDON PARK,2003-Q1,137.2,129.3,122.5,150.5,16
+suburb:CROYDON PARK,2003-Q2,139.2,131.2,123.5,149.1,18
+suburb:CROYDON PARK,2003-Q3,165.2,155.4,149.1,175.7,21
+suburb:CROYDON PARK,2003-Q4,154.6,144.3,140.8,165.8,23
+suburb:CROYDON PARK,2004-Q1,153.7,142.0,136.7,171.3,11
+suburb:CROYDON PARK,2004-Q2,147.2,135.6,134.6,160.5,15
+suburb:CROYDON PARK,2004-Q3,149.8,137.2,132.5,169.8,9
+suburb:CROYDON PARK,2004-Q4,157.3,143.0,142.1,170.0,19
+suburb:CROYDON PARK,2005-Q1,150.2,135.9,134.6,162.3,11
+suburb:CROYDON PARK,2005-Q2,147.5,132.7,133.1,158.2,15
+suburb:CROYDON PARK,2005-Q3,139.7,124.4,124.3,158.6,11
+suburb:CROYDON PARK,2005-Q4,143.8,127.6,131.2,157.4,19
+suburb:CROYDON PARK,2006-Q1,147.5,129.9,134.5,157.7,14
+suburb:CROYDON PARK,2006-Q2,146.3,126.7,130.6,158.7,16
+suburb:CROYDON PARK,2006-Q3,144.2,123.8,128.6,156.9,12
+suburb:CROYDON PARK,2006-Q4,158.3,136.1,143.9,171.0,20
+suburb:CROYDON PARK,2007-Q1,154.9,133.4,135.9,170.1,17
+suburb:CROYDON PARK,2007-Q2,154.0,131.2,137.8,165.6,16
+suburb:CROYDON PARK,2007-Q3,172.8,146.4,153.1,194.3,12
+suburb:CROYDON PARK,2007-Q4,157.1,132.0,142.0,166.9,28
+suburb:CROYDON PARK,2008-Q1,162.7,134.8,146.6,185.2,11
+suburb:CROYDON PARK,2008-Q2,159.8,130.4,143.3,175.3,17
+suburb:CROYDON PARK,2008-Q3,174.4,140.8,159.3,189.0,14
+suburb:CROYDON PARK,2008-Q4,158.0,127.9,144.6,172.9,21
+suburb:CROYDON PARK,2009-Q1,158.0,127.8,141.8,175.1,15
+suburb:CROYDON PARK,2009-Q2,166.9,134.5,151.4,187.6,15
+suburb:CROYDON PARK,2009-Q3,175.1,139.6,159.0,188.0,17
+suburb:CROYDON PARK,2009-Q4,183.9,145.7,163.6,200.3,20
+suburb:CROYDON PARK,2010-Q1,201.9,158.6,179.0,220.9,20
+suburb:CROYDON PARK,2010-Q2,196.7,154.0,176.9,213.2,19
+suburb:CROYDON PARK,2010-Q3,190.4,147.9,173.9,204.6,26
+suburb:CROYDON PARK,2010-Q4,193.5,149.8,172.9,209.2,22
+suburb:CROYDON PARK,2011-Q1,206.9,157.6,187.5,226.3,14
+suburb:CROYDON PARK,2011-Q2,209.4,158.0,190.2,226.2,10
+suburb:CROYDON PARK,2011-Q3,199.4,149.4,176.3,218.7,9
+suburb:CROYDON PARK,2011-Q4,204.0,153.0,183.5,224.3,12
+suburb:CROYDON PARK,2012-Q1,196.4,147.2,165.8,217.5,10
+suburb:CROYDON PARK,2012-Q2,197.7,147.2,175.3,217.0,11
+suburb:CROYDON PARK,2012-Q3,202.3,148.1,181.0,221.7,17
+suburb:CROYDON PARK,2012-Q4,199.5,145.9,181.4,216.1,15
+suburb:CROYDON PARK,2013-Q1,208.1,151.6,186.7,228.6,12
+suburb:CROYDON PARK,2013-Q2,228.3,165.6,205.8,248.6,17
+suburb:CROYDON PARK,2013-Q3,214.7,154.0,194.0,235.0,19
+suburb:CROYDON PARK,2013-Q4,255.4,182.1,231.4,274.7,25
+suburb:CROYDON PARK,2014-Q1,249.4,176.7,224.2,275.4,12
+suburb:CROYDON PARK,2014-Q2,270.3,190.7,244.4,290.5,23
+suburb:CROYDON PARK,2014-Q3,290.4,203.8,260.3,320.4,19
+suburb:CROYDON PARK,2014-Q4,309.2,216.6,271.8,347.9,13
+suburb:CROYDON PARK,2015-Q1,301.9,210.4,272.0,332.6,10
+suburb:CROYDON PARK,2015-Q2,328.5,226.9,296.7,359.1,15
+suburb:CROYDON PARK,2015-Q3,338.9,233.4,304.3,377.1,20
+suburb:CROYDON PARK,2015-Q4,377.8,259.6,331.7,417.4,13
+suburb:CROYDON PARK,2016-Q1,322.4,222.0,254.3,398.8,5
+suburb:CROYDON PARK,2016-Q2,328.4,224.9,292.7,357.1,18
+suburb:CROYDON PARK,2016-Q3,364.0,246.8,331.9,388.7,9
+suburb:CROYDON PARK,2016-Q4,338.0,227.9,308.3,367.8,26
+suburb:CROYDON PARK,2017-Q1,404.9,272.1,337.8,459.6,8
+suburb:CROYDON PARK,2017-Q2,398.7,267.2,355.7,435.4,14
+suburb:CROYDON PARK,2017-Q3,391.5,260.3,346.0,433.7,17
+suburb:CROYDON PARK,2017-Q4,348.6,230.2,302.3,403.7,8
+suburb:CROYDON PARK,2018-Q1,370.1,243.8,328.1,406.1,16
+suburb:CROYDON PARK,2018-Q2,335.0,219.8,293.8,374.0,5
+suburb:CROYDON PARK,2018-Q3,377.9,246.5,334.0,408.9,7
+suburb:CROYDON PARK,2018-Q4,344.6,223.7,311.2,383.9,17
+suburb:CROYDON PARK,2019-Q1,304.1,197.6,273.5,326.7,3
+suburb:CROYDON PARK,2019-Q2,320.5,206.9,273.1,352.7,12
+suburb:CROYDON PARK,2019-Q3,320.4,205.7,281.3,362.0,11
+suburb:CROYDON PARK,2019-Q4,361.7,231.1,326.2,394.4,21
+suburb:CROYDON PARK,2020-Q1,397.9,253.6,318.1,512.1,6
+suburb:CROYDON PARK,2020-Q2,358.7,234.1,323.9,383.4,9
+suburb:CROYDON PARK,2020-Q3,399.4,255.9,305.9,560.3,5
+suburb:CROYDON PARK,2020-Q4,410.9,260.5,365.3,444.5,10
+suburb:CROYDON PARK,2021-Q1,411.0,259.4,360.3,447.5,16
+suburb:CROYDON PARK,2021-Q2,479.8,300.7,434.5,527.9,13
+suburb:CROYDON PARK,2021-Q3,481.3,299.6,431.0,520.4,16
+suburb:CROYDON PARK,2021-Q4,469.1,288.6,412.8,517.5,20
+suburb:CROYDON PARK,2022-Q1,425.0,257.2,374.3,464.6,7
+suburb:CROYDON PARK,2022-Q2,480.6,286.1,419.5,559.5,15
+suburb:CROYDON PARK,2022-Q3,457.2,265.9,389.5,552.2,10
+suburb:CROYDON PARK,2022-Q4,432.9,247.4,351.6,523.6,7
+suburb:CROYDON PARK,2023-Q2,476.0,265.9,422.4,532.1,15
+suburb:CROYDON PARK,2023-Q3,489.9,269.9,433.9,541.3,12
+suburb:CROYDON PARK,2023-Q4,526.6,288.9,463.1,587.7,11
+suburb:CROYDON PARK,2024-Q1,560.2,304.5,459.5,622.3,9
+suburb:CROYDON PARK,2024-Q2,558.1,300.1,493.7,624.2,18
+suburb:CROYDON PARK,2024-Q3,554.0,296.5,491.2,611.3,10
+suburb:CROYDON PARK,2024-Q4,567.1,303.7,509.3,623.5,5
+suburb:CROYDON PARK,2025-Q1,538.7,286.1,469.5,602.7,5
+suburb:CROYDON PARK,2025-Q2,611.9,322.9,510.9,704.2,14
+suburb:CROYDON PARK,2025-Q3,558.7,290.6,502.1,605.1,14
+suburb:CROYDON PARK,2025-Q4,631.3,326.8,560.7,714.5,15
+suburb:CROYDON PARK,2026-Q1,634.6,323.9,555.7,716.4,11
+suburb:CROYDON PARK,2026-Q2,596.0,302.1,509.2,754.4,5
+suburb:CROYDON PARK,2026-Q3,566.0,283.6,476.2,641.3,9

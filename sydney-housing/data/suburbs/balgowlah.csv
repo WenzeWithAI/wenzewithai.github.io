@@ -1,0 +1,260 @@
+area_id,level,area,council,lot_band,year,sales,median_price,p25,p75,median_land_m2
+suburb:BALGOWLAH,suburb,Balgowlah,Northern Beaches,all,2001,137,679000,560000,860000,552
+suburb:BALGOWLAH,suburb,Balgowlah,Northern Beaches,all,2002,128,860500,709500,1040000,558
+suburb:BALGOWLAH,suburb,Balgowlah,Northern Beaches,all,2003,133,950000,810000,1350000,557
+suburb:BALGOWLAH,suburb,Balgowlah,Northern Beaches,all,2004,136,947000,800000,1209500,542
+suburb:BALGOWLAH,suburb,Balgowlah,Northern Beaches,all,2005,110,1025000,852500,1250000,562
+suburb:BALGOWLAH,suburb,Balgowlah,Northern Beaches,all,2006,114,1028000,834750,1348750,556
+suburb:BALGOWLAH,suburb,Balgowlah,Northern Beaches,all,2007,107,1210000,953500,1662500,538
+suburb:BALGOWLAH,suburb,Balgowlah,Northern Beaches,all,2008,80,1262500,946250,1526250,513
+suburb:BALGOWLAH,suburb,Balgowlah,Northern Beaches,all,2009,101,1200000,970000,1530000,531
+suburb:BALGOWLAH,suburb,Balgowlah,Northern Beaches,all,2010,95,1335000,1105000,1610000,466
+suburb:BALGOWLAH,suburb,Balgowlah,Northern Beaches,all,2011,62,1265500,1000000,1465750,533
+suburb:BALGOWLAH,suburb,Balgowlah,Northern Beaches,all,2012,79,1220000,1057500,1472500,470
+suburb:BALGOWLAH,suburb,Balgowlah,Northern Beaches,all,2013,74,1357500,1160000,1592500,497
+suburb:BALGOWLAH,suburb,Balgowlah,Northern Beaches,all,2014,101,1520000,1312000,1775000,482
+suburb:BALGOWLAH,suburb,Balgowlah,Northern Beaches,all,2015,83,1800000,1470000,2382500,513
+suburb:BALGOWLAH,suburb,Balgowlah,Northern Beaches,all,2016,60,1935000,1773750,2362500,517
+suburb:BALGOWLAH,suburb,Balgowlah,Northern Beaches,all,2017,61,2180000,1925000,2530000,448
+suburb:BALGOWLAH,suburb,Balgowlah,Northern Beaches,all,2018,68,2138750,1858750,2350000,447
+suburb:BALGOWLAH,suburb,Balgowlah,Northern Beaches,all,2019,62,2122500,1752500,2443750,426
+suburb:BALGOWLAH,suburb,Balgowlah,Northern Beaches,all,2020,74,2537500,2090625,3106250,462
+suburb:BALGOWLAH,suburb,Balgowlah,Northern Beaches,all,2021,80,3100000,2650000,3962500,460
+suburb:BALGOWLAH,suburb,Balgowlah,Northern Beaches,all,2022,78,3337500,2710000,3991250,442
+suburb:BALGOWLAH,suburb,Balgowlah,Northern Beaches,all,2023,50,3290000,2792500,3887500,460
+suburb:BALGOWLAH,suburb,Balgowlah,Northern Beaches,all,2024,73,3480000,2660000,3920000,460
+suburb:BALGOWLAH,suburb,Balgowlah,Northern Beaches,all,2025,82,3603500,3175000,4200000,429
+suburb:BALGOWLAH,suburb,Balgowlah,Northern Beaches,all,2026,43,4000000,3223000,4550000,519
+suburb:BALGOWLAH,suburb,Balgowlah,Northern Beaches,<250,2001,1,,,,
+suburb:BALGOWLAH,suburb,Balgowlah,Northern Beaches,<250,2002,2,,,,
+suburb:BALGOWLAH,suburb,Balgowlah,Northern Beaches,<250,2003,2,,,,
+suburb:BALGOWLAH,suburb,Balgowlah,Northern Beaches,<250,2004,1,,,,
+suburb:BALGOWLAH,suburb,Balgowlah,Northern Beaches,<250,2006,1,,,,
+suburb:BALGOWLAH,suburb,Balgowlah,Northern Beaches,<250,2007,1,,,,
+suburb:BALGOWLAH,suburb,Balgowlah,Northern Beaches,<250,2008,3,,,,
+suburb:BALGOWLAH,suburb,Balgowlah,Northern Beaches,<250,2009,3,,,,
+suburb:BALGOWLAH,suburb,Balgowlah,Northern Beaches,<250,2010,13,1265500,1125000,1400000,185
+suburb:BALGOWLAH,suburb,Balgowlah,Northern Beaches,<250,2011,3,,,,
+suburb:BALGOWLAH,suburb,Balgowlah,Northern Beaches,<250,2012,5,1325000,1200000,1525000,162
+suburb:BALGOWLAH,suburb,Balgowlah,Northern Beaches,<250,2013,3,,,,
+suburb:BALGOWLAH,suburb,Balgowlah,Northern Beaches,<250,2014,8,1243000,1110750,1512500,208
+suburb:BALGOWLAH,suburb,Balgowlah,Northern Beaches,<250,2015,2,,,,
+suburb:BALGOWLAH,suburb,Balgowlah,Northern Beaches,<250,2016,1,,,,
+suburb:BALGOWLAH,suburb,Balgowlah,Northern Beaches,<250,2017,5,1912000,1700000,1925000,165
+suburb:BALGOWLAH,suburb,Balgowlah,Northern Beaches,<250,2018,2,,,,
+suburb:BALGOWLAH,suburb,Balgowlah,Northern Beaches,<250,2019,4,,,,
+suburb:BALGOWLAH,suburb,Balgowlah,Northern Beaches,<250,2020,2,,,,
+suburb:BALGOWLAH,suburb,Balgowlah,Northern Beaches,<250,2021,7,2625000,2302500,2850000,228
+suburb:BALGOWLAH,suburb,Balgowlah,Northern Beaches,<250,2022,4,,,,
+suburb:BALGOWLAH,suburb,Balgowlah,Northern Beaches,<250,2023,4,,,,
+suburb:BALGOWLAH,suburb,Balgowlah,Northern Beaches,<250,2024,2,,,,
+suburb:BALGOWLAH,suburb,Balgowlah,Northern Beaches,<250,2025,2,,,,
+suburb:BALGOWLAH,suburb,Balgowlah,Northern Beaches,<250,2026,1,,,,
+suburb:BALGOWLAH,suburb,Balgowlah,Northern Beaches,250-449,2001,34,622500,520625,725125,349
+suburb:BALGOWLAH,suburb,Balgowlah,Northern Beaches,250-449,2002,31,715000,587500,803500,366
+suburb:BALGOWLAH,suburb,Balgowlah,Northern Beaches,250-449,2003,24,812500,748125,893750,348
+suburb:BALGOWLAH,suburb,Balgowlah,Northern Beaches,250-449,2004,31,880000,685000,1075000,372
+suburb:BALGOWLAH,suburb,Balgowlah,Northern Beaches,250-449,2005,25,875000,800000,955000,360
+suburb:BALGOWLAH,suburb,Balgowlah,Northern Beaches,250-449,2006,25,825000,795000,900000,348
+suburb:BALGOWLAH,suburb,Balgowlah,Northern Beaches,250-449,2007,33,957000,801000,1170000,349
+suburb:BALGOWLAH,suburb,Balgowlah,Northern Beaches,250-449,2008,24,1075000,882500,1377500,341
+suburb:BALGOWLAH,suburb,Balgowlah,Northern Beaches,250-449,2009,30,960000,892500,1117125,355
+suburb:BALGOWLAH,suburb,Balgowlah,Northern Beaches,250-449,2010,30,1105000,962750,1263125,333
+suburb:BALGOWLAH,suburb,Balgowlah,Northern Beaches,250-449,2011,19,970000,921000,1235500,350
+suburb:BALGOWLAH,suburb,Balgowlah,Northern Beaches,250-449,2012,30,1100000,1015000,1208750,344
+suburb:BALGOWLAH,suburb,Balgowlah,Northern Beaches,250-449,2013,26,1225500,1090000,1370000,344
+suburb:BALGOWLAH,suburb,Balgowlah,Northern Beaches,250-449,2014,35,1340000,1262500,1513000,336
+suburb:BALGOWLAH,suburb,Balgowlah,Northern Beaches,250-449,2015,32,1485000,1392500,1716250,362
+suburb:BALGOWLAH,suburb,Balgowlah,Northern Beaches,250-449,2016,20,1800000,1628750,1875000,339
+suburb:BALGOWLAH,suburb,Balgowlah,Northern Beaches,250-449,2017,26,2025000,1858750,2257500,313
+suburb:BALGOWLAH,suburb,Balgowlah,Northern Beaches,250-449,2018,32,1913250,1760000,2181250,361
+suburb:BALGOWLAH,suburb,Balgowlah,Northern Beaches,250-449,2019,28,1800000,1594750,2200000,350
+suburb:BALGOWLAH,suburb,Balgowlah,Northern Beaches,250-449,2020,34,2122500,1927000,2350000,332
+suburb:BALGOWLAH,suburb,Balgowlah,Northern Beaches,250-449,2021,31,2800000,2645000,3417500,342
+suburb:BALGOWLAH,suburb,Balgowlah,Northern Beaches,250-449,2022,37,2900000,2300000,3220000,338
+suburb:BALGOWLAH,suburb,Balgowlah,Northern Beaches,250-449,2023,20,3062500,2562500,3712500,335
+suburb:BALGOWLAH,suburb,Balgowlah,Northern Beaches,250-449,2024,31,2975000,2515000,3305000,316
+suburb:BALGOWLAH,suburb,Balgowlah,Northern Beaches,250-449,2025,40,3175000,2787500,3489250,313
+suburb:BALGOWLAH,suburb,Balgowlah,Northern Beaches,250-449,2026,18,3675000,3035000,4007500,342
+suburb:BALGOWLAH,suburb,Balgowlah,Northern Beaches,450-699,2001,62,747500,643750,901500,586
+suburb:BALGOWLAH,suburb,Balgowlah,Northern Beaches,450-699,2002,52,905000,819250,1199750,587
+suburb:BALGOWLAH,suburb,Balgowlah,Northern Beaches,450-699,2003,59,980000,848500,1367500,560
+suburb:BALGOWLAH,suburb,Balgowlah,Northern Beaches,450-699,2004,61,950000,813000,1260000,556
+suburb:BALGOWLAH,suburb,Balgowlah,Northern Beaches,450-699,2005,54,1093750,912750,1502500,568
+suburb:BALGOWLAH,suburb,Balgowlah,Northern Beaches,450-699,2006,68,1145000,887750,1388750,578
+suburb:BALGOWLAH,suburb,Balgowlah,Northern Beaches,450-699,2007,55,1300000,1045000,1662500,568
+suburb:BALGOWLAH,suburb,Balgowlah,Northern Beaches,450-699,2008,40,1292500,1126250,1556250,561
+suburb:BALGOWLAH,suburb,Balgowlah,Northern Beaches,450-699,2009,57,1340000,1140000,1685000,552
+suburb:BALGOWLAH,suburb,Balgowlah,Northern Beaches,450-699,2010,41,1490000,1305000,1750000,564
+suburb:BALGOWLAH,suburb,Balgowlah,Northern Beaches,450-699,2011,27,1275000,1042500,1545000,542
+suburb:BALGOWLAH,suburb,Balgowlah,Northern Beaches,450-699,2012,40,1410000,1187500,1595750,578
+suburb:BALGOWLAH,suburb,Balgowlah,Northern Beaches,450-699,2013,35,1450000,1253500,1642500,544
+suburb:BALGOWLAH,suburb,Balgowlah,Northern Beaches,450-699,2014,46,1655000,1429250,1860000,539
+suburb:BALGOWLAH,suburb,Balgowlah,Northern Beaches,450-699,2015,40,2007500,1675000,2441000,561
+suburb:BALGOWLAH,suburb,Balgowlah,Northern Beaches,450-699,2016,33,2075000,1820000,2550000,539
+suburb:BALGOWLAH,suburb,Balgowlah,Northern Beaches,450-699,2017,26,2425000,2100000,2700000,559
+suburb:BALGOWLAH,suburb,Balgowlah,Northern Beaches,450-699,2018,29,2275000,2100000,2550000,542
+suburb:BALGOWLAH,suburb,Balgowlah,Northern Beaches,450-699,2019,27,2420000,2075000,2598000,600
+suburb:BALGOWLAH,suburb,Balgowlah,Northern Beaches,450-699,2020,31,2950000,2537500,3250000,563
+suburb:BALGOWLAH,suburb,Balgowlah,Northern Beaches,450-699,2021,38,3742500,2812500,4275000,604
+suburb:BALGOWLAH,suburb,Balgowlah,Northern Beaches,450-699,2022,32,4052500,3437500,4507500,566
+suburb:BALGOWLAH,suburb,Balgowlah,Northern Beaches,450-699,2023,21,3780000,3075000,3950000,539
+suburb:BALGOWLAH,suburb,Balgowlah,Northern Beaches,450-699,2024,37,3785000,3350000,4020000,542
+suburb:BALGOWLAH,suburb,Balgowlah,Northern Beaches,450-699,2025,32,4020000,3590000,4600000,569
+suburb:BALGOWLAH,suburb,Balgowlah,Northern Beaches,450-699,2026,20,4337500,3783750,4985000,554
+suburb:BALGOWLAH,suburb,Balgowlah,Northern Beaches,700-999,2001,10,872500,701500,1120250,768
+suburb:BALGOWLAH,suburb,Balgowlah,Northern Beaches,700-999,2002,12,970250,891500,1192500,812
+suburb:BALGOWLAH,suburb,Balgowlah,Northern Beaches,700-999,2003,13,1700000,1050000,1830000,757
+suburb:BALGOWLAH,suburb,Balgowlah,Northern Beaches,700-999,2004,16,1112500,930750,1368750,787
+suburb:BALGOWLAH,suburb,Balgowlah,Northern Beaches,700-999,2005,17,1140000,1056000,2000000,822
+suburb:BALGOWLAH,suburb,Balgowlah,Northern Beaches,700-999,2006,14,1335000,1110000,1612500,759
+suburb:BALGOWLAH,suburb,Balgowlah,Northern Beaches,700-999,2007,11,2075000,1380000,2955000,792
+suburb:BALGOWLAH,suburb,Balgowlah,Northern Beaches,700-999,2008,10,2050000,1420000,2265000,782
+suburb:BALGOWLAH,suburb,Balgowlah,Northern Beaches,700-999,2009,9,1215000,1105000,1600000,792
+suburb:BALGOWLAH,suburb,Balgowlah,Northern Beaches,700-999,2010,7,1350000,1275000,1450000,799
+suburb:BALGOWLAH,suburb,Balgowlah,Northern Beaches,700-999,2011,11,1440000,1378500,1650000,786
+suburb:BALGOWLAH,suburb,Balgowlah,Northern Beaches,700-999,2012,3,,,,
+suburb:BALGOWLAH,suburb,Balgowlah,Northern Beaches,700-999,2013,9,1635000,1415000,1816000,771
+suburb:BALGOWLAH,suburb,Balgowlah,Northern Beaches,700-999,2014,12,2152500,1695625,2293750,791
+suburb:BALGOWLAH,suburb,Balgowlah,Northern Beaches,700-999,2015,6,2261750,2123375,2870000,824
+suburb:BALGOWLAH,suburb,Balgowlah,Northern Beaches,700-999,2016,5,2445000,2012500,2816809,771
+suburb:BALGOWLAH,suburb,Balgowlah,Northern Beaches,700-999,2017,3,,,,
+suburb:BALGOWLAH,suburb,Balgowlah,Northern Beaches,700-999,2018,5,2750000,2150000,2750000,753
+suburb:BALGOWLAH,suburb,Balgowlah,Northern Beaches,700-999,2019,1,,,,
+suburb:BALGOWLAH,suburb,Balgowlah,Northern Beaches,700-999,2020,5,4085000,2960000,4125000,790
+suburb:BALGOWLAH,suburb,Balgowlah,Northern Beaches,700-999,2021,2,,,,
+suburb:BALGOWLAH,suburb,Balgowlah,Northern Beaches,700-999,2022,4,,,,
+suburb:BALGOWLAH,suburb,Balgowlah,Northern Beaches,700-999,2023,3,,,,
+suburb:BALGOWLAH,suburb,Balgowlah,Northern Beaches,700-999,2024,2,,,,
+suburb:BALGOWLAH,suburb,Balgowlah,Northern Beaches,700-999,2025,5,4750000,4325000,4750000,771
+suburb:BALGOWLAH,suburb,Balgowlah,Northern Beaches,700-999,2026,2,,,,
+suburb:BALGOWLAH,suburb,Balgowlah,Northern Beaches,1000-3999,2001,2,,,,
+suburb:BALGOWLAH,suburb,Balgowlah,Northern Beaches,1000-3999,2002,5,2100000,2030000,2500000,1042
+suburb:BALGOWLAH,suburb,Balgowlah,Northern Beaches,1000-3999,2003,7,1705000,1471500,2279000,1638
+suburb:BALGOWLAH,suburb,Balgowlah,Northern Beaches,1000-3999,2004,5,1300000,940000,2175000,1064
+suburb:BALGOWLAH,suburb,Balgowlah,Northern Beaches,1000-3999,2005,3,,,,
+suburb:BALGOWLAH,suburb,Balgowlah,Northern Beaches,1000-3999,2006,3,,,,
+suburb:BALGOWLAH,suburb,Balgowlah,Northern Beaches,1000-3999,2007,5,3500000,3150000,4200000,1366
+suburb:BALGOWLAH,suburb,Balgowlah,Northern Beaches,1000-3999,2008,1,,,,
+suburb:BALGOWLAH,suburb,Balgowlah,Northern Beaches,1000-3999,2009,2,,,,
+suburb:BALGOWLAH,suburb,Balgowlah,Northern Beaches,1000-3999,2010,4,,,,
+suburb:BALGOWLAH,suburb,Balgowlah,Northern Beaches,1000-3999,2011,2,,,,
+suburb:BALGOWLAH,suburb,Balgowlah,Northern Beaches,1000-3999,2012,1,,,,
+suburb:BALGOWLAH,suburb,Balgowlah,Northern Beaches,1000-3999,2013,1,,,,
+suburb:BALGOWLAH,suburb,Balgowlah,Northern Beaches,1000-3999,2015,3,,,,
+suburb:BALGOWLAH,suburb,Balgowlah,Northern Beaches,1000-3999,2016,1,,,,
+suburb:BALGOWLAH,suburb,Balgowlah,Northern Beaches,1000-3999,2017,1,,,,
+suburb:BALGOWLAH,suburb,Balgowlah,Northern Beaches,1000-3999,2019,2,,,,
+suburb:BALGOWLAH,suburb,Balgowlah,Northern Beaches,1000-3999,2020,2,,,,
+suburb:BALGOWLAH,suburb,Balgowlah,Northern Beaches,1000-3999,2022,1,,,,
+suburb:BALGOWLAH,suburb,Balgowlah,Northern Beaches,1000-3999,2023,2,,,,
+suburb:BALGOWLAH,suburb,Balgowlah,Northern Beaches,1000-3999,2024,1,,,,
+suburb:BALGOWLAH,suburb,Balgowlah,Northern Beaches,1000-3999,2025,2,,,,
+suburb:BALGOWLAH,suburb,Balgowlah,Northern Beaches,1000-3999,2026,2,,,,
+suburb:BALGOWLAH,suburb,Balgowlah,Northern Beaches,4000+,2005,1,,,,
+suburb:BALGOWLAH,suburb,Balgowlah,Northern Beaches,4000+,2025,1,,,,
+
+area_id,quarter,index_nominal,index_real,lo95,hi95,pairs
+suburb:BALGOWLAH,2001-Q1,100.0,100.0,100.0,100.0,16
+suburb:BALGOWLAH,2001-Q2,91.9,91.2,82.9,101.2,18
+suburb:BALGOWLAH,2001-Q3,108.7,107.5,99.7,116.0,23
+suburb:BALGOWLAH,2001-Q4,109.5,107.4,99.9,120.2,16
+suburb:BALGOWLAH,2002-Q1,123.3,119.8,110.7,137.5,14
+suburb:BALGOWLAH,2002-Q2,125.5,121.1,114.7,136.0,20
+suburb:BALGOWLAH,2002-Q3,128.7,123.5,118.7,140.4,22
+suburb:BALGOWLAH,2002-Q4,133.9,127.8,120.9,148.6,16
+suburb:BALGOWLAH,2003-Q1,140.5,132.5,129.9,154.1,15
+suburb:BALGOWLAH,2003-Q2,143.7,135.4,132.3,153.6,22
+suburb:BALGOWLAH,2003-Q3,154.7,145.5,144.8,166.7,20
+suburb:BALGOWLAH,2003-Q4,146.7,136.9,135.0,159.3,16
+suburb:BALGOWLAH,2004-Q1,155.4,143.6,141.3,169.7,17
+suburb:BALGOWLAH,2004-Q2,147.9,136.2,137.4,159.8,23
+suburb:BALGOWLAH,2004-Q3,151.0,138.3,138.9,163.5,11
+suburb:BALGOWLAH,2004-Q4,142.7,129.8,132.9,150.9,23
+suburb:BALGOWLAH,2005-Q1,148.7,134.5,137.0,160.4,16
+suburb:BALGOWLAH,2005-Q2,149.7,134.6,135.9,162.6,15
+suburb:BALGOWLAH,2005-Q3,156.3,139.2,139.5,173.8,12
+suburb:BALGOWLAH,2005-Q4,153.7,136.4,144.3,163.9,19
+suburb:BALGOWLAH,2006-Q1,152.7,134.4,139.9,168.8,14
+suburb:BALGOWLAH,2006-Q2,153.0,132.5,140.0,164.7,20
+suburb:BALGOWLAH,2006-Q3,158.2,135.7,142.7,171.9,20
+suburb:BALGOWLAH,2006-Q4,156.7,134.8,144.6,173.6,24
+suburb:BALGOWLAH,2007-Q1,157.6,135.7,140.5,174.3,10
+suburb:BALGOWLAH,2007-Q2,175.3,149.2,159.6,189.4,24
+suburb:BALGOWLAH,2007-Q3,185.6,157.2,174.2,202.8,14
+suburb:BALGOWLAH,2007-Q4,180.2,151.4,165.5,194.5,24
+suburb:BALGOWLAH,2008-Q1,176.1,146.0,160.0,191.0,17
+suburb:BALGOWLAH,2008-Q2,182.1,148.7,168.4,197.6,28
+suburb:BALGOWLAH,2008-Q3,185.3,149.7,169.5,201.0,20
+suburb:BALGOWLAH,2008-Q4,174.6,141.3,159.9,190.1,17
+suburb:BALGOWLAH,2009-Q1,163.7,132.4,148.3,182.8,13
+suburb:BALGOWLAH,2009-Q2,177.4,143.0,165.5,189.7,23
+suburb:BALGOWLAH,2009-Q3,180.1,143.6,165.6,191.6,27
+suburb:BALGOWLAH,2009-Q4,190.0,150.5,172.9,203.2,36
+suburb:BALGOWLAH,2010-Q1,197.8,155.4,181.9,219.8,18
+suburb:BALGOWLAH,2010-Q2,203.8,159.5,189.4,220.2,23
+suburb:BALGOWLAH,2010-Q3,202.2,157.0,190.1,216.6,23
+suburb:BALGOWLAH,2010-Q4,198.7,153.8,183.7,212.3,20
+suburb:BALGOWLAH,2011-Q1,203.8,155.2,189.0,219.2,16
+suburb:BALGOWLAH,2011-Q2,204.4,154.2,186.8,225.1,13
+suburb:BALGOWLAH,2011-Q3,182.2,136.5,162.5,202.6,10
+suburb:BALGOWLAH,2011-Q4,175.6,131.6,151.1,209.4,9
+suburb:BALGOWLAH,2012-Q1,194.0,145.3,175.3,217.9,19
+suburb:BALGOWLAH,2012-Q2,193.3,143.9,181.6,206.8,17
+suburb:BALGOWLAH,2012-Q3,191.7,140.4,172.2,219.9,13
+suburb:BALGOWLAH,2012-Q4,186.9,136.7,169.0,200.3,18
+suburb:BALGOWLAH,2013-Q1,190.3,138.7,175.7,208.9,20
+suburb:BALGOWLAH,2013-Q2,198.3,143.8,179.1,221.8,9
+suburb:BALGOWLAH,2013-Q3,213.4,153.0,193.4,231.5,22
+suburb:BALGOWLAH,2013-Q4,216.4,154.2,195.6,238.3,15
+suburb:BALGOWLAH,2014-Q1,234.4,166.1,215.6,251.6,24
+suburb:BALGOWLAH,2014-Q2,242.7,171.3,225.8,262.1,28
+suburb:BALGOWLAH,2014-Q3,240.7,168.9,222.2,266.0,19
+suburb:BALGOWLAH,2014-Q4,248.7,174.2,230.4,272.1,24
+suburb:BALGOWLAH,2015-Q1,244.8,170.6,213.2,278.5,7
+suburb:BALGOWLAH,2015-Q2,275.1,190.0,255.4,294.0,30
+suburb:BALGOWLAH,2015-Q3,314.2,216.4,284.4,342.9,16
+suburb:BALGOWLAH,2015-Q4,277.5,190.6,253.8,299.5,20
+suburb:BALGOWLAH,2016-Q1,283.3,195.1,252.2,319.3,13
+suburb:BALGOWLAH,2016-Q2,321.6,220.2,292.9,351.6,16
+suburb:BALGOWLAH,2016-Q3,309.6,209.8,278.6,336.1,14
+suburb:BALGOWLAH,2016-Q4,349.6,235.7,322.8,375.2,15
+suburb:BALGOWLAH,2017-Q1,335.1,225.1,311.0,366.3,20
+suburb:BALGOWLAH,2017-Q2,370.0,247.9,340.0,399.1,11
+suburb:BALGOWLAH,2017-Q3,363.1,241.4,330.8,408.9,14
+suburb:BALGOWLAH,2017-Q4,375.3,247.8,346.3,410.1,16
+suburb:BALGOWLAH,2018-Q1,368.0,242.4,338.0,401.8,23
+suburb:BALGOWLAH,2018-Q2,339.9,223.0,309.0,380.4,16
+suburb:BALGOWLAH,2018-Q3,327.3,213.6,294.3,374.0,7
+suburb:BALGOWLAH,2018-Q4,322.1,209.1,292.8,352.8,16
+suburb:BALGOWLAH,2019-Q1,296.7,192.7,262.1,336.7,6
+suburb:BALGOWLAH,2019-Q2,353.5,228.3,310.2,388.8,13
+suburb:BALGOWLAH,2019-Q3,340.9,218.9,315.1,376.8,18
+suburb:BALGOWLAH,2019-Q4,327.6,209.3,294.1,362.0,17
+suburb:BALGOWLAH,2020-Q1,376.0,239.6,345.9,409.9,16
+suburb:BALGOWLAH,2020-Q2,374.2,244.2,330.9,426.1,14
+suburb:BALGOWLAH,2020-Q3,378.2,242.3,351.1,406.0,17
+suburb:BALGOWLAH,2020-Q4,389.9,247.1,347.0,430.8,15
+suburb:BALGOWLAH,2021-Q1,446.7,281.9,400.1,495.2,14
+suburb:BALGOWLAH,2021-Q2,485.9,304.6,437.2,535.7,19
+suburb:BALGOWLAH,2021-Q3,528.2,328.8,480.6,568.8,17
+suburb:BALGOWLAH,2021-Q4,528.5,325.2,475.6,582.6,18
+suburb:BALGOWLAH,2022-Q1,555.5,336.1,504.5,599.3,11
+suburb:BALGOWLAH,2022-Q2,519.5,309.2,446.1,585.6,7
+suburb:BALGOWLAH,2022-Q3,482.1,280.4,441.0,535.2,14
+suburb:BALGOWLAH,2022-Q4,465.5,266.0,428.4,526.6,17
+suburb:BALGOWLAH,2023-Q1,505.2,284.7,422.3,571.6,9
+suburb:BALGOWLAH,2023-Q2,464.7,259.6,422.0,516.0,11
+suburb:BALGOWLAH,2023-Q3,576.4,317.5,531.9,655.7,12
+suburb:BALGOWLAH,2023-Q4,563.5,309.1,490.5,660.3,5
+suburb:BALGOWLAH,2024-Q1,501.8,272.8,454.6,548.3,7
+suburb:BALGOWLAH,2024-Q2,562.0,302.2,509.7,626.5,19
+suburb:BALGOWLAH,2024-Q3,512.2,274.1,460.2,562.5,15
+suburb:BALGOWLAH,2024-Q4,521.4,279.2,468.2,595.3,11
+suburb:BALGOWLAH,2025-Q1,592.6,314.8,518.5,686.7,9
+suburb:BALGOWLAH,2025-Q2,555.1,292.9,496.9,627.9,10
+suburb:BALGOWLAH,2025-Q3,572.0,297.5,525.8,618.5,11
+suburb:BALGOWLAH,2025-Q4,554.3,286.9,501.7,601.7,13
+suburb:BALGOWLAH,2026-Q1,590.2,301.2,513.7,687.2,9
+suburb:BALGOWLAH,2026-Q2,482.8,244.8,441.1,521.4,4
+suburb:BALGOWLAH,2026-Q3,514.3,257.7,418.5,588.5,5

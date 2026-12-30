@@ -1,0 +1,257 @@
+area_id,level,area,council,lot_band,year,sales,median_price,p25,p75,median_land_m2
+suburb:EPPING,suburb,Epping,City of Parramatta / Hornsby,all,2001,312,500000,439125,585250,752
+suburb:EPPING,suburb,Epping,City of Parramatta / Hornsby,all,2002,255,602000,530000,733944,740
+suburb:EPPING,suburb,Epping,City of Parramatta / Hornsby,all,2003,213,690000,615000,800000,752
+suburb:EPPING,suburb,Epping,City of Parramatta / Hornsby,all,2004,186,720000,641250,830000,752
+suburb:EPPING,suburb,Epping,City of Parramatta / Hornsby,all,2005,169,686000,610000,785000,748
+suburb:EPPING,suburb,Epping,City of Parramatta / Hornsby,all,2006,179,710000,610250,842750,765
+suburb:EPPING,suburb,Epping,City of Parramatta / Hornsby,all,2007,210,785000,676250,923750,766
+suburb:EPPING,suburb,Epping,City of Parramatta / Hornsby,all,2008,181,800000,688000,920000,740
+suburb:EPPING,suburb,Epping,City of Parramatta / Hornsby,all,2009,215,812000,720000,940000,734
+suburb:EPPING,suburb,Epping,City of Parramatta / Hornsby,all,2010,227,934000,823500,1127500,765
+suburb:EPPING,suburb,Epping,City of Parramatta / Hornsby,all,2011,179,935000,815000,1058000,740
+suburb:EPPING,suburb,Epping,City of Parramatta / Hornsby,all,2012,203,943000,864000,1087154,765
+suburb:EPPING,suburb,Epping,City of Parramatta / Hornsby,all,2013,237,1125000,951000,1321000,746
+suburb:EPPING,suburb,Epping,City of Parramatta / Hornsby,all,2014,325,1500000,1250000,2355000,784
+suburb:EPPING,suburb,Epping,City of Parramatta / Hornsby,all,2015,221,1740000,1520000,2200000,803
+suburb:EPPING,suburb,Epping,City of Parramatta / Hornsby,all,2016,194,1760500,1495750,2107500,765
+suburb:EPPING,suburb,Epping,City of Parramatta / Hornsby,all,2017,169,1820000,1618000,2100000,752
+suburb:EPPING,suburb,Epping,City of Parramatta / Hornsby,all,2018,140,1675000,1402625,1906250,740
+suburb:EPPING,suburb,Epping,City of Parramatta / Hornsby,all,2019,165,1638000,1410000,1922000,734
+suburb:EPPING,suburb,Epping,City of Parramatta / Hornsby,all,2020,192,1808888,1600600,2082500,757
+suburb:EPPING,suburb,Epping,City of Parramatta / Hornsby,all,2021,229,2231000,1920000,2610000,740
+suburb:EPPING,suburb,Epping,City of Parramatta / Hornsby,all,2022,174,2292500,1950000,2650000,734
+suburb:EPPING,suburb,Epping,City of Parramatta / Hornsby,all,2023,167,2400000,2100500,2827500,746
+suburb:EPPING,suburb,Epping,City of Parramatta / Hornsby,all,2024,204,2600500,2200000,3060222,749
+suburb:EPPING,suburb,Epping,City of Parramatta / Hornsby,all,2025,208,2772500,2318666,3249250,746
+suburb:EPPING,suburb,Epping,City of Parramatta / Hornsby,all,2026,113,2420000,2220000,3040000,723
+suburb:EPPING,suburb,Epping,City of Parramatta / Hornsby,<250,2001,3,,,,
+suburb:EPPING,suburb,Epping,City of Parramatta / Hornsby,<250,2003,4,,,,
+suburb:EPPING,suburb,Epping,City of Parramatta / Hornsby,<250,2004,2,,,,
+suburb:EPPING,suburb,Epping,City of Parramatta / Hornsby,<250,2006,1,,,,
+suburb:EPPING,suburb,Epping,City of Parramatta / Hornsby,<250,2007,3,,,,
+suburb:EPPING,suburb,Epping,City of Parramatta / Hornsby,<250,2008,3,,,,
+suburb:EPPING,suburb,Epping,City of Parramatta / Hornsby,<250,2010,3,,,,
+suburb:EPPING,suburb,Epping,City of Parramatta / Hornsby,<250,2011,3,,,,
+suburb:EPPING,suburb,Epping,City of Parramatta / Hornsby,<250,2012,1,,,,
+suburb:EPPING,suburb,Epping,City of Parramatta / Hornsby,<250,2013,2,,,,
+suburb:EPPING,suburb,Epping,City of Parramatta / Hornsby,<250,2014,3,,,,
+suburb:EPPING,suburb,Epping,City of Parramatta / Hornsby,<250,2015,2,,,,
+suburb:EPPING,suburb,Epping,City of Parramatta / Hornsby,<250,2018,1,,,,
+suburb:EPPING,suburb,Epping,City of Parramatta / Hornsby,<250,2019,3,,,,
+suburb:EPPING,suburb,Epping,City of Parramatta / Hornsby,<250,2021,2,,,,
+suburb:EPPING,suburb,Epping,City of Parramatta / Hornsby,<250,2022,1,,,,
+suburb:EPPING,suburb,Epping,City of Parramatta / Hornsby,<250,2025,1,,,,
+suburb:EPPING,suburb,Epping,City of Parramatta / Hornsby,250-449,2001,30,430000,401850,470250,400
+suburb:EPPING,suburb,Epping,City of Parramatta / Hornsby,250-449,2002,19,505000,434400,537050,358
+suburb:EPPING,suburb,Epping,City of Parramatta / Hornsby,250-449,2003,15,650000,567500,662500,359
+suburb:EPPING,suburb,Epping,City of Parramatta / Hornsby,250-449,2004,10,590500,547500,644750,346
+suburb:EPPING,suburb,Epping,City of Parramatta / Hornsby,250-449,2005,16,576000,559500,637250,415
+suburb:EPPING,suburb,Epping,City of Parramatta / Hornsby,250-449,2006,11,637000,583000,712330,374
+suburb:EPPING,suburb,Epping,City of Parramatta / Hornsby,250-449,2007,14,665000,641000,735000,392
+suburb:EPPING,suburb,Epping,City of Parramatta / Hornsby,250-449,2008,18,657500,601750,718000,350
+suburb:EPPING,suburb,Epping,City of Parramatta / Hornsby,250-449,2009,30,721500,651250,811250,374
+suburb:EPPING,suburb,Epping,City of Parramatta / Hornsby,250-449,2010,24,770444,744000,829000,348
+suburb:EPPING,suburb,Epping,City of Parramatta / Hornsby,250-449,2011,24,815000,769000,882750,329
+suburb:EPPING,suburb,Epping,City of Parramatta / Hornsby,250-449,2012,28,908000,852500,922475,383
+suburb:EPPING,suburb,Epping,City of Parramatta / Hornsby,250-449,2013,16,891000,827500,953750,332
+suburb:EPPING,suburb,Epping,City of Parramatta / Hornsby,250-449,2014,29,1195000,1085000,1300000,361
+suburb:EPPING,suburb,Epping,City of Parramatta / Hornsby,250-449,2015,17,1400000,1250000,1505000,333
+suburb:EPPING,suburb,Epping,City of Parramatta / Hornsby,250-449,2016,19,1517500,1382500,1630000,388
+suburb:EPPING,suburb,Epping,City of Parramatta / Hornsby,250-449,2017,30,1634000,1492500,1780000,345
+suburb:EPPING,suburb,Epping,City of Parramatta / Hornsby,250-449,2018,22,1395000,1220000,1523750,369
+suburb:EPPING,suburb,Epping,City of Parramatta / Hornsby,250-449,2019,25,1450000,1325000,1530000,359
+suburb:EPPING,suburb,Epping,City of Parramatta / Hornsby,250-449,2020,35,1630000,1469000,1712500,362
+suburb:EPPING,suburb,Epping,City of Parramatta / Hornsby,250-449,2021,32,1902000,1749250,2157500,375
+suburb:EPPING,suburb,Epping,City of Parramatta / Hornsby,250-449,2022,23,1850000,1650000,2102900,369
+suburb:EPPING,suburb,Epping,City of Parramatta / Hornsby,250-449,2023,24,2059250,1867500,2205000,368
+suburb:EPPING,suburb,Epping,City of Parramatta / Hornsby,250-449,2024,26,2194000,1893500,2311750,366
+suburb:EPPING,suburb,Epping,City of Parramatta / Hornsby,250-449,2025,24,2258000,2004000,2309500,346
+suburb:EPPING,suburb,Epping,City of Parramatta / Hornsby,250-449,2026,19,1908888,1759000,2329388,350
+suburb:EPPING,suburb,Epping,City of Parramatta / Hornsby,450-699,2001,48,475000,423875,582500,654
+suburb:EPPING,suburb,Epping,City of Parramatta / Hornsby,450-699,2002,64,590000,518500,730000,648
+suburb:EPPING,suburb,Epping,City of Parramatta / Hornsby,450-699,2003,45,665000,605000,775000,645
+suburb:EPPING,suburb,Epping,City of Parramatta / Hornsby,450-699,2004,47,688000,626000,803500,638
+suburb:EPPING,suburb,Epping,City of Parramatta / Hornsby,450-699,2005,34,668750,583750,770000,617
+suburb:EPPING,suburb,Epping,City of Parramatta / Hornsby,450-699,2006,38,658000,580000,767500,628
+suburb:EPPING,suburb,Epping,City of Parramatta / Hornsby,450-699,2007,52,750500,643750,860500,651
+suburb:EPPING,suburb,Epping,City of Parramatta / Hornsby,450-699,2008,37,722000,642000,860000,600
+suburb:EPPING,suburb,Epping,City of Parramatta / Hornsby,450-699,2009,62,759000,698375,859500,630
+suburb:EPPING,suburb,Epping,City of Parramatta / Hornsby,450-699,2010,38,862500,783516,1002500,640
+suburb:EPPING,suburb,Epping,City of Parramatta / Hornsby,450-699,2011,50,900000,800000,1048750,654
+suburb:EPPING,suburb,Epping,City of Parramatta / Hornsby,450-699,2012,45,901200,800000,1080000,654
+suburb:EPPING,suburb,Epping,City of Parramatta / Hornsby,450-699,2013,65,1088000,1010000,1258000,650
+suburb:EPPING,suburb,Epping,City of Parramatta / Hornsby,450-699,2014,70,1355000,1202000,1645000,645
+suburb:EPPING,suburb,Epping,City of Parramatta / Hornsby,450-699,2015,43,1590000,1422000,1740000,660
+suburb:EPPING,suburb,Epping,City of Parramatta / Hornsby,450-699,2016,42,1722500,1480000,1925500,645
+suburb:EPPING,suburb,Epping,City of Parramatta / Hornsby,450-699,2017,36,1800000,1585750,1945000,667
+suburb:EPPING,suburb,Epping,City of Parramatta / Hornsby,450-699,2018,33,1586000,1350000,1750000,614
+suburb:EPPING,suburb,Epping,City of Parramatta / Hornsby,450-699,2019,39,1700000,1425500,1865000,617
+suburb:EPPING,suburb,Epping,City of Parramatta / Hornsby,450-699,2020,28,1880000,1572500,2178500,580
+suburb:EPPING,suburb,Epping,City of Parramatta / Hornsby,450-699,2021,62,2140000,1800000,2392500,597
+suburb:EPPING,suburb,Epping,City of Parramatta / Hornsby,450-699,2022,45,2400000,1985000,2650000,656
+suburb:EPPING,suburb,Epping,City of Parramatta / Hornsby,450-699,2023,40,2292500,2100000,2900250,615
+suburb:EPPING,suburb,Epping,City of Parramatta / Hornsby,450-699,2024,51,2610000,2177500,2945000,601
+suburb:EPPING,suburb,Epping,City of Parramatta / Hornsby,450-699,2025,47,2610000,2284444,2980500,644
+suburb:EPPING,suburb,Epping,City of Parramatta / Hornsby,450-699,2026,31,2336000,2248888,2660000,613
+suburb:EPPING,suburb,Epping,City of Parramatta / Hornsby,700-999,2001,145,510000,446000,568000,776
+suburb:EPPING,suburb,Epping,City of Parramatta / Hornsby,700-999,2002,108,602000,546500,747375,778
+suburb:EPPING,suburb,Epping,City of Parramatta / Hornsby,700-999,2003,96,724100,615000,792000,809
+suburb:EPPING,suburb,Epping,City of Parramatta / Hornsby,700-999,2004,82,716500,637000,788000,806
+suburb:EPPING,suburb,Epping,City of Parramatta / Hornsby,700-999,2005,79,686000,623799,785000,784
+suburb:EPPING,suburb,Epping,City of Parramatta / Hornsby,700-999,2006,86,710000,610000,834650,778
+suburb:EPPING,suburb,Epping,City of Parramatta / Hornsby,700-999,2007,105,790000,680000,910000,816
+suburb:EPPING,suburb,Epping,City of Parramatta / Hornsby,700-999,2008,92,842254,716500,941000,793
+suburb:EPPING,suburb,Epping,City of Parramatta / Hornsby,700-999,2009,93,838000,740000,971000,778
+suburb:EPPING,suburb,Epping,City of Parramatta / Hornsby,700-999,2010,121,950000,845000,1125000,778
+suburb:EPPING,suburb,Epping,City of Parramatta / Hornsby,700-999,2011,78,957500,872750,1062750,778
+suburb:EPPING,suburb,Epping,City of Parramatta / Hornsby,700-999,2012,96,958500,906000,1074577,813
+suburb:EPPING,suburb,Epping,City of Parramatta / Hornsby,700-999,2013,110,1132500,941250,1305000,771
+suburb:EPPING,suburb,Epping,City of Parramatta / Hornsby,700-999,2014,181,1594000,1308000,2800000,835
+suburb:EPPING,suburb,Epping,City of Parramatta / Hornsby,700-999,2015,118,1813000,1573750,2415000,836
+suburb:EPPING,suburb,Epping,City of Parramatta / Hornsby,700-999,2016,99,1710500,1496500,1994500,778
+suburb:EPPING,suburb,Epping,City of Parramatta / Hornsby,700-999,2017,75,1850000,1650000,2105000,797
+suburb:EPPING,suburb,Epping,City of Parramatta / Hornsby,700-999,2018,72,1758000,1502000,1966250,797
+suburb:EPPING,suburb,Epping,City of Parramatta / Hornsby,700-999,2019,71,1642000,1416500,1902500,797
+suburb:EPPING,suburb,Epping,City of Parramatta / Hornsby,700-999,2020,105,1815000,1620000,2030000,778
+suburb:EPPING,suburb,Epping,City of Parramatta / Hornsby,700-999,2021,101,2388000,2100000,2701000,803
+suburb:EPPING,suburb,Epping,City of Parramatta / Hornsby,700-999,2022,89,2320000,2000000,2680000,790
+suburb:EPPING,suburb,Epping,City of Parramatta / Hornsby,700-999,2023,80,2477500,2193750,2835000,797
+suburb:EPPING,suburb,Epping,City of Parramatta / Hornsby,700-999,2024,92,2732500,2300000,3208500,784
+suburb:EPPING,suburb,Epping,City of Parramatta / Hornsby,700-999,2025,104,2894000,2557500,3321666,784
+suburb:EPPING,suburb,Epping,City of Parramatta / Hornsby,700-999,2026,47,2700000,2370250,3399444,791
+suburb:EPPING,suburb,Epping,City of Parramatta / Hornsby,1000-3999,2001,38,618500,529000,741250,1280
+suburb:EPPING,suburb,Epping,City of Parramatta / Hornsby,1000-3999,2002,28,626500,537500,725250,1116
+suburb:EPPING,suburb,Epping,City of Parramatta / Hornsby,1000-3999,2003,23,830000,685000,967500,1113
+suburb:EPPING,suburb,Epping,City of Parramatta / Hornsby,1000-3999,2004,22,839500,757250,932500,1117
+suburb:EPPING,suburb,Epping,City of Parramatta / Hornsby,1000-3999,2005,23,750000,666500,853500,1119
+suburb:EPPING,suburb,Epping,City of Parramatta / Hornsby,1000-3999,2006,26,872500,740750,970000,1186
+suburb:EPPING,suburb,Epping,City of Parramatta / Hornsby,1000-3999,2007,27,960500,811050,1065000,1107
+suburb:EPPING,suburb,Epping,City of Parramatta / Hornsby,1000-3999,2008,26,927500,850000,1155250,1283
+suburb:EPPING,suburb,Epping,City of Parramatta / Hornsby,1000-3999,2009,30,940000,828750,1110000,1142
+suburb:EPPING,suburb,Epping,City of Parramatta / Hornsby,1000-3999,2010,40,1265250,1017500,1413750,1162
+suburb:EPPING,suburb,Epping,City of Parramatta / Hornsby,1000-3999,2011,22,1120000,902500,1387500,1113
+suburb:EPPING,suburb,Epping,City of Parramatta / Hornsby,1000-3999,2012,31,1122000,977500,1307500,1151
+suburb:EPPING,suburb,Epping,City of Parramatta / Hornsby,1000-3999,2013,43,1410000,1100500,1660000,1100
+suburb:EPPING,suburb,Epping,City of Parramatta / Hornsby,1000-3999,2014,42,2021000,1683750,3700000,1260
+suburb:EPPING,suburb,Epping,City of Parramatta / Hornsby,1000-3999,2015,41,2200000,1750000,2700000,1119
+suburb:EPPING,suburb,Epping,City of Parramatta / Hornsby,1000-3999,2016,34,2361500,2065000,2675000,1157
+suburb:EPPING,suburb,Epping,City of Parramatta / Hornsby,1000-3999,2017,28,2300000,1826250,2660750,1098
+suburb:EPPING,suburb,Epping,City of Parramatta / Hornsby,1000-3999,2018,12,2040000,1786250,2109500,1064
+suburb:EPPING,suburb,Epping,City of Parramatta / Hornsby,1000-3999,2019,27,2040000,1594000,2460000,1116
+suburb:EPPING,suburb,Epping,City of Parramatta / Hornsby,1000-3999,2020,24,2330000,2000000,2527500,1070
+suburb:EPPING,suburb,Epping,City of Parramatta / Hornsby,1000-3999,2021,32,2625000,2284500,3185000,1193
+suburb:EPPING,suburb,Epping,City of Parramatta / Hornsby,1000-3999,2022,14,2562500,2312500,2640000,1074
+suburb:EPPING,suburb,Epping,City of Parramatta / Hornsby,1000-3999,2023,23,2765000,2375000,3087500,1119
+suburb:EPPING,suburb,Epping,City of Parramatta / Hornsby,1000-3999,2024,35,2968000,2420000,3321500,1157
+suburb:EPPING,suburb,Epping,City of Parramatta / Hornsby,1000-3999,2025,30,3125000,2591000,3537500,1132
+suburb:EPPING,suburb,Epping,City of Parramatta / Hornsby,1000-3999,2026,16,2735000,2283750,3524500,1186
+suburb:EPPING,suburb,Epping,City of Parramatta / Hornsby,4000+,2006,2,,,,
+suburb:EPPING,suburb,Epping,City of Parramatta / Hornsby,4000+,2008,1,,,,
+suburb:EPPING,suburb,Epping,City of Parramatta / Hornsby,4000+,2013,1,,,,
+suburb:EPPING,suburb,Epping,City of Parramatta / Hornsby,4000+,2022,1,,,,
+
+area_id,quarter,index_nominal,index_real,lo95,hi95,pairs
+suburb:EPPING,2001-Q1,100.0,100.0,100.0,100.0,19
+suburb:EPPING,2001-Q2,98.4,97.7,90.8,106.0,44
+suburb:EPPING,2001-Q3,107.6,106.5,99.5,115.7,33
+suburb:EPPING,2001-Q4,105.0,103.0,96.6,113.9,35
+suburb:EPPING,2002-Q1,118.5,115.2,109.5,128.0,40
+suburb:EPPING,2002-Q2,117.3,113.2,107.8,127.6,27
+suburb:EPPING,2002-Q3,127.7,122.6,118.5,137.8,24
+suburb:EPPING,2002-Q4,135.0,128.8,124.1,146.1,39
+suburb:EPPING,2003-Q1,131.8,124.2,121.1,142.5,27
+suburb:EPPING,2003-Q2,142.6,134.4,130.9,154.9,36
+suburb:EPPING,2003-Q3,152.3,143.3,142.7,165.7,35
+suburb:EPPING,2003-Q4,155.5,145.1,142.5,169.4,22
+suburb:EPPING,2004-Q1,151.7,140.2,140.0,166.0,29
+suburb:EPPING,2004-Q2,148.4,136.7,136.2,160.0,26
+suburb:EPPING,2004-Q3,146.1,133.9,134.5,161.8,21
+suburb:EPPING,2004-Q4,144.8,131.7,134.9,156.1,30
+suburb:EPPING,2005-Q1,138.7,125.5,126.5,152.9,20
+suburb:EPPING,2005-Q2,148.7,133.8,138.1,161.6,15
+suburb:EPPING,2005-Q3,136.9,121.9,124.3,150.2,29
+suburb:EPPING,2005-Q4,135.7,120.4,125.0,146.7,26
+suburb:EPPING,2006-Q1,138.0,121.5,125.5,149.8,15
+suburb:EPPING,2006-Q2,141.8,122.8,132.8,151.5,32
+suburb:EPPING,2006-Q3,146.1,125.3,133.0,162.1,17
+suburb:EPPING,2006-Q4,149.8,128.8,139.0,161.0,30
+suburb:EPPING,2007-Q1,146.6,126.2,134.5,159.6,16
+suburb:EPPING,2007-Q2,149.8,127.5,138.5,160.2,41
+suburb:EPPING,2007-Q3,156.8,132.8,145.6,169.4,27
+suburb:EPPING,2007-Q4,157.2,132.0,143.6,171.7,24
+suburb:EPPING,2008-Q1,159.6,132.3,145.1,173.3,23
+suburb:EPPING,2008-Q2,158.4,129.3,144.5,171.6,35
+suburb:EPPING,2008-Q3,153.9,124.3,142.2,168.0,34
+suburb:EPPING,2008-Q4,152.5,123.4,139.6,169.2,19
+suburb:EPPING,2009-Q1,159.6,129.1,147.8,174.4,22
+suburb:EPPING,2009-Q2,161.6,130.2,151.3,174.0,38
+suburb:EPPING,2009-Q3,170.8,136.2,159.0,183.5,45
+suburb:EPPING,2009-Q4,174.6,138.3,161.2,186.6,38
+suburb:EPPING,2010-Q1,177.3,139.3,161.8,191.3,36
+suburb:EPPING,2010-Q2,185.0,144.9,173.4,202.8,44
+suburb:EPPING,2010-Q3,181.2,140.8,165.1,198.0,20
+suburb:EPPING,2010-Q4,188.5,145.9,173.3,204.5,34
+suburb:EPPING,2011-Q1,189.3,144.2,175.1,207.5,19
+suburb:EPPING,2011-Q2,183.1,138.1,168.1,199.5,32
+suburb:EPPING,2011-Q3,190.2,142.5,174.4,212.6,21
+suburb:EPPING,2011-Q4,187.0,140.2,172.6,201.3,24
+suburb:EPPING,2012-Q1,191.3,143.3,178.1,209.9,21
+suburb:EPPING,2012-Q2,193.9,144.4,175.3,213.7,15
+suburb:EPPING,2012-Q3,189.9,139.0,175.0,206.6,26
+suburb:EPPING,2012-Q4,192.3,140.7,178.5,207.5,29
+suburb:EPPING,2013-Q1,191.4,139.5,178.4,206.1,19
+suburb:EPPING,2013-Q2,203.3,147.5,187.6,220.9,27
+suburb:EPPING,2013-Q3,223.4,160.2,205.4,240.8,36
+suburb:EPPING,2013-Q4,229.0,163.2,210.6,247.6,48
+suburb:EPPING,2014-Q1,248.1,175.8,230.9,270.3,44
+suburb:EPPING,2014-Q2,262.1,184.9,245.8,290.5,29
+suburb:EPPING,2014-Q3,286.6,201.1,264.4,313.1,23
+suburb:EPPING,2014-Q4,300.9,210.7,277.1,323.1,43
+suburb:EPPING,2015-Q1,317.1,221.0,294.9,337.5,25
+suburb:EPPING,2015-Q2,335.6,231.7,310.0,361.6,27
+suburb:EPPING,2015-Q3,331.1,228.1,302.0,360.8,29
+suburb:EPPING,2015-Q4,326.7,224.4,305.4,351.7,32
+suburb:EPPING,2016-Q1,315.8,217.4,287.8,353.7,19
+suburb:EPPING,2016-Q2,314.6,215.4,289.6,342.7,22
+suburb:EPPING,2016-Q3,338.8,229.7,304.0,369.4,28
+suburb:EPPING,2016-Q4,365.9,246.7,343.0,396.2,39
+suburb:EPPING,2017-Q1,363.0,243.9,332.9,395.4,23
+suburb:EPPING,2017-Q2,383.7,257.1,354.5,412.3,29
+suburb:EPPING,2017-Q3,386.7,257.1,350.9,425.8,17
+suburb:EPPING,2017-Q4,347.5,229.5,319.5,375.2,26
+suburb:EPPING,2018-Q1,350.9,231.1,315.5,379.3,19
+suburb:EPPING,2018-Q2,332.2,218.0,294.8,370.5,13
+suburb:EPPING,2018-Q3,330.4,215.5,307.6,364.8,24
+suburb:EPPING,2018-Q4,308.5,200.2,273.2,345.2,14
+suburb:EPPING,2019-Q1,304.7,197.9,282.5,331.5,20
+suburb:EPPING,2019-Q2,315.0,203.4,292.3,346.1,17
+suburb:EPPING,2019-Q3,350.4,225.0,325.7,382.1,17
+suburb:EPPING,2019-Q4,364.4,232.8,328.3,402.2,20
+suburb:EPPING,2020-Q1,372.9,237.6,337.8,414.3,19
+suburb:EPPING,2020-Q2,340.6,222.2,311.2,371.4,22
+suburb:EPPING,2020-Q3,357.8,229.3,328.1,388.1,27
+suburb:EPPING,2020-Q4,376.1,238.4,341.0,411.0,18
+suburb:EPPING,2021-Q1,406.0,256.3,371.2,442.3,15
+suburb:EPPING,2021-Q2,421.5,264.2,388.4,457.6,36
+suburb:EPPING,2021-Q3,455.1,283.3,424.7,493.5,41
+suburb:EPPING,2021-Q4,460.5,283.3,429.2,494.5,31
+suburb:EPPING,2022-Q1,503.6,304.7,463.9,552.6,26
+suburb:EPPING,2022-Q2,457.8,272.5,423.7,505.1,19
+suburb:EPPING,2022-Q3,438.7,255.2,407.0,475.9,25
+suburb:EPPING,2022-Q4,417.7,238.7,385.9,454.4,22
+suburb:EPPING,2023-Q1,451.7,254.6,412.4,492.4,15
+suburb:EPPING,2023-Q2,484.6,270.6,434.8,534.7,20
+suburb:EPPING,2023-Q3,493.8,272.0,451.8,542.5,19
+suburb:EPPING,2023-Q4,488.5,267.9,449.4,535.8,26
+suburb:EPPING,2024-Q1,508.2,276.2,464.8,552.2,17
+suburb:EPPING,2024-Q2,488.0,262.4,445.1,529.8,23
+suburb:EPPING,2024-Q3,529.2,283.2,490.8,572.4,32
+suburb:EPPING,2024-Q4,514.5,275.5,484.1,561.5,31
+suburb:EPPING,2025-Q1,471.4,250.4,430.6,513.4,12
+suburb:EPPING,2025-Q2,531.7,280.5,483.6,584.8,31
+suburb:EPPING,2025-Q3,555.3,288.8,499.0,613.2,30
+suburb:EPPING,2025-Q4,502.5,260.1,462.5,545.2,24
+suburb:EPPING,2026-Q1,504.3,257.4,459.0,550.6,19
+suburb:EPPING,2026-Q2,504.5,255.8,461.1,547.8,21
+suburb:EPPING,2026-Q3,475.3,238.1,419.6,537.3,8

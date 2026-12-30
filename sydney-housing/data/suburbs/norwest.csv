@@ -1,0 +1,42 @@
+area_id,level,area,council,lot_band,year,sales,median_price,p25,p75,median_land_m2
+suburb:NORWEST,suburb,Norwest,The Hills,all,2018,2,,,,
+suburb:NORWEST,suburb,Norwest,The Hills,all,2019,39,1305000,1247500,1447500,288
+suburb:NORWEST,suburb,Norwest,The Hills,all,2020,25,1390000,1250000,1605000,285
+suburb:NORWEST,suburb,Norwest,The Hills,all,2021,30,1605000,1342500,1894500,263
+suburb:NORWEST,suburb,Norwest,The Hills,all,2022,20,1680000,1415000,1866000,246
+suburb:NORWEST,suburb,Norwest,The Hills,all,2023,11,1950000,1487500,2107500,286
+suburb:NORWEST,suburb,Norwest,The Hills,all,2024,17,1790000,1410000,2258888,280
+suburb:NORWEST,suburb,Norwest,The Hills,all,2025,40,2122500,1675750,2450000,263
+suburb:NORWEST,suburb,Norwest,The Hills,all,2026,23,2050000,1677500,2550000,264
+suburb:NORWEST,suburb,Norwest,The Hills,<250,2019,11,1300000,1275000,1346500,237
+suburb:NORWEST,suburb,Norwest,The Hills,<250,2020,6,1357500,1336250,1408750,241
+suburb:NORWEST,suburb,Norwest,The Hills,<250,2021,13,1380000,1330000,1500000,168
+suburb:NORWEST,suburb,Norwest,The Hills,<250,2022,11,1680000,1590000,1714000,199
+suburb:NORWEST,suburb,Norwest,The Hills,<250,2023,3,,,,
+suburb:NORWEST,suburb,Norwest,The Hills,<250,2024,5,1880000,1410000,1985000,241
+suburb:NORWEST,suburb,Norwest,The Hills,<250,2025,10,1630000,1514222,2046250,223
+suburb:NORWEST,suburb,Norwest,The Hills,<250,2026,5,1480000,1480000,1630000,175
+suburb:NORWEST,suburb,Norwest,The Hills,250-449,2018,1,,,,
+suburb:NORWEST,suburb,Norwest,The Hills,250-449,2019,14,1262500,977000,1341250,285
+suburb:NORWEST,suburb,Norwest,The Hills,250-449,2020,10,1395000,847250,1492500,281
+suburb:NORWEST,suburb,Norwest,The Hills,250-449,2021,8,1738000,1173250,1881500,281
+suburb:NORWEST,suburb,Norwest,The Hills,250-449,2022,7,1400000,869250,1660000,265
+suburb:NORWEST,suburb,Norwest,The Hills,250-449,2023,5,1967500,1515000,2090000,286
+suburb:NORWEST,suburb,Norwest,The Hills,250-449,2024,8,1641000,1343500,1907222,280
+suburb:NORWEST,suburb,Norwest,The Hills,250-449,2025,23,2077500,1691000,2330000,272
+suburb:NORWEST,suburb,Norwest,The Hills,250-449,2026,12,2029444,1942500,2230250,262
+suburb:NORWEST,suburb,Norwest,The Hills,450-699,2018,1,,,,
+suburb:NORWEST,suburb,Norwest,The Hills,450-699,2019,1,,,,
+suburb:NORWEST,suburb,Norwest,The Hills,450-699,2021,3,,,,
+suburb:NORWEST,suburb,Norwest,The Hills,450-699,2022,1,,,,
+suburb:NORWEST,suburb,Norwest,The Hills,450-699,2026,1,,,,
+suburb:NORWEST,suburb,Norwest,The Hills,700-999,2019,13,1810000,1470000,2300000,701
+suburb:NORWEST,suburb,Norwest,The Hills,700-999,2020,9,1705000,1305000,1850000,756
+suburb:NORWEST,suburb,Norwest,The Hills,700-999,2021,6,2145000,2075000,2650000,721
+suburb:NORWEST,suburb,Norwest,The Hills,700-999,2022,1,,,,
+suburb:NORWEST,suburb,Norwest,The Hills,700-999,2023,3,,,,
+suburb:NORWEST,suburb,Norwest,The Hills,700-999,2024,4,,,,
+suburb:NORWEST,suburb,Norwest,The Hills,700-999,2025,7,2879000,2720000,2925000,722
+suburb:NORWEST,suburb,Norwest,The Hills,700-999,2026,5,2873000,2780000,2990000,813
+
+area_id,quarter,index_nominal,index_real,lo95,hi95,pairs

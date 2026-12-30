@@ -1,0 +1,270 @@
+area_id,level,area,council,lot_band,year,sales,median_price,p25,p75,median_land_m2
+suburb:WAHROONGA,suburb,Wahroonga,Ku-ring-gai / Hornsby,all,2001,315,660000,535750,860000,1005
+suburb:WAHROONGA,suburb,Wahroonga,Ku-ring-gai / Hornsby,all,2002,330,727500,576250,984250,949
+suburb:WAHROONGA,suburb,Wahroonga,Ku-ring-gai / Hornsby,all,2003,289,795000,650000,1050000,963
+suburb:WAHROONGA,suburb,Wahroonga,Ku-ring-gai / Hornsby,all,2004,243,850000,700000,1337500,1002
+suburb:WAHROONGA,suburb,Wahroonga,Ku-ring-gai / Hornsby,all,2005,255,815000,684750,1075452,997
+suburb:WAHROONGA,suburb,Wahroonga,Ku-ring-gai / Hornsby,all,2006,264,825500,696500,1150000,961
+suburb:WAHROONGA,suburb,Wahroonga,Ku-ring-gai / Hornsby,all,2007,304,842500,715750,1185000,955
+suburb:WAHROONGA,suburb,Wahroonga,Ku-ring-gai / Hornsby,all,2008,206,860000,731250,1300000,1005
+suburb:WAHROONGA,suburb,Wahroonga,Ku-ring-gai / Hornsby,all,2009,268,940000,775750,1386250,957
+suburb:WAHROONGA,suburb,Wahroonga,Ku-ring-gai / Hornsby,all,2010,247,1050000,852500,1470000,949
+suburb:WAHROONGA,suburb,Wahroonga,Ku-ring-gai / Hornsby,all,2011,212,1019000,825000,1450000,993
+suburb:WAHROONGA,suburb,Wahroonga,Ku-ring-gai / Hornsby,all,2012,232,992500,850000,1392500,936
+suburb:WAHROONGA,suburb,Wahroonga,Ku-ring-gai / Hornsby,all,2013,302,1204000,930000,1600000,999
+suburb:WAHROONGA,suburb,Wahroonga,Ku-ring-gai / Hornsby,all,2014,288,1322500,1050000,1817000,957
+suburb:WAHROONGA,suburb,Wahroonga,Ku-ring-gai / Hornsby,all,2015,275,1575000,1300000,2100000,997
+suburb:WAHROONGA,suburb,Wahroonga,Ku-ring-gai / Hornsby,all,2016,221,1795000,1435000,2360000,961
+suburb:WAHROONGA,suburb,Wahroonga,Ku-ring-gai / Hornsby,all,2017,205,2200000,1675000,3008000,1010
+suburb:WAHROONGA,suburb,Wahroonga,Ku-ring-gai / Hornsby,all,2018,160,1887500,1527500,2755000,1012
+suburb:WAHROONGA,suburb,Wahroonga,Ku-ring-gai / Hornsby,all,2019,211,1912500,1488750,2505000,993
+suburb:WAHROONGA,suburb,Wahroonga,Ku-ring-gai / Hornsby,all,2020,203,2040000,1690000,2828000,1035
+suburb:WAHROONGA,suburb,Wahroonga,Ku-ring-gai / Hornsby,all,2021,294,2540000,2000000,3360000,995
+suburb:WAHROONGA,suburb,Wahroonga,Ku-ring-gai / Hornsby,all,2022,207,2700000,2062500,3900000,974
+suburb:WAHROONGA,suburb,Wahroonga,Ku-ring-gai / Hornsby,all,2023,226,2855000,2192500,3945000,993
+suburb:WAHROONGA,suburb,Wahroonga,Ku-ring-gai / Hornsby,all,2024,216,2900000,2177500,4170000,991
+suburb:WAHROONGA,suburb,Wahroonga,Ku-ring-gai / Hornsby,all,2025,236,3000000,2300000,4200000,942
+suburb:WAHROONGA,suburb,Wahroonga,Ku-ring-gai / Hornsby,all,2026,108,2500000,2067750,3500000,961
+suburb:WAHROONGA,suburb,Wahroonga,Ku-ring-gai / Hornsby,<250,2001,3,,,,
+suburb:WAHROONGA,suburb,Wahroonga,Ku-ring-gai / Hornsby,<250,2002,1,,,,
+suburb:WAHROONGA,suburb,Wahroonga,Ku-ring-gai / Hornsby,<250,2003,4,,,,
+suburb:WAHROONGA,suburb,Wahroonga,Ku-ring-gai / Hornsby,<250,2004,1,,,,
+suburb:WAHROONGA,suburb,Wahroonga,Ku-ring-gai / Hornsby,<250,2007,1,,,,
+suburb:WAHROONGA,suburb,Wahroonga,Ku-ring-gai / Hornsby,<250,2009,2,,,,
+suburb:WAHROONGA,suburb,Wahroonga,Ku-ring-gai / Hornsby,<250,2010,1,,,,
+suburb:WAHROONGA,suburb,Wahroonga,Ku-ring-gai / Hornsby,<250,2014,1,,,,
+suburb:WAHROONGA,suburb,Wahroonga,Ku-ring-gai / Hornsby,<250,2016,1,,,,
+suburb:WAHROONGA,suburb,Wahroonga,Ku-ring-gai / Hornsby,<250,2019,2,,,,
+suburb:WAHROONGA,suburb,Wahroonga,Ku-ring-gai / Hornsby,<250,2026,1,,,,
+suburb:WAHROONGA,suburb,Wahroonga,Ku-ring-gai / Hornsby,250-449,2001,19,655000,577500,707500,342
+suburb:WAHROONGA,suburb,Wahroonga,Ku-ring-gai / Hornsby,250-449,2002,10,630000,457250,731250,352
+suburb:WAHROONGA,suburb,Wahroonga,Ku-ring-gai / Hornsby,250-449,2003,17,550000,525000,760000,344
+suburb:WAHROONGA,suburb,Wahroonga,Ku-ring-gai / Hornsby,250-449,2004,7,480000,452500,549500,301
+suburb:WAHROONGA,suburb,Wahroonga,Ku-ring-gai / Hornsby,250-449,2005,6,642500,559000,682125,382
+suburb:WAHROONGA,suburb,Wahroonga,Ku-ring-gai / Hornsby,250-449,2006,8,534500,511250,697500,338
+suburb:WAHROONGA,suburb,Wahroonga,Ku-ring-gai / Hornsby,250-449,2007,17,715000,600000,775000,387
+suburb:WAHROONGA,suburb,Wahroonga,Ku-ring-gai / Hornsby,250-449,2008,5,800000,539500,945000,348
+suburb:WAHROONGA,suburb,Wahroonga,Ku-ring-gai / Hornsby,250-449,2009,11,775000,596000,869000,376
+suburb:WAHROONGA,suburb,Wahroonga,Ku-ring-gai / Hornsby,250-449,2010,8,814000,760500,896000,366
+suburb:WAHROONGA,suburb,Wahroonga,Ku-ring-gai / Hornsby,250-449,2011,4,,,,
+suburb:WAHROONGA,suburb,Wahroonga,Ku-ring-gai / Hornsby,250-449,2012,9,726000,655000,850000,355
+suburb:WAHROONGA,suburb,Wahroonga,Ku-ring-gai / Hornsby,250-449,2013,11,840000,735000,902500,392
+suburb:WAHROONGA,suburb,Wahroonga,Ku-ring-gai / Hornsby,250-449,2014,7,1013770,945000,1142500,388
+suburb:WAHROONGA,suburb,Wahroonga,Ku-ring-gai / Hornsby,250-449,2015,4,,,,
+suburb:WAHROONGA,suburb,Wahroonga,Ku-ring-gai / Hornsby,250-449,2016,11,1301000,1170000,1430500,367
+suburb:WAHROONGA,suburb,Wahroonga,Ku-ring-gai / Hornsby,250-449,2017,4,,,,
+suburb:WAHROONGA,suburb,Wahroonga,Ku-ring-gai / Hornsby,250-449,2018,2,,,,
+suburb:WAHROONGA,suburb,Wahroonga,Ku-ring-gai / Hornsby,250-449,2019,5,1430000,991000,2000000,295
+suburb:WAHROONGA,suburb,Wahroonga,Ku-ring-gai / Hornsby,250-449,2020,4,,,,
+suburb:WAHROONGA,suburb,Wahroonga,Ku-ring-gai / Hornsby,250-449,2021,4,,,,
+suburb:WAHROONGA,suburb,Wahroonga,Ku-ring-gai / Hornsby,250-449,2022,6,1821250,1745625,1947500,388
+suburb:WAHROONGA,suburb,Wahroonga,Ku-ring-gai / Hornsby,250-449,2023,4,,,,
+suburb:WAHROONGA,suburb,Wahroonga,Ku-ring-gai / Hornsby,250-449,2024,7,2180000,2050000,2360750,374
+suburb:WAHROONGA,suburb,Wahroonga,Ku-ring-gai / Hornsby,250-449,2025,7,2025000,1975000,2401000,367
+suburb:WAHROONGA,suburb,Wahroonga,Ku-ring-gai / Hornsby,250-449,2026,1,,,,
+suburb:WAHROONGA,suburb,Wahroonga,Ku-ring-gai / Hornsby,450-699,2001,18,495000,416250,577500,646
+suburb:WAHROONGA,suburb,Wahroonga,Ku-ring-gai / Hornsby,450-699,2002,26,531500,482500,658750,594
+suburb:WAHROONGA,suburb,Wahroonga,Ku-ring-gai / Hornsby,450-699,2003,19,650000,591500,827500,645
+suburb:WAHROONGA,suburb,Wahroonga,Ku-ring-gai / Hornsby,450-699,2004,19,680000,578500,747500,620
+suburb:WAHROONGA,suburb,Wahroonga,Ku-ring-gai / Hornsby,450-699,2005,12,665000,621250,776250,617
+suburb:WAHROONGA,suburb,Wahroonga,Ku-ring-gai / Hornsby,450-699,2006,23,715000,621250,892500,657
+suburb:WAHROONGA,suburb,Wahroonga,Ku-ring-gai / Hornsby,450-699,2007,28,722500,591875,915000,660
+suburb:WAHROONGA,suburb,Wahroonga,Ku-ring-gai / Hornsby,450-699,2008,25,675000,620000,765000,645
+suburb:WAHROONGA,suburb,Wahroonga,Ku-ring-gai / Hornsby,450-699,2009,28,800000,712500,950000,644
+suburb:WAHROONGA,suburb,Wahroonga,Ku-ring-gai / Hornsby,450-699,2010,22,890500,725500,1036250,632
+suburb:WAHROONGA,suburb,Wahroonga,Ku-ring-gai / Hornsby,450-699,2011,31,825000,692500,1025000,647
+suburb:WAHROONGA,suburb,Wahroonga,Ku-ring-gai / Hornsby,450-699,2012,27,900000,777500,992000,573
+suburb:WAHROONGA,suburb,Wahroonga,Ku-ring-gai / Hornsby,450-699,2013,24,900000,816250,983750,562
+suburb:WAHROONGA,suburb,Wahroonga,Ku-ring-gai / Hornsby,450-699,2014,34,1050000,980500,1300000,577
+suburb:WAHROONGA,suburb,Wahroonga,Ku-ring-gai / Hornsby,450-699,2015,27,1300000,1095000,1512500,599
+suburb:WAHROONGA,suburb,Wahroonga,Ku-ring-gai / Hornsby,450-699,2016,24,1488750,901250,1805200,604
+suburb:WAHROONGA,suburb,Wahroonga,Ku-ring-gai / Hornsby,450-699,2017,25,1800000,1585000,1950000,670
+suburb:WAHROONGA,suburb,Wahroonga,Ku-ring-gai / Hornsby,450-699,2018,7,1310000,1267500,1665000,639
+suburb:WAHROONGA,suburb,Wahroonga,Ku-ring-gai / Hornsby,450-699,2019,20,1500000,1276250,1727750,562
+suburb:WAHROONGA,suburb,Wahroonga,Ku-ring-gai / Hornsby,450-699,2020,18,1675000,1442500,2028750,596
+suburb:WAHROONGA,suburb,Wahroonga,Ku-ring-gai / Hornsby,450-699,2021,27,2180000,1802500,2430000,633
+suburb:WAHROONGA,suburb,Wahroonga,Ku-ring-gai / Hornsby,450-699,2022,18,2075000,1691250,2436250,582
+suburb:WAHROONGA,suburb,Wahroonga,Ku-ring-gai / Hornsby,450-699,2023,22,2277500,1753250,2863000,610
+suburb:WAHROONGA,suburb,Wahroonga,Ku-ring-gai / Hornsby,450-699,2024,21,2295000,2000000,2600000,632
+suburb:WAHROONGA,suburb,Wahroonga,Ku-ring-gai / Hornsby,450-699,2025,33,2300000,2180000,2800000,609
+suburb:WAHROONGA,suburb,Wahroonga,Ku-ring-gai / Hornsby,450-699,2026,13,2072000,1852000,2500000,673
+suburb:WAHROONGA,suburb,Wahroonga,Ku-ring-gai / Hornsby,700-999,2001,109,590000,480000,709000,923
+suburb:WAHROONGA,suburb,Wahroonga,Ku-ring-gai / Hornsby,700-999,2002,142,679250,550000,843750,917
+suburb:WAHROONGA,suburb,Wahroonga,Ku-ring-gai / Hornsby,700-999,2003,118,759250,650000,947500,926
+suburb:WAHROONGA,suburb,Wahroonga,Ku-ring-gai / Hornsby,700-999,2004,88,770000,685000,971750,923
+suburb:WAHROONGA,suburb,Wahroonga,Ku-ring-gai / Hornsby,700-999,2005,106,733000,640000,890000,923
+suburb:WAHROONGA,suburb,Wahroonga,Ku-ring-gai / Hornsby,700-999,2006,118,792000,680000,918750,930
+suburb:WAHROONGA,suburb,Wahroonga,Ku-ring-gai / Hornsby,700-999,2007,123,785000,677500,952500,923
+suburb:WAHROONGA,suburb,Wahroonga,Ku-ring-gai / Hornsby,700-999,2008,69,830000,725000,1055000,864
+suburb:WAHROONGA,suburb,Wahroonga,Ku-ring-gai / Hornsby,700-999,2009,104,860250,741875,1312750,899
+suburb:WAHROONGA,suburb,Wahroonga,Ku-ring-gai / Hornsby,700-999,2010,108,972500,847125,1323750,898
+suburb:WAHROONGA,suburb,Wahroonga,Ku-ring-gai / Hornsby,700-999,2011,75,940000,783500,1280000,929
+suburb:WAHROONGA,suburb,Wahroonga,Ku-ring-gai / Hornsby,700-999,2012,101,965000,825000,1200000,899
+suburb:WAHROONGA,suburb,Wahroonga,Ku-ring-gai / Hornsby,700-999,2013,118,1135000,911250,1375000,918
+suburb:WAHROONGA,suburb,Wahroonga,Ku-ring-gai / Hornsby,700-999,2014,118,1250000,1036275,1556375,883
+suburb:WAHROONGA,suburb,Wahroonga,Ku-ring-gai / Hornsby,700-999,2015,110,1406000,1244375,1750750,876
+suburb:WAHROONGA,suburb,Wahroonga,Ku-ring-gai / Hornsby,700-999,2016,84,1650000,1393000,1988750,897
+suburb:WAHROONGA,suburb,Wahroonga,Ku-ring-gai / Hornsby,700-999,2017,69,2201000,1650000,2800000,923
+suburb:WAHROONGA,suburb,Wahroonga,Ku-ring-gai / Hornsby,700-999,2018,69,1700000,1440000,2000000,923
+suburb:WAHROONGA,suburb,Wahroonga,Ku-ring-gai / Hornsby,700-999,2019,81,1675000,1440000,2112500,892
+suburb:WAHROONGA,suburb,Wahroonga,Ku-ring-gai / Hornsby,700-999,2020,71,1877000,1670000,2217500,898
+suburb:WAHROONGA,suburb,Wahroonga,Ku-ring-gai / Hornsby,700-999,2021,122,2300000,1902750,2750750,892
+suburb:WAHROONGA,suburb,Wahroonga,Ku-ring-gai / Hornsby,700-999,2022,86,2400000,1987500,2915655,929
+suburb:WAHROONGA,suburb,Wahroonga,Ku-ring-gai / Hornsby,700-999,2023,88,2657500,2179500,3185000,891
+suburb:WAHROONGA,suburb,Wahroonga,Ku-ring-gai / Hornsby,700-999,2024,84,2425000,2099500,3127500,917
+suburb:WAHROONGA,suburb,Wahroonga,Ku-ring-gai / Hornsby,700-999,2025,98,2912500,2362500,3750000,917
+suburb:WAHROONGA,suburb,Wahroonga,Ku-ring-gai / Hornsby,700-999,2026,49,2470000,2099998,3260000,923
+suburb:WAHROONGA,suburb,Wahroonga,Ku-ring-gai / Hornsby,1000-3999,2001,154,791000,600000,1095000,1334
+suburb:WAHROONGA,suburb,Wahroonga,Ku-ring-gai / Hornsby,1000-3999,2002,132,880000,681500,1238750,1296
+suburb:WAHROONGA,suburb,Wahroonga,Ku-ring-gai / Hornsby,1000-3999,2003,121,915000,735000,1330000,1343
+suburb:WAHROONGA,suburb,Wahroonga,Ku-ring-gai / Hornsby,1000-3999,2004,112,1137500,813750,1735000,1306
+suburb:WAHROONGA,suburb,Wahroonga,Ku-ring-gai / Hornsby,1000-3999,2005,119,950000,750000,1330000,1252
+suburb:WAHROONGA,suburb,Wahroonga,Ku-ring-gai / Hornsby,1000-3999,2006,108,917500,760938,1363750,1318
+suburb:WAHROONGA,suburb,Wahroonga,Ku-ring-gai / Hornsby,1000-3999,2007,125,1000000,825000,1660000,1328
+suburb:WAHROONGA,suburb,Wahroonga,Ku-ring-gai / Hornsby,1000-3999,2008,103,1040000,818750,1514250,1296
+suburb:WAHROONGA,suburb,Wahroonga,Ku-ring-gai / Hornsby,1000-3999,2009,122,1247500,912375,1588750,1303
+suburb:WAHROONGA,suburb,Wahroonga,Ku-ring-gai / Hornsby,1000-3999,2010,102,1215000,925000,1842500,1316
+suburb:WAHROONGA,suburb,Wahroonga,Ku-ring-gai / Hornsby,1000-3999,2011,99,1250000,920000,1882500,1347
+suburb:WAHROONGA,suburb,Wahroonga,Ku-ring-gai / Hornsby,1000-3999,2012,94,1261500,910500,1743250,1394
+suburb:WAHROONGA,suburb,Wahroonga,Ku-ring-gai / Hornsby,1000-3999,2013,146,1405000,1096250,2000000,1324
+suburb:WAHROONGA,suburb,Wahroonga,Ku-ring-gai / Hornsby,1000-3999,2014,126,1703000,1185650,2275000,1437
+suburb:WAHROONGA,suburb,Wahroonga,Ku-ring-gai / Hornsby,1000-3999,2015,131,1915000,1455000,2540000,1358
+suburb:WAHROONGA,suburb,Wahroonga,Ku-ring-gai / Hornsby,1000-3999,2016,97,2200000,1736000,3000000,1322
+suburb:WAHROONGA,suburb,Wahroonga,Ku-ring-gai / Hornsby,1000-3999,2017,104,2475000,1808750,3212500,1380
+suburb:WAHROONGA,suburb,Wahroonga,Ku-ring-gai / Hornsby,1000-3999,2018,79,2300000,1700000,3405000,1385
+suburb:WAHROONGA,suburb,Wahroonga,Ku-ring-gai / Hornsby,1000-3999,2019,103,2250000,1760000,3175000,1499
+suburb:WAHROONGA,suburb,Wahroonga,Ku-ring-gai / Hornsby,1000-3999,2020,107,2625000,1845500,3295000,1492
+suburb:WAHROONGA,suburb,Wahroonga,Ku-ring-gai / Hornsby,1000-3999,2021,141,3180000,2400000,4550000,1351
+suburb:WAHROONGA,suburb,Wahroonga,Ku-ring-gai / Hornsby,1000-3999,2022,96,3415000,2467500,4500000,1442
+suburb:WAHROONGA,suburb,Wahroonga,Ku-ring-gai / Hornsby,1000-3999,2023,109,3420000,2415000,4925000,1309
+suburb:WAHROONGA,suburb,Wahroonga,Ku-ring-gai / Hornsby,1000-3999,2024,102,3837500,2900000,5250000,1372
+suburb:WAHROONGA,suburb,Wahroonga,Ku-ring-gai / Hornsby,1000-3999,2025,96,3557500,2627500,5712500,1316
+suburb:WAHROONGA,suburb,Wahroonga,Ku-ring-gai / Hornsby,1000-3999,2026,43,2880000,2205012,4230000,1303
+suburb:WAHROONGA,suburb,Wahroonga,Ku-ring-gai / Hornsby,4000+,2001,2,,,,
+suburb:WAHROONGA,suburb,Wahroonga,Ku-ring-gai / Hornsby,4000+,2002,1,,,,
+suburb:WAHROONGA,suburb,Wahroonga,Ku-ring-gai / Hornsby,4000+,2003,1,,,,
+suburb:WAHROONGA,suburb,Wahroonga,Ku-ring-gai / Hornsby,4000+,2004,5,2200000,1000000,3550000,5084
+suburb:WAHROONGA,suburb,Wahroonga,Ku-ring-gai / Hornsby,4000+,2005,5,2470000,1650000,4275000,4831
+suburb:WAHROONGA,suburb,Wahroonga,Ku-ring-gai / Hornsby,4000+,2006,3,,,,
+suburb:WAHROONGA,suburb,Wahroonga,Ku-ring-gai / Hornsby,4000+,2007,5,4500000,1800000,6280000,5084
+suburb:WAHROONGA,suburb,Wahroonga,Ku-ring-gai / Hornsby,4000+,2008,1,,,,
+suburb:WAHROONGA,suburb,Wahroonga,Ku-ring-gai / Hornsby,4000+,2010,6,1832500,1177500,3143750,4180
+suburb:WAHROONGA,suburb,Wahroonga,Ku-ring-gai / Hornsby,4000+,2011,3,,,,
+suburb:WAHROONGA,suburb,Wahroonga,Ku-ring-gai / Hornsby,4000+,2012,1,,,,
+suburb:WAHROONGA,suburb,Wahroonga,Ku-ring-gai / Hornsby,4000+,2013,3,,,,
+suburb:WAHROONGA,suburb,Wahroonga,Ku-ring-gai / Hornsby,4000+,2014,2,,,,
+suburb:WAHROONGA,suburb,Wahroonga,Ku-ring-gai / Hornsby,4000+,2015,3,,,,
+suburb:WAHROONGA,suburb,Wahroonga,Ku-ring-gai / Hornsby,4000+,2016,4,,,,
+suburb:WAHROONGA,suburb,Wahroonga,Ku-ring-gai / Hornsby,4000+,2017,3,,,,
+suburb:WAHROONGA,suburb,Wahroonga,Ku-ring-gai / Hornsby,4000+,2018,3,,,,
+suburb:WAHROONGA,suburb,Wahroonga,Ku-ring-gai / Hornsby,4000+,2020,3,,,,
+suburb:WAHROONGA,suburb,Wahroonga,Ku-ring-gai / Hornsby,4000+,2022,1,,,,
+suburb:WAHROONGA,suburb,Wahroonga,Ku-ring-gai / Hornsby,4000+,2023,3,,,,
+suburb:WAHROONGA,suburb,Wahroonga,Ku-ring-gai / Hornsby,4000+,2024,2,,,,
+suburb:WAHROONGA,suburb,Wahroonga,Ku-ring-gai / Hornsby,4000+,2025,2,,,,
+suburb:WAHROONGA,suburb,Wahroonga,Ku-ring-gai / Hornsby,4000+,2026,1,,,,
+
+area_id,quarter,index_nominal,index_real,lo95,hi95,pairs
+suburb:WAHROONGA,2001-Q1,100.0,100.0,100.0,100.0,28
+suburb:WAHROONGA,2001-Q2,108.1,107.3,100.9,116.0,52
+suburb:WAHROONGA,2001-Q3,114.6,113.4,107.3,122.0,58
+suburb:WAHROONGA,2001-Q4,112.6,110.4,105.1,120.2,62
+suburb:WAHROONGA,2002-Q1,126.3,122.8,118.0,135.5,47
+suburb:WAHROONGA,2002-Q2,129.4,124.9,120.4,138.3,72
+suburb:WAHROONGA,2002-Q3,135.5,130.1,125.7,144.3,43
+suburb:WAHROONGA,2002-Q4,131.2,125.1,123.1,139.1,53
+suburb:WAHROONGA,2003-Q1,136.1,128.3,126.0,147.2,40
+suburb:WAHROONGA,2003-Q2,144.4,136.1,133.5,155.3,39
+suburb:WAHROONGA,2003-Q3,149.2,140.4,140.0,158.2,56
+suburb:WAHROONGA,2003-Q4,155.7,145.3,143.0,168.7,33
+suburb:WAHROONGA,2004-Q1,152.2,140.6,142.4,161.8,43
+suburb:WAHROONGA,2004-Q2,146.3,134.7,135.7,156.6,36
+suburb:WAHROONGA,2004-Q3,146.2,134.0,135.6,157.8,39
+suburb:WAHROONGA,2004-Q4,153.0,139.1,137.6,171.3,28
+suburb:WAHROONGA,2005-Q1,148.1,133.9,137.6,157.8,35
+suburb:WAHROONGA,2005-Q2,147.7,132.8,137.1,158.1,45
+suburb:WAHROONGA,2005-Q3,147.3,131.2,134.9,158.2,49
+suburb:WAHROONGA,2005-Q4,150.5,133.6,140.6,163.1,55
+suburb:WAHROONGA,2006-Q1,149.5,131.6,139.7,159.5,54
+suburb:WAHROONGA,2006-Q2,156.6,135.7,146.7,167.9,42
+suburb:WAHROONGA,2006-Q3,151.7,130.2,140.0,164.1,48
+suburb:WAHROONGA,2006-Q4,158.4,136.2,148.2,169.8,52
+suburb:WAHROONGA,2007-Q1,149.7,128.9,140.4,159.7,43
+suburb:WAHROONGA,2007-Q2,162.0,137.9,151.5,171.9,64
+suburb:WAHROONGA,2007-Q3,166.7,141.2,153.1,178.2,56
+suburb:WAHROONGA,2007-Q4,163.8,137.6,153.2,175.1,60
+suburb:WAHROONGA,2008-Q1,167.5,138.8,157.1,178.6,39
+suburb:WAHROONGA,2008-Q2,170.2,138.9,158.6,181.4,38
+suburb:WAHROONGA,2008-Q3,167.4,135.2,155.4,181.6,37
+suburb:WAHROONGA,2008-Q4,161.0,130.3,149.0,173.7,34
+suburb:WAHROONGA,2009-Q1,155.9,126.1,143.4,168.5,35
+suburb:WAHROONGA,2009-Q2,164.2,132.3,153.7,175.1,55
+suburb:WAHROONGA,2009-Q3,175.7,140.1,163.9,189.7,61
+suburb:WAHROONGA,2009-Q4,174.7,138.4,164.8,186.5,67
+suburb:WAHROONGA,2010-Q1,187.0,146.9,173.0,201.9,40
+suburb:WAHROONGA,2010-Q2,185.5,145.2,173.1,197.5,57
+suburb:WAHROONGA,2010-Q3,184.4,143.2,173.3,198.7,53
+suburb:WAHROONGA,2010-Q4,180.3,139.6,168.7,193.8,57
+suburb:WAHROONGA,2011-Q1,176.6,134.5,165.8,187.7,40
+suburb:WAHROONGA,2011-Q2,183.7,138.6,171.6,196.4,40
+suburb:WAHROONGA,2011-Q3,181.5,136.0,167.3,196.0,37
+suburb:WAHROONGA,2011-Q4,185.2,138.8,172.2,199.5,47
+suburb:WAHROONGA,2012-Q1,185.3,138.8,171.5,197.8,41
+suburb:WAHROONGA,2012-Q2,180.9,134.7,168.2,194.0,36
+suburb:WAHROONGA,2012-Q3,189.3,138.6,176.7,200.8,41
+suburb:WAHROONGA,2012-Q4,186.3,136.3,173.3,199.8,51
+suburb:WAHROONGA,2013-Q1,186.7,136.1,172.7,200.6,45
+suburb:WAHROONGA,2013-Q2,191.2,138.7,179.0,203.0,74
+suburb:WAHROONGA,2013-Q3,205.0,147.0,189.8,218.1,58
+suburb:WAHROONGA,2013-Q4,211.9,151.1,196.8,226.3,69
+suburb:WAHROONGA,2014-Q1,221.1,156.6,203.4,238.4,45
+suburb:WAHROONGA,2014-Q2,221.2,156.1,207.2,236.3,64
+suburb:WAHROONGA,2014-Q3,233.3,163.7,216.4,250.4,58
+suburb:WAHROONGA,2014-Q4,237.1,166.1,218.8,253.8,49
+suburb:WAHROONGA,2015-Q1,264.2,184.1,244.2,284.4,41
+suburb:WAHROONGA,2015-Q2,275.8,190.5,257.7,295.6,74
+suburb:WAHROONGA,2015-Q3,292.0,201.1,272.3,313.5,64
+suburb:WAHROONGA,2015-Q4,278.2,191.2,256.0,300.3,47
+suburb:WAHROONGA,2016-Q1,286.4,197.2,263.8,308.9,49
+suburb:WAHROONGA,2016-Q2,290.0,198.6,270.4,314.0,38
+suburb:WAHROONGA,2016-Q3,318.4,215.8,295.9,342.7,50
+suburb:WAHROONGA,2016-Q4,311.6,210.1,284.3,336.0,46
+suburb:WAHROONGA,2017-Q1,342.8,230.3,317.0,365.8,55
+suburb:WAHROONGA,2017-Q2,355.8,238.4,326.5,382.6,42
+suburb:WAHROONGA,2017-Q3,342.6,227.8,315.8,369.1,36
+suburb:WAHROONGA,2017-Q4,326.1,215.4,300.0,347.4,52
+suburb:WAHROONGA,2018-Q1,339.3,223.5,318.0,362.3,28
+suburb:WAHROONGA,2018-Q2,308.5,202.4,285.5,331.5,22
+suburb:WAHROONGA,2018-Q3,328.9,214.6,303.3,355.6,28
+suburb:WAHROONGA,2018-Q4,312.8,203.0,286.3,331.9,38
+suburb:WAHROONGA,2019-Q1,305.9,198.8,284.7,328.7,35
+suburb:WAHROONGA,2019-Q2,312.1,201.5,283.0,338.8,26
+suburb:WAHROONGA,2019-Q3,326.8,209.9,303.4,349.5,52
+suburb:WAHROONGA,2019-Q4,329.1,210.2,304.2,356.6,46
+suburb:WAHROONGA,2020-Q1,348.9,222.3,323.4,374.4,32
+suburb:WAHROONGA,2020-Q2,357.4,233.2,329.6,381.7,23
+suburb:WAHROONGA,2020-Q3,338.8,217.1,315.5,363.9,44
+suburb:WAHROONGA,2020-Q4,363.4,230.3,339.2,392.7,40
+suburb:WAHROONGA,2021-Q1,407.0,256.9,374.5,435.4,49
+suburb:WAHROONGA,2021-Q2,444.4,278.6,414.6,475.6,49
+suburb:WAHROONGA,2021-Q3,468.8,291.8,437.1,498.3,51
+suburb:WAHROONGA,2021-Q4,484.5,298.1,454.3,517.1,51
+suburb:WAHROONGA,2022-Q1,473.6,286.5,437.5,509.5,30
+suburb:WAHROONGA,2022-Q2,446.1,265.5,412.0,480.5,30
+suburb:WAHROONGA,2022-Q3,468.7,272.6,434.1,507.4,34
+suburb:WAHROONGA,2022-Q4,441.2,252.1,405.8,480.4,26
+suburb:WAHROONGA,2023-Q1,456.2,257.1,419.7,495.8,29
+suburb:WAHROONGA,2023-Q2,502.8,280.8,471.1,543.0,42
+suburb:WAHROONGA,2023-Q3,490.8,270.3,452.8,527.8,38
+suburb:WAHROONGA,2023-Q4,479.7,263.1,438.1,524.4,33
+suburb:WAHROONGA,2024-Q1,492.3,267.5,452.8,528.0,36
+suburb:WAHROONGA,2024-Q2,523.3,281.4,491.7,557.0,41
+suburb:WAHROONGA,2024-Q3,516.1,276.2,472.7,555.7,35
+suburb:WAHROONGA,2024-Q4,503.5,269.6,463.3,544.0,31
+suburb:WAHROONGA,2025-Q1,512.1,272.0,477.9,546.9,41
+suburb:WAHROONGA,2025-Q2,551.3,290.9,508.2,603.2,34
+suburb:WAHROONGA,2025-Q3,563.4,293.0,518.5,605.7,35
+suburb:WAHROONGA,2025-Q4,522.4,270.4,483.1,561.8,36
+suburb:WAHROONGA,2026-Q1,500.9,255.6,460.0,541.7,26
+suburb:WAHROONGA,2026-Q2,472.7,239.7,434.3,510.1,18
+suburb:WAHROONGA,2026-Q3,462.0,231.5,422.6,501.2,21

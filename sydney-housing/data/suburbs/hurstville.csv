@@ -1,0 +1,256 @@
+area_id,level,area,council,lot_band,year,sales,median_price,p25,p75,median_land_m2
+suburb:HURSTVILLE,suburb,Hurstville,Georges River / Bayside,all,2001,290,434500,375000,544500,500
+suburb:HURSTVILLE,suburb,Hurstville,Georges River / Bayside,all,2002,303,557000,470000,688250,518
+suburb:HURSTVILLE,suburb,Hurstville,Georges River / Bayside,all,2003,290,650000,540000,839500,462
+suburb:HURSTVILLE,suburb,Hurstville,Georges River / Bayside,all,2004,204,626500,548500,790500,487
+suburb:HURSTVILLE,suburb,Hurstville,Georges River / Bayside,all,2005,173,600000,529000,738000,505
+suburb:HURSTVILLE,suburb,Hurstville,Georges River / Bayside,all,2006,207,590000,504000,723500,490
+suburb:HURSTVILLE,suburb,Hurstville,Georges River / Bayside,all,2007,184,612500,544750,706250,518
+suburb:HURSTVILLE,suburb,Hurstville,Georges River / Bayside,all,2008,161,645000,560000,845000,518
+suburb:HURSTVILLE,suburb,Hurstville,Georges River / Bayside,all,2009,218,730000,611250,913125,505
+suburb:HURSTVILLE,suburb,Hurstville,Georges River / Bayside,all,2010,177,811000,720000,991000,518
+suburb:HURSTVILLE,suburb,Hurstville,Georges River / Bayside,all,2011,166,832500,721916,960000,499
+suburb:HURSTVILLE,suburb,Hurstville,Georges River / Bayside,all,2012,137,875000,753700,1280000,509
+suburb:HURSTVILLE,suburb,Hurstville,Georges River / Bayside,all,2013,184,1014000,854750,1352500,511
+suburb:HURSTVILLE,suburb,Hurstville,Georges River / Bayside,all,2014,191,1280000,1053500,1624000,495
+suburb:HURSTVILLE,suburb,Hurstville,Georges River / Bayside,all,2015,146,1360000,1210000,1721000,505
+suburb:HURSTVILLE,suburb,Hurstville,Georges River / Bayside,all,2016,131,1460000,1200000,1800000,493
+suburb:HURSTVILLE,suburb,Hurstville,Georges River / Bayside,all,2017,119,1600000,1367500,1975000,506
+suburb:HURSTVILLE,suburb,Hurstville,Georges River / Bayside,all,2018,84,1424900,1167250,1813250,512
+suburb:HURSTVILLE,suburb,Hurstville,Georges River / Bayside,all,2019,110,1407500,1136000,1677250,487
+suburb:HURSTVILLE,suburb,Hurstville,Georges River / Bayside,all,2020,107,1500000,1217500,1742500,487
+suburb:HURSTVILLE,suburb,Hurstville,Georges River / Bayside,all,2021,150,1735000,1468625,2043500,509
+suburb:HURSTVILLE,suburb,Hurstville,Georges River / Bayside,all,2022,121,1985000,1584000,2425000,518
+suburb:HURSTVILLE,suburb,Hurstville,Georges River / Bayside,all,2023,117,1850000,1568000,2340000,518
+suburb:HURSTVILLE,suburb,Hurstville,Georges River / Bayside,all,2024,134,2002500,1742500,2442500,495
+suburb:HURSTVILLE,suburb,Hurstville,Georges River / Bayside,all,2025,142,2200000,1850000,2681250,493
+suburb:HURSTVILLE,suburb,Hurstville,Georges River / Bayside,all,2026,68,2144500,1753750,2673750,487
+suburb:HURSTVILLE,suburb,Hurstville,Georges River / Bayside,<250,2001,3,,,,
+suburb:HURSTVILLE,suburb,Hurstville,Georges River / Bayside,<250,2002,2,,,,
+suburb:HURSTVILLE,suburb,Hurstville,Georges River / Bayside,<250,2003,8,400000,328812,516000,245
+suburb:HURSTVILLE,suburb,Hurstville,Georges River / Bayside,<250,2004,3,,,,
+suburb:HURSTVILLE,suburb,Hurstville,Georges River / Bayside,<250,2005,3,,,,
+suburb:HURSTVILLE,suburb,Hurstville,Georges River / Bayside,<250,2006,2,,,,
+suburb:HURSTVILLE,suburb,Hurstville,Georges River / Bayside,<250,2007,2,,,,
+suburb:HURSTVILLE,suburb,Hurstville,Georges River / Bayside,<250,2008,2,,,,
+suburb:HURSTVILLE,suburb,Hurstville,Georges River / Bayside,<250,2009,2,,,,
+suburb:HURSTVILLE,suburb,Hurstville,Georges River / Bayside,<250,2010,1,,,,
+suburb:HURSTVILLE,suburb,Hurstville,Georges River / Bayside,<250,2011,4,,,,
+suburb:HURSTVILLE,suburb,Hurstville,Georges River / Bayside,<250,2012,1,,,,
+suburb:HURSTVILLE,suburb,Hurstville,Georges River / Bayside,<250,2013,3,,,,
+suburb:HURSTVILLE,suburb,Hurstville,Georges River / Bayside,<250,2014,2,,,,
+suburb:HURSTVILLE,suburb,Hurstville,Georges River / Bayside,<250,2015,2,,,,
+suburb:HURSTVILLE,suburb,Hurstville,Georges River / Bayside,<250,2016,2,,,,
+suburb:HURSTVILLE,suburb,Hurstville,Georges River / Bayside,<250,2017,2,,,,
+suburb:HURSTVILLE,suburb,Hurstville,Georges River / Bayside,<250,2018,1,,,,
+suburb:HURSTVILLE,suburb,Hurstville,Georges River / Bayside,<250,2019,1,,,,
+suburb:HURSTVILLE,suburb,Hurstville,Georges River / Bayside,<250,2021,2,,,,
+suburb:HURSTVILLE,suburb,Hurstville,Georges River / Bayside,<250,2023,1,,,,
+suburb:HURSTVILLE,suburb,Hurstville,Georges River / Bayside,<250,2024,3,,,,
+suburb:HURSTVILLE,suburb,Hurstville,Georges River / Bayside,<250,2025,2,,,,
+suburb:HURSTVILLE,suburb,Hurstville,Georges River / Bayside,<250,2026,1,,,,
+suburb:HURSTVILLE,suburb,Hurstville,Georges River / Bayside,250-449,2001,25,375000,317000,424000,304
+suburb:HURSTVILLE,suburb,Hurstville,Georges River / Bayside,250-449,2002,28,497500,455000,602250,394
+suburb:HURSTVILLE,suburb,Hurstville,Georges River / Bayside,250-449,2003,35,573000,497500,690000,405
+suburb:HURSTVILLE,suburb,Hurstville,Georges River / Bayside,250-449,2004,28,532500,498750,651000,373
+suburb:HURSTVILLE,suburb,Hurstville,Georges River / Bayside,250-449,2005,30,590000,499238,748250,402
+suburb:HURSTVILLE,suburb,Hurstville,Georges River / Bayside,250-449,2006,60,577500,482999,675500,402
+suburb:HURSTVILLE,suburb,Hurstville,Georges River / Bayside,250-449,2007,46,535000,481250,647725,398
+suburb:HURSTVILLE,suburb,Hurstville,Georges River / Bayside,250-449,2008,38,630000,511000,693500,402
+suburb:HURSTVILLE,suburb,Hurstville,Georges River / Bayside,250-449,2009,65,650000,558000,760000,402
+suburb:HURSTVILLE,suburb,Hurstville,Georges River / Bayside,250-449,2010,42,697500,628750,798750,402
+suburb:HURSTVILLE,suburb,Hurstville,Georges River / Bayside,250-449,2011,47,750000,657500,879000,399
+suburb:HURSTVILLE,suburb,Hurstville,Georges River / Bayside,250-449,2012,40,779250,683500,897500,405
+suburb:HURSTVILLE,suburb,Hurstville,Georges River / Bayside,250-449,2013,50,857500,764000,1079750,403
+suburb:HURSTVILLE,suburb,Hurstville,Georges River / Bayside,250-449,2014,54,1105000,1002500,1267500,392
+suburb:HURSTVILLE,suburb,Hurstville,Georges River / Bayside,250-449,2015,36,1270000,1079250,1330000,373
+suburb:HURSTVILLE,suburb,Hurstville,Georges River / Bayside,250-449,2016,40,1210000,1060000,1511250,398
+suburb:HURSTVILLE,suburb,Hurstville,Georges River / Bayside,250-449,2017,32,1497500,1207500,1717250,399
+suburb:HURSTVILLE,suburb,Hurstville,Georges River / Bayside,250-449,2018,20,1160000,967500,1270000,370
+suburb:HURSTVILLE,suburb,Hurstville,Georges River / Bayside,250-449,2019,38,1376000,1017000,1540625,388
+suburb:HURSTVILLE,suburb,Hurstville,Georges River / Bayside,250-449,2020,38,1423500,1090000,1595250,405
+suburb:HURSTVILLE,suburb,Hurstville,Georges River / Bayside,250-449,2021,46,1626500,1326250,1850000,398
+suburb:HURSTVILLE,suburb,Hurstville,Georges River / Bayside,250-449,2022,39,1650000,1396750,2165000,391
+suburb:HURSTVILLE,suburb,Hurstville,Georges River / Bayside,250-449,2023,31,1660000,1435000,2077500,373
+suburb:HURSTVILLE,suburb,Hurstville,Georges River / Bayside,250-449,2024,39,1820000,1542500,2240000,372
+suburb:HURSTVILLE,suburb,Hurstville,Georges River / Bayside,250-449,2025,46,1992500,1683750,2495000,390
+suburb:HURSTVILLE,suburb,Hurstville,Georges River / Bayside,250-449,2026,24,1821944,1553750,2119500,398
+suburb:HURSTVILLE,suburb,Hurstville,Georges River / Bayside,450-699,2001,52,423500,378250,525000,531
+suburb:HURSTVILLE,suburb,Hurstville,Georges River / Bayside,450-699,2002,52,530000,482625,623250,544
+suburb:HURSTVILLE,suburb,Hurstville,Georges River / Bayside,450-699,2003,36,649000,523750,780375,524
+suburb:HURSTVILLE,suburb,Hurstville,Georges River / Bayside,450-699,2004,37,618000,570000,789000,527
+suburb:HURSTVILLE,suburb,Hurstville,Georges River / Bayside,450-699,2005,79,600000,534500,843000,520
+suburb:HURSTVILLE,suburb,Hurstville,Georges River / Bayside,450-699,2006,112,585000,519000,787500,518
+suburb:HURSTVILLE,suburb,Hurstville,Georges River / Bayside,450-699,2007,111,620000,550275,752500,520
+suburb:HURSTVILLE,suburb,Hurstville,Georges River / Bayside,450-699,2008,101,640000,565000,850000,520
+suburb:HURSTVILLE,suburb,Hurstville,Georges River / Bayside,450-699,2009,129,755000,640000,995000,520
+suburb:HURSTVILLE,suburb,Hurstville,Georges River / Bayside,450-699,2010,114,837500,740000,997972,520
+suburb:HURSTVILLE,suburb,Hurstville,Georges River / Bayside,450-699,2011,93,830000,740000,1038000,520
+suburb:HURSTVILLE,suburb,Hurstville,Georges River / Bayside,450-699,2012,79,920000,768000,1367500,520
+suburb:HURSTVILLE,suburb,Hurstville,Georges River / Bayside,450-699,2013,119,1150000,884000,1485000,520
+suburb:HURSTVILLE,suburb,Hurstville,Georges River / Bayside,450-699,2014,112,1298000,1072250,1695500,520
+suburb:HURSTVILLE,suburb,Hurstville,Georges River / Bayside,450-699,2015,99,1390000,1240000,1765000,520
+suburb:HURSTVILLE,suburb,Hurstville,Georges River / Bayside,450-699,2016,77,1520000,1288000,1808000,518
+suburb:HURSTVILLE,suburb,Hurstville,Georges River / Bayside,450-699,2017,71,1620000,1400000,2020000,518
+suburb:HURSTVILLE,suburb,Hurstville,Georges River / Bayside,450-699,2018,52,1544000,1224750,1912500,524
+suburb:HURSTVILLE,suburb,Hurstville,Georges River / Bayside,450-699,2019,59,1410000,1144000,1740000,520
+suburb:HURSTVILLE,suburb,Hurstville,Georges River / Bayside,450-699,2020,61,1550000,1250000,1851000,505
+suburb:HURSTVILLE,suburb,Hurstville,Georges River / Bayside,450-699,2021,82,1709000,1515000,1886250,525
+suburb:HURSTVILLE,suburb,Hurstville,Georges River / Bayside,450-699,2022,68,2042000,1697000,2502500,520
+suburb:HURSTVILLE,suburb,Hurstville,Georges River / Bayside,450-699,2023,74,1858000,1600500,2371250,531
+suburb:HURSTVILLE,suburb,Hurstville,Georges River / Bayside,450-699,2024,77,2005000,1788800,2700000,518
+suburb:HURSTVILLE,suburb,Hurstville,Georges River / Bayside,450-699,2025,81,2300000,1925000,2780000,520
+suburb:HURSTVILLE,suburb,Hurstville,Georges River / Bayside,450-699,2026,36,2242500,1853250,2790750,510
+suburb:HURSTVILLE,suburb,Hurstville,Georges River / Bayside,700-999,2001,10,430000,390750,580000,816
+suburb:HURSTVILLE,suburb,Hurstville,Georges River / Bayside,700-999,2002,13,640000,590000,790000,759
+suburb:HURSTVILLE,suburb,Hurstville,Georges River / Bayside,700-999,2003,7,664000,605000,775000,784
+suburb:HURSTVILLE,suburb,Hurstville,Georges River / Bayside,700-999,2004,10,797500,690000,922625,775
+suburb:HURSTVILLE,suburb,Hurstville,Georges River / Bayside,700-999,2005,11,710000,625000,747500,746
+suburb:HURSTVILLE,suburb,Hurstville,Georges River / Bayside,700-999,2006,7,680000,621500,822500,771
+suburb:HURSTVILLE,suburb,Hurstville,Georges River / Bayside,700-999,2007,19,710000,662500,760500,766
+suburb:HURSTVILLE,suburb,Hurstville,Georges River / Bayside,700-999,2008,14,762500,653250,917500,743
+suburb:HURSTVILLE,suburb,Hurstville,Georges River / Bayside,700-999,2009,20,878500,725000,1051000,744
+suburb:HURSTVILLE,suburb,Hurstville,Georges River / Bayside,700-999,2010,15,985100,780250,1015500,785
+suburb:HURSTVILLE,suburb,Hurstville,Georges River / Bayside,700-999,2011,20,880000,812250,1002500,754
+suburb:HURSTVILLE,suburb,Hurstville,Georges River / Bayside,700-999,2012,13,1169000,1050000,1277500,834
+suburb:HURSTVILLE,suburb,Hurstville,Georges River / Bayside,700-999,2013,11,1130000,982500,1315000,743
+suburb:HURSTVILLE,suburb,Hurstville,Georges River / Bayside,700-999,2014,21,1610000,1430000,1980000,797
+suburb:HURSTVILLE,suburb,Hurstville,Georges River / Bayside,700-999,2015,8,1774500,1597500,1887500,838
+suburb:HURSTVILLE,suburb,Hurstville,Georges River / Bayside,700-999,2016,11,1600500,1481500,1865000,771
+suburb:HURSTVILLE,suburb,Hurstville,Georges River / Bayside,700-999,2017,14,1875000,1704250,2141250,757
+suburb:HURSTVILLE,suburb,Hurstville,Georges River / Bayside,700-999,2018,10,1935000,1662500,2074500,782
+suburb:HURSTVILLE,suburb,Hurstville,Georges River / Bayside,700-999,2019,12,1604000,1332500,1806750,780
+suburb:HURSTVILLE,suburb,Hurstville,Georges River / Bayside,700-999,2020,6,1730000,1655000,1797500,758
+suburb:HURSTVILLE,suburb,Hurstville,Georges River / Bayside,700-999,2021,18,2375000,1825000,2650000,743
+suburb:HURSTVILLE,suburb,Hurstville,Georges River / Bayside,700-999,2022,13,2270000,2157000,2500000,780
+suburb:HURSTVILLE,suburb,Hurstville,Georges River / Bayside,700-999,2023,10,2060000,1933250,2151500,743
+suburb:HURSTVILLE,suburb,Hurstville,Georges River / Bayside,700-999,2024,14,2341000,2119100,2600850,757
+suburb:HURSTVILLE,suburb,Hurstville,Georges River / Bayside,700-999,2025,12,2757500,2087500,3011250,771
+suburb:HURSTVILLE,suburb,Hurstville,Georges River / Bayside,700-999,2026,6,2390000,2232500,2562500,762
+suburb:HURSTVILLE,suburb,Hurstville,Georges River / Bayside,1000-3999,2001,3,,,,
+suburb:HURSTVILLE,suburb,Hurstville,Georges River / Bayside,1000-3999,2002,3,,,,
+suburb:HURSTVILLE,suburb,Hurstville,Georges River / Bayside,1000-3999,2003,6,1085000,779500,1331250,1698
+suburb:HURSTVILLE,suburb,Hurstville,Georges River / Bayside,1000-3999,2004,1,,,,
+suburb:HURSTVILLE,suburb,Hurstville,Georges River / Bayside,1000-3999,2005,2,,,,
+suburb:HURSTVILLE,suburb,Hurstville,Georges River / Bayside,1000-3999,2006,2,,,,
+suburb:HURSTVILLE,suburb,Hurstville,Georges River / Bayside,1000-3999,2008,2,,,,
+suburb:HURSTVILLE,suburb,Hurstville,Georges River / Bayside,1000-3999,2009,1,,,,
+suburb:HURSTVILLE,suburb,Hurstville,Georges River / Bayside,1000-3999,2010,4,,,,
+suburb:HURSTVILLE,suburb,Hurstville,Georges River / Bayside,1000-3999,2011,2,,,,
+suburb:HURSTVILLE,suburb,Hurstville,Georges River / Bayside,1000-3999,2012,4,,,,
+suburb:HURSTVILLE,suburb,Hurstville,Georges River / Bayside,1000-3999,2013,1,,,,
+suburb:HURSTVILLE,suburb,Hurstville,Georges River / Bayside,1000-3999,2014,2,,,,
+suburb:HURSTVILLE,suburb,Hurstville,Georges River / Bayside,1000-3999,2015,1,,,,
+suburb:HURSTVILLE,suburb,Hurstville,Georges River / Bayside,1000-3999,2016,1,,,,
+suburb:HURSTVILLE,suburb,Hurstville,Georges River / Bayside,1000-3999,2020,2,,,,
+suburb:HURSTVILLE,suburb,Hurstville,Georges River / Bayside,1000-3999,2021,2,,,,
+suburb:HURSTVILLE,suburb,Hurstville,Georges River / Bayside,1000-3999,2022,1,,,,
+suburb:HURSTVILLE,suburb,Hurstville,Georges River / Bayside,1000-3999,2023,1,,,,
+suburb:HURSTVILLE,suburb,Hurstville,Georges River / Bayside,1000-3999,2024,1,,,,
+suburb:HURSTVILLE,suburb,Hurstville,Georges River / Bayside,1000-3999,2025,1,,,,
+suburb:HURSTVILLE,suburb,Hurstville,Georges River / Bayside,1000-3999,2026,1,,,,
+
+area_id,quarter,index_nominal,index_real,lo95,hi95,pairs
+suburb:HURSTVILLE,2001-Q1,100.0,100.0,100.0,100.0,18
+suburb:HURSTVILLE,2001-Q2,106.8,106.0,99.1,113.4,32
+suburb:HURSTVILLE,2001-Q3,113.4,112.2,106.9,121.8,36
+suburb:HURSTVILLE,2001-Q4,119.4,117.1,109.9,128.2,24
+suburb:HURSTVILLE,2002-Q1,129.6,125.9,119.2,139.6,32
+suburb:HURSTVILLE,2002-Q2,130.1,125.6,121.0,140.5,36
+suburb:HURSTVILLE,2002-Q3,143.3,137.5,132.8,154.0,31
+suburb:HURSTVILLE,2002-Q4,151.2,144.2,140.5,160.6,32
+suburb:HURSTVILLE,2003-Q1,144.1,135.8,131.5,157.2,18
+suburb:HURSTVILLE,2003-Q2,157.6,148.5,148.7,167.4,57
+suburb:HURSTVILLE,2003-Q3,165.3,155.5,154.4,179.8,29
+suburb:HURSTVILLE,2003-Q4,166.6,155.5,153.0,181.9,30
+suburb:HURSTVILLE,2004-Q1,167.6,154.9,154.5,179.8,21
+suburb:HURSTVILLE,2004-Q2,157.5,145.1,146.8,168.5,31
+suburb:HURSTVILLE,2004-Q3,161.8,148.3,150.3,173.2,24
+suburb:HURSTVILLE,2004-Q4,159.5,145.0,145.6,170.2,19
+suburb:HURSTVILLE,2005-Q1,147.5,133.4,135.4,158.4,17
+suburb:HURSTVILLE,2005-Q2,157.1,141.3,146.7,169.7,26
+suburb:HURSTVILLE,2005-Q3,153.1,136.3,142.1,162.6,24
+suburb:HURSTVILLE,2005-Q4,154.9,137.5,142.0,165.9,21
+suburb:HURSTVILLE,2006-Q1,148.8,131.0,136.6,161.5,22
+suburb:HURSTVILLE,2006-Q2,154.2,133.6,144.2,164.8,37
+suburb:HURSTVILLE,2006-Q3,156.0,133.8,146.5,167.1,31
+suburb:HURSTVILLE,2006-Q4,162.5,139.7,149.6,174.2,23
+suburb:HURSTVILLE,2007-Q1,160.5,138.2,147.3,174.3,12
+suburb:HURSTVILLE,2007-Q2,157.1,133.8,146.3,167.2,23
+suburb:HURSTVILLE,2007-Q3,157.8,133.7,147.0,169.3,32
+suburb:HURSTVILLE,2007-Q4,154.7,129.9,140.0,166.0,17
+suburb:HURSTVILLE,2008-Q1,172.4,142.9,160.1,185.5,23
+suburb:HURSTVILLE,2008-Q2,172.6,140.9,158.4,186.9,22
+suburb:HURSTVILLE,2008-Q3,168.2,135.9,154.7,184.0,19
+suburb:HURSTVILLE,2008-Q4,162.4,131.5,152.4,173.1,20
+suburb:HURSTVILLE,2009-Q1,170.2,137.7,155.3,188.4,32
+suburb:HURSTVILLE,2009-Q2,177.8,143.3,165.9,189.3,32
+suburb:HURSTVILLE,2009-Q3,184.3,146.9,172.1,196.4,29
+suburb:HURSTVILLE,2009-Q4,188.4,149.3,176.6,199.8,40
+suburb:HURSTVILLE,2010-Q1,204.5,160.7,191.8,219.1,25
+suburb:HURSTVILLE,2010-Q2,202.5,158.6,188.7,218.5,21
+suburb:HURSTVILLE,2010-Q3,205.9,159.9,191.6,218.6,21
+suburb:HURSTVILLE,2010-Q4,207.0,160.2,193.7,221.2,23
+suburb:HURSTVILLE,2011-Q1,207.8,158.3,193.4,223.5,17
+suburb:HURSTVILLE,2011-Q2,222.2,167.6,206.3,237.1,18
+suburb:HURSTVILLE,2011-Q3,207.5,155.5,191.4,220.2,32
+suburb:HURSTVILLE,2011-Q4,219.3,164.4,204.1,235.9,25
+suburb:HURSTVILLE,2012-Q1,216.6,162.2,193.8,244.7,13
+suburb:HURSTVILLE,2012-Q2,225.1,167.6,207.3,242.5,15
+suburb:HURSTVILLE,2012-Q3,219.8,160.9,204.7,234.5,20
+suburb:HURSTVILLE,2012-Q4,217.8,159.3,202.9,234.0,24
+suburb:HURSTVILLE,2013-Q1,226.5,165.0,209.4,244.7,20
+suburb:HURSTVILLE,2013-Q2,230.5,167.2,217.8,246.0,31
+suburb:HURSTVILLE,2013-Q3,242.5,173.9,226.4,261.0,23
+suburb:HURSTVILLE,2013-Q4,246.9,176.0,228.4,271.0,31
+suburb:HURSTVILLE,2014-Q1,287.6,203.7,266.7,306.8,28
+suburb:HURSTVILLE,2014-Q2,282.5,199.3,256.8,303.0,33
+suburb:HURSTVILLE,2014-Q3,287.0,201.4,268.4,307.3,24
+suburb:HURSTVILLE,2014-Q4,324.2,227.1,300.5,353.0,34
+suburb:HURSTVILLE,2015-Q1,313.3,218.4,289.9,334.9,27
+suburb:HURSTVILLE,2015-Q2,330.1,228.0,306.4,351.5,29
+suburb:HURSTVILLE,2015-Q3,311.2,214.3,275.6,349.9,23
+suburb:HURSTVILLE,2015-Q4,309.2,212.4,282.3,338.3,17
+suburb:HURSTVILLE,2016-Q1,350.9,241.6,319.6,384.6,21
+suburb:HURSTVILLE,2016-Q2,337.9,231.4,294.9,370.8,16
+suburb:HURSTVILLE,2016-Q3,343.3,232.7,319.8,367.0,20
+suburb:HURSTVILLE,2016-Q4,327.1,220.6,303.3,350.4,27
+suburb:HURSTVILLE,2017-Q1,368.8,247.8,326.4,415.8,15
+suburb:HURSTVILLE,2017-Q2,379.4,254.2,336.7,415.3,14
+suburb:HURSTVILLE,2017-Q3,383.8,255.2,349.5,414.4,23
+suburb:HURSTVILLE,2017-Q4,352.6,232.8,315.9,396.1,15
+suburb:HURSTVILLE,2018-Q1,326.0,214.7,298.2,356.7,11
+suburb:HURSTVILLE,2018-Q2,354.7,232.7,305.7,412.3,8
+suburb:HURSTVILLE,2018-Q3,318.8,208.0,289.0,345.7,13
+suburb:HURSTVILLE,2018-Q4,280.9,182.3,242.3,318.5,9
+suburb:HURSTVILLE,2019-Q1,288.5,187.4,263.6,312.6,12
+suburb:HURSTVILLE,2019-Q2,323.9,209.1,283.0,369.4,7
+suburb:HURSTVILLE,2019-Q3,315.4,202.6,284.5,347.3,14
+suburb:HURSTVILLE,2019-Q4,345.4,220.6,313.9,381.6,19
+suburb:HURSTVILLE,2020-Q1,341.8,217.8,316.5,372.5,8
+suburb:HURSTVILLE,2020-Q2,316.5,206.5,284.7,348.5,7
+suburb:HURSTVILLE,2020-Q3,319.0,204.4,297.7,343.3,17
+suburb:HURSTVILLE,2020-Q4,373.0,236.5,340.9,404.2,14
+suburb:HURSTVILLE,2021-Q1,373.2,235.5,345.8,402.4,18
+suburb:HURSTVILLE,2021-Q2,414.7,259.9,383.4,451.2,26
+suburb:HURSTVILLE,2021-Q3,446.2,277.7,398.1,507.1,12
+suburb:HURSTVILLE,2021-Q4,469.6,288.9,427.8,504.6,20
+suburb:HURSTVILLE,2022-Q1,397.0,240.2,365.9,437.4,16
+suburb:HURSTVILLE,2022-Q2,416.7,248.0,380.4,450.9,20
+suburb:HURSTVILLE,2022-Q3,420.1,244.3,380.3,452.6,19
+suburb:HURSTVILLE,2022-Q4,380.9,217.7,346.0,424.3,11
+suburb:HURSTVILLE,2023-Q1,389.5,219.5,350.8,427.3,13
+suburb:HURSTVILLE,2023-Q2,444.7,248.4,397.1,490.5,19
+suburb:HURSTVILLE,2023-Q3,464.1,255.6,422.8,508.0,14
+suburb:HURSTVILLE,2023-Q4,452.3,248.1,408.9,489.6,15
+suburb:HURSTVILLE,2024-Q1,457.4,248.6,409.6,499.8,14
+suburb:HURSTVILLE,2024-Q2,464.9,250.0,432.7,493.6,25
+suburb:HURSTVILLE,2024-Q3,455.5,243.7,420.5,492.2,13
+suburb:HURSTVILLE,2024-Q4,444.9,238.3,404.7,484.1,17
+suburb:HURSTVILLE,2025-Q1,514.5,273.3,451.7,583.5,11
+suburb:HURSTVILLE,2025-Q2,530.6,280.0,486.3,581.8,19
+suburb:HURSTVILLE,2025-Q3,520.4,270.6,466.5,581.1,17
+suburb:HURSTVILLE,2025-Q4,519.0,268.6,478.0,568.2,17
+suburb:HURSTVILLE,2026-Q1,442.2,225.7,394.5,476.6,9
+suburb:HURSTVILLE,2026-Q2,464.3,235.4,422.1,506.2,18
+suburb:HURSTVILLE,2026-Q3,480.4,240.7,422.5,554.9,7

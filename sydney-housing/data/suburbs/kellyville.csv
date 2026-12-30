@@ -1,0 +1,284 @@
+area_id,level,area,council,lot_band,year,sales,median_price,p25,p75,median_land_m2
+suburb:KELLYVILLE,suburb,Kellyville,The Hills / Blacktown,all,2001,763,374900,315000,427000,541
+suburb:KELLYVILLE,suburb,Kellyville,The Hills / Blacktown,all,2002,941,450000,410000,520000,576
+suburb:KELLYVILLE,suburb,Kellyville,The Hills / Blacktown,all,2003,636,555000,485000,640000,586
+suburb:KELLYVILLE,suburb,Kellyville,The Hills / Blacktown,all,2004,357,550000,492000,645000,595
+suburb:KELLYVILLE,suburb,Kellyville,The Hills / Blacktown,all,2005,388,530000,465000,640000,595
+suburb:KELLYVILLE,suburb,Kellyville,The Hills / Blacktown,all,2006,365,543000,478500,642800,604
+suburb:KELLYVILLE,suburb,Kellyville,The Hills / Blacktown,all,2007,382,574000,499250,660000,600
+suburb:KELLYVILLE,suburb,Kellyville,The Hills / Blacktown,all,2008,289,560000,495000,650000,598
+suburb:KELLYVILLE,suburb,Kellyville,The Hills / Blacktown,all,2009,373,609950,525000,710000,595
+suburb:KELLYVILLE,suburb,Kellyville,The Hills / Blacktown,all,2010,363,673550,595000,776500,602
+suburb:KELLYVILLE,suburb,Kellyville,The Hills / Blacktown,all,2011,494,632500,580000,727500,531
+suburb:KELLYVILLE,suburb,Kellyville,The Hills / Blacktown,all,2012,592,630000,575000,762875,500
+suburb:KELLYVILLE,suburb,Kellyville,The Hills / Blacktown,all,2013,712,745000,640000,850000,554
+suburb:KELLYVILLE,suburb,Kellyville,The Hills / Blacktown,all,2014,805,860000,750000,988000,508
+suburb:KELLYVILLE,suburb,Kellyville,The Hills / Blacktown,all,2015,635,1000000,870000,1250000,540
+suburb:KELLYVILLE,suburb,Kellyville,The Hills / Blacktown,all,2016,579,1099000,948875,1282500,562
+suburb:KELLYVILLE,suburb,Kellyville,The Hills / Blacktown,all,2017,517,1225000,1055000,1409000,560
+suburb:KELLYVILLE,suburb,Kellyville,The Hills / Blacktown,all,2018,380,1143000,965000,1330000,549
+suburb:KELLYVILLE,suburb,Kellyville,The Hills / Blacktown,all,2019,412,1140000,975000,1322000,525
+suburb:KELLYVILLE,suburb,Kellyville,The Hills / Blacktown,all,2020,491,1280000,1100000,1500000,600
+suburb:KELLYVILLE,suburb,Kellyville,The Hills / Blacktown,all,2021,478,1600000,1315750,1900000,599
+suburb:KELLYVILLE,suburb,Kellyville,The Hills / Blacktown,all,2022,343,1670500,1414400,1982500,600
+suburb:KELLYVILLE,suburb,Kellyville,The Hills / Blacktown,all,2023,392,1830500,1546250,2121250,588
+suburb:KELLYVILLE,suburb,Kellyville,The Hills / Blacktown,all,2024,376,1910000,1638750,2282500,582
+suburb:KELLYVILLE,suburb,Kellyville,The Hills / Blacktown,all,2025,358,1913000,1700000,2305500,591
+suburb:KELLYVILLE,suburb,Kellyville,The Hills / Blacktown,all,2026,229,1865000,1600000,2300000,600
+suburb:KELLYVILLE,suburb,Kellyville,The Hills / Blacktown,<250,2002,1,,,,
+suburb:KELLYVILLE,suburb,Kellyville,The Hills / Blacktown,<250,2004,3,,,,
+suburb:KELLYVILLE,suburb,Kellyville,The Hills / Blacktown,<250,2005,8,457500,447500,466250,226
+suburb:KELLYVILLE,suburb,Kellyville,The Hills / Blacktown,<250,2006,1,,,,
+suburb:KELLYVILLE,suburb,Kellyville,The Hills / Blacktown,<250,2007,2,,,,
+suburb:KELLYVILLE,suburb,Kellyville,The Hills / Blacktown,<250,2008,28,440000,435000,446250,230
+suburb:KELLYVILLE,suburb,Kellyville,The Hills / Blacktown,<250,2009,4,,,,
+suburb:KELLYVILLE,suburb,Kellyville,The Hills / Blacktown,<250,2010,6,715000,700000,741250,217
+suburb:KELLYVILLE,suburb,Kellyville,The Hills / Blacktown,<250,2011,82,585000,560000,599950,219
+suburb:KELLYVILLE,suburb,Kellyville,The Hills / Blacktown,<250,2012,128,585000,555000,599000,207
+suburb:KELLYVILLE,suburb,Kellyville,The Hills / Blacktown,<250,2013,47,675000,650000,692500,240
+suburb:KELLYVILLE,suburb,Kellyville,The Hills / Blacktown,<250,2014,61,720000,680000,739000,240
+suburb:KELLYVILLE,suburb,Kellyville,The Hills / Blacktown,<250,2015,17,815000,760000,869000,230
+suburb:KELLYVILLE,suburb,Kellyville,The Hills / Blacktown,<250,2016,17,825000,799000,875000,227
+suburb:KELLYVILLE,suburb,Kellyville,The Hills / Blacktown,<250,2017,14,890000,826500,932750,226
+suburb:KELLYVILLE,suburb,Kellyville,The Hills / Blacktown,<250,2018,21,850000,785000,922000,213
+suburb:KELLYVILLE,suburb,Kellyville,The Hills / Blacktown,<250,2019,30,794500,723250,902500,236
+suburb:KELLYVILLE,suburb,Kellyville,The Hills / Blacktown,<250,2020,20,823500,782500,912750,208
+suburb:KELLYVILLE,suburb,Kellyville,The Hills / Blacktown,<250,2021,31,1097000,1000000,1167500,231
+suburb:KELLYVILLE,suburb,Kellyville,The Hills / Blacktown,<250,2022,24,1100000,1027000,1200000,222
+suburb:KELLYVILLE,suburb,Kellyville,The Hills / Blacktown,<250,2023,26,1336500,1245000,1366000,236
+suburb:KELLYVILLE,suburb,Kellyville,The Hills / Blacktown,<250,2024,32,1334250,1245750,1390000,226
+suburb:KELLYVILLE,suburb,Kellyville,The Hills / Blacktown,<250,2025,19,1362500,1242500,1475000,220
+suburb:KELLYVILLE,suburb,Kellyville,The Hills / Blacktown,<250,2026,21,1305000,1210000,1345000,201
+suburb:KELLYVILLE,suburb,Kellyville,The Hills / Blacktown,250-449,2001,81,361000,334400,380000,410
+suburb:KELLYVILLE,suburb,Kellyville,The Hills / Blacktown,250-449,2002,79,421000,402250,454725,421
+suburb:KELLYVILLE,suburb,Kellyville,The Hills / Blacktown,250-449,2003,35,484000,440000,524500,406
+suburb:KELLYVILLE,suburb,Kellyville,The Hills / Blacktown,250-449,2004,39,528000,497500,547400,417
+suburb:KELLYVILLE,suburb,Kellyville,The Hills / Blacktown,250-449,2005,67,473500,450225,537000,350
+suburb:KELLYVILLE,suburb,Kellyville,The Hills / Blacktown,250-449,2006,34,495000,451250,530000,417
+suburb:KELLYVILLE,suburb,Kellyville,The Hills / Blacktown,250-449,2007,31,480000,457500,512750,402
+suburb:KELLYVILLE,suburb,Kellyville,The Hills / Blacktown,250-449,2008,28,500000,453750,547250,411
+suburb:KELLYVILLE,suburb,Kellyville,The Hills / Blacktown,250-449,2009,40,512500,475000,546520,319
+suburb:KELLYVILLE,suburb,Kellyville,The Hills / Blacktown,250-449,2010,35,600000,555000,630250,378
+suburb:KELLYVILLE,suburb,Kellyville,The Hills / Blacktown,250-449,2011,88,599950,580000,650000,363
+suburb:KELLYVILLE,suburb,Kellyville,The Hills / Blacktown,250-449,2012,92,600000,560000,665000,325
+suburb:KELLYVILLE,suburb,Kellyville,The Hills / Blacktown,250-449,2013,156,695000,620000,779412,337
+suburb:KELLYVILLE,suburb,Kellyville,The Hills / Blacktown,250-449,2014,206,780000,716250,855000,378
+suburb:KELLYVILLE,suburb,Kellyville,The Hills / Blacktown,250-449,2015,174,880000,811250,950000,369
+suburb:KELLYVILLE,suburb,Kellyville,The Hills / Blacktown,250-449,2016,115,947750,788000,1009110,378
+suburb:KELLYVILLE,suburb,Kellyville,The Hills / Blacktown,250-449,2017,102,1077500,946250,1199000,387
+suburb:KELLYVILLE,suburb,Kellyville,The Hills / Blacktown,250-449,2018,78,1024500,939750,1152385,380
+suburb:KELLYVILLE,suburb,Kellyville,The Hills / Blacktown,250-449,2019,95,1060500,992500,1200000,326
+suburb:KELLYVILLE,suburb,Kellyville,The Hills / Blacktown,250-449,2020,83,1100000,1000000,1257500,314
+suburb:KELLYVILLE,suburb,Kellyville,The Hills / Blacktown,250-449,2021,91,1300000,1149402,1460250,334
+suburb:KELLYVILLE,suburb,Kellyville,The Hills / Blacktown,250-449,2022,55,1430000,1276500,1605000,304
+suburb:KELLYVILLE,suburb,Kellyville,The Hills / Blacktown,250-449,2023,66,1518500,1350000,1680000,335
+suburb:KELLYVILLE,suburb,Kellyville,The Hills / Blacktown,250-449,2024,58,1532500,1358000,1838750,323
+suburb:KELLYVILLE,suburb,Kellyville,The Hills / Blacktown,250-449,2025,69,1666600,1358381,1785000,314
+suburb:KELLYVILLE,suburb,Kellyville,The Hills / Blacktown,250-449,2026,34,1600000,1466125,1765000,320
+suburb:KELLYVILLE,suburb,Kellyville,The Hills / Blacktown,450-699,2001,487,375900,320000,420000,519
+suburb:KELLYVILLE,suburb,Kellyville,The Hills / Blacktown,450-699,2002,596,452250,419625,510000,541
+suburb:KELLYVILLE,suburb,Kellyville,The Hills / Blacktown,450-699,2003,434,550000,496250,624375,550
+suburb:KELLYVILLE,suburb,Kellyville,The Hills / Blacktown,450-699,2004,226,560000,500000,643750,558
+suburb:KELLYVILLE,suburb,Kellyville,The Hills / Blacktown,450-699,2005,210,548500,495000,643250,567
+suburb:KELLYVILLE,suburb,Kellyville,The Hills / Blacktown,450-699,2006,223,550000,485500,625000,578
+suburb:KELLYVILLE,suburb,Kellyville,The Hills / Blacktown,450-699,2007,234,572750,502125,638975,533
+suburb:KELLYVILLE,suburb,Kellyville,The Hills / Blacktown,450-699,2008,160,573750,515750,633125,577
+suburb:KELLYVILLE,suburb,Kellyville,The Hills / Blacktown,450-699,2009,246,610000,545500,680000,565
+suburb:KELLYVILLE,suburb,Kellyville,The Hills / Blacktown,450-699,2010,214,662500,596000,735150,573
+suburb:KELLYVILLE,suburb,Kellyville,The Hills / Blacktown,450-699,2011,216,675000,592750,732500,580
+suburb:KELLYVILLE,suburb,Kellyville,The Hills / Blacktown,450-699,2012,219,690000,630000,799500,569
+suburb:KELLYVILLE,suburb,Kellyville,The Hills / Blacktown,450-699,2013,307,775000,680000,860000,559
+suburb:KELLYVILLE,suburb,Kellyville,The Hills / Blacktown,450-699,2014,354,905000,822375,1000000,540
+suburb:KELLYVILLE,suburb,Kellyville,The Hills / Blacktown,450-699,2015,265,1055000,930000,1223000,550
+suburb:KELLYVILLE,suburb,Kellyville,The Hills / Blacktown,450-699,2016,279,1105000,981250,1240000,549
+suburb:KELLYVILLE,suburb,Kellyville,The Hills / Blacktown,450-699,2017,255,1240000,1097500,1350000,540
+suburb:KELLYVILLE,suburb,Kellyville,The Hills / Blacktown,450-699,2018,180,1175750,1016500,1300000,548
+suburb:KELLYVILLE,suburb,Kellyville,The Hills / Blacktown,450-699,2019,181,1170000,1012000,1330000,551
+suburb:KELLYVILLE,suburb,Kellyville,The Hills / Blacktown,450-699,2020,238,1305000,1156250,1463750,564
+suburb:KELLYVILLE,suburb,Kellyville,The Hills / Blacktown,450-699,2021,205,1651000,1500000,1850000,565
+suburb:KELLYVILLE,suburb,Kellyville,The Hills / Blacktown,450-699,2022,164,1725000,1500000,1933500,591
+suburb:KELLYVILLE,suburb,Kellyville,The Hills / Blacktown,450-699,2023,182,1852000,1650000,2019375,570
+suburb:KELLYVILLE,suburb,Kellyville,The Hills / Blacktown,450-699,2024,186,1992500,1799250,2260750,568
+suburb:KELLYVILLE,suburb,Kellyville,The Hills / Blacktown,450-699,2025,175,1975000,1770000,2236500,577
+suburb:KELLYVILLE,suburb,Kellyville,The Hills / Blacktown,450-699,2026,106,1901000,1776250,2157250,575
+suburb:KELLYVILLE,suburb,Kellyville,The Hills / Blacktown,700-999,2001,105,380000,318500,488500,728
+suburb:KELLYVILLE,suburb,Kellyville,The Hills / Blacktown,700-999,2002,147,490000,379000,582500,742
+suburb:KELLYVILLE,suburb,Kellyville,The Hills / Blacktown,700-999,2003,115,610000,480000,683250,738
+suburb:KELLYVILLE,suburb,Kellyville,The Hills / Blacktown,700-999,2004,66,558750,486250,726250,751
+suburb:KELLYVILLE,suburb,Kellyville,The Hills / Blacktown,700-999,2005,90,520000,459250,677875,750
+suburb:KELLYVILLE,suburb,Kellyville,The Hills / Blacktown,700-999,2006,92,567500,471125,710500,743
+suburb:KELLYVILLE,suburb,Kellyville,The Hills / Blacktown,700-999,2007,87,610000,498500,722500,732
+suburb:KELLYVILLE,suburb,Kellyville,The Hills / Blacktown,700-999,2008,52,619975,527000,740625,762
+suburb:KELLYVILLE,suburb,Kellyville,The Hills / Blacktown,700-999,2009,63,682000,543000,769000,740
+suburb:KELLYVILLE,suburb,Kellyville,The Hills / Blacktown,700-999,2010,80,737500,597500,831250,722
+suburb:KELLYVILLE,suburb,Kellyville,The Hills / Blacktown,700-999,2011,83,690000,583750,763750,723
+suburb:KELLYVILLE,suburb,Kellyville,The Hills / Blacktown,700-999,2012,98,750000,610000,828000,738
+suburb:KELLYVILLE,suburb,Kellyville,The Hills / Blacktown,700-999,2013,146,742612,585000,873000,731
+suburb:KELLYVILLE,suburb,Kellyville,The Hills / Blacktown,700-999,2014,120,920000,737125,1101250,708
+suburb:KELLYVILLE,suburb,Kellyville,The Hills / Blacktown,700-999,2015,118,1200000,960000,1350000,739
+suburb:KELLYVILLE,suburb,Kellyville,The Hills / Blacktown,700-999,2016,126,1253000,1072500,1453750,721
+suburb:KELLYVILLE,suburb,Kellyville,The Hills / Blacktown,700-999,2017,115,1410000,1205000,1645000,723
+suburb:KELLYVILLE,suburb,Kellyville,The Hills / Blacktown,700-999,2018,86,1345000,1050000,1543750,723
+suburb:KELLYVILLE,suburb,Kellyville,The Hills / Blacktown,700-999,2019,86,1330000,1153750,1613750,719
+suburb:KELLYVILLE,suburb,Kellyville,The Hills / Blacktown,700-999,2020,134,1517500,1181250,1783750,731
+suburb:KELLYVILLE,suburb,Kellyville,The Hills / Blacktown,700-999,2021,135,1850000,1501000,2257500,726
+suburb:KELLYVILLE,suburb,Kellyville,The Hills / Blacktown,700-999,2022,86,1995000,1681250,2617500,731
+suburb:KELLYVILLE,suburb,Kellyville,The Hills / Blacktown,700-999,2023,110,2200000,1856500,2547500,721
+suburb:KELLYVILLE,suburb,Kellyville,The Hills / Blacktown,700-999,2024,95,2230000,1897000,2850000,713
+suburb:KELLYVILLE,suburb,Kellyville,The Hills / Blacktown,700-999,2025,85,2425000,2000000,3160000,719
+suburb:KELLYVILLE,suburb,Kellyville,The Hills / Blacktown,700-999,2026,64,2442500,1846250,3032500,738
+suburb:KELLYVILLE,suburb,Kellyville,The Hills / Blacktown,1000-3999,2001,9,420000,367000,510000,1214
+suburb:KELLYVILLE,suburb,Kellyville,The Hills / Blacktown,1000-3999,2002,16,593130,517238,692500,1252
+suburb:KELLYVILLE,suburb,Kellyville,The Hills / Blacktown,1000-3999,2003,15,725000,579375,855500,1226
+suburb:KELLYVILLE,suburb,Kellyville,The Hills / Blacktown,1000-3999,2004,6,775000,636250,895000,1296
+suburb:KELLYVILLE,suburb,Kellyville,The Hills / Blacktown,1000-3999,2005,7,780000,673500,930000,1208
+suburb:KELLYVILLE,suburb,Kellyville,The Hills / Blacktown,1000-3999,2006,5,597500,475000,960000,1749
+suburb:KELLYVILLE,suburb,Kellyville,The Hills / Blacktown,1000-3999,2007,4,,,,
+suburb:KELLYVILLE,suburb,Kellyville,The Hills / Blacktown,1000-3999,2008,4,,,,
+suburb:KELLYVILLE,suburb,Kellyville,The Hills / Blacktown,1000-3999,2009,7,650000,525000,837500,1226
+suburb:KELLYVILLE,suburb,Kellyville,The Hills / Blacktown,1000-3999,2010,7,525000,512500,680000,1338
+suburb:KELLYVILLE,suburb,Kellyville,The Hills / Blacktown,1000-3999,2011,9,860000,800000,1035000,1275
+suburb:KELLYVILLE,suburb,Kellyville,The Hills / Blacktown,1000-3999,2012,8,840000,733750,1161250,1454
+suburb:KELLYVILLE,suburb,Kellyville,The Hills / Blacktown,1000-3999,2013,15,843000,779328,1236000,1270
+suburb:KELLYVILLE,suburb,Kellyville,The Hills / Blacktown,1000-3999,2014,24,876198,758500,1162500,1382
+suburb:KELLYVILLE,suburb,Kellyville,The Hills / Blacktown,1000-3999,2015,11,1550000,1350000,1812500,1226
+suburb:KELLYVILLE,suburb,Kellyville,The Hills / Blacktown,1000-3999,2016,8,1350000,1061250,1943750,1375
+suburb:KELLYVILLE,suburb,Kellyville,The Hills / Blacktown,1000-3999,2017,14,2020000,1427500,2300000,1264
+suburb:KELLYVILLE,suburb,Kellyville,The Hills / Blacktown,1000-3999,2018,9,1200000,1105000,1676000,1144
+suburb:KELLYVILLE,suburb,Kellyville,The Hills / Blacktown,1000-3999,2019,9,1640000,1050000,1725000,1355
+suburb:KELLYVILLE,suburb,Kellyville,The Hills / Blacktown,1000-3999,2020,15,1320000,1057500,1507500,1395
+suburb:KELLYVILLE,suburb,Kellyville,The Hills / Blacktown,1000-3999,2021,12,2300000,1937500,2512500,1430
+suburb:KELLYVILLE,suburb,Kellyville,The Hills / Blacktown,1000-3999,2022,10,2390000,1825000,3225000,1285
+suburb:KELLYVILLE,suburb,Kellyville,The Hills / Blacktown,1000-3999,2023,8,2400000,2026250,2691000,1121
+suburb:KELLYVILLE,suburb,Kellyville,The Hills / Blacktown,1000-3999,2024,5,3050000,2100000,4636000,1328
+suburb:KELLYVILLE,suburb,Kellyville,The Hills / Blacktown,1000-3999,2025,8,3200444,1941916,4196250,1234
+suburb:KELLYVILLE,suburb,Kellyville,The Hills / Blacktown,1000-3999,2026,3,,,,
+suburb:KELLYVILLE,suburb,Kellyville,The Hills / Blacktown,4000+,2001,24,1797512,1263750,2175036,20270
+suburb:KELLYVILLE,suburb,Kellyville,The Hills / Blacktown,4000+,2002,34,2025000,1520000,2876156,20230
+suburb:KELLYVILLE,suburb,Kellyville,The Hills / Blacktown,4000+,2003,10,3725000,2931467,4237500,20275
+suburb:KELLYVILLE,suburb,Kellyville,The Hills / Blacktown,4000+,2004,7,1050000,613500,2425000,20820
+suburb:KELLYVILLE,suburb,Kellyville,The Hills / Blacktown,4000+,2005,4,,,,
+suburb:KELLYVILLE,suburb,Kellyville,The Hills / Blacktown,4000+,2006,8,2925000,1086250,4562500,20230
+suburb:KELLYVILLE,suburb,Kellyville,The Hills / Blacktown,4000+,2007,16,4447500,1770250,5001994,20230
+suburb:KELLYVILLE,suburb,Kellyville,The Hills / Blacktown,4000+,2008,12,4285000,3877500,5125000,20230
+suburb:KELLYVILLE,suburb,Kellyville,The Hills / Blacktown,4000+,2009,13,2570000,1930000,4029591,20230
+suburb:KELLYVILLE,suburb,Kellyville,The Hills / Blacktown,4000+,2010,20,4037500,2957830,4700000,20230
+suburb:KELLYVILLE,suburb,Kellyville,The Hills / Blacktown,4000+,2011,16,3969500,2189200,4827194,19625
+suburb:KELLYVILLE,suburb,Kellyville,The Hills / Blacktown,4000+,2012,16,3920000,2763750,4716250,20240
+suburb:KELLYVILLE,suburb,Kellyville,The Hills / Blacktown,4000+,2013,35,4350000,3512500,5000000,20230
+suburb:KELLYVILLE,suburb,Kellyville,The Hills / Blacktown,4000+,2014,37,4375000,2525000,5500000,20230
+suburb:KELLYVILLE,suburb,Kellyville,The Hills / Blacktown,4000+,2015,47,4300000,3025000,6250000,20230
+suburb:KELLYVILLE,suburb,Kellyville,The Hills / Blacktown,4000+,2016,33,4800000,3350000,7542000,20230
+suburb:KELLYVILLE,suburb,Kellyville,The Hills / Blacktown,4000+,2017,14,3400000,2331250,12350000,19700
+suburb:KELLYVILLE,suburb,Kellyville,The Hills / Blacktown,4000+,2018,5,4020000,3420000,9500000,20260
+suburb:KELLYVILLE,suburb,Kellyville,The Hills / Blacktown,4000+,2019,2,,,,
+suburb:KELLYVILLE,suburb,Kellyville,The Hills / Blacktown,4000+,2020,1,,,,
+suburb:KELLYVILLE,suburb,Kellyville,The Hills / Blacktown,4000+,2021,3,,,,
+suburb:KELLYVILLE,suburb,Kellyville,The Hills / Blacktown,4000+,2022,3,,,,
+suburb:KELLYVILLE,suburb,Kellyville,The Hills / Blacktown,4000+,2025,2,,,,
+suburb:KELLYVILLE,suburb,Kellyville,The Hills / Blacktown,4000+,2026,1,,,,
+
+area_id,quarter,index_nominal,index_real,lo95,hi95,pairs
+suburb:KELLYVILLE,2001-Q1,100.0,100.0,100.0,100.0,38
+suburb:KELLYVILLE,2001-Q2,101.1,100.3,97.9,104.5,69
+suburb:KELLYVILLE,2001-Q3,104.4,103.3,100.8,107.7,105
+suburb:KELLYVILLE,2001-Q4,107.9,105.9,104.6,111.3,84
+suburb:KELLYVILLE,2002-Q1,114.4,111.2,111.2,118.0,113
+suburb:KELLYVILLE,2002-Q2,118.7,114.6,114.7,121.9,137
+suburb:KELLYVILLE,2002-Q3,122.3,117.5,118.4,126.3,103
+suburb:KELLYVILLE,2002-Q4,129.1,123.2,124.9,133.1,72
+suburb:KELLYVILLE,2003-Q1,138.0,130.1,134.2,142.6,93
+suburb:KELLYVILLE,2003-Q2,137.3,129.4,133.2,141.3,96
+suburb:KELLYVILLE,2003-Q3,148.2,139.4,142.2,153.9,97
+suburb:KELLYVILLE,2003-Q4,150.3,140.3,145.7,155.3,73
+suburb:KELLYVILLE,2004-Q1,154.1,142.4,149.1,158.7,88
+suburb:KELLYVILLE,2004-Q2,147.9,136.3,143.5,154.4,59
+suburb:KELLYVILLE,2004-Q3,146.4,134.2,141.2,152.2,63
+suburb:KELLYVILLE,2004-Q4,144.2,131.2,139.1,149.1,79
+suburb:KELLYVILLE,2005-Q1,145.1,131.2,140.7,149.3,75
+suburb:KELLYVILLE,2005-Q2,142.5,128.2,137.8,147.8,75
+suburb:KELLYVILLE,2005-Q3,141.0,125.5,136.8,145.6,82
+suburb:KELLYVILLE,2005-Q4,143.8,127.6,139.4,148.5,92
+suburb:KELLYVILLE,2006-Q1,142.5,125.5,137.9,147.1,70
+suburb:KELLYVILLE,2006-Q2,143.5,124.3,138.6,148.9,80
+suburb:KELLYVILLE,2006-Q3,144.0,123.6,139.4,149.2,76
+suburb:KELLYVILLE,2006-Q4,141.3,121.5,136.5,145.7,89
+suburb:KELLYVILLE,2007-Q1,143.8,123.8,140.0,148.4,89
+suburb:KELLYVILLE,2007-Q2,149.2,127.0,144.6,153.9,102
+suburb:KELLYVILLE,2007-Q3,148.0,125.3,143.2,152.5,88
+suburb:KELLYVILLE,2007-Q4,149.2,125.3,144.3,154.9,63
+suburb:KELLYVILLE,2008-Q1,151.4,125.4,145.6,157.4,44
+suburb:KELLYVILLE,2008-Q2,149.1,121.8,144.0,154.8,69
+suburb:KELLYVILLE,2008-Q3,144.3,116.5,139.7,149.7,55
+suburb:KELLYVILLE,2008-Q4,146.7,118.7,141.5,151.1,72
+suburb:KELLYVILLE,2009-Q1,147.8,119.6,143.8,151.7,86
+suburb:KELLYVILLE,2009-Q2,154.9,124.8,149.6,160.1,81
+suburb:KELLYVILLE,2009-Q3,156.4,124.7,150.2,163.0,74
+suburb:KELLYVILLE,2009-Q4,160.9,127.5,155.9,165.8,64
+suburb:KELLYVILLE,2010-Q1,169.7,133.4,163.8,175.4,85
+suburb:KELLYVILLE,2010-Q2,172.8,135.3,167.4,178.9,75
+suburb:KELLYVILLE,2010-Q3,170.7,132.6,165.5,176.5,81
+suburb:KELLYVILLE,2010-Q4,169.9,131.5,164.4,175.6,77
+suburb:KELLYVILLE,2011-Q1,170.7,130.0,165.3,176.1,76
+suburb:KELLYVILLE,2011-Q2,171.6,129.5,166.4,176.8,121
+suburb:KELLYVILLE,2011-Q3,178.6,133.8,173.2,184.1,96
+suburb:KELLYVILLE,2011-Q4,172.1,129.0,167.6,177.2,97
+suburb:KELLYVILLE,2012-Q1,173.8,130.2,167.6,179.8,81
+suburb:KELLYVILLE,2012-Q2,185.7,138.3,180.4,192.1,141
+suburb:KELLYVILLE,2012-Q3,176.2,129.0,170.9,182.6,92
+suburb:KELLYVILLE,2012-Q4,181.3,132.6,175.8,188.0,106
+suburb:KELLYVILLE,2013-Q1,177.8,129.6,172.3,183.5,104
+suburb:KELLYVILLE,2013-Q2,186.1,135.0,180.1,192.0,106
+suburb:KELLYVILLE,2013-Q3,194.1,139.2,188.6,201.2,126
+suburb:KELLYVILLE,2013-Q4,204.8,146.0,199.4,211.7,132
+suburb:KELLYVILLE,2014-Q1,212.2,150.3,206.6,219.5,111
+suburb:KELLYVILLE,2014-Q2,223.4,157.6,215.7,229.9,128
+suburb:KELLYVILLE,2014-Q3,234.5,164.5,227.7,240.7,122
+suburb:KELLYVILLE,2014-Q4,242.7,170.0,233.2,250.7,105
+suburb:KELLYVILLE,2015-Q1,256.3,178.6,248.8,264.3,83
+suburb:KELLYVILLE,2015-Q2,273.1,188.6,265.3,281.5,93
+suburb:KELLYVILLE,2015-Q3,290.3,200.0,280.5,300.9,94
+suburb:KELLYVILLE,2015-Q4,271.3,186.4,262.2,282.0,61
+suburb:KELLYVILLE,2016-Q1,271.4,186.9,262.2,281.6,81
+suburb:KELLYVILLE,2016-Q2,270.2,185.0,261.9,279.3,96
+suburb:KELLYVILLE,2016-Q3,282.6,191.6,273.5,292.7,82
+suburb:KELLYVILLE,2016-Q4,291.6,196.6,282.9,302.6,88
+suburb:KELLYVILLE,2017-Q1,300.0,201.5,289.2,311.9,57
+suburb:KELLYVILLE,2017-Q2,306.2,205.2,295.1,317.7,70
+suburb:KELLYVILLE,2017-Q3,314.3,209.0,301.9,325.9,87
+suburb:KELLYVILLE,2017-Q4,296.7,196.0,286.5,309.2,54
+suburb:KELLYVILLE,2018-Q1,301.2,198.4,289.9,311.4,56
+suburb:KELLYVILLE,2018-Q2,293.4,192.5,283.5,304.7,82
+suburb:KELLYVILLE,2018-Q3,279.9,182.6,269.6,291.1,62
+suburb:KELLYVILLE,2018-Q4,267.4,173.6,258.4,276.6,47
+suburb:KELLYVILLE,2019-Q1,268.5,174.4,259.1,279.3,50
+suburb:KELLYVILLE,2019-Q2,270.7,174.8,261.7,281.0,63
+suburb:KELLYVILLE,2019-Q3,295.8,190.0,285.2,307.2,59
+suburb:KELLYVILLE,2019-Q4,306.0,195.5,297.4,315.9,84
+suburb:KELLYVILLE,2020-Q1,311.4,198.4,299.3,323.9,66
+suburb:KELLYVILLE,2020-Q2,310.5,202.6,301.3,322.2,59
+suburb:KELLYVILLE,2020-Q3,304.7,195.2,296.1,315.0,110
+suburb:KELLYVILLE,2020-Q4,328.1,208.0,316.8,342.1,94
+suburb:KELLYVILLE,2021-Q1,360.6,227.6,347.9,373.0,91
+suburb:KELLYVILLE,2021-Q2,390.1,244.6,375.7,405.0,88
+suburb:KELLYVILLE,2021-Q3,408.7,254.4,393.2,426.6,75
+suburb:KELLYVILLE,2021-Q4,434.8,267.5,415.5,452.5,69
+suburb:KELLYVILLE,2022-Q1,450.2,272.4,435.8,467.9,57
+suburb:KELLYVILLE,2022-Q2,438.7,261.1,413.9,462.6,48
+suburb:KELLYVILLE,2022-Q3,414.2,240.9,397.7,434.2,62
+suburb:KELLYVILLE,2022-Q4,418.3,239.1,401.6,434.0,54
+suburb:KELLYVILLE,2023-Q1,429.8,242.3,416.1,443.2,56
+suburb:KELLYVILLE,2023-Q2,450.6,251.7,436.1,471.4,55
+suburb:KELLYVILLE,2023-Q3,470.0,258.9,449.4,489.2,65
+suburb:KELLYVILLE,2023-Q4,465.5,255.3,450.0,482.8,64
+suburb:KELLYVILLE,2024-Q1,489.6,266.1,470.8,509.6,61
+suburb:KELLYVILLE,2024-Q2,493.1,265.2,474.5,513.9,63
+suburb:KELLYVILLE,2024-Q3,468.2,250.5,448.9,487.9,45
+suburb:KELLYVILLE,2024-Q4,470.8,252.1,451.1,495.9,54
+suburb:KELLYVILLE,2025-Q1,494.2,262.5,479.5,512.9,50
+suburb:KELLYVILLE,2025-Q2,476.0,251.1,461.3,494.0,54
+suburb:KELLYVILLE,2025-Q3,500.7,260.4,479.6,520.4,52
+suburb:KELLYVILLE,2025-Q4,518.1,268.2,497.1,536.5,48
+suburb:KELLYVILLE,2026-Q1,495.9,253.1,479.3,515.3,37
+suburb:KELLYVILLE,2026-Q2,481.1,243.9,463.3,503.1,55
+suburb:KELLYVILLE,2026-Q3,450.5,225.7,429.8,470.7,48

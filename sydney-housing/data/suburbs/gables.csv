@@ -1,0 +1,45 @@
+area_id,level,area,council,lot_band,year,sales,median_price,p25,p75,median_land_m2
+suburb:GABLES,suburb,Gables,The Hills,all,2019,2,,,,
+suburb:GABLES,suburb,Gables,The Hills,all,2020,148,586900,566000,820000,450
+suburb:GABLES,suburb,Gables,The Hills,all,2021,117,989990,809990,1410000,450
+suburb:GABLES,suburb,Gables,The Hills,all,2022,74,1327500,863800,1682500,450
+suburb:GABLES,suburb,Gables,The Hills,all,2023,182,1138500,728646,1505000,450
+suburb:GABLES,suburb,Gables,The Hills,all,2024,228,1340600,1010000,1646250,450
+suburb:GABLES,suburb,Gables,The Hills,all,2025,300,1345000,1087500,1679400,450
+suburb:GABLES,suburb,Gables,The Hills,all,2026,129,1370000,1140000,1675000,437
+suburb:GABLES,suburb,Gables,The Hills,<250,2021,3,,,,
+suburb:GABLES,suburb,Gables,The Hills,<250,2023,2,,,,
+suburb:GABLES,suburb,Gables,The Hills,250-449,2020,18,590960,360000,820000,300
+suburb:GABLES,suburb,Gables,The Hills,250-449,2021,30,1022500,966250,1129500,300
+suburb:GABLES,suburb,Gables,The Hills,250-449,2022,27,1035000,694390,1210000,308
+suburb:GABLES,suburb,Gables,The Hills,250-449,2023,81,695000,590000,1158000,300
+suburb:GABLES,suburb,Gables,The Hills,250-449,2024,99,1275000,1020000,1384300,312
+suburb:GABLES,suburb,Gables,The Hills,250-449,2025,141,1275000,879900,1360000,312
+suburb:GABLES,suburb,Gables,The Hills,250-449,2026,66,1231000,861988,1365000,300
+suburb:GABLES,suburb,Gables,The Hills,450-699,2019,2,,,,
+suburb:GABLES,suburb,Gables,The Hills,450-699,2020,122,584445,569225,639998,450
+suburb:GABLES,suburb,Gables,The Hills,450-699,2021,77,910000,784990,1550000,457
+suburb:GABLES,suburb,Gables,The Hills,450-699,2022,43,1560000,1355000,1755000,451
+suburb:GABLES,suburb,Gables,The Hills,450-699,2023,79,1485000,977500,1692500,466
+suburb:GABLES,suburb,Gables,The Hills,450-699,2024,106,1450000,985625,1800000,468
+suburb:GABLES,suburb,Gables,The Hills,450-699,2025,138,1602500,1090000,1836875,471
+suburb:GABLES,suburb,Gables,The Hills,450-699,2026,55,1670000,1360000,1850000,460
+suburb:GABLES,suburb,Gables,The Hills,700-999,2020,4,,,,
+suburb:GABLES,suburb,Gables,The Hills,700-999,2021,6,1700000,1680000,1832500,738
+suburb:GABLES,suburb,Gables,The Hills,700-999,2022,2,,,,
+suburb:GABLES,suburb,Gables,The Hills,700-999,2023,14,1355000,1282500,1447500,783
+suburb:GABLES,suburb,Gables,The Hills,700-999,2024,13,1450000,1310000,2160000,742
+suburb:GABLES,suburb,Gables,The Hills,700-999,2025,12,1410000,1377500,1940000,728
+suburb:GABLES,suburb,Gables,The Hills,700-999,2026,5,2300000,1380000,2537000,709
+suburb:GABLES,suburb,Gables,The Hills,1000-3999,2020,4,,,,
+suburb:GABLES,suburb,Gables,The Hills,1000-3999,2023,3,,,,
+suburb:GABLES,suburb,Gables,The Hills,1000-3999,2024,3,,,,
+suburb:GABLES,suburb,Gables,The Hills,1000-3999,2025,4,,,,
+suburb:GABLES,suburb,Gables,The Hills,1000-3999,2026,3,,,,
+suburb:GABLES,suburb,Gables,The Hills,4000+,2021,1,,,,
+suburb:GABLES,suburb,Gables,The Hills,4000+,2022,1,,,,
+suburb:GABLES,suburb,Gables,The Hills,4000+,2023,3,,,,
+suburb:GABLES,suburb,Gables,The Hills,4000+,2024,7,8510794,8427468,25770760,20490
+suburb:GABLES,suburb,Gables,The Hills,4000+,2025,4,,,,
+
+area_id,quarter,index_nominal,index_real,lo95,hi95,pairs

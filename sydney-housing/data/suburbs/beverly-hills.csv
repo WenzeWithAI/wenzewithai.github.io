@@ -1,0 +1,243 @@
+area_id,level,area,council,lot_band,year,sales,median_price,p25,p75,median_land_m2
+suburb:BEVERLY HILLS,suburb,Beverly Hills,Georges River / Canterbury-Bankstown,all,2001,170,395750,331250,437875,468
+suburb:BEVERLY HILLS,suburb,Beverly Hills,Georges River / Canterbury-Bankstown,all,2002,156,487500,407500,566250,506
+suburb:BEVERLY HILLS,suburb,Beverly Hills,Georges River / Canterbury-Bankstown,all,2003,113,562000,525000,630000,468
+suburb:BEVERLY HILLS,suburb,Beverly Hills,Georges River / Canterbury-Bankstown,all,2004,68,581250,490000,650000,531
+suburb:BEVERLY HILLS,suburb,Beverly Hills,Georges River / Canterbury-Bankstown,all,2005,109,510000,460000,590000,486
+suburb:BEVERLY HILLS,suburb,Beverly Hills,Georges River / Canterbury-Bankstown,all,2006,110,500000,440000,571500,531
+suburb:BEVERLY HILLS,suburb,Beverly Hills,Georges River / Canterbury-Bankstown,all,2007,91,540000,490000,609000,539
+suburb:BEVERLY HILLS,suburb,Beverly Hills,Georges River / Canterbury-Bankstown,all,2008,96,540750,488750,616000,536
+suburb:BEVERLY HILLS,suburb,Beverly Hills,Georges River / Canterbury-Bankstown,all,2009,130,574000,497875,644500,520
+suburb:BEVERLY HILLS,suburb,Beverly Hills,Georges River / Canterbury-Bankstown,all,2010,102,699000,602750,823000,538
+suburb:BEVERLY HILLS,suburb,Beverly Hills,Georges River / Canterbury-Bankstown,all,2011,98,715000,625000,816875,520
+suburb:BEVERLY HILLS,suburb,Beverly Hills,Georges River / Canterbury-Bankstown,all,2012,85,740000,620000,800000,556
+suburb:BEVERLY HILLS,suburb,Beverly Hills,Georges River / Canterbury-Bankstown,all,2013,142,800000,710000,896000,539
+suburb:BEVERLY HILLS,suburb,Beverly Hills,Georges River / Canterbury-Bankstown,all,2014,99,950000,820000,1074000,540
+suburb:BEVERLY HILLS,suburb,Beverly Hills,Georges River / Canterbury-Bankstown,all,2015,120,1122500,945000,1300000,537
+suburb:BEVERLY HILLS,suburb,Beverly Hills,Georges River / Canterbury-Bankstown,all,2016,102,1155000,1017500,1323750,520
+suburb:BEVERLY HILLS,suburb,Beverly Hills,Georges River / Canterbury-Bankstown,all,2017,122,1302500,1166250,1550000,542
+suburb:BEVERLY HILLS,suburb,Beverly Hills,Georges River / Canterbury-Bankstown,all,2018,82,1190000,1031000,1350000,534
+suburb:BEVERLY HILLS,suburb,Beverly Hills,Georges River / Canterbury-Bankstown,all,2019,74,1177500,946500,1353750,527
+suburb:BEVERLY HILLS,suburb,Beverly Hills,Georges River / Canterbury-Bankstown,all,2020,79,1200000,1060000,1382500,520
+suburb:BEVERLY HILLS,suburb,Beverly Hills,Georges River / Canterbury-Bankstown,all,2021,111,1375000,1212500,1592000,527
+suburb:BEVERLY HILLS,suburb,Beverly Hills,Georges River / Canterbury-Bankstown,all,2022,91,1500000,1269000,1681500,531
+suburb:BEVERLY HILLS,suburb,Beverly Hills,Georges River / Canterbury-Bankstown,all,2023,95,1600000,1420000,1905000,537
+suburb:BEVERLY HILLS,suburb,Beverly Hills,Georges River / Canterbury-Bankstown,all,2024,106,1765000,1482750,2000000,522
+suburb:BEVERLY HILLS,suburb,Beverly Hills,Georges River / Canterbury-Bankstown,all,2025,108,1825500,1596250,2125250,520
+suburb:BEVERLY HILLS,suburb,Beverly Hills,Georges River / Canterbury-Bankstown,all,2026,45,1855000,1700000,2100000,524
+suburb:BEVERLY HILLS,suburb,Beverly Hills,Georges River / Canterbury-Bankstown,<250,2001,2,,,,
+suburb:BEVERLY HILLS,suburb,Beverly Hills,Georges River / Canterbury-Bankstown,<250,2004,1,,,,
+suburb:BEVERLY HILLS,suburb,Beverly Hills,Georges River / Canterbury-Bankstown,<250,2005,4,,,,
+suburb:BEVERLY HILLS,suburb,Beverly Hills,Georges River / Canterbury-Bankstown,<250,2006,4,,,,
+suburb:BEVERLY HILLS,suburb,Beverly Hills,Georges River / Canterbury-Bankstown,<250,2008,2,,,,
+suburb:BEVERLY HILLS,suburb,Beverly Hills,Georges River / Canterbury-Bankstown,<250,2009,1,,,,
+suburb:BEVERLY HILLS,suburb,Beverly Hills,Georges River / Canterbury-Bankstown,<250,2011,3,,,,
+suburb:BEVERLY HILLS,suburb,Beverly Hills,Georges River / Canterbury-Bankstown,<250,2012,1,,,,
+suburb:BEVERLY HILLS,suburb,Beverly Hills,Georges River / Canterbury-Bankstown,<250,2013,1,,,,
+suburb:BEVERLY HILLS,suburb,Beverly Hills,Georges River / Canterbury-Bankstown,<250,2014,2,,,,
+suburb:BEVERLY HILLS,suburb,Beverly Hills,Georges River / Canterbury-Bankstown,<250,2015,1,,,,
+suburb:BEVERLY HILLS,suburb,Beverly Hills,Georges River / Canterbury-Bankstown,<250,2018,1,,,,
+suburb:BEVERLY HILLS,suburb,Beverly Hills,Georges River / Canterbury-Bankstown,<250,2019,3,,,,
+suburb:BEVERLY HILLS,suburb,Beverly Hills,Georges River / Canterbury-Bankstown,<250,2021,2,,,,
+suburb:BEVERLY HILLS,suburb,Beverly Hills,Georges River / Canterbury-Bankstown,<250,2023,3,,,,
+suburb:BEVERLY HILLS,suburb,Beverly Hills,Georges River / Canterbury-Bankstown,<250,2024,2,,,,
+suburb:BEVERLY HILLS,suburb,Beverly Hills,Georges River / Canterbury-Bankstown,<250,2025,3,,,,
+suburb:BEVERLY HILLS,suburb,Beverly Hills,Georges River / Canterbury-Bankstown,<250,2026,2,,,,
+suburb:BEVERLY HILLS,suburb,Beverly Hills,Georges River / Canterbury-Bankstown,250-449,2001,21,345000,278000,395500,372
+suburb:BEVERLY HILLS,suburb,Beverly Hills,Georges River / Canterbury-Bankstown,250-449,2002,21,430000,380000,490000,392
+suburb:BEVERLY HILLS,suburb,Beverly Hills,Georges River / Canterbury-Bankstown,250-449,2003,14,525000,488000,576250,395
+suburb:BEVERLY HILLS,suburb,Beverly Hills,Georges River / Canterbury-Bankstown,250-449,2004,5,430000,400000,537000,380
+suburb:BEVERLY HILLS,suburb,Beverly Hills,Georges River / Canterbury-Bankstown,250-449,2005,21,505000,450000,620000,356
+suburb:BEVERLY HILLS,suburb,Beverly Hills,Georges River / Canterbury-Bankstown,250-449,2006,10,420000,380000,431000,394
+suburb:BEVERLY HILLS,suburb,Beverly Hills,Georges River / Canterbury-Bankstown,250-449,2007,15,480000,422500,520000,379
+suburb:BEVERLY HILLS,suburb,Beverly Hills,Georges River / Canterbury-Bankstown,250-449,2008,17,576000,480000,630000,341
+suburb:BEVERLY HILLS,suburb,Beverly Hills,Georges River / Canterbury-Bankstown,250-449,2009,29,515500,480000,605000,403
+suburb:BEVERLY HILLS,suburb,Beverly Hills,Georges River / Canterbury-Bankstown,250-449,2010,16,596000,537500,723450,337
+suburb:BEVERLY HILLS,suburb,Beverly Hills,Georges River / Canterbury-Bankstown,250-449,2011,15,670000,587500,804000,405
+suburb:BEVERLY HILLS,suburb,Beverly Hills,Georges River / Canterbury-Bankstown,250-449,2012,10,635000,612500,714250,365
+suburb:BEVERLY HILLS,suburb,Beverly Hills,Georges River / Canterbury-Bankstown,250-449,2013,21,793000,648000,871000,365
+suburb:BEVERLY HILLS,suburb,Beverly Hills,Georges River / Canterbury-Bankstown,250-449,2014,23,820000,759500,989000,352
+suburb:BEVERLY HILLS,suburb,Beverly Hills,Georges River / Canterbury-Bankstown,250-449,2015,24,965000,885000,1197500,339
+suburb:BEVERLY HILLS,suburb,Beverly Hills,Georges River / Canterbury-Bankstown,250-449,2016,19,1200000,883000,1447500,339
+suburb:BEVERLY HILLS,suburb,Beverly Hills,Georges River / Canterbury-Bankstown,250-449,2017,24,1360000,1205000,1564500,383
+suburb:BEVERLY HILLS,suburb,Beverly Hills,Georges River / Canterbury-Bankstown,250-449,2018,15,1130000,925000,1252500,354
+suburb:BEVERLY HILLS,suburb,Beverly Hills,Georges River / Canterbury-Bankstown,250-449,2019,16,958750,877250,1311000,402
+suburb:BEVERLY HILLS,suburb,Beverly Hills,Georges River / Canterbury-Bankstown,250-449,2020,18,1194000,1072500,1473750,330
+suburb:BEVERLY HILLS,suburb,Beverly Hills,Georges River / Canterbury-Bankstown,250-449,2021,21,1298000,1100000,1450000,378
+suburb:BEVERLY HILLS,suburb,Beverly Hills,Georges River / Canterbury-Bankstown,250-449,2022,18,1429500,1200750,1680000,363
+suburb:BEVERLY HILLS,suburb,Beverly Hills,Georges River / Canterbury-Bankstown,250-449,2023,23,1720000,1397500,2011500,377
+suburb:BEVERLY HILLS,suburb,Beverly Hills,Georges River / Canterbury-Bankstown,250-449,2024,25,1730000,1400000,2020000,358
+suburb:BEVERLY HILLS,suburb,Beverly Hills,Georges River / Canterbury-Bankstown,250-449,2025,24,1766500,1553750,2010000,357
+suburb:BEVERLY HILLS,suburb,Beverly Hills,Georges River / Canterbury-Bankstown,250-449,2026,10,1894000,1435000,1995000,341
+suburb:BEVERLY HILLS,suburb,Beverly Hills,Georges River / Canterbury-Bankstown,450-699,2001,49,382500,340000,430000,506
+suburb:BEVERLY HILLS,suburb,Beverly Hills,Georges River / Canterbury-Bankstown,450-699,2002,48,505000,444500,570750,567
+suburb:BEVERLY HILLS,suburb,Beverly Hills,Georges River / Canterbury-Bankstown,450-699,2003,31,560000,512450,582500,500
+suburb:BEVERLY HILLS,suburb,Beverly Hills,Georges River / Canterbury-Bankstown,450-699,2004,15,550000,509750,595000,569
+suburb:BEVERLY HILLS,suburb,Beverly Hills,Georges River / Canterbury-Bankstown,450-699,2005,44,507000,465500,578625,520
+suburb:BEVERLY HILLS,suburb,Beverly Hills,Georges River / Canterbury-Bankstown,450-699,2006,65,510000,457000,575000,538
+suburb:BEVERLY HILLS,suburb,Beverly Hills,Georges River / Canterbury-Bankstown,450-699,2007,60,534000,490000,602000,539
+suburb:BEVERLY HILLS,suburb,Beverly Hills,Georges River / Canterbury-Bankstown,450-699,2008,65,535000,485000,587500,544
+suburb:BEVERLY HILLS,suburb,Beverly Hills,Georges River / Canterbury-Bankstown,450-699,2009,93,575000,525000,636000,531
+suburb:BEVERLY HILLS,suburb,Beverly Hills,Georges River / Canterbury-Bankstown,450-699,2010,77,690000,620000,800000,544
+suburb:BEVERLY HILLS,suburb,Beverly Hills,Georges River / Canterbury-Bankstown,450-699,2011,69,715000,630000,805000,527
+suburb:BEVERLY HILLS,suburb,Beverly Hills,Georges River / Canterbury-Bankstown,450-699,2012,62,740000,587500,780000,556
+suburb:BEVERLY HILLS,suburb,Beverly Hills,Georges River / Canterbury-Bankstown,450-699,2013,100,782250,709500,868500,539
+suburb:BEVERLY HILLS,suburb,Beverly Hills,Georges River / Canterbury-Bankstown,450-699,2014,68,985000,869000,1079000,556
+suburb:BEVERLY HILLS,suburb,Beverly Hills,Georges River / Canterbury-Bankstown,450-699,2015,85,1120000,950000,1285000,550
+suburb:BEVERLY HILLS,suburb,Beverly Hills,Georges River / Canterbury-Bankstown,450-699,2016,74,1132500,1002500,1276250,531
+suburb:BEVERLY HILLS,suburb,Beverly Hills,Georges River / Canterbury-Bankstown,450-699,2017,83,1290000,1137500,1433500,550
+suburb:BEVERLY HILLS,suburb,Beverly Hills,Georges River / Canterbury-Bankstown,450-699,2018,59,1180000,1034000,1350000,544
+suburb:BEVERLY HILLS,suburb,Beverly Hills,Georges River / Canterbury-Bankstown,450-699,2019,43,1180800,968500,1290000,539
+suburb:BEVERLY HILLS,suburb,Beverly Hills,Georges River / Canterbury-Bankstown,450-699,2020,52,1191750,1061250,1326500,534
+suburb:BEVERLY HILLS,suburb,Beverly Hills,Georges River / Canterbury-Bankstown,450-699,2021,75,1380000,1257500,1585000,537
+suburb:BEVERLY HILLS,suburb,Beverly Hills,Georges River / Canterbury-Bankstown,450-699,2022,64,1485000,1266000,1650000,538
+suburb:BEVERLY HILLS,suburb,Beverly Hills,Georges River / Canterbury-Bankstown,450-699,2023,58,1600000,1428750,1859000,555
+suburb:BEVERLY HILLS,suburb,Beverly Hills,Georges River / Canterbury-Bankstown,450-699,2024,73,1775000,1500000,1975000,554
+suburb:BEVERLY HILLS,suburb,Beverly Hills,Georges River / Canterbury-Bankstown,450-699,2025,69,1820000,1585000,2100000,537
+suburb:BEVERLY HILLS,suburb,Beverly Hills,Georges River / Canterbury-Bankstown,450-699,2026,30,1815000,1705000,2091250,548
+suburb:BEVERLY HILLS,suburb,Beverly Hills,Georges River / Canterbury-Bankstown,700-999,2001,6,462750,430875,566250,857
+suburb:BEVERLY HILLS,suburb,Beverly Hills,Georges River / Canterbury-Bankstown,700-999,2002,3,,,,
+suburb:BEVERLY HILLS,suburb,Beverly Hills,Georges River / Canterbury-Bankstown,700-999,2004,2,,,,
+suburb:BEVERLY HILLS,suburb,Beverly Hills,Georges River / Canterbury-Bankstown,700-999,2005,4,,,,
+suburb:BEVERLY HILLS,suburb,Beverly Hills,Georges River / Canterbury-Bankstown,700-999,2006,7,500000,371750,540000,790
+suburb:BEVERLY HILLS,suburb,Beverly Hills,Georges River / Canterbury-Bankstown,700-999,2007,14,566000,551250,653500,831
+suburb:BEVERLY HILLS,suburb,Beverly Hills,Georges River / Canterbury-Bankstown,700-999,2008,9,660000,630000,671000,771
+suburb:BEVERLY HILLS,suburb,Beverly Hills,Georges River / Canterbury-Bankstown,700-999,2009,3,,,,
+suburb:BEVERLY HILLS,suburb,Beverly Hills,Georges River / Canterbury-Bankstown,700-999,2010,8,867500,847500,927500,831
+suburb:BEVERLY HILLS,suburb,Beverly Hills,Georges River / Canterbury-Bankstown,700-999,2011,10,807500,721000,876250,825
+suburb:BEVERLY HILLS,suburb,Beverly Hills,Georges River / Canterbury-Bankstown,700-999,2012,11,875500,842500,891250,797
+suburb:BEVERLY HILLS,suburb,Beverly Hills,Georges River / Canterbury-Bankstown,700-999,2013,18,944000,802500,1047500,831
+suburb:BEVERLY HILLS,suburb,Beverly Hills,Georges River / Canterbury-Bankstown,700-999,2014,5,1200000,1030000,1301000,771
+suburb:BEVERLY HILLS,suburb,Beverly Hills,Georges River / Canterbury-Bankstown,700-999,2015,8,1520000,1367250,1551250,841
+suburb:BEVERLY HILLS,suburb,Beverly Hills,Georges River / Canterbury-Bankstown,700-999,2016,9,1268000,1150000,1605000,734
+suburb:BEVERLY HILLS,suburb,Beverly Hills,Georges River / Canterbury-Bankstown,700-999,2017,14,1630000,1422750,1700000,797
+suburb:BEVERLY HILLS,suburb,Beverly Hills,Georges River / Canterbury-Bankstown,700-999,2018,6,1500000,1343750,1562500,765
+suburb:BEVERLY HILLS,suburb,Beverly Hills,Georges River / Canterbury-Bankstown,700-999,2019,8,1205000,1103750,1331500,778
+suburb:BEVERLY HILLS,suburb,Beverly Hills,Georges River / Canterbury-Bankstown,700-999,2020,9,1330000,1250000,1586000,765
+suburb:BEVERLY HILLS,suburb,Beverly Hills,Georges River / Canterbury-Bankstown,700-999,2021,13,1600000,1080000,2000000,771
+suburb:BEVERLY HILLS,suburb,Beverly Hills,Georges River / Canterbury-Bankstown,700-999,2022,8,1910000,1648750,2055000,854
+suburb:BEVERLY HILLS,suburb,Beverly Hills,Georges River / Canterbury-Bankstown,700-999,2023,11,1675000,1525000,1792500,784
+suburb:BEVERLY HILLS,suburb,Beverly Hills,Georges River / Canterbury-Bankstown,700-999,2024,5,1810000,1700000,2025000,771
+suburb:BEVERLY HILLS,suburb,Beverly Hills,Georges River / Canterbury-Bankstown,700-999,2025,11,2200000,1900000,2422500,790
+suburb:BEVERLY HILLS,suburb,Beverly Hills,Georges River / Canterbury-Bankstown,700-999,2026,3,,,,
+suburb:BEVERLY HILLS,suburb,Beverly Hills,Georges River / Canterbury-Bankstown,1000-3999,2001,2,,,,
+suburb:BEVERLY HILLS,suburb,Beverly Hills,Georges River / Canterbury-Bankstown,1000-3999,2002,1,,,,
+suburb:BEVERLY HILLS,suburb,Beverly Hills,Georges River / Canterbury-Bankstown,1000-3999,2005,2,,,,
+suburb:BEVERLY HILLS,suburb,Beverly Hills,Georges River / Canterbury-Bankstown,1000-3999,2008,1,,,,
+suburb:BEVERLY HILLS,suburb,Beverly Hills,Georges River / Canterbury-Bankstown,1000-3999,2009,2,,,,
+suburb:BEVERLY HILLS,suburb,Beverly Hills,Georges River / Canterbury-Bankstown,1000-3999,2011,1,,,,
+suburb:BEVERLY HILLS,suburb,Beverly Hills,Georges River / Canterbury-Bankstown,1000-3999,2012,1,,,,
+suburb:BEVERLY HILLS,suburb,Beverly Hills,Georges River / Canterbury-Bankstown,1000-3999,2013,2,,,,
+suburb:BEVERLY HILLS,suburb,Beverly Hills,Georges River / Canterbury-Bankstown,1000-3999,2014,1,,,,
+suburb:BEVERLY HILLS,suburb,Beverly Hills,Georges River / Canterbury-Bankstown,1000-3999,2015,2,,,,
+suburb:BEVERLY HILLS,suburb,Beverly Hills,Georges River / Canterbury-Bankstown,1000-3999,2017,1,,,,
+suburb:BEVERLY HILLS,suburb,Beverly Hills,Georges River / Canterbury-Bankstown,1000-3999,2018,1,,,,
+suburb:BEVERLY HILLS,suburb,Beverly Hills,Georges River / Canterbury-Bankstown,1000-3999,2019,3,,,,
+suburb:BEVERLY HILLS,suburb,Beverly Hills,Georges River / Canterbury-Bankstown,1000-3999,2022,1,,,,
+suburb:BEVERLY HILLS,suburb,Beverly Hills,Georges River / Canterbury-Bankstown,1000-3999,2024,1,,,,
+suburb:BEVERLY HILLS,suburb,Beverly Hills,Georges River / Canterbury-Bankstown,1000-3999,2025,1,,,,
+
+area_id,quarter,index_nominal,index_real,lo95,hi95,pairs
+suburb:BEVERLY HILLS,2001-Q1,100.0,100.0,100.0,100.0,11
+suburb:BEVERLY HILLS,2001-Q2,114.9,114.1,102.2,130.2,27
+suburb:BEVERLY HILLS,2001-Q3,114.9,113.7,101.5,131.1,16
+suburb:BEVERLY HILLS,2001-Q4,126.4,123.9,110.2,142.3,16
+suburb:BEVERLY HILLS,2002-Q1,124.4,120.9,110.2,143.6,15
+suburb:BEVERLY HILLS,2002-Q2,141.3,136.4,121.6,161.4,15
+suburb:BEVERLY HILLS,2002-Q3,148.2,142.3,134.5,170.0,21
+suburb:BEVERLY HILLS,2002-Q4,145.1,138.4,128.4,163.2,17
+suburb:BEVERLY HILLS,2003-Q1,161.0,151.8,144.5,182.8,12
+suburb:BEVERLY HILLS,2003-Q2,173.0,163.0,154.5,198.0,31
+suburb:BEVERLY HILLS,2003-Q3,190.1,178.8,169.9,215.2,21
+suburb:BEVERLY HILLS,2003-Q4,154.7,144.4,136.2,187.2,4
+suburb:BEVERLY HILLS,2004-Q1,180.5,166.8,159.6,211.5,5
+suburb:BEVERLY HILLS,2004-Q2,170.9,157.4,142.9,196.2,8
+suburb:BEVERLY HILLS,2004-Q3,165.9,152.1,148.1,188.7,11
+suburb:BEVERLY HILLS,2004-Q4,155.4,141.3,136.1,178.9,10
+suburb:BEVERLY HILLS,2005-Q1,175.6,158.7,147.2,207.7,9
+suburb:BEVERLY HILLS,2005-Q2,168.1,151.2,143.4,197.8,7
+suburb:BEVERLY HILLS,2005-Q3,154.9,137.9,136.6,173.7,22
+suburb:BEVERLY HILLS,2005-Q4,156.4,138.8,140.5,177.0,14
+suburb:BEVERLY HILLS,2006-Q1,161.1,141.9,138.1,184.6,13
+suburb:BEVERLY HILLS,2006-Q2,161.3,139.7,142.7,185.4,15
+suburb:BEVERLY HILLS,2006-Q3,152.1,130.5,135.8,170.9,11
+suburb:BEVERLY HILLS,2006-Q4,149.9,128.9,133.8,173.0,10
+suburb:BEVERLY HILLS,2007-Q1,157.7,135.8,139.7,181.8,13
+suburb:BEVERLY HILLS,2007-Q2,165.4,140.9,147.6,188.9,12
+suburb:BEVERLY HILLS,2007-Q3,170.4,144.3,147.0,196.3,9
+suburb:BEVERLY HILLS,2007-Q4,164.0,137.8,143.7,189.4,10
+suburb:BEVERLY HILLS,2008-Q1,177.2,146.9,157.7,208.5,11
+suburb:BEVERLY HILLS,2008-Q2,169.8,138.6,150.5,196.3,15
+suburb:BEVERLY HILLS,2008-Q3,162.2,131.0,144.7,182.9,18
+suburb:BEVERLY HILLS,2008-Q4,171.3,138.7,145.9,192.3,9
+suburb:BEVERLY HILLS,2009-Q1,169.5,137.1,147.5,194.1,15
+suburb:BEVERLY HILLS,2009-Q2,176.3,142.0,156.8,201.6,22
+suburb:BEVERLY HILLS,2009-Q3,173.9,138.6,154.2,196.1,23
+suburb:BEVERLY HILLS,2009-Q4,195.1,154.6,170.5,221.1,14
+suburb:BEVERLY HILLS,2010-Q1,202.6,159.2,178.0,229.8,9
+suburb:BEVERLY HILLS,2010-Q2,210.9,165.1,187.8,240.3,17
+suburb:BEVERLY HILLS,2010-Q3,201.2,156.3,180.0,226.0,17
+suburb:BEVERLY HILLS,2010-Q4,205.8,159.3,183.2,230.6,23
+suburb:BEVERLY HILLS,2011-Q1,216.2,164.6,189.1,246.1,16
+suburb:BEVERLY HILLS,2011-Q2,198.2,149.6,167.3,225.7,13
+suburb:BEVERLY HILLS,2011-Q3,208.2,156.0,183.2,238.4,10
+suburb:BEVERLY HILLS,2011-Q4,212.5,159.3,188.8,245.9,18
+suburb:BEVERLY HILLS,2012-Q1,211.4,158.4,183.7,238.4,10
+suburb:BEVERLY HILLS,2012-Q2,227.7,169.5,202.7,257.1,14
+suburb:BEVERLY HILLS,2012-Q3,209.0,153.0,188.7,233.6,16
+suburb:BEVERLY HILLS,2012-Q4,214.3,156.8,186.6,245.6,10
+suburb:BEVERLY HILLS,2013-Q1,217.2,158.3,194.3,246.4,15
+suburb:BEVERLY HILLS,2013-Q2,223.9,162.4,198.0,252.4,14
+suburb:BEVERLY HILLS,2013-Q3,243.1,174.4,211.2,275.4,19
+suburb:BEVERLY HILLS,2013-Q4,239.5,170.8,208.3,270.5,19
+suburb:BEVERLY HILLS,2014-Q1,278.0,196.9,245.7,319.2,10
+suburb:BEVERLY HILLS,2014-Q2,278.8,196.8,244.7,318.8,16
+suburb:BEVERLY HILLS,2014-Q3,294.6,206.7,257.0,334.0,20
+suburb:BEVERLY HILLS,2014-Q4,301.2,210.9,268.1,341.1,15
+suburb:BEVERLY HILLS,2015-Q1,313.3,218.4,270.4,352.8,14
+suburb:BEVERLY HILLS,2015-Q2,336.9,232.6,292.8,382.1,15
+suburb:BEVERLY HILLS,2015-Q3,352.1,242.5,307.5,401.2,17
+suburb:BEVERLY HILLS,2015-Q4,322.6,221.6,292.0,362.2,19
+suburb:BEVERLY HILLS,2016-Q1,314.3,216.4,275.1,363.0,16
+suburb:BEVERLY HILLS,2016-Q2,360.2,246.7,322.2,414.5,9
+suburb:BEVERLY HILLS,2016-Q3,344.2,233.3,304.4,389.1,15
+suburb:BEVERLY HILLS,2016-Q4,344.3,232.2,308.4,386.1,23
+suburb:BEVERLY HILLS,2017-Q1,372.4,250.2,328.9,423.8,10
+suburb:BEVERLY HILLS,2017-Q2,380.7,255.1,334.5,436.9,18
+suburb:BEVERLY HILLS,2017-Q3,372.9,247.9,320.1,437.9,9
+suburb:BEVERLY HILLS,2017-Q4,374.6,247.4,326.4,418.6,12
+suburb:BEVERLY HILLS,2018-Q1,380.8,250.8,333.3,441.0,11
+suburb:BEVERLY HILLS,2018-Q2,350.3,229.8,309.0,404.3,15
+suburb:BEVERLY HILLS,2018-Q3,352.9,230.3,302.3,425.5,10
+suburb:BEVERLY HILLS,2018-Q4,321.3,208.6,274.6,361.3,9
+suburb:BEVERLY HILLS,2019-Q1,275.0,178.7,242.3,320.2,3
+suburb:BEVERLY HILLS,2019-Q2,323.2,208.6,262.2,411.9,7
+suburb:BEVERLY HILLS,2019-Q3,316.2,203.1,282.5,358.8,10
+suburb:BEVERLY HILLS,2019-Q4,353.3,225.7,314.1,405.3,16
+suburb:BEVERLY HILLS,2020-Q1,387.7,247.1,326.2,449.8,6
+suburb:BEVERLY HILLS,2020-Q2,362.9,236.8,307.1,430.1,8
+suburb:BEVERLY HILLS,2020-Q3,326.6,209.2,272.8,380.7,11
+suburb:BEVERLY HILLS,2020-Q4,359.8,228.1,317.7,416.3,9
+suburb:BEVERLY HILLS,2021-Q1,412.9,260.6,349.6,477.4,12
+suburb:BEVERLY HILLS,2021-Q2,438.7,275.0,390.6,497.5,20
+suburb:BEVERLY HILLS,2021-Q3,484.7,301.7,419.3,572.9,12
+suburb:BEVERLY HILLS,2021-Q4,451.3,277.7,398.2,517.9,12
+suburb:BEVERLY HILLS,2022-Q1,452.9,274.0,396.7,536.6,11
+suburb:BEVERLY HILLS,2022-Q2,491.5,292.6,436.6,561.3,11
+suburb:BEVERLY HILLS,2022-Q3,443.3,257.8,393.0,515.0,12
+suburb:BEVERLY HILLS,2022-Q4,430.1,245.8,365.6,501.3,13
+suburb:BEVERLY HILLS,2023-Q1,435.6,245.5,357.7,520.4,8
+suburb:BEVERLY HILLS,2023-Q2,500.0,279.3,439.7,570.4,13
+suburb:BEVERLY HILLS,2023-Q3,444.6,244.9,385.8,512.0,11
+suburb:BEVERLY HILLS,2023-Q4,500.9,274.8,438.7,574.9,9
+suburb:BEVERLY HILLS,2024-Q1,501.9,272.8,418.4,660.9,6
+suburb:BEVERLY HILLS,2024-Q2,511.1,274.8,439.4,590.4,16
+suburb:BEVERLY HILLS,2024-Q3,520.1,278.3,454.4,606.3,14
+suburb:BEVERLY HILLS,2024-Q4,552.7,295.9,473.8,652.5,15
+suburb:BEVERLY HILLS,2025-Q1,485.9,258.1,410.2,557.8,7
+suburb:BEVERLY HILLS,2025-Q2,544.7,287.4,475.2,634.8,13
+suburb:BEVERLY HILLS,2025-Q3,535.8,278.7,467.6,621.3,9
+suburb:BEVERLY HILLS,2025-Q4,593.3,307.1,504.9,712.7,13
+suburb:BEVERLY HILLS,2026-Q1,551.1,281.3,475.6,638.9,7
+suburb:BEVERLY HILLS,2026-Q2,572.7,290.3,483.9,672.4,10
+suburb:BEVERLY HILLS,2026-Q3,534.0,267.5,449.5,633.8,5

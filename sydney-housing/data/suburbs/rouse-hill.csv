@@ -1,0 +1,278 @@
+area_id,level,area,council,lot_band,year,sales,median_price,p25,p75,median_land_m2
+suburb:ROUSE HILL,suburb,Rouse Hill,The Hills / Blacktown,all,2001,223,345000,302375,375000,503
+suburb:ROUSE HILL,suburb,Rouse Hill,The Hills / Blacktown,all,2002,185,399000,342950,448000,500
+suburb:ROUSE HILL,suburb,Rouse Hill,The Hills / Blacktown,all,2003,189,514000,443000,562500,550
+suburb:ROUSE HILL,suburb,Rouse Hill,The Hills / Blacktown,all,2004,125,540000,478000,640000,600
+suburb:ROUSE HILL,suburb,Rouse Hill,The Hills / Blacktown,all,2005,143,510000,452500,578500,561
+suburb:ROUSE HILL,suburb,Rouse Hill,The Hills / Blacktown,all,2006,119,495000,445000,545500,539
+suburb:ROUSE HILL,suburb,Rouse Hill,The Hills / Blacktown,all,2007,124,517250,472875,580750,551
+suburb:ROUSE HILL,suburb,Rouse Hill,The Hills / Blacktown,all,2008,151,539000,470000,595000,550
+suburb:ROUSE HILL,suburb,Rouse Hill,The Hills / Blacktown,all,2009,174,540000,485500,609000,540
+suburb:ROUSE HILL,suburb,Rouse Hill,The Hills / Blacktown,all,2010,128,620000,547500,696250,568
+suburb:ROUSE HILL,suburb,Rouse Hill,The Hills / Blacktown,all,2011,140,622500,550000,690000,551
+suburb:ROUSE HILL,suburb,Rouse Hill,The Hills / Blacktown,all,2012,128,627500,564375,710750,550
+suburb:ROUSE HILL,suburb,Rouse Hill,The Hills / Blacktown,all,2013,148,700000,632500,787500,600
+suburb:ROUSE HILL,suburb,Rouse Hill,The Hills / Blacktown,all,2014,164,808500,673750,909125,538
+suburb:ROUSE HILL,suburb,Rouse Hill,The Hills / Blacktown,all,2015,227,940000,788500,1120000,450
+suburb:ROUSE HILL,suburb,Rouse Hill,The Hills / Blacktown,all,2016,157,950000,830000,1100000,540
+suburb:ROUSE HILL,suburb,Rouse Hill,The Hills / Blacktown,all,2017,126,1108000,930500,1270000,600
+suburb:ROUSE HILL,suburb,Rouse Hill,The Hills / Blacktown,all,2018,103,1150000,907500,1304000,635
+suburb:ROUSE HILL,suburb,Rouse Hill,The Hills / Blacktown,all,2019,168,882500,550000,1038750,448
+suburb:ROUSE HILL,suburb,Rouse Hill,The Hills / Blacktown,all,2020,189,947000,570000,1195000,442
+suburb:ROUSE HILL,suburb,Rouse Hill,The Hills / Blacktown,all,2021,258,1228250,763741,1490000,450
+suburb:ROUSE HILL,suburb,Rouse Hill,The Hills / Blacktown,all,2022,145,1300000,1090000,1629000,420
+suburb:ROUSE HILL,suburb,Rouse Hill,The Hills / Blacktown,all,2023,193,1350000,1019000,1600000,339
+suburb:ROUSE HILL,suburb,Rouse Hill,The Hills / Blacktown,all,2024,234,1327500,1034000,1700000,320
+suburb:ROUSE HILL,suburb,Rouse Hill,The Hills / Blacktown,all,2025,274,1382500,1052500,1605000,330
+suburb:ROUSE HILL,suburb,Rouse Hill,The Hills / Blacktown,all,2026,144,1415000,1017725,1652500,363
+suburb:ROUSE HILL,suburb,Rouse Hill,The Hills / Blacktown,<250,2007,5,440000,440000,440000,171
+suburb:ROUSE HILL,suburb,Rouse Hill,The Hills / Blacktown,<250,2008,4,,,,
+suburb:ROUSE HILL,suburb,Rouse Hill,The Hills / Blacktown,<250,2009,8,455250,449500,461250,204
+suburb:ROUSE HILL,suburb,Rouse Hill,The Hills / Blacktown,<250,2010,8,510000,498500,516250,198
+suburb:ROUSE HILL,suburb,Rouse Hill,The Hills / Blacktown,<250,2011,10,535000,535000,547875,188
+suburb:ROUSE HILL,suburb,Rouse Hill,The Hills / Blacktown,<250,2012,11,545000,530000,550000,183
+suburb:ROUSE HILL,suburb,Rouse Hill,The Hills / Blacktown,<250,2013,6,627500,621250,630000,203
+suburb:ROUSE HILL,suburb,Rouse Hill,The Hills / Blacktown,<250,2014,26,649000,649000,658000,205
+suburb:ROUSE HILL,suburb,Rouse Hill,The Hills / Blacktown,<250,2015,63,779000,757200,799000,201
+suburb:ROUSE HILL,suburb,Rouse Hill,The Hills / Blacktown,<250,2016,12,782000,489840,837500,202
+suburb:ROUSE HILL,suburb,Rouse Hill,The Hills / Blacktown,<250,2017,7,895000,867000,914500,196
+suburb:ROUSE HILL,suburb,Rouse Hill,The Hills / Blacktown,<250,2018,10,887500,857250,894125,196
+suburb:ROUSE HILL,suburb,Rouse Hill,The Hills / Blacktown,<250,2019,22,820000,349000,876625,196
+suburb:ROUSE HILL,suburb,Rouse Hill,The Hills / Blacktown,<250,2020,17,885000,385000,900000,193
+suburb:ROUSE HILL,suburb,Rouse Hill,The Hills / Blacktown,<250,2021,17,1074000,899000,1220000,227
+suburb:ROUSE HILL,suburb,Rouse Hill,The Hills / Blacktown,<250,2022,14,1167500,1065000,1200000,207
+suburb:ROUSE HILL,suburb,Rouse Hill,The Hills / Blacktown,<250,2023,36,1026500,814082,1221500,197
+suburb:ROUSE HILL,suburb,Rouse Hill,The Hills / Blacktown,<250,2024,45,1020000,885552,1240000,201
+suburb:ROUSE HILL,suburb,Rouse Hill,The Hills / Blacktown,<250,2025,38,1120000,903300,1352916,202
+suburb:ROUSE HILL,suburb,Rouse Hill,The Hills / Blacktown,<250,2026,10,1225000,1054250,1367500,210
+suburb:ROUSE HILL,suburb,Rouse Hill,The Hills / Blacktown,250-449,2001,63,330000,299950,352250,402
+suburb:ROUSE HILL,suburb,Rouse Hill,The Hills / Blacktown,250-449,2002,48,355975,331462,383625,400
+suburb:ROUSE HILL,suburb,Rouse Hill,The Hills / Blacktown,250-449,2003,27,460000,423500,518500,400
+suburb:ROUSE HILL,suburb,Rouse Hill,The Hills / Blacktown,250-449,2004,12,464500,413625,500000,416
+suburb:ROUSE HILL,suburb,Rouse Hill,The Hills / Blacktown,250-449,2005,24,442500,407500,466750,376
+suburb:ROUSE HILL,suburb,Rouse Hill,The Hills / Blacktown,250-449,2006,26,445000,407125,480000,370
+suburb:ROUSE HILL,suburb,Rouse Hill,The Hills / Blacktown,250-449,2007,16,473500,423750,503500,396
+suburb:ROUSE HILL,suburb,Rouse Hill,The Hills / Blacktown,250-449,2008,28,440250,395000,487500,366
+suburb:ROUSE HILL,suburb,Rouse Hill,The Hills / Blacktown,250-449,2009,35,477000,427000,517500,390
+suburb:ROUSE HILL,suburb,Rouse Hill,The Hills / Blacktown,250-449,2010,23,552000,493500,583500,400
+suburb:ROUSE HILL,suburb,Rouse Hill,The Hills / Blacktown,250-449,2011,21,585000,545000,599950,390
+suburb:ROUSE HILL,suburb,Rouse Hill,The Hills / Blacktown,250-449,2012,24,590000,546250,626250,371
+suburb:ROUSE HILL,suburb,Rouse Hill,The Hills / Blacktown,250-449,2013,22,650500,615250,677500,387
+suburb:ROUSE HILL,suburb,Rouse Hill,The Hills / Blacktown,250-449,2014,32,682500,650000,795500,369
+suburb:ROUSE HILL,suburb,Rouse Hill,The Hills / Blacktown,250-449,2015,43,860000,760000,930000,344
+suburb:ROUSE HILL,suburb,Rouse Hill,The Hills / Blacktown,250-449,2016,39,745000,545325,917000,348
+suburb:ROUSE HILL,suburb,Rouse Hill,The Hills / Blacktown,250-449,2017,28,895000,622712,1028112,366
+suburb:ROUSE HILL,suburb,Rouse Hill,The Hills / Blacktown,250-449,2018,8,730235,598975,890000,329
+suburb:ROUSE HILL,suburb,Rouse Hill,The Hills / Blacktown,250-449,2019,61,565000,475000,840000,332
+suburb:ROUSE HILL,suburb,Rouse Hill,The Hills / Blacktown,250-449,2020,81,570000,540000,845000,314
+suburb:ROUSE HILL,suburb,Rouse Hill,The Hills / Blacktown,250-449,2021,95,749990,636300,1150500,309
+suburb:ROUSE HILL,suburb,Rouse Hill,The Hills / Blacktown,250-449,2022,62,1108000,782025,1270000,305
+suburb:ROUSE HILL,suburb,Rouse Hill,The Hills / Blacktown,250-449,2023,80,1234900,895000,1402492,311
+suburb:ROUSE HILL,suburb,Rouse Hill,The Hills / Blacktown,250-449,2024,107,1280000,900000,1399995,300
+suburb:ROUSE HILL,suburb,Rouse Hill,The Hills / Blacktown,250-449,2025,149,1299990,950000,1449000,305
+suburb:ROUSE HILL,suburb,Rouse Hill,The Hills / Blacktown,250-449,2026,75,1298000,834400,1455000,310
+suburb:ROUSE HILL,suburb,Rouse Hill,The Hills / Blacktown,450-699,2001,110,348500,313125,370375,550
+suburb:ROUSE HILL,suburb,Rouse Hill,The Hills / Blacktown,450-699,2002,97,410000,387000,450000,530
+suburb:ROUSE HILL,suburb,Rouse Hill,The Hills / Blacktown,450-699,2003,115,497000,442750,540000,540
+suburb:ROUSE HILL,suburb,Rouse Hill,The Hills / Blacktown,450-699,2004,75,527500,475000,587500,550
+suburb:ROUSE HILL,suburb,Rouse Hill,The Hills / Blacktown,450-699,2005,84,505000,464000,545250,550
+suburb:ROUSE HILL,suburb,Rouse Hill,The Hills / Blacktown,450-699,2006,71,495000,459000,535000,540
+suburb:ROUSE HILL,suburb,Rouse Hill,The Hills / Blacktown,450-699,2007,78,515000,480000,560000,550
+suburb:ROUSE HILL,suburb,Rouse Hill,The Hills / Blacktown,450-699,2008,84,534750,486000,573375,539
+suburb:ROUSE HILL,suburb,Rouse Hill,The Hills / Blacktown,450-699,2009,92,542500,502250,588125,550
+suburb:ROUSE HILL,suburb,Rouse Hill,The Hills / Blacktown,450-699,2010,65,620000,561000,660000,565
+suburb:ROUSE HILL,suburb,Rouse Hill,The Hills / Blacktown,450-699,2011,74,605000,550000,663500,550
+suburb:ROUSE HILL,suburb,Rouse Hill,The Hills / Blacktown,450-699,2012,57,622500,578000,664000,550
+suburb:ROUSE HILL,suburb,Rouse Hill,The Hills / Blacktown,450-699,2013,69,670000,622000,720000,546
+suburb:ROUSE HILL,suburb,Rouse Hill,The Hills / Blacktown,450-699,2014,58,812500,731250,888750,550
+suburb:ROUSE HILL,suburb,Rouse Hill,The Hills / Blacktown,450-699,2015,64,987500,903750,1101250,591
+suburb:ROUSE HILL,suburb,Rouse Hill,The Hills / Blacktown,450-699,2016,62,950000,895000,1038750,550
+suburb:ROUSE HILL,suburb,Rouse Hill,The Hills / Blacktown,450-699,2017,50,1110000,1001250,1225000,600
+suburb:ROUSE HILL,suburb,Rouse Hill,The Hills / Blacktown,450-699,2018,39,1030000,922500,1192500,600
+suburb:ROUSE HILL,suburb,Rouse Hill,The Hills / Blacktown,450-699,2019,47,970000,910000,1042500,600
+suburb:ROUSE HILL,suburb,Rouse Hill,The Hills / Blacktown,450-699,2020,54,1070000,967375,1227500,561
+suburb:ROUSE HILL,suburb,Rouse Hill,The Hills / Blacktown,450-699,2021,92,1360000,1200000,1511250,545
+suburb:ROUSE HILL,suburb,Rouse Hill,The Hills / Blacktown,450-699,2022,40,1442500,1346250,1643250,521
+suburb:ROUSE HILL,suburb,Rouse Hill,The Hills / Blacktown,450-699,2023,49,1500000,1426800,1650000,539
+suburb:ROUSE HILL,suburb,Rouse Hill,The Hills / Blacktown,450-699,2024,51,1700000,1432500,1790000,540
+suburb:ROUSE HILL,suburb,Rouse Hill,The Hills / Blacktown,450-699,2025,64,1639500,1500000,1800250,550
+suburb:ROUSE HILL,suburb,Rouse Hill,The Hills / Blacktown,450-699,2026,36,1650000,1447750,1742250,538
+suburb:ROUSE HILL,suburb,Rouse Hill,The Hills / Blacktown,700-999,2001,30,414500,361750,466500,728
+suburb:ROUSE HILL,suburb,Rouse Hill,The Hills / Blacktown,700-999,2002,23,468000,276250,510000,711
+suburb:ROUSE HILL,suburb,Rouse Hill,The Hills / Blacktown,700-999,2003,33,580000,505000,625000,722
+suburb:ROUSE HILL,suburb,Rouse Hill,The Hills / Blacktown,700-999,2004,26,628750,550250,705250,725
+suburb:ROUSE HILL,suburb,Rouse Hill,The Hills / Blacktown,700-999,2005,23,580000,558500,713500,712
+suburb:ROUSE HILL,suburb,Rouse Hill,The Hills / Blacktown,700-999,2006,19,620000,533300,695500,710
+suburb:ROUSE HILL,suburb,Rouse Hill,The Hills / Blacktown,700-999,2007,20,649500,565625,711500,706
+suburb:ROUSE HILL,suburb,Rouse Hill,The Hills / Blacktown,700-999,2008,29,650000,575000,740000,718
+suburb:ROUSE HILL,suburb,Rouse Hill,The Hills / Blacktown,700-999,2009,35,640000,605000,738750,736
+suburb:ROUSE HILL,suburb,Rouse Hill,The Hills / Blacktown,700-999,2010,26,777500,712500,825000,729
+suburb:ROUSE HILL,suburb,Rouse Hill,The Hills / Blacktown,700-999,2011,31,739000,666000,790000,710
+suburb:ROUSE HILL,suburb,Rouse Hill,The Hills / Blacktown,700-999,2012,27,720000,675000,783250,746
+suburb:ROUSE HILL,suburb,Rouse Hill,The Hills / Blacktown,700-999,2013,35,770100,746000,865500,721
+suburb:ROUSE HILL,suburb,Rouse Hill,The Hills / Blacktown,700-999,2014,34,931500,850000,997500,711
+suburb:ROUSE HILL,suburb,Rouse Hill,The Hills / Blacktown,700-999,2015,35,1150000,1091000,1290500,730
+suburb:ROUSE HILL,suburb,Rouse Hill,The Hills / Blacktown,700-999,2016,30,1150000,1061375,1243750,716
+suburb:ROUSE HILL,suburb,Rouse Hill,The Hills / Blacktown,700-999,2017,21,1266000,1180000,1360000,736
+suburb:ROUSE HILL,suburb,Rouse Hill,The Hills / Blacktown,700-999,2018,31,1265000,1160000,1427500,727
+suburb:ROUSE HILL,suburb,Rouse Hill,The Hills / Blacktown,700-999,2019,24,1125000,1046250,1190000,714
+suburb:ROUSE HILL,suburb,Rouse Hill,The Hills / Blacktown,700-999,2020,30,1295000,1200000,1417500,724
+suburb:ROUSE HILL,suburb,Rouse Hill,The Hills / Blacktown,700-999,2021,29,1652000,1380000,1740000,704
+suburb:ROUSE HILL,suburb,Rouse Hill,The Hills / Blacktown,700-999,2022,20,1835000,1603750,1978750,713
+suburb:ROUSE HILL,suburb,Rouse Hill,The Hills / Blacktown,700-999,2023,24,1826026,1695000,2016250,729
+suburb:ROUSE HILL,suburb,Rouse Hill,The Hills / Blacktown,700-999,2024,20,1890000,1795000,1962500,720
+suburb:ROUSE HILL,suburb,Rouse Hill,The Hills / Blacktown,700-999,2025,17,2150000,1850000,2200000,746
+suburb:ROUSE HILL,suburb,Rouse Hill,The Hills / Blacktown,700-999,2026,14,1982500,1727500,2202500,741
+suburb:ROUSE HILL,suburb,Rouse Hill,The Hills / Blacktown,1000-3999,2001,3,,,,
+suburb:ROUSE HILL,suburb,Rouse Hill,The Hills / Blacktown,1000-3999,2002,4,,,,
+suburb:ROUSE HILL,suburb,Rouse Hill,The Hills / Blacktown,1000-3999,2003,5,700000,404705,720000,1169
+suburb:ROUSE HILL,suburb,Rouse Hill,The Hills / Blacktown,1000-3999,2005,2,,,,
+suburb:ROUSE HILL,suburb,Rouse Hill,The Hills / Blacktown,1000-3999,2006,1,,,,
+suburb:ROUSE HILL,suburb,Rouse Hill,The Hills / Blacktown,1000-3999,2007,2,,,,
+suburb:ROUSE HILL,suburb,Rouse Hill,The Hills / Blacktown,1000-3999,2010,5,775000,750000,787500,1131
+suburb:ROUSE HILL,suburb,Rouse Hill,The Hills / Blacktown,1000-3999,2011,2,,,,
+suburb:ROUSE HILL,suburb,Rouse Hill,The Hills / Blacktown,1000-3999,2012,3,,,,
+suburb:ROUSE HILL,suburb,Rouse Hill,The Hills / Blacktown,1000-3999,2013,5,940000,880000,975000,1032
+suburb:ROUSE HILL,suburb,Rouse Hill,The Hills / Blacktown,1000-3999,2014,1,,,,
+suburb:ROUSE HILL,suburb,Rouse Hill,The Hills / Blacktown,1000-3999,2015,5,1300000,1200000,1334000,1064
+suburb:ROUSE HILL,suburb,Rouse Hill,The Hills / Blacktown,1000-3999,2016,2,,,,
+suburb:ROUSE HILL,suburb,Rouse Hill,The Hills / Blacktown,1000-3999,2017,3,,,,
+suburb:ROUSE HILL,suburb,Rouse Hill,The Hills / Blacktown,1000-3999,2018,1,,,,
+suburb:ROUSE HILL,suburb,Rouse Hill,The Hills / Blacktown,1000-3999,2019,3,,,,
+suburb:ROUSE HILL,suburb,Rouse Hill,The Hills / Blacktown,1000-3999,2020,3,,,,
+suburb:ROUSE HILL,suburb,Rouse Hill,The Hills / Blacktown,1000-3999,2021,6,2247080,2200000,2351040,2558
+suburb:ROUSE HILL,suburb,Rouse Hill,The Hills / Blacktown,1000-3999,2022,1,,,,
+suburb:ROUSE HILL,suburb,Rouse Hill,The Hills / Blacktown,1000-3999,2024,3,,,,
+suburb:ROUSE HILL,suburb,Rouse Hill,The Hills / Blacktown,1000-3999,2025,3,,,,
+suburb:ROUSE HILL,suburb,Rouse Hill,The Hills / Blacktown,1000-3999,2026,4,,,,
+suburb:ROUSE HILL,suburb,Rouse Hill,The Hills / Blacktown,4000+,2001,8,1004500,827500,1185000,20230
+suburb:ROUSE HILL,suburb,Rouse Hill,The Hills / Blacktown,4000+,2002,3,,,,
+suburb:ROUSE HILL,suburb,Rouse Hill,The Hills / Blacktown,4000+,2003,9,1500000,1050000,2250000,20230
+suburb:ROUSE HILL,suburb,Rouse Hill,The Hills / Blacktown,4000+,2004,11,3000000,2475000,3644384,20230
+suburb:ROUSE HILL,suburb,Rouse Hill,The Hills / Blacktown,4000+,2005,8,2950000,1400000,3462500,20230
+suburb:ROUSE HILL,suburb,Rouse Hill,The Hills / Blacktown,4000+,2006,2,,,,
+suburb:ROUSE HILL,suburb,Rouse Hill,The Hills / Blacktown,4000+,2007,3,,,,
+suburb:ROUSE HILL,suburb,Rouse Hill,The Hills / Blacktown,4000+,2008,6,2825000,2138125,2887500,20290
+suburb:ROUSE HILL,suburb,Rouse Hill,The Hills / Blacktown,4000+,2009,4,,,,
+suburb:ROUSE HILL,suburb,Rouse Hill,The Hills / Blacktown,4000+,2010,1,,,,
+suburb:ROUSE HILL,suburb,Rouse Hill,The Hills / Blacktown,4000+,2011,2,,,,
+suburb:ROUSE HILL,suburb,Rouse Hill,The Hills / Blacktown,4000+,2012,6,2400000,1162500,3487500,20245
+suburb:ROUSE HILL,suburb,Rouse Hill,The Hills / Blacktown,4000+,2013,11,3505000,1850000,4200000,20230
+suburb:ROUSE HILL,suburb,Rouse Hill,The Hills / Blacktown,4000+,2014,13,4000000,2000000,5750000,20230
+suburb:ROUSE HILL,suburb,Rouse Hill,The Hills / Blacktown,4000+,2015,17,4200000,3000000,8500000,20240
+suburb:ROUSE HILL,suburb,Rouse Hill,The Hills / Blacktown,4000+,2016,11,8500000,6875000,12615000,20230
+suburb:ROUSE HILL,suburb,Rouse Hill,The Hills / Blacktown,4000+,2017,13,7150000,5700000,9430000,20230
+suburb:ROUSE HILL,suburb,Rouse Hill,The Hills / Blacktown,4000+,2018,11,11000000,7125000,11548938,20230
+suburb:ROUSE HILL,suburb,Rouse Hill,The Hills / Blacktown,4000+,2019,6,11380000,5975000,13297500,20230
+suburb:ROUSE HILL,suburb,Rouse Hill,The Hills / Blacktown,4000+,2020,3,,,,
+suburb:ROUSE HILL,suburb,Rouse Hill,The Hills / Blacktown,4000+,2021,8,16310000,9733350,28134500,20230
+suburb:ROUSE HILL,suburb,Rouse Hill,The Hills / Blacktown,4000+,2022,8,8115000,5481062,12880000,20230
+suburb:ROUSE HILL,suburb,Rouse Hill,The Hills / Blacktown,4000+,2023,3,,,,
+suburb:ROUSE HILL,suburb,Rouse Hill,The Hills / Blacktown,4000+,2024,8,11250000,5690000,18125000,20290
+suburb:ROUSE HILL,suburb,Rouse Hill,The Hills / Blacktown,4000+,2025,3,,,,
+suburb:ROUSE HILL,suburb,Rouse Hill,The Hills / Blacktown,4000+,2026,1,,,,
+
+area_id,quarter,index_nominal,index_real,lo95,hi95,pairs
+suburb:ROUSE HILL,2001-Q1,100.0,100.0,100.0,100.0,31
+suburb:ROUSE HILL,2001-Q2,102.8,102.0,96.9,107.6,31
+suburb:ROUSE HILL,2001-Q3,100.9,99.8,95.6,105.7,37
+suburb:ROUSE HILL,2001-Q4,106.1,104.1,100.4,110.5,39
+suburb:ROUSE HILL,2002-Q1,111.5,108.4,104.9,116.7,36
+suburb:ROUSE HILL,2002-Q2,119.5,115.3,114.3,124.0,44
+suburb:ROUSE HILL,2002-Q3,118.7,114.0,111.4,124.5,28
+suburb:ROUSE HILL,2002-Q4,128.1,122.2,121.0,134.6,23
+suburb:ROUSE HILL,2003-Q1,134.1,126.4,126.7,139.4,47
+suburb:ROUSE HILL,2003-Q2,134.1,126.4,126.8,140.7,33
+suburb:ROUSE HILL,2003-Q3,149.3,140.4,142.8,154.9,46
+suburb:ROUSE HILL,2003-Q4,150.7,140.7,143.1,158.0,42
+suburb:ROUSE HILL,2004-Q1,157.3,145.4,148.2,164.4,30
+suburb:ROUSE HILL,2004-Q2,149.6,137.8,139.3,160.2,23
+suburb:ROUSE HILL,2004-Q3,147.8,135.4,138.9,155.6,30
+suburb:ROUSE HILL,2004-Q4,143.8,130.8,137.6,150.2,15
+suburb:ROUSE HILL,2005-Q1,148.4,134.2,140.8,155.7,23
+suburb:ROUSE HILL,2005-Q2,144.3,129.8,137.3,151.3,31
+suburb:ROUSE HILL,2005-Q3,140.7,125.3,133.7,147.3,33
+suburb:ROUSE HILL,2005-Q4,140.0,124.2,130.9,147.4,38
+suburb:ROUSE HILL,2006-Q1,141.3,124.4,134.2,146.7,30
+suburb:ROUSE HILL,2006-Q2,148.7,128.8,141.4,154.1,33
+suburb:ROUSE HILL,2006-Q3,144.4,123.9,137.2,150.1,25
+suburb:ROUSE HILL,2006-Q4,144.1,123.9,136.5,150.7,28
+suburb:ROUSE HILL,2007-Q1,145.0,124.9,138.0,150.7,30
+suburb:ROUSE HILL,2007-Q2,143.1,121.8,135.6,150.2,23
+suburb:ROUSE HILL,2007-Q3,149.2,126.4,141.4,155.6,28
+suburb:ROUSE HILL,2007-Q4,150.1,126.1,142.1,156.2,33
+suburb:ROUSE HILL,2008-Q1,147.6,122.4,140.2,155.5,36
+suburb:ROUSE HILL,2008-Q2,149.7,122.2,141.9,156.9,24
+suburb:ROUSE HILL,2008-Q3,143.4,115.8,133.8,150.5,22
+suburb:ROUSE HILL,2008-Q4,146.3,118.4,137.3,153.8,48
+suburb:ROUSE HILL,2009-Q1,153.1,123.9,146.0,158.9,51
+suburb:ROUSE HILL,2009-Q2,155.0,124.9,147.6,160.7,46
+suburb:ROUSE HILL,2009-Q3,156.9,125.1,149.5,165.1,47
+suburb:ROUSE HILL,2009-Q4,159.9,126.6,151.9,167.4,31
+suburb:ROUSE HILL,2010-Q1,168.2,132.2,159.9,174.8,36
+suburb:ROUSE HILL,2010-Q2,165.8,129.8,157.2,172.6,37
+suburb:ROUSE HILL,2010-Q3,173.8,135.0,163.3,182.3,25
+suburb:ROUSE HILL,2010-Q4,170.5,132.0,161.5,179.3,23
+suburb:ROUSE HILL,2011-Q1,173.2,131.9,164.0,182.4,27
+suburb:ROUSE HILL,2011-Q2,169.5,127.9,160.4,177.7,43
+suburb:ROUSE HILL,2011-Q3,172.6,129.3,164.5,179.3,36
+suburb:ROUSE HILL,2011-Q4,175.7,131.8,167.9,183.5,43
+suburb:ROUSE HILL,2012-Q1,176.4,132.1,167.1,184.2,33
+suburb:ROUSE HILL,2012-Q2,178.3,132.8,169.2,188.3,22
+suburb:ROUSE HILL,2012-Q3,176.2,129.0,168.2,185.9,32
+suburb:ROUSE HILL,2012-Q4,174.5,127.6,164.2,182.6,25
+suburb:ROUSE HILL,2013-Q1,179.6,130.9,171.6,186.9,30
+suburb:ROUSE HILL,2013-Q2,186.4,135.2,177.1,196.3,30
+suburb:ROUSE HILL,2013-Q3,192.8,138.3,183.5,200.9,27
+suburb:ROUSE HILL,2013-Q4,195.9,139.7,186.0,205.5,48
+suburb:ROUSE HILL,2014-Q1,210.9,149.4,199.5,221.1,43
+suburb:ROUSE HILL,2014-Q2,216.8,153.0,206.9,226.6,50
+suburb:ROUSE HILL,2014-Q3,227.9,159.9,215.8,238.9,30
+suburb:ROUSE HILL,2014-Q4,238.3,166.9,225.3,251.6,24
+suburb:ROUSE HILL,2015-Q1,258.7,180.3,247.2,268.2,42
+suburb:ROUSE HILL,2015-Q2,271.8,187.7,258.4,284.2,39
+suburb:ROUSE HILL,2015-Q3,275.2,189.6,260.6,290.0,50
+suburb:ROUSE HILL,2015-Q4,265.4,182.3,250.1,279.7,35
+suburb:ROUSE HILL,2016-Q1,265.6,182.9,251.3,280.2,41
+suburb:ROUSE HILL,2016-Q2,271.9,186.2,257.7,283.6,26
+suburb:ROUSE HILL,2016-Q3,281.8,191.0,264.8,302.5,26
+suburb:ROUSE HILL,2016-Q4,277.0,186.8,259.1,290.9,30
+suburb:ROUSE HILL,2017-Q1,294.5,197.9,279.1,311.4,28
+suburb:ROUSE HILL,2017-Q2,311.1,208.5,297.2,328.2,29
+suburb:ROUSE HILL,2017-Q3,309.5,205.8,290.9,327.7,25
+suburb:ROUSE HILL,2017-Q4,303.1,200.2,280.7,323.3,19
+suburb:ROUSE HILL,2018-Q1,292.0,192.3,276.5,305.1,26
+suburb:ROUSE HILL,2018-Q2,295.7,194.0,278.1,313.1,14
+suburb:ROUSE HILL,2018-Q3,296.4,193.4,279.8,309.2,14
+suburb:ROUSE HILL,2018-Q4,279.4,181.4,263.7,291.2,12
+suburb:ROUSE HILL,2019-Q1,254.9,165.6,234.8,274.2,19
+suburb:ROUSE HILL,2019-Q2,266.1,171.8,247.9,283.1,23
+suburb:ROUSE HILL,2019-Q3,279.3,179.4,265.2,293.7,26
+suburb:ROUSE HILL,2019-Q4,292.5,186.8,275.0,307.5,27
+suburb:ROUSE HILL,2020-Q1,299.5,190.8,283.4,312.9,21
+suburb:ROUSE HILL,2020-Q2,295.2,192.6,282.1,306.6,22
+suburb:ROUSE HILL,2020-Q3,298.3,191.1,278.7,320.1,24
+suburb:ROUSE HILL,2020-Q4,316.6,200.7,299.0,332.6,33
+suburb:ROUSE HILL,2021-Q1,336.1,212.1,315.0,362.0,32
+suburb:ROUSE HILL,2021-Q2,360.0,225.7,336.2,382.3,31
+suburb:ROUSE HILL,2021-Q3,389.4,242.4,363.3,415.6,29
+suburb:ROUSE HILL,2021-Q4,406.8,250.3,380.8,431.7,25
+suburb:ROUSE HILL,2022-Q1,420.8,254.6,395.8,440.3,28
+suburb:ROUSE HILL,2022-Q2,418.1,248.9,388.5,459.0,17
+suburb:ROUSE HILL,2022-Q3,399.4,232.3,369.8,434.4,15
+suburb:ROUSE HILL,2022-Q4,406.7,232.4,384.6,426.1,24
+suburb:ROUSE HILL,2023-Q1,414.0,233.3,384.9,440.6,19
+suburb:ROUSE HILL,2023-Q2,443.0,247.4,417.9,465.7,22
+suburb:ROUSE HILL,2023-Q3,440.9,242.9,410.8,470.8,25
+suburb:ROUSE HILL,2023-Q4,451.4,247.6,421.3,476.0,18
+suburb:ROUSE HILL,2024-Q1,438.3,238.2,406.8,475.4,28
+suburb:ROUSE HILL,2024-Q2,455.3,244.8,428.0,481.4,24
+suburb:ROUSE HILL,2024-Q3,468.0,250.4,437.4,500.9,20
+suburb:ROUSE HILL,2024-Q4,474.4,254.0,430.7,522.5,18
+suburb:ROUSE HILL,2025-Q1,494.9,262.9,462.2,534.4,22
+suburb:ROUSE HILL,2025-Q2,515.2,271.8,473.8,563.1,25
+suburb:ROUSE HILL,2025-Q3,474.7,246.9,447.9,500.2,26
+suburb:ROUSE HILL,2025-Q4,459.1,237.7,428.0,494.6,16
+suburb:ROUSE HILL,2026-Q1,474.5,242.1,436.8,503.6,24
+suburb:ROUSE HILL,2026-Q2,485.1,245.9,441.9,530.6,17
+suburb:ROUSE HILL,2026-Q3,459.8,230.4,421.4,511.1,17

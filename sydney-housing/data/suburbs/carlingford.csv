@@ -1,0 +1,264 @@
+area_id,level,area,council,lot_band,year,sales,median_price,p25,p75,median_land_m2
+suburb:CARLINGFORD,suburb,Carlingford,City of Parramatta / Hornsby,all,2001,346,460000,400000,530000,752
+suburb:CARLINGFORD,suburb,Carlingford,City of Parramatta / Hornsby,all,2002,315,532000,470000,609000,752
+suburb:CARLINGFORD,suburb,Carlingford,City of Parramatta / Hornsby,all,2003,329,615000,538000,704000,752
+suburb:CARLINGFORD,suburb,Carlingford,City of Parramatta / Hornsby,all,2004,194,603000,550000,671500,740
+suburb:CARLINGFORD,suburb,Carlingford,City of Parramatta / Hornsby,all,2005,200,569000,528750,638375,746
+suburb:CARLINGFORD,suburb,Carlingford,City of Parramatta / Hornsby,all,2006,182,607000,535000,667750,746
+suburb:CARLINGFORD,suburb,Carlingford,City of Parramatta / Hornsby,all,2007,235,620000,550000,697500,740
+suburb:CARLINGFORD,suburb,Carlingford,City of Parramatta / Hornsby,all,2008,188,612000,550000,688500,746
+suburb:CARLINGFORD,suburb,Carlingford,City of Parramatta / Hornsby,all,2009,221,617000,550000,700008,740
+suburb:CARLINGFORD,suburb,Carlingford,City of Parramatta / Hornsby,all,2010,244,725000,653750,830000,727
+suburb:CARLINGFORD,suburb,Carlingford,City of Parramatta / Hornsby,all,2011,227,720000,646750,810625,725
+suburb:CARLINGFORD,suburb,Carlingford,City of Parramatta / Hornsby,all,2012,214,739444,672750,825000,743
+suburb:CARLINGFORD,suburb,Carlingford,City of Parramatta / Hornsby,all,2013,292,842500,743750,988500,752
+suburb:CARLINGFORD,suburb,Carlingford,City of Parramatta / Hornsby,all,2014,307,1060000,909000,1298000,740
+suburb:CARLINGFORD,suburb,Carlingford,City of Parramatta / Hornsby,all,2015,274,1300000,1110000,1500000,740
+suburb:CARLINGFORD,suburb,Carlingford,City of Parramatta / Hornsby,all,2016,206,1356500,1150000,1573250,746
+suburb:CARLINGFORD,suburb,Carlingford,City of Parramatta / Hornsby,all,2017,180,1445000,1290000,1697118,743
+suburb:CARLINGFORD,suburb,Carlingford,City of Parramatta / Hornsby,all,2018,164,1350000,1200000,1523700,734
+suburb:CARLINGFORD,suburb,Carlingford,City of Parramatta / Hornsby,all,2019,166,1335000,1173500,1525000,759
+suburb:CARLINGFORD,suburb,Carlingford,City of Parramatta / Hornsby,all,2020,185,1425000,1250000,1610000,734
+suburb:CARLINGFORD,suburb,Carlingford,City of Parramatta / Hornsby,all,2021,237,1810000,1560000,2070000,740
+suburb:CARLINGFORD,suburb,Carlingford,City of Parramatta / Hornsby,all,2022,202,1840000,1625000,2117500,731
+suburb:CARLINGFORD,suburb,Carlingford,City of Parramatta / Hornsby,all,2023,226,2010500,1742500,2295750,753
+suburb:CARLINGFORD,suburb,Carlingford,City of Parramatta / Hornsby,all,2024,193,2125000,1825000,2400000,740
+suburb:CARLINGFORD,suburb,Carlingford,City of Parramatta / Hornsby,all,2025,234,2210000,1900000,2486666,714
+suburb:CARLINGFORD,suburb,Carlingford,City of Parramatta / Hornsby,all,2026,127,2035000,1777500,2400000,734
+suburb:CARLINGFORD,suburb,Carlingford,City of Parramatta / Hornsby,<250,2001,4,,,,
+suburb:CARLINGFORD,suburb,Carlingford,City of Parramatta / Hornsby,<250,2002,8,482500,475000,488750,240
+suburb:CARLINGFORD,suburb,Carlingford,City of Parramatta / Hornsby,<250,2003,2,,,,
+suburb:CARLINGFORD,suburb,Carlingford,City of Parramatta / Hornsby,<250,2004,8,565000,546050,584750,232
+suburb:CARLINGFORD,suburb,Carlingford,City of Parramatta / Hornsby,<250,2006,1,,,,
+suburb:CARLINGFORD,suburb,Carlingford,City of Parramatta / Hornsby,<250,2007,2,,,,
+suburb:CARLINGFORD,suburb,Carlingford,City of Parramatta / Hornsby,<250,2008,1,,,,
+suburb:CARLINGFORD,suburb,Carlingford,City of Parramatta / Hornsby,<250,2009,4,,,,
+suburb:CARLINGFORD,suburb,Carlingford,City of Parramatta / Hornsby,<250,2010,1,,,,
+suburb:CARLINGFORD,suburb,Carlingford,City of Parramatta / Hornsby,<250,2011,4,,,,
+suburb:CARLINGFORD,suburb,Carlingford,City of Parramatta / Hornsby,<250,2012,4,,,,
+suburb:CARLINGFORD,suburb,Carlingford,City of Parramatta / Hornsby,<250,2013,3,,,,
+suburb:CARLINGFORD,suburb,Carlingford,City of Parramatta / Hornsby,<250,2014,3,,,,
+suburb:CARLINGFORD,suburb,Carlingford,City of Parramatta / Hornsby,<250,2015,1,,,,
+suburb:CARLINGFORD,suburb,Carlingford,City of Parramatta / Hornsby,<250,2018,2,,,,
+suburb:CARLINGFORD,suburb,Carlingford,City of Parramatta / Hornsby,<250,2020,1,,,,
+suburb:CARLINGFORD,suburb,Carlingford,City of Parramatta / Hornsby,<250,2021,1,,,,
+suburb:CARLINGFORD,suburb,Carlingford,City of Parramatta / Hornsby,<250,2022,1,,,,
+suburb:CARLINGFORD,suburb,Carlingford,City of Parramatta / Hornsby,<250,2023,1,,,,
+suburb:CARLINGFORD,suburb,Carlingford,City of Parramatta / Hornsby,<250,2025,5,1600000,1300000,1660000,218
+suburb:CARLINGFORD,suburb,Carlingford,City of Parramatta / Hornsby,<250,2026,4,,,,
+suburb:CARLINGFORD,suburb,Carlingford,City of Parramatta / Hornsby,250-449,2001,22,515000,415000,553750,340
+suburb:CARLINGFORD,suburb,Carlingford,City of Parramatta / Hornsby,250-449,2002,15,412000,401500,495000,346
+suburb:CARLINGFORD,suburb,Carlingford,City of Parramatta / Hornsby,250-449,2003,12,552500,516325,635250,370
+suburb:CARLINGFORD,suburb,Carlingford,City of Parramatta / Hornsby,250-449,2004,13,580000,505000,670000,324
+suburb:CARLINGFORD,suburb,Carlingford,City of Parramatta / Hornsby,250-449,2005,12,550000,447500,603750,320
+suburb:CARLINGFORD,suburb,Carlingford,City of Parramatta / Hornsby,250-449,2006,17,606000,490000,660000,318
+suburb:CARLINGFORD,suburb,Carlingford,City of Parramatta / Hornsby,250-449,2007,10,511500,473750,649750,325
+suburb:CARLINGFORD,suburb,Carlingford,City of Parramatta / Hornsby,250-449,2008,12,552000,481500,666250,346
+suburb:CARLINGFORD,suburb,Carlingford,City of Parramatta / Hornsby,250-449,2009,11,552000,524000,640500,313
+suburb:CARLINGFORD,suburb,Carlingford,City of Parramatta / Hornsby,250-449,2010,15,583000,542500,655000,368
+suburb:CARLINGFORD,suburb,Carlingford,City of Parramatta / Hornsby,250-449,2011,15,646000,606500,685000,360
+suburb:CARLINGFORD,suburb,Carlingford,City of Parramatta / Hornsby,250-449,2012,10,679000,593750,718500,338
+suburb:CARLINGFORD,suburb,Carlingford,City of Parramatta / Hornsby,250-449,2013,19,790000,713400,805000,324
+suburb:CARLINGFORD,suburb,Carlingford,City of Parramatta / Hornsby,250-449,2014,21,945000,852000,1000000,318
+suburb:CARLINGFORD,suburb,Carlingford,City of Parramatta / Hornsby,250-449,2015,27,1120000,1065000,1300000,352
+suburb:CARLINGFORD,suburb,Carlingford,City of Parramatta / Hornsby,250-449,2016,11,1200000,1169000,1371500,345
+suburb:CARLINGFORD,suburb,Carlingford,City of Parramatta / Hornsby,250-449,2017,18,1295000,1200000,1353500,321
+suburb:CARLINGFORD,suburb,Carlingford,City of Parramatta / Hornsby,250-449,2018,16,1170000,1052250,1373750,335
+suburb:CARLINGFORD,suburb,Carlingford,City of Parramatta / Hornsby,250-449,2019,23,1220000,1025000,1340000,347
+suburb:CARLINGFORD,suburb,Carlingford,City of Parramatta / Hornsby,250-449,2020,14,1202500,1101250,1372500,314
+suburb:CARLINGFORD,suburb,Carlingford,City of Parramatta / Hornsby,250-449,2021,25,1540000,1380000,1780000,324
+suburb:CARLINGFORD,suburb,Carlingford,City of Parramatta / Hornsby,250-449,2022,22,1562500,1442500,1657500,339
+suburb:CARLINGFORD,suburb,Carlingford,City of Parramatta / Hornsby,250-449,2023,18,1687500,1627500,1781000,311
+suburb:CARLINGFORD,suburb,Carlingford,City of Parramatta / Hornsby,250-449,2024,24,1840900,1597000,2112500,335
+suburb:CARLINGFORD,suburb,Carlingford,City of Parramatta / Hornsby,250-449,2025,29,1860000,1660000,2000000,313
+suburb:CARLINGFORD,suburb,Carlingford,City of Parramatta / Hornsby,250-449,2026,10,1765000,1617500,2010625,306
+suburb:CARLINGFORD,suburb,Carlingford,City of Parramatta / Hornsby,450-699,2001,59,452000,390000,507500,696
+suburb:CARLINGFORD,suburb,Carlingford,City of Parramatta / Hornsby,450-699,2002,60,517500,443750,576000,696
+suburb:CARLINGFORD,suburb,Carlingford,City of Parramatta / Hornsby,450-699,2003,63,580000,518500,696250,696
+suburb:CARLINGFORD,suburb,Carlingford,City of Parramatta / Hornsby,450-699,2004,38,619500,541250,691250,696
+suburb:CARLINGFORD,suburb,Carlingford,City of Parramatta / Hornsby,450-699,2005,38,550000,507000,604750,696
+suburb:CARLINGFORD,suburb,Carlingford,City of Parramatta / Hornsby,450-699,2006,34,601500,556250,676750,696
+suburb:CARLINGFORD,suburb,Carlingford,City of Parramatta / Hornsby,450-699,2007,54,595000,550000,682500,696
+suburb:CARLINGFORD,suburb,Carlingford,City of Parramatta / Hornsby,450-699,2008,45,580000,520000,650000,696
+suburb:CARLINGFORD,suburb,Carlingford,City of Parramatta / Hornsby,450-699,2009,50,564000,510012,663750,696
+suburb:CARLINGFORD,suburb,Carlingford,City of Parramatta / Hornsby,450-699,2010,69,715000,655000,830000,696
+suburb:CARLINGFORD,suburb,Carlingford,City of Parramatta / Hornsby,450-699,2011,64,720000,618750,805625,696
+suburb:CARLINGFORD,suburb,Carlingford,City of Parramatta / Hornsby,450-699,2012,53,720000,650000,755000,696
+suburb:CARLINGFORD,suburb,Carlingford,City of Parramatta / Hornsby,450-699,2013,68,768500,717500,885000,695
+suburb:CARLINGFORD,suburb,Carlingford,City of Parramatta / Hornsby,450-699,2014,76,996500,860000,1185000,696
+suburb:CARLINGFORD,suburb,Carlingford,City of Parramatta / Hornsby,450-699,2015,57,1208000,1090000,1410000,689
+suburb:CARLINGFORD,suburb,Carlingford,City of Parramatta / Hornsby,450-699,2016,51,1240000,1050000,1496500,696
+suburb:CARLINGFORD,suburb,Carlingford,City of Parramatta / Hornsby,450-699,2017,39,1500000,1305000,1690000,689
+suburb:CARLINGFORD,suburb,Carlingford,City of Parramatta / Hornsby,450-699,2018,46,1300000,1177500,1400000,696
+suburb:CARLINGFORD,suburb,Carlingford,City of Parramatta / Hornsby,450-699,2019,31,1325000,1057500,1520000,696
+suburb:CARLINGFORD,suburb,Carlingford,City of Parramatta / Hornsby,450-699,2020,52,1400250,1200000,1622500,696
+suburb:CARLINGFORD,suburb,Carlingford,City of Parramatta / Hornsby,450-699,2021,61,1865000,1601000,2015000,696
+suburb:CARLINGFORD,suburb,Carlingford,City of Parramatta / Hornsby,450-699,2022,45,1740000,1460000,1912000,696
+suburb:CARLINGFORD,suburb,Carlingford,City of Parramatta / Hornsby,450-699,2023,51,1950000,1625000,2185000,696
+suburb:CARLINGFORD,suburb,Carlingford,City of Parramatta / Hornsby,450-699,2024,47,2065000,1815000,2305000,695
+suburb:CARLINGFORD,suburb,Carlingford,City of Parramatta / Hornsby,450-699,2025,62,2200000,1868750,2597500,677
+suburb:CARLINGFORD,suburb,Carlingford,City of Parramatta / Hornsby,450-699,2026,34,2181500,1900472,2397722,696
+suburb:CARLINGFORD,suburb,Carlingford,City of Parramatta / Hornsby,700-999,2001,170,449500,402375,515000,809
+suburb:CARLINGFORD,suburb,Carlingford,City of Parramatta / Hornsby,700-999,2002,152,540000,480750,605000,788
+suburb:CARLINGFORD,suburb,Carlingford,City of Parramatta / Hornsby,700-999,2003,182,619000,540250,712411,778
+suburb:CARLINGFORD,suburb,Carlingford,City of Parramatta / Hornsby,700-999,2004,97,612500,555000,680000,759
+suburb:CARLINGFORD,suburb,Carlingford,City of Parramatta / Hornsby,700-999,2005,121,575000,530000,642500,784
+suburb:CARLINGFORD,suburb,Carlingford,City of Parramatta / Hornsby,700-999,2006,104,580000,528750,645000,787
+suburb:CARLINGFORD,suburb,Carlingford,City of Parramatta / Hornsby,700-999,2007,128,648000,580000,702750,781
+suburb:CARLINGFORD,suburb,Carlingford,City of Parramatta / Hornsby,700-999,2008,105,620000,555000,690000,778
+suburb:CARLINGFORD,suburb,Carlingford,City of Parramatta / Hornsby,700-999,2009,134,628500,560000,727500,782
+suburb:CARLINGFORD,suburb,Carlingford,City of Parramatta / Hornsby,700-999,2010,134,745000,690250,830000,784
+suburb:CARLINGFORD,suburb,Carlingford,City of Parramatta / Hornsby,700-999,2011,124,735000,667875,820000,775
+suburb:CARLINGFORD,suburb,Carlingford,City of Parramatta / Hornsby,700-999,2012,125,750000,697500,825000,784
+suburb:CARLINGFORD,suburb,Carlingford,City of Parramatta / Hornsby,700-999,2013,170,880000,773750,1050000,809
+suburb:CARLINGFORD,suburb,Carlingford,City of Parramatta / Hornsby,700-999,2014,175,1150000,939000,1300000,809
+suburb:CARLINGFORD,suburb,Carlingford,City of Parramatta / Hornsby,700-999,2015,162,1350000,1168500,1500000,793
+suburb:CARLINGFORD,suburb,Carlingford,City of Parramatta / Hornsby,700-999,2016,124,1400000,1199500,1580250,788
+suburb:CARLINGFORD,suburb,Carlingford,City of Parramatta / Hornsby,700-999,2017,98,1500000,1321250,1694618,799
+suburb:CARLINGFORD,suburb,Carlingford,City of Parramatta / Hornsby,700-999,2018,87,1400000,1272500,1550000,790
+suburb:CARLINGFORD,suburb,Carlingford,City of Parramatta / Hornsby,700-999,2019,92,1401500,1257500,1560750,803
+suburb:CARLINGFORD,suburb,Carlingford,City of Parramatta / Hornsby,700-999,2020,104,1474750,1300000,1606250,777
+suburb:CARLINGFORD,suburb,Carlingford,City of Parramatta / Hornsby,700-999,2021,132,1820000,1616500,2110000,803
+suburb:CARLINGFORD,suburb,Carlingford,City of Parramatta / Hornsby,700-999,2022,114,1920000,1750000,2245000,775
+suburb:CARLINGFORD,suburb,Carlingford,City of Parramatta / Hornsby,700-999,2023,141,2085000,1800000,2310000,809
+suburb:CARLINGFORD,suburb,Carlingford,City of Parramatta / Hornsby,700-999,2024,107,2230000,1905000,2434000,784
+suburb:CARLINGFORD,suburb,Carlingford,City of Parramatta / Hornsby,700-999,2025,116,2313000,2072500,2527500,765
+suburb:CARLINGFORD,suburb,Carlingford,City of Parramatta / Hornsby,700-999,2026,66,2083444,1847500,2515556,781
+suburb:CARLINGFORD,suburb,Carlingford,City of Parramatta / Hornsby,1000-3999,2001,34,440250,381500,514750,1195
+suburb:CARLINGFORD,suburb,Carlingford,City of Parramatta / Hornsby,1000-3999,2002,28,600000,511500,700250,1139
+suburb:CARLINGFORD,suburb,Carlingford,City of Parramatta / Hornsby,1000-3999,2003,44,635000,559600,792500,1187
+suburb:CARLINGFORD,suburb,Carlingford,City of Parramatta / Hornsby,1000-3999,2004,17,628000,562000,650000,1081
+suburb:CARLINGFORD,suburb,Carlingford,City of Parramatta / Hornsby,1000-3999,2005,20,617500,550000,688750,1106
+suburb:CARLINGFORD,suburb,Carlingford,City of Parramatta / Hornsby,1000-3999,2006,19,653000,610000,733500,1138
+suburb:CARLINGFORD,suburb,Carlingford,City of Parramatta / Hornsby,1000-3999,2007,24,635000,561250,771250,1199
+suburb:CARLINGFORD,suburb,Carlingford,City of Parramatta / Hornsby,1000-3999,2008,22,635055,576875,689375,1094
+suburb:CARLINGFORD,suburb,Carlingford,City of Parramatta / Hornsby,1000-3999,2009,21,750000,610000,860000,1297
+suburb:CARLINGFORD,suburb,Carlingford,City of Parramatta / Hornsby,1000-3999,2010,25,681000,627000,878000,1126
+suburb:CARLINGFORD,suburb,Carlingford,City of Parramatta / Hornsby,1000-3999,2011,20,797500,718750,927500,1153
+suburb:CARLINGFORD,suburb,Carlingford,City of Parramatta / Hornsby,1000-3999,2012,22,902500,762500,1028750,1164
+suburb:CARLINGFORD,suburb,Carlingford,City of Parramatta / Hornsby,1000-3999,2013,30,910000,701250,1375000,1115
+suburb:CARLINGFORD,suburb,Carlingford,City of Parramatta / Hornsby,1000-3999,2014,31,1316000,981000,1550500,1146
+suburb:CARLINGFORD,suburb,Carlingford,City of Parramatta / Hornsby,1000-3999,2015,27,1528000,1099000,1659000,1070
+suburb:CARLINGFORD,suburb,Carlingford,City of Parramatta / Hornsby,1000-3999,2016,18,1494000,1300000,1865000,1130
+suburb:CARLINGFORD,suburb,Carlingford,City of Parramatta / Hornsby,1000-3999,2017,25,1620000,1260000,1900000,1075
+suburb:CARLINGFORD,suburb,Carlingford,City of Parramatta / Hornsby,1000-3999,2018,12,1555000,1273092,2537500,1195
+suburb:CARLINGFORD,suburb,Carlingford,City of Parramatta / Hornsby,1000-3999,2019,19,1328000,1235000,1660000,1105
+suburb:CARLINGFORD,suburb,Carlingford,City of Parramatta / Hornsby,1000-3999,2020,14,1592500,1215000,1883750,1099
+suburb:CARLINGFORD,suburb,Carlingford,City of Parramatta / Hornsby,1000-3999,2021,18,1795500,1482500,2094000,1116
+suburb:CARLINGFORD,suburb,Carlingford,City of Parramatta / Hornsby,1000-3999,2022,16,1759000,1582500,2131000,1077
+suburb:CARLINGFORD,suburb,Carlingford,City of Parramatta / Hornsby,1000-3999,2023,15,2157000,1984000,2493500,1123
+suburb:CARLINGFORD,suburb,Carlingford,City of Parramatta / Hornsby,1000-3999,2024,15,2508000,1790000,2635000,1107
+suburb:CARLINGFORD,suburb,Carlingford,City of Parramatta / Hornsby,1000-3999,2025,22,2190000,2081250,2345222,1114
+suburb:CARLINGFORD,suburb,Carlingford,City of Parramatta / Hornsby,1000-3999,2026,13,1900000,1500000,2320666,1062
+suburb:CARLINGFORD,suburb,Carlingford,City of Parramatta / Hornsby,4000+,2001,1,,,,
+suburb:CARLINGFORD,suburb,Carlingford,City of Parramatta / Hornsby,4000+,2002,1,,,,
+suburb:CARLINGFORD,suburb,Carlingford,City of Parramatta / Hornsby,4000+,2004,1,,,,
+suburb:CARLINGFORD,suburb,Carlingford,City of Parramatta / Hornsby,4000+,2013,2,,,,
+suburb:CARLINGFORD,suburb,Carlingford,City of Parramatta / Hornsby,4000+,2014,1,,,,
+suburb:CARLINGFORD,suburb,Carlingford,City of Parramatta / Hornsby,4000+,2016,1,,,,
+suburb:CARLINGFORD,suburb,Carlingford,City of Parramatta / Hornsby,4000+,2018,1,,,,
+
+area_id,quarter,index_nominal,index_real,lo95,hi95,pairs
+suburb:CARLINGFORD,2001-Q1,100.0,100.0,100.0,100.0,30
+suburb:CARLINGFORD,2001-Q2,108.1,107.2,102.5,115.1,64
+suburb:CARLINGFORD,2001-Q3,113.9,112.7,108.0,120.6,59
+suburb:CARLINGFORD,2001-Q4,118.3,116.0,111.9,124.9,41
+suburb:CARLINGFORD,2002-Q1,121.2,117.8,115.7,128.6,37
+suburb:CARLINGFORD,2002-Q2,124.6,120.3,117.3,132.4,51
+suburb:CARLINGFORD,2002-Q3,133.5,128.2,126.8,141.6,42
+suburb:CARLINGFORD,2002-Q4,138.4,132.0,131.4,147.6,35
+suburb:CARLINGFORD,2003-Q1,142.1,134.0,134.6,150.7,30
+suburb:CARLINGFORD,2003-Q2,140.9,132.8,134.1,148.2,52
+suburb:CARLINGFORD,2003-Q3,151.9,142.9,144.9,160.4,47
+suburb:CARLINGFORD,2003-Q4,158.5,148.0,148.4,168.5,34
+suburb:CARLINGFORD,2004-Q1,154.6,142.9,146.0,166.0,36
+suburb:CARLINGFORD,2004-Q2,149.2,137.4,141.6,159.2,34
+suburb:CARLINGFORD,2004-Q3,140.9,129.1,132.1,149.7,34
+suburb:CARLINGFORD,2004-Q4,139.1,126.5,131.0,147.4,18
+suburb:CARLINGFORD,2005-Q1,142.7,129.0,134.2,151.7,24
+suburb:CARLINGFORD,2005-Q2,141.1,126.9,132.2,149.5,35
+suburb:CARLINGFORD,2005-Q3,141.5,126.0,132.2,152.1,42
+suburb:CARLINGFORD,2005-Q4,142.2,126.2,134.9,149.8,29
+suburb:CARLINGFORD,2006-Q1,141.0,124.1,134.1,148.1,24
+suburb:CARLINGFORD,2006-Q2,145.1,125.7,136.8,156.6,34
+suburb:CARLINGFORD,2006-Q3,136.4,117.0,129.7,144.3,35
+suburb:CARLINGFORD,2006-Q4,139.8,120.2,128.8,151.1,23
+suburb:CARLINGFORD,2007-Q1,144.8,124.7,137.0,154.2,36
+suburb:CARLINGFORD,2007-Q2,148.1,126.1,140.2,156.3,41
+suburb:CARLINGFORD,2007-Q3,156.5,132.6,149.7,165.7,47
+suburb:CARLINGFORD,2007-Q4,152.2,127.8,144.5,159.8,45
+suburb:CARLINGFORD,2008-Q1,151.6,125.6,142.0,160.3,36
+suburb:CARLINGFORD,2008-Q2,146.0,119.2,138.4,155.1,28
+suburb:CARLINGFORD,2008-Q3,151.9,122.7,143.4,162.2,23
+suburb:CARLINGFORD,2008-Q4,147.9,119.7,138.7,156.6,34
+suburb:CARLINGFORD,2009-Q1,146.0,118.1,139.0,154.3,45
+suburb:CARLINGFORD,2009-Q2,156.6,126.1,148.2,167.5,49
+suburb:CARLINGFORD,2009-Q3,159.8,127.4,151.7,169.8,38
+suburb:CARLINGFORD,2009-Q4,170.9,135.4,162.7,180.8,45
+suburb:CARLINGFORD,2010-Q1,178.0,139.9,169.9,187.9,25
+suburb:CARLINGFORD,2010-Q2,182.6,143.0,173.5,193.7,32
+suburb:CARLINGFORD,2010-Q3,182.7,141.9,174.7,192.3,46
+suburb:CARLINGFORD,2010-Q4,177.6,137.5,169.2,188.5,42
+suburb:CARLINGFORD,2011-Q1,183.1,139.4,171.7,195.1,35
+suburb:CARLINGFORD,2011-Q2,184.7,139.3,173.0,196.8,41
+suburb:CARLINGFORD,2011-Q3,183.7,137.6,170.0,196.4,29
+suburb:CARLINGFORD,2011-Q4,180.7,135.5,171.7,192.7,50
+suburb:CARLINGFORD,2012-Q1,177.5,132.9,166.6,193.2,26
+suburb:CARLINGFORD,2012-Q2,184.8,137.7,172.9,197.1,29
+suburb:CARLINGFORD,2012-Q3,180.7,132.3,172.1,193.2,39
+suburb:CARLINGFORD,2012-Q4,181.2,132.5,170.9,192.0,39
+suburb:CARLINGFORD,2013-Q1,193.2,140.8,181.3,206.9,36
+suburb:CARLINGFORD,2013-Q2,196.4,142.5,184.8,208.6,48
+suburb:CARLINGFORD,2013-Q3,213.0,152.7,201.5,226.0,41
+suburb:CARLINGFORD,2013-Q4,228.9,163.2,216.0,242.5,49
+suburb:CARLINGFORD,2014-Q1,239.8,169.9,228.5,254.0,56
+suburb:CARLINGFORD,2014-Q2,261.5,184.5,244.4,278.2,46
+suburb:CARLINGFORD,2014-Q3,259.7,182.2,246.2,278.9,52
+suburb:CARLINGFORD,2014-Q4,273.6,191.6,255.1,297.5,42
+suburb:CARLINGFORD,2015-Q1,284.0,198.0,266.5,304.9,35
+suburb:CARLINGFORD,2015-Q2,333.3,230.2,311.7,352.9,39
+suburb:CARLINGFORD,2015-Q3,327.5,225.6,308.8,348.0,50
+suburb:CARLINGFORD,2015-Q4,316.2,217.2,299.1,338.5,38
+suburb:CARLINGFORD,2016-Q1,302.4,208.2,277.6,329.5,17
+suburb:CARLINGFORD,2016-Q2,316.2,216.5,296.7,333.9,37
+suburb:CARLINGFORD,2016-Q3,324.7,220.1,307.8,349.1,29
+suburb:CARLINGFORD,2016-Q4,347.8,234.5,329.2,376.6,38
+suburb:CARLINGFORD,2017-Q1,355.4,238.8,326.6,389.9,24
+suburb:CARLINGFORD,2017-Q2,384.5,257.6,359.9,411.0,35
+suburb:CARLINGFORD,2017-Q3,369.5,245.7,340.6,392.8,32
+suburb:CARLINGFORD,2017-Q4,339.7,224.3,323.4,363.0,26
+suburb:CARLINGFORD,2018-Q1,371.2,244.5,322.7,422.5,11
+suburb:CARLINGFORD,2018-Q2,312.3,204.9,291.9,335.7,33
+suburb:CARLINGFORD,2018-Q3,332.0,216.6,310.9,355.1,21
+suburb:CARLINGFORD,2018-Q4,318.7,206.9,292.2,347.9,24
+suburb:CARLINGFORD,2019-Q1,292.2,189.8,253.3,361.1,8
+suburb:CARLINGFORD,2019-Q2,310.8,200.6,286.1,336.8,23
+suburb:CARLINGFORD,2019-Q3,328.3,210.9,302.6,354.5,22
+suburb:CARLINGFORD,2019-Q4,353.9,226.1,330.9,380.6,24
+suburb:CARLINGFORD,2020-Q1,335.9,214.0,316.2,356.2,23
+suburb:CARLINGFORD,2020-Q2,322.2,210.2,302.6,344.7,19
+suburb:CARLINGFORD,2020-Q3,319.4,204.7,303.3,338.9,22
+suburb:CARLINGFORD,2020-Q4,351.1,222.6,331.1,373.8,35
+suburb:CARLINGFORD,2021-Q1,402.0,253.7,379.7,427.7,32
+suburb:CARLINGFORD,2021-Q2,435.8,273.2,401.2,467.6,32
+suburb:CARLINGFORD,2021-Q3,443.1,275.8,408.6,485.6,26
+suburb:CARLINGFORD,2021-Q4,472.7,290.8,448.1,500.0,47
+suburb:CARLINGFORD,2022-Q1,459.7,278.1,431.3,490.0,32
+suburb:CARLINGFORD,2022-Q2,479.2,285.2,448.3,514.9,23
+suburb:CARLINGFORD,2022-Q3,429.2,249.6,405.4,452.4,29
+suburb:CARLINGFORD,2022-Q4,425.4,243.1,401.2,451.7,32
+suburb:CARLINGFORD,2023-Q1,452.5,255.1,420.1,485.4,20
+suburb:CARLINGFORD,2023-Q2,460.1,257.0,429.7,489.1,31
+suburb:CARLINGFORD,2023-Q3,481.8,265.4,453.1,513.1,38
+suburb:CARLINGFORD,2023-Q4,489.4,268.5,463.0,516.9,39
+suburb:CARLINGFORD,2024-Q1,532.0,289.1,499.9,565.7,35
+suburb:CARLINGFORD,2024-Q2,503.5,270.8,472.2,543.6,27
+suburb:CARLINGFORD,2024-Q3,560.9,300.2,513.4,615.0,24
+suburb:CARLINGFORD,2024-Q4,497.8,266.6,462.0,541.4,21
+suburb:CARLINGFORD,2025-Q1,517.7,275.0,475.5,558.3,17
+suburb:CARLINGFORD,2025-Q2,528.8,279.0,487.6,564.4,32
+suburb:CARLINGFORD,2025-Q3,506.3,263.3,474.5,545.1,32
+suburb:CARLINGFORD,2025-Q4,536.8,277.9,500.2,572.0,35
+suburb:CARLINGFORD,2026-Q1,543.7,277.5,500.7,617.8,14
+suburb:CARLINGFORD,2026-Q2,476.9,241.8,439.4,511.5,33
+suburb:CARLINGFORD,2026-Q3,491.8,246.4,462.2,543.5,12

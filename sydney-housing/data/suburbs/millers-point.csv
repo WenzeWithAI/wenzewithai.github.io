@@ -1,0 +1,36 @@
+area_id,level,area,council,lot_band,year,sales,median_price,p25,p75,median_land_m2
+suburb:MILLERS POINT,suburb,Millers Point,City of Sydney,all,2003,1,,,,
+suburb:MILLERS POINT,suburb,Millers Point,City of Sydney,all,2014,6,2030500,1760250,2264000,136
+suburb:MILLERS POINT,suburb,Millers Point,City of Sydney,all,2015,33,2400000,1900000,2540000,114
+suburb:MILLERS POINT,suburb,Millers Point,City of Sydney,all,2016,62,2075944,1900005,2980000,109
+suburb:MILLERS POINT,suburb,Millers Point,City of Sydney,all,2017,16,2675000,2400000,3162750,120
+suburb:MILLERS POINT,suburb,Millers Point,City of Sydney,all,2018,11,2300000,2100000,3090000,132
+suburb:MILLERS POINT,suburb,Millers Point,City of Sydney,all,2019,6,1380000,108750,2872500,139
+suburb:MILLERS POINT,suburb,Millers Point,City of Sydney,all,2020,8,2420000,143750,3681250,116
+suburb:MILLERS POINT,suburb,Millers Point,City of Sydney,all,2021,5,4450000,3000000,5175000,133
+suburb:MILLERS POINT,suburb,Millers Point,City of Sydney,all,2022,4,,,,
+suburb:MILLERS POINT,suburb,Millers Point,City of Sydney,all,2023,2,,,,
+suburb:MILLERS POINT,suburb,Millers Point,City of Sydney,all,2024,7,3350000,1937500,4400000,138
+suburb:MILLERS POINT,suburb,Millers Point,City of Sydney,all,2025,6,4162500,2368750,5637500,132
+suburb:MILLERS POINT,suburb,Millers Point,City of Sydney,all,2026,2,,,,
+suburb:MILLERS POINT,suburb,Millers Point,City of Sydney,<250,2003,1,,,,
+suburb:MILLERS POINT,suburb,Millers Point,City of Sydney,<250,2014,6,2030500,1760250,2264000,136
+suburb:MILLERS POINT,suburb,Millers Point,City of Sydney,<250,2015,33,2400000,1900000,2540000,114
+suburb:MILLERS POINT,suburb,Millers Point,City of Sydney,<250,2016,59,2029929,1892500,2960000,107
+suburb:MILLERS POINT,suburb,Millers Point,City of Sydney,<250,2017,15,2570000,2400000,3015000,114
+suburb:MILLERS POINT,suburb,Millers Point,City of Sydney,<250,2018,10,2237500,2100000,2678750,128
+suburb:MILLERS POINT,suburb,Millers Point,City of Sydney,<250,2019,6,1380000,108750,2872500,139
+suburb:MILLERS POINT,suburb,Millers Point,City of Sydney,<250,2020,8,2420000,143750,3681250,116
+suburb:MILLERS POINT,suburb,Millers Point,City of Sydney,<250,2021,4,,,,
+suburb:MILLERS POINT,suburb,Millers Point,City of Sydney,<250,2022,4,,,,
+suburb:MILLERS POINT,suburb,Millers Point,City of Sydney,<250,2023,2,,,,
+suburb:MILLERS POINT,suburb,Millers Point,City of Sydney,<250,2024,7,3350000,1937500,4400000,138
+suburb:MILLERS POINT,suburb,Millers Point,City of Sydney,<250,2025,5,2725000,2250000,5600000,114
+suburb:MILLERS POINT,suburb,Millers Point,City of Sydney,<250,2026,2,,,,
+suburb:MILLERS POINT,suburb,Millers Point,City of Sydney,250-449,2016,1,,,,
+suburb:MILLERS POINT,suburb,Millers Point,City of Sydney,250-449,2017,1,,,,
+suburb:MILLERS POINT,suburb,Millers Point,City of Sydney,250-449,2018,1,,,,
+suburb:MILLERS POINT,suburb,Millers Point,City of Sydney,250-449,2025,1,,,,
+suburb:MILLERS POINT,suburb,Millers Point,City of Sydney,450-699,2021,1,,,,
+
+area_id,quarter,index_nominal,index_real,lo95,hi95,pairs

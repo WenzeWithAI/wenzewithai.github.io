@@ -1,0 +1,262 @@
+area_id,level,area,council,lot_band,year,sales,median_price,p25,p75,median_land_m2
+suburb:GRANVILLE,suburb,Granville,Cumberland / City of Parramatta,all,2001,231,250000,225000,290000,436
+suburb:GRANVILLE,suburb,Granville,Cumberland / City of Parramatta,all,2002,250,320000,275000,385000,464
+suburb:GRANVILLE,suburb,Granville,Cumberland / City of Parramatta,all,2003,226,380500,335000,450000,474
+suburb:GRANVILLE,suburb,Granville,Cumberland / City of Parramatta,all,2004,150,395500,350000,459188,426
+suburb:GRANVILLE,suburb,Granville,Cumberland / City of Parramatta,all,2005,123,379000,332500,419000,543
+suburb:GRANVILLE,suburb,Granville,Cumberland / City of Parramatta,all,2006,154,350000,311250,410000,510
+suburb:GRANVILLE,suburb,Granville,Cumberland / City of Parramatta,all,2007,153,340000,300000,381000,476
+suburb:GRANVILLE,suburb,Granville,Cumberland / City of Parramatta,all,2008,95,346000,307500,397500,449
+suburb:GRANVILLE,suburb,Granville,Cumberland / City of Parramatta,all,2009,119,375000,321500,430000,455
+suburb:GRANVILLE,suburb,Granville,Cumberland / City of Parramatta,all,2010,109,430000,388000,490000,446
+suburb:GRANVILLE,suburb,Granville,Cumberland / City of Parramatta,all,2011,106,436500,378000,499125,447
+suburb:GRANVILLE,suburb,Granville,Cumberland / City of Parramatta,all,2012,102,435000,395250,494375,441
+suburb:GRANVILLE,suburb,Granville,Cumberland / City of Parramatta,all,2013,99,545000,464500,660000,436
+suburb:GRANVILLE,suburb,Granville,Cumberland / City of Parramatta,all,2014,104,637444,560000,765082,446
+suburb:GRANVILLE,suburb,Granville,Cumberland / City of Parramatta,all,2015,100,830000,717500,982750,469
+suburb:GRANVILLE,suburb,Granville,Cumberland / City of Parramatta,all,2016,98,801000,700000,905000,436
+suburb:GRANVILLE,suburb,Granville,Cumberland / City of Parramatta,all,2017,80,859000,753750,960000,446
+suburb:GRANVILLE,suburb,Granville,Cumberland / City of Parramatta,all,2018,58,764500,638750,881750,428
+suburb:GRANVILLE,suburb,Granville,Cumberland / City of Parramatta,all,2019,49,745500,630000,855000,462
+suburb:GRANVILLE,suburb,Granville,Cumberland / City of Parramatta,all,2020,61,800000,650000,930000,435
+suburb:GRANVILLE,suburb,Granville,Cumberland / City of Parramatta,all,2021,109,950000,820000,1210000,446
+suburb:GRANVILLE,suburb,Granville,Cumberland / City of Parramatta,all,2022,83,1000000,834444,1235000,443
+suburb:GRANVILLE,suburb,Granville,Cumberland / City of Parramatta,all,2023,75,1030000,878500,1275000,405
+suburb:GRANVILLE,suburb,Granville,Cumberland / City of Parramatta,all,2024,74,1140000,927084,1317500,436
+suburb:GRANVILLE,suburb,Granville,Cumberland / City of Parramatta,all,2025,78,1243750,1051500,1500000,439
+suburb:GRANVILLE,suburb,Granville,Cumberland / City of Parramatta,all,2026,45,1200000,950000,1425000,405
+suburb:GRANVILLE,suburb,Granville,Cumberland / City of Parramatta,<250,2001,13,215000,200000,256000,234
+suburb:GRANVILLE,suburb,Granville,Cumberland / City of Parramatta,<250,2002,12,249500,229750,275000,227
+suburb:GRANVILLE,suburb,Granville,Cumberland / City of Parramatta,<250,2003,7,310000,265500,342000,236
+suburb:GRANVILLE,suburb,Granville,Cumberland / City of Parramatta,<250,2004,9,352000,339950,390000,229
+suburb:GRANVILLE,suburb,Granville,Cumberland / City of Parramatta,<250,2005,7,305000,261000,340500,214
+suburb:GRANVILLE,suburb,Granville,Cumberland / City of Parramatta,<250,2006,11,345000,300000,391000,218
+suburb:GRANVILLE,suburb,Granville,Cumberland / City of Parramatta,<250,2007,8,312500,264750,375000,205
+suburb:GRANVILLE,suburb,Granville,Cumberland / City of Parramatta,<250,2008,12,290000,265750,349375,228
+suburb:GRANVILLE,suburb,Granville,Cumberland / City of Parramatta,<250,2009,13,305000,293000,370000,232
+suburb:GRANVILLE,suburb,Granville,Cumberland / City of Parramatta,<250,2010,9,388000,340000,425000,216
+suburb:GRANVILLE,suburb,Granville,Cumberland / City of Parramatta,<250,2011,11,380000,357500,426250,215
+suburb:GRANVILLE,suburb,Granville,Cumberland / City of Parramatta,<250,2012,11,432500,403750,470000,202
+suburb:GRANVILLE,suburb,Granville,Cumberland / City of Parramatta,<250,2013,11,380000,343000,437500,234
+suburb:GRANVILLE,suburb,Granville,Cumberland / City of Parramatta,<250,2014,8,632500,511250,657750,218
+suburb:GRANVILLE,suburb,Granville,Cumberland / City of Parramatta,<250,2015,7,655000,643500,691500,224
+suburb:GRANVILLE,suburb,Granville,Cumberland / City of Parramatta,<250,2016,8,711250,631500,849500,218
+suburb:GRANVILLE,suburb,Granville,Cumberland / City of Parramatta,<250,2017,10,715000,643250,791250,209
+suburb:GRANVILLE,suburb,Granville,Cumberland / City of Parramatta,<250,2018,8,617500,400000,791750,217
+suburb:GRANVILLE,suburb,Granville,Cumberland / City of Parramatta,<250,2019,3,,,,
+suburb:GRANVILLE,suburb,Granville,Cumberland / City of Parramatta,<250,2020,4,,,,
+suburb:GRANVILLE,suburb,Granville,Cumberland / City of Parramatta,<250,2021,9,785000,759500,900000,218
+suburb:GRANVILLE,suburb,Granville,Cumberland / City of Parramatta,<250,2022,4,,,,
+suburb:GRANVILLE,suburb,Granville,Cumberland / City of Parramatta,<250,2023,6,837500,823750,858750,236
+suburb:GRANVILLE,suburb,Granville,Cumberland / City of Parramatta,<250,2024,8,912500,858750,958250,229
+suburb:GRANVILLE,suburb,Granville,Cumberland / City of Parramatta,<250,2025,7,992000,943000,1035000,228
+suburb:GRANVILLE,suburb,Granville,Cumberland / City of Parramatta,<250,2026,5,1020000,950000,1300000,228
+suburb:GRANVILLE,suburb,Granville,Cumberland / City of Parramatta,250-449,2001,41,240000,226000,280000,372
+suburb:GRANVILLE,suburb,Granville,Cumberland / City of Parramatta,250-449,2002,45,299990,260000,322000,379
+suburb:GRANVILLE,suburb,Granville,Cumberland / City of Parramatta,250-449,2003,34,362000,316250,409375,350
+suburb:GRANVILLE,suburb,Granville,Cumberland / City of Parramatta,250-449,2004,28,368750,340000,406250,360
+suburb:GRANVILLE,suburb,Granville,Cumberland / City of Parramatta,250-449,2005,21,355000,330000,375000,342
+suburb:GRANVILLE,suburb,Granville,Cumberland / City of Parramatta,250-449,2006,37,325000,285000,380000,367
+suburb:GRANVILLE,suburb,Granville,Cumberland / City of Parramatta,250-449,2007,44,325000,290000,350000,372
+suburb:GRANVILLE,suburb,Granville,Cumberland / City of Parramatta,250-449,2008,35,339500,298250,364500,372
+suburb:GRANVILLE,suburb,Granville,Cumberland / City of Parramatta,250-449,2009,45,370000,328000,400000,372
+suburb:GRANVILLE,suburb,Granville,Cumberland / City of Parramatta,250-449,2010,47,400000,371250,437750,372
+suburb:GRANVILLE,suburb,Granville,Cumberland / City of Parramatta,250-449,2011,42,410000,370000,471500,369
+suburb:GRANVILLE,suburb,Granville,Cumberland / City of Parramatta,250-449,2012,44,406250,385375,460000,372
+suburb:GRANVILLE,suburb,Granville,Cumberland / City of Parramatta,250-449,2013,43,519000,464500,599250,372
+suburb:GRANVILLE,suburb,Granville,Cumberland / City of Parramatta,250-449,2014,46,600000,543750,667500,372
+suburb:GRANVILLE,suburb,Granville,Cumberland / City of Parramatta,250-449,2015,38,768500,675500,863750,378
+suburb:GRANVILLE,suburb,Granville,Cumberland / City of Parramatta,250-449,2016,44,760000,650000,880000,372
+suburb:GRANVILLE,suburb,Granville,Cumberland / City of Parramatta,250-449,2017,31,800000,752500,918000,372
+suburb:GRANVILLE,suburb,Granville,Cumberland / City of Parramatta,250-449,2018,25,715000,635000,790000,364
+suburb:GRANVILLE,suburb,Granville,Cumberland / City of Parramatta,250-449,2019,21,650000,590000,745500,372
+suburb:GRANVILLE,suburb,Granville,Cumberland / City of Parramatta,250-449,2020,30,783000,652500,891250,372
+suburb:GRANVILLE,suburb,Granville,Cumberland / City of Parramatta,250-449,2021,48,837500,753750,942500,372
+suburb:GRANVILLE,suburb,Granville,Cumberland / City of Parramatta,250-449,2022,40,875000,775625,1000000,372
+suburb:GRANVILLE,suburb,Granville,Cumberland / City of Parramatta,250-449,2023,38,955000,861250,1095750,372
+suburb:GRANVILLE,suburb,Granville,Cumberland / City of Parramatta,250-449,2024,32,1010000,897500,1155250,350
+suburb:GRANVILLE,suburb,Granville,Cumberland / City of Parramatta,250-449,2025,34,1147500,1026250,1300000,372
+suburb:GRANVILLE,suburb,Granville,Cumberland / City of Parramatta,250-449,2026,22,1162500,912500,1332500,372
+suburb:GRANVILLE,suburb,Granville,Cumberland / City of Parramatta,450-699,2001,30,255000,230000,286125,579
+suburb:GRANVILLE,suburb,Granville,Cumberland / City of Parramatta,450-699,2002,41,335000,305000,385000,557
+suburb:GRANVILLE,suburb,Granville,Cumberland / City of Parramatta,450-699,2003,36,416250,364000,500000,582
+suburb:GRANVILLE,suburb,Granville,Cumberland / City of Parramatta,450-699,2004,19,440000,374000,477370,544
+suburb:GRANVILLE,suburb,Granville,Cumberland / City of Parramatta,450-699,2005,47,382500,336000,403750,557
+suburb:GRANVILLE,suburb,Granville,Cumberland / City of Parramatta,450-699,2006,46,357500,330250,415000,579
+suburb:GRANVILLE,suburb,Granville,Cumberland / City of Parramatta,450-699,2007,47,368000,320000,403000,569
+suburb:GRANVILLE,suburb,Granville,Cumberland / City of Parramatta,450-699,2008,31,350000,342500,402500,502
+suburb:GRANVILLE,suburb,Granville,Cumberland / City of Parramatta,450-699,2009,43,380000,331000,453294,514
+suburb:GRANVILLE,suburb,Granville,Cumberland / City of Parramatta,450-699,2010,40,454000,406500,495000,535
+suburb:GRANVILLE,suburb,Granville,Cumberland / City of Parramatta,450-699,2011,41,473000,435000,530000,538
+suburb:GRANVILLE,suburb,Granville,Cumberland / City of Parramatta,450-699,2012,33,470000,422500,540000,550
+suburb:GRANVILLE,suburb,Granville,Cumberland / City of Parramatta,450-699,2013,27,585000,475000,660000,520
+suburb:GRANVILLE,suburb,Granville,Cumberland / City of Parramatta,450-699,2014,35,678000,590000,761165,490
+suburb:GRANVILLE,suburb,Granville,Cumberland / City of Parramatta,450-699,2015,31,898000,782500,1008500,499
+suburb:GRANVILLE,suburb,Granville,Cumberland / City of Parramatta,450-699,2016,36,850000,758750,908750,526
+suburb:GRANVILLE,suburb,Granville,Cumberland / City of Parramatta,450-699,2017,22,892500,825750,990000,496
+suburb:GRANVILLE,suburb,Granville,Cumberland / City of Parramatta,450-699,2018,18,847500,735000,923250,492
+suburb:GRANVILLE,suburb,Granville,Cumberland / City of Parramatta,450-699,2019,20,782500,726250,1010500,513
+suburb:GRANVILLE,suburb,Granville,Cumberland / City of Parramatta,450-699,2020,19,807000,603500,905750,490
+suburb:GRANVILLE,suburb,Granville,Cumberland / City of Parramatta,450-699,2021,33,1130000,923000,1300000,531
+suburb:GRANVILLE,suburb,Granville,Cumberland / City of Parramatta,450-699,2022,29,1060000,955000,1260000,514
+suburb:GRANVILLE,suburb,Granville,Cumberland / City of Parramatta,450-699,2023,22,1125000,1051999,1431250,534
+suburb:GRANVILLE,suburb,Granville,Cumberland / City of Parramatta,450-699,2024,26,1272500,1142500,1475000,497
+suburb:GRANVILLE,suburb,Granville,Cumberland / City of Parramatta,450-699,2025,28,1305000,1236000,1639500,554
+suburb:GRANVILLE,suburb,Granville,Cumberland / City of Parramatta,450-699,2026,11,1350000,1195000,1623000,538
+suburb:GRANVILLE,suburb,Granville,Cumberland / City of Parramatta,700-999,2001,10,287500,256750,300000,759
+suburb:GRANVILLE,suburb,Granville,Cumberland / City of Parramatta,700-999,2002,17,438000,370000,490000,873
+suburb:GRANVILLE,suburb,Granville,Cumberland / City of Parramatta,700-999,2003,11,450000,352500,568000,822
+suburb:GRANVILLE,suburb,Granville,Cumberland / City of Parramatta,700-999,2004,6,465750,425250,720375,708
+suburb:GRANVILLE,suburb,Granville,Cumberland / City of Parramatta,700-999,2005,12,441250,393250,543750,803
+suburb:GRANVILLE,suburb,Granville,Cumberland / City of Parramatta,700-999,2006,13,390000,350000,435000,816
+suburb:GRANVILLE,suburb,Granville,Cumberland / City of Parramatta,700-999,2007,11,412000,325000,563000,728
+suburb:GRANVILLE,suburb,Granville,Cumberland / City of Parramatta,700-999,2008,11,409000,355500,485000,740
+suburb:GRANVILLE,suburb,Granville,Cumberland / City of Parramatta,700-999,2009,15,435000,298500,482500,784
+suburb:GRANVILLE,suburb,Granville,Cumberland / City of Parramatta,700-999,2010,6,587500,452500,696250,787
+suburb:GRANVILLE,suburb,Granville,Cumberland / City of Parramatta,700-999,2011,8,400500,358750,464875,892
+suburb:GRANVILLE,suburb,Granville,Cumberland / City of Parramatta,700-999,2012,10,415250,377500,442500,744
+suburb:GRANVILLE,suburb,Granville,Cumberland / City of Parramatta,700-999,2013,16,758500,627000,822500,826
+suburb:GRANVILLE,suburb,Granville,Cumberland / City of Parramatta,700-999,2014,13,830000,665000,931820,784
+suburb:GRANVILLE,suburb,Granville,Cumberland / City of Parramatta,700-999,2015,19,938000,838000,1090000,789
+suburb:GRANVILLE,suburb,Granville,Cumberland / City of Parramatta,700-999,2016,7,795000,776000,950000,766
+suburb:GRANVILLE,suburb,Granville,Cumberland / City of Parramatta,700-999,2017,13,900000,850000,950000,778
+suburb:GRANVILLE,suburb,Granville,Cumberland / City of Parramatta,700-999,2018,7,1100000,795000,1459000,835
+suburb:GRANVILLE,suburb,Granville,Cumberland / City of Parramatta,700-999,2019,4,,,,
+suburb:GRANVILLE,suburb,Granville,Cumberland / City of Parramatta,700-999,2020,7,1100000,951250,1176500,836
+suburb:GRANVILLE,suburb,Granville,Cumberland / City of Parramatta,700-999,2021,10,1433000,1067500,1986500,782
+suburb:GRANVILLE,suburb,Granville,Cumberland / City of Parramatta,700-999,2022,4,,,,
+suburb:GRANVILLE,suburb,Granville,Cumberland / City of Parramatta,700-999,2023,7,1350000,1185000,1455000,911
+suburb:GRANVILLE,suburb,Granville,Cumberland / City of Parramatta,700-999,2024,8,1492000,1295000,1593972,825
+suburb:GRANVILLE,suburb,Granville,Cumberland / City of Parramatta,700-999,2025,6,1843500,1694250,2587500,800
+suburb:GRANVILLE,suburb,Granville,Cumberland / City of Parramatta,700-999,2026,4,,,,
+suburb:GRANVILLE,suburb,Granville,Cumberland / City of Parramatta,1000-3999,2001,6,580000,322500,1287500,1271
+suburb:GRANVILLE,suburb,Granville,Cumberland / City of Parramatta,1000-3999,2002,4,,,,
+suburb:GRANVILLE,suburb,Granville,Cumberland / City of Parramatta,1000-3999,2003,6,584000,415500,1109500,1230
+suburb:GRANVILLE,suburb,Granville,Cumberland / City of Parramatta,1000-3999,2004,2,,,,
+suburb:GRANVILLE,suburb,Granville,Cumberland / City of Parramatta,1000-3999,2005,5,615000,405000,730000,1152
+suburb:GRANVILLE,suburb,Granville,Cumberland / City of Parramatta,1000-3999,2006,6,595000,502500,980000,1418
+suburb:GRANVILLE,suburb,Granville,Cumberland / City of Parramatta,1000-3999,2007,4,,,,
+suburb:GRANVILLE,suburb,Granville,Cumberland / City of Parramatta,1000-3999,2008,4,,,,
+suburb:GRANVILLE,suburb,Granville,Cumberland / City of Parramatta,1000-3999,2009,3,,,,
+suburb:GRANVILLE,suburb,Granville,Cumberland / City of Parramatta,1000-3999,2010,7,875000,700000,875000,1214
+suburb:GRANVILLE,suburb,Granville,Cumberland / City of Parramatta,1000-3999,2011,3,,,,
+suburb:GRANVILLE,suburb,Granville,Cumberland / City of Parramatta,1000-3999,2012,4,,,,
+suburb:GRANVILLE,suburb,Granville,Cumberland / City of Parramatta,1000-3999,2013,2,,,,
+suburb:GRANVILLE,suburb,Granville,Cumberland / City of Parramatta,1000-3999,2014,2,,,,
+suburb:GRANVILLE,suburb,Granville,Cumberland / City of Parramatta,1000-3999,2015,5,1575000,1420000,2781000,1419
+suburb:GRANVILLE,suburb,Granville,Cumberland / City of Parramatta,1000-3999,2016,3,,,,
+suburb:GRANVILLE,suburb,Granville,Cumberland / City of Parramatta,1000-3999,2017,4,,,,
+suburb:GRANVILLE,suburb,Granville,Cumberland / City of Parramatta,1000-3999,2019,1,,,,
+suburb:GRANVILLE,suburb,Granville,Cumberland / City of Parramatta,1000-3999,2020,1,,,,
+suburb:GRANVILLE,suburb,Granville,Cumberland / City of Parramatta,1000-3999,2021,9,1500000,1240000,1580000,1226
+suburb:GRANVILLE,suburb,Granville,Cumberland / City of Parramatta,1000-3999,2022,6,1665000,1557500,1819750,1132
+suburb:GRANVILLE,suburb,Granville,Cumberland / City of Parramatta,1000-3999,2023,2,,,,
+suburb:GRANVILLE,suburb,Granville,Cumberland / City of Parramatta,1000-3999,2025,3,,,,
+suburb:GRANVILLE,suburb,Granville,Cumberland / City of Parramatta,1000-3999,2026,3,,,,
+suburb:GRANVILLE,suburb,Granville,Cumberland / City of Parramatta,4000+,2001,1,,,,
+suburb:GRANVILLE,suburb,Granville,Cumberland / City of Parramatta,4000+,2011,1,,,,
+
+area_id,quarter,index_nominal,index_real,lo95,hi95,pairs
+suburb:GRANVILLE,2001-Q1,100.0,100.0,100.0,100.0,18
+suburb:GRANVILLE,2001-Q2,106.7,105.9,99.0,113.7,20
+suburb:GRANVILLE,2001-Q3,109.4,108.2,102.0,118.8,27
+suburb:GRANVILLE,2001-Q4,112.0,109.9,102.9,121.9,23
+suburb:GRANVILLE,2002-Q1,126.1,122.5,117.2,134.2,34
+suburb:GRANVILLE,2002-Q2,134.4,129.7,124.8,143.5,32
+suburb:GRANVILLE,2002-Q3,140.0,134.4,131.2,149.4,29
+suburb:GRANVILLE,2002-Q4,143.0,136.4,132.2,153.4,29
+suburb:GRANVILLE,2003-Q1,154.8,145.9,142.7,169.4,30
+suburb:GRANVILLE,2003-Q2,154.9,146.0,144.7,167.5,33
+suburb:GRANVILLE,2003-Q3,157.5,148.1,145.5,171.5,21
+suburb:GRANVILLE,2003-Q4,168.6,157.3,156.6,181.7,33
+suburb:GRANVILLE,2004-Q1,174.2,161.0,158.5,187.4,23
+suburb:GRANVILLE,2004-Q2,166.3,153.2,151.2,181.5,24
+suburb:GRANVILLE,2004-Q3,164.3,150.6,149.8,179.5,20
+suburb:GRANVILLE,2004-Q4,163.3,148.5,150.2,176.8,17
+suburb:GRANVILLE,2005-Q1,158.1,143.0,145.6,171.7,17
+suburb:GRANVILLE,2005-Q2,165.7,149.0,153.6,178.4,19
+suburb:GRANVILLE,2005-Q3,154.3,137.4,144.3,165.9,17
+suburb:GRANVILLE,2005-Q4,160.4,142.3,146.6,173.8,18
+suburb:GRANVILLE,2006-Q1,152.8,134.5,140.0,166.0,17
+suburb:GRANVILLE,2006-Q2,156.9,135.9,144.0,172.3,18
+suburb:GRANVILLE,2006-Q3,145.0,124.5,133.9,155.1,31
+suburb:GRANVILLE,2006-Q4,147.4,126.7,133.8,162.7,27
+suburb:GRANVILLE,2007-Q1,149.5,128.8,134.6,162.4,18
+suburb:GRANVILLE,2007-Q2,146.3,124.6,137.0,155.2,31
+suburb:GRANVILLE,2007-Q3,153.3,129.9,139.8,172.2,23
+suburb:GRANVILLE,2007-Q4,150.1,126.1,138.8,160.5,21
+suburb:GRANVILLE,2008-Q1,158.7,131.5,140.2,177.0,18
+suburb:GRANVILLE,2008-Q2,160.1,130.7,139.1,180.4,10
+suburb:GRANVILLE,2008-Q3,151.6,122.4,140.0,166.7,20
+suburb:GRANVILLE,2008-Q4,156.0,126.3,142.3,172.5,18
+suburb:GRANVILLE,2009-Q1,153.2,123.9,136.3,168.1,17
+suburb:GRANVILLE,2009-Q2,162.4,130.8,151.1,173.5,28
+suburb:GRANVILLE,2009-Q3,173.1,138.0,159.5,188.5,37
+suburb:GRANVILLE,2009-Q4,177.6,140.7,158.6,196.0,15
+suburb:GRANVILLE,2010-Q1,180.2,141.6,164.5,195.9,23
+suburb:GRANVILLE,2010-Q2,192.5,150.7,178.4,207.6,20
+suburb:GRANVILLE,2010-Q3,183.0,142.2,170.5,197.5,16
+suburb:GRANVILLE,2010-Q4,190.0,147.1,171.9,208.9,15
+suburb:GRANVILLE,2011-Q1,184.5,140.5,169.7,207.7,9
+suburb:GRANVILLE,2011-Q2,179.6,135.5,166.4,194.3,24
+suburb:GRANVILLE,2011-Q3,187.6,140.6,172.3,206.3,20
+suburb:GRANVILLE,2011-Q4,199.3,149.4,186.0,216.2,25
+suburb:GRANVILLE,2012-Q1,197.1,147.7,184.3,212.4,21
+suburb:GRANVILLE,2012-Q2,186.2,138.7,171.9,201.0,19
+suburb:GRANVILLE,2012-Q3,202.9,148.5,185.3,220.3,26
+suburb:GRANVILLE,2012-Q4,218.7,159.9,196.3,239.7,16
+suburb:GRANVILLE,2013-Q1,219.2,159.7,199.1,245.0,13
+suburb:GRANVILLE,2013-Q2,227.7,165.2,210.1,249.9,15
+suburb:GRANVILLE,2013-Q3,231.9,166.3,205.2,265.5,13
+suburb:GRANVILLE,2013-Q4,236.9,168.9,219.5,259.0,29
+suburb:GRANVILLE,2014-Q1,264.9,187.6,245.8,286.5,13
+suburb:GRANVILLE,2014-Q2,269.2,190.0,246.8,288.9,25
+suburb:GRANVILLE,2014-Q3,300.5,210.9,271.1,336.8,13
+suburb:GRANVILLE,2014-Q4,305.2,213.8,282.6,329.9,31
+suburb:GRANVILLE,2015-Q1,321.1,223.8,284.9,358.5,14
+suburb:GRANVILLE,2015-Q2,337.3,232.9,310.9,364.5,23
+suburb:GRANVILLE,2015-Q3,348.8,240.2,319.3,382.0,22
+suburb:GRANVILLE,2015-Q4,357.2,245.4,321.8,401.0,13
+suburb:GRANVILLE,2016-Q1,344.9,237.4,316.3,380.0,8
+suburb:GRANVILLE,2016-Q2,340.2,233.0,311.4,373.5,17
+suburb:GRANVILLE,2016-Q3,339.0,229.8,311.7,364.2,17
+suburb:GRANVILLE,2016-Q4,363.5,245.1,325.5,403.4,19
+suburb:GRANVILLE,2017-Q1,343.5,230.8,316.6,379.7,10
+suburb:GRANVILLE,2017-Q2,355.9,238.5,326.4,386.8,10
+suburb:GRANVILLE,2017-Q3,374.0,248.7,337.3,405.6,13
+suburb:GRANVILLE,2017-Q4,367.2,242.5,335.4,394.4,14
+suburb:GRANVILLE,2018-Q1,359.5,236.8,285.6,408.8,8
+suburb:GRANVILLE,2018-Q2,347.8,228.2,300.2,387.9,11
+suburb:GRANVILLE,2018-Q3,339.0,221.2,294.5,394.2,7
+suburb:GRANVILLE,2018-Q4,296.6,192.6,250.0,358.0,6
+suburb:GRANVILLE,2019-Q1,318.7,207.1,275.3,380.8,8
+suburb:GRANVILLE,2019-Q2,321.0,207.3,281.1,368.6,5
+suburb:GRANVILLE,2019-Q3,291.2,187.0,243.1,338.6,7
+suburb:GRANVILLE,2019-Q4,368.1,235.2,308.6,416.0,10
+suburb:GRANVILLE,2020-Q1,535.8,341.4,501.8,573.9,1
+suburb:GRANVILLE,2020-Q2,341.5,222.8,296.0,393.3,8
+suburb:GRANVILLE,2020-Q3,327.3,209.7,297.1,356.7,10
+suburb:GRANVILLE,2020-Q4,363.8,230.6,328.9,407.5,15
+suburb:GRANVILLE,2021-Q1,302.3,190.8,252.2,355.1,5
+suburb:GRANVILLE,2021-Q2,404.4,253.5,374.0,451.6,24
+suburb:GRANVILLE,2021-Q3,421.3,262.2,385.6,462.3,14
+suburb:GRANVILLE,2021-Q4,426.4,262.4,382.0,487.2,17
+suburb:GRANVILLE,2022-Q1,421.0,254.7,371.6,470.7,13
+suburb:GRANVILLE,2022-Q2,438.5,261.0,406.6,481.6,15
+suburb:GRANVILLE,2022-Q3,414.0,240.8,379.3,451.3,15
+suburb:GRANVILLE,2022-Q4,356.1,203.5,310.2,433.6,4
+suburb:GRANVILLE,2023-Q1,437.8,246.7,373.4,495.0,7
+suburb:GRANVILLE,2023-Q2,435.8,243.4,391.5,493.7,8
+suburb:GRANVILLE,2023-Q3,460.0,253.4,428.5,498.1,25
+suburb:GRANVILLE,2023-Q4,476.0,261.1,415.7,537.3,10
+suburb:GRANVILLE,2024-Q1,480.6,261.2,433.7,547.7,11
+suburb:GRANVILLE,2024-Q2,523.2,281.3,468.4,580.3,8
+suburb:GRANVILLE,2024-Q3,490.3,262.4,448.9,540.9,20
+suburb:GRANVILLE,2024-Q4,524.8,281.1,473.9,599.5,6
+suburb:GRANVILLE,2025-Q1,525.7,279.2,461.8,612.9,8
+suburb:GRANVILLE,2025-Q2,513.7,271.1,470.1,564.8,10
+suburb:GRANVILLE,2025-Q3,531.1,276.2,491.4,584.0,15
+suburb:GRANVILLE,2025-Q4,551.8,285.7,502.8,610.5,12
+suburb:GRANVILLE,2026-Q1,643.6,328.5,540.5,754.2,6
+suburb:GRANVILLE,2026-Q2,567.2,287.6,494.6,634.8,10
+suburb:GRANVILLE,2026-Q3,562.8,282.0,463.1,779.0,4

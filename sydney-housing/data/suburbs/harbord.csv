@@ -1,0 +1,45 @@
+area_id,level,area,council,lot_band,year,sales,median_price,p25,p75,median_land_m2
+suburb:HARBORD,suburb,Harbord,Northern Beaches,all,2001,106,630000,546000,757500,496
+suburb:HARBORD,suburb,Harbord,Northern Beaches,all,2002,79,750000,675000,841000,493
+suburb:HARBORD,suburb,Harbord,Northern Beaches,all,2003,96,900000,788750,1100000,458
+suburb:HARBORD,suburb,Harbord,Northern Beaches,all,2004,69,930000,780000,1065000,556
+suburb:HARBORD,suburb,Harbord,Northern Beaches,all,2005,88,977500,782500,1138750,493
+suburb:HARBORD,suburb,Harbord,Northern Beaches,all,2006,85,942500,780000,1200000,490
+suburb:HARBORD,suburb,Harbord,Northern Beaches,all,2007,103,1000000,897500,1228750,472
+suburb:HARBORD,suburb,Harbord,Northern Beaches,all,2008,4,,,,
+suburb:HARBORD,suburb,Harbord,Northern Beaches,<250,2001,4,,,,
+suburb:HARBORD,suburb,Harbord,Northern Beaches,<250,2002,2,,,,
+suburb:HARBORD,suburb,Harbord,Northern Beaches,<250,2003,1,,,,
+suburb:HARBORD,suburb,Harbord,Northern Beaches,<250,2004,2,,,,
+suburb:HARBORD,suburb,Harbord,Northern Beaches,<250,2005,1,,,,
+suburb:HARBORD,suburb,Harbord,Northern Beaches,<250,2006,5,742500,690000,780000,238
+suburb:HARBORD,suburb,Harbord,Northern Beaches,<250,2007,4,,,,
+suburb:HARBORD,suburb,Harbord,Northern Beaches,250-449,2001,10,709000,571500,776250,384
+suburb:HARBORD,suburb,Harbord,Northern Beaches,250-449,2002,8,867500,830000,992500,358
+suburb:HARBORD,suburb,Harbord,Northern Beaches,250-449,2003,10,882500,760750,1050000,402
+suburb:HARBORD,suburb,Harbord,Northern Beaches,250-449,2004,9,765000,760000,1000000,360
+suburb:HARBORD,suburb,Harbord,Northern Beaches,250-449,2005,24,945000,790250,1093750,405
+suburb:HARBORD,suburb,Harbord,Northern Beaches,250-449,2006,30,937500,842500,1161250,405
+suburb:HARBORD,suburb,Harbord,Northern Beaches,250-449,2007,38,1090150,911750,1323750,405
+suburb:HARBORD,suburb,Harbord,Northern Beaches,250-449,2008,3,,,,
+suburb:HARBORD,suburb,Harbord,Northern Beaches,450-699,2001,20,533250,413750,687000,522
+suburb:HARBORD,suburb,Harbord,Northern Beaches,450-699,2002,14,730000,539250,776250,556
+suburb:HARBORD,suburb,Harbord,Northern Beaches,450-699,2003,10,850000,797500,940000,553
+suburb:HARBORD,suburb,Harbord,Northern Beaches,450-699,2004,19,890000,792000,1082500,582
+suburb:HARBORD,suburb,Harbord,Northern Beaches,450-699,2005,36,990000,775000,1124250,551
+suburb:HARBORD,suburb,Harbord,Northern Beaches,450-699,2006,40,980000,859750,1291250,560
+suburb:HARBORD,suburb,Harbord,Northern Beaches,450-699,2007,50,980000,894500,1190000,544
+suburb:HARBORD,suburb,Harbord,Northern Beaches,450-699,2008,1,,,,
+suburb:HARBORD,suburb,Harbord,Northern Beaches,700-999,2001,5,749000,625000,840000,808
+suburb:HARBORD,suburb,Harbord,Northern Beaches,700-999,2002,4,,,,
+suburb:HARBORD,suburb,Harbord,Northern Beaches,700-999,2004,3,,,,
+suburb:HARBORD,suburb,Harbord,Northern Beaches,700-999,2005,2,,,,
+suburb:HARBORD,suburb,Harbord,Northern Beaches,700-999,2006,4,,,,
+suburb:HARBORD,suburb,Harbord,Northern Beaches,700-999,2007,5,970000,930000,1000000,809
+suburb:HARBORD,suburb,Harbord,Northern Beaches,1000-3999,2001,3,,,,
+suburb:HARBORD,suburb,Harbord,Northern Beaches,1000-3999,2003,2,,,,
+suburb:HARBORD,suburb,Harbord,Northern Beaches,1000-3999,2004,1,,,,
+suburb:HARBORD,suburb,Harbord,Northern Beaches,1000-3999,2005,2,,,,
+suburb:HARBORD,suburb,Harbord,Northern Beaches,1000-3999,2007,5,1145000,1000000,2500000,1081
+
+area_id,quarter,index_nominal,index_real,lo95,hi95,pairs

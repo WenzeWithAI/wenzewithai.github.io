@@ -1,0 +1,214 @@
+area_id,level,area,council,lot_band,year,sales,median_price,p25,p75,median_land_m2
+suburb:BONDI JUNCTION,suburb,Bondi Junction,Waverley / Woollahra,all,2001,112,640500,560750,788000,158
+suburb:BONDI JUNCTION,suburb,Bondi Junction,Waverley / Woollahra,all,2002,80,751250,651500,867500,158
+suburb:BONDI JUNCTION,suburb,Bondi Junction,Waverley / Woollahra,all,2003,93,853000,750000,1115000,152
+suburb:BONDI JUNCTION,suburb,Bondi Junction,Waverley / Woollahra,all,2004,66,875000,757394,1240000,145
+suburb:BONDI JUNCTION,suburb,Bondi Junction,Waverley / Woollahra,all,2005,68,828500,687500,1100000,163
+suburb:BONDI JUNCTION,suburb,Bondi Junction,Waverley / Woollahra,all,2006,91,810000,722500,997500,152
+suburb:BONDI JUNCTION,suburb,Bondi Junction,Waverley / Woollahra,all,2007,97,925000,791000,1330000,164
+suburb:BONDI JUNCTION,suburb,Bondi Junction,Waverley / Woollahra,all,2008,73,1000000,850000,1250000,158
+suburb:BONDI JUNCTION,suburb,Bondi Junction,Waverley / Woollahra,all,2009,59,1040000,840000,1410000,158
+suburb:BONDI JUNCTION,suburb,Bondi Junction,Waverley / Woollahra,all,2010,85,1226000,930000,1610000,177
+suburb:BONDI JUNCTION,suburb,Bondi Junction,Waverley / Woollahra,all,2011,66,1145000,977500,1351875,155
+suburb:BONDI JUNCTION,suburb,Bondi Junction,Waverley / Woollahra,all,2012,60,1120000,912500,1415000,174
+suburb:BONDI JUNCTION,suburb,Bondi Junction,Waverley / Woollahra,all,2013,85,1293000,1070000,1600000,165
+suburb:BONDI JUNCTION,suburb,Bondi Junction,Waverley / Woollahra,all,2014,85,1510000,1300000,1790000,177
+suburb:BONDI JUNCTION,suburb,Bondi Junction,Waverley / Woollahra,all,2015,79,1680000,1472500,1904500,183
+suburb:BONDI JUNCTION,suburb,Bondi Junction,Waverley / Woollahra,all,2016,56,1830000,1587125,2362500,152
+suburb:BONDI JUNCTION,suburb,Bondi Junction,Waverley / Woollahra,all,2017,60,2165250,1875530,2850000,179
+suburb:BONDI JUNCTION,suburb,Bondi Junction,Waverley / Woollahra,all,2018,72,2025000,1685000,2452500,165
+suburb:BONDI JUNCTION,suburb,Bondi Junction,Waverley / Woollahra,all,2019,74,2065000,1712125,2552500,177
+suburb:BONDI JUNCTION,suburb,Bondi Junction,Waverley / Woollahra,all,2020,65,2122000,1665000,2700000,152
+suburb:BONDI JUNCTION,suburb,Bondi Junction,Waverley / Woollahra,all,2021,94,2700000,2373750,3292500,145
+suburb:BONDI JUNCTION,suburb,Bondi Junction,Waverley / Woollahra,all,2022,66,2530000,2131250,3331250,159
+suburb:BONDI JUNCTION,suburb,Bondi Junction,Waverley / Woollahra,all,2023,56,2921000,2293750,3562500,141
+suburb:BONDI JUNCTION,suburb,Bondi Junction,Waverley / Woollahra,all,2024,59,3000000,2357500,3650000,149
+suburb:BONDI JUNCTION,suburb,Bondi Junction,Waverley / Woollahra,all,2025,66,2887500,2350000,3743750,175
+suburb:BONDI JUNCTION,suburb,Bondi Junction,Waverley / Woollahra,all,2026,40,2802500,2415000,4211250,167
+suburb:BONDI JUNCTION,suburb,Bondi Junction,Waverley / Woollahra,<250,2001,69,630000,561000,690000,144
+suburb:BONDI JUNCTION,suburb,Bondi Junction,Waverley / Woollahra,<250,2002,46,760000,660250,856750,152
+suburb:BONDI JUNCTION,suburb,Bondi Junction,Waverley / Woollahra,<250,2003,59,835000,750000,1035000,145
+suburb:BONDI JUNCTION,suburb,Bondi Junction,Waverley / Woollahra,<250,2004,32,830000,756250,965000,135
+suburb:BONDI JUNCTION,suburb,Bondi Junction,Waverley / Woollahra,<250,2005,46,780000,658000,970625,150
+suburb:BONDI JUNCTION,suburb,Bondi Junction,Waverley / Woollahra,<250,2006,76,792500,700000,917500,145
+suburb:BONDI JUNCTION,suburb,Bondi Junction,Waverley / Woollahra,<250,2007,82,888500,781000,1087500,147
+suburb:BONDI JUNCTION,suburb,Bondi Junction,Waverley / Woollahra,<250,2008,66,933000,848500,1233250,150
+suburb:BONDI JUNCTION,suburb,Bondi Junction,Waverley / Woollahra,<250,2009,50,985000,826875,1385000,139
+suburb:BONDI JUNCTION,suburb,Bondi Junction,Waverley / Woollahra,<250,2010,66,1181000,903750,1343750,133
+suburb:BONDI JUNCTION,suburb,Bondi Junction,Waverley / Woollahra,<250,2011,57,1100000,911000,1280000,145
+suburb:BONDI JUNCTION,suburb,Bondi Junction,Waverley / Woollahra,<250,2012,49,1005000,877500,1320000,152
+suburb:BONDI JUNCTION,suburb,Bondi Junction,Waverley / Woollahra,<250,2013,69,1250000,995000,1450000,149
+suburb:BONDI JUNCTION,suburb,Bondi Junction,Waverley / Woollahra,<250,2014,67,1435000,1248750,1650000,154
+suburb:BONDI JUNCTION,suburb,Bondi Junction,Waverley / Woollahra,<250,2015,60,1622500,1402500,1785750,145
+suburb:BONDI JUNCTION,suburb,Bondi Junction,Waverley / Woollahra,<250,2016,48,1751250,1562000,2137500,131
+suburb:BONDI JUNCTION,suburb,Bondi Junction,Waverley / Woollahra,<250,2017,50,2100000,1785530,2700000,154
+suburb:BONDI JUNCTION,suburb,Bondi Junction,Waverley / Woollahra,<250,2018,53,1850000,1550000,2250000,133
+suburb:BONDI JUNCTION,suburb,Bondi Junction,Waverley / Woollahra,<250,2019,56,1830500,1641310,2300500,148
+suburb:BONDI JUNCTION,suburb,Bondi Junction,Waverley / Woollahra,<250,2020,54,1932500,1650000,2515750,126
+suburb:BONDI JUNCTION,suburb,Bondi Junction,Waverley / Woollahra,<250,2021,83,2650000,2300000,3171250,145
+suburb:BONDI JUNCTION,suburb,Bondi Junction,Waverley / Woollahra,<250,2022,54,2390000,2040000,2917500,145
+suburb:BONDI JUNCTION,suburb,Bondi Junction,Waverley / Woollahra,<250,2023,46,2725000,2210000,3200000,127
+suburb:BONDI JUNCTION,suburb,Bondi Junction,Waverley / Woollahra,<250,2024,48,2852500,2340000,3477500,138
+suburb:BONDI JUNCTION,suburb,Bondi Junction,Waverley / Woollahra,<250,2025,57,2720000,2340000,3175500,154
+suburb:BONDI JUNCTION,suburb,Bondi Junction,Waverley / Woollahra,<250,2026,32,2650000,2348750,2944000,136
+suburb:BONDI JUNCTION,suburb,Bondi Junction,Waverley / Woollahra,250-449,2001,13,830000,640000,1075000,335
+suburb:BONDI JUNCTION,suburb,Bondi Junction,Waverley / Woollahra,250-449,2002,6,820000,760000,880000,281
+suburb:BONDI JUNCTION,suburb,Bondi Junction,Waverley / Woollahra,250-449,2003,4,,,,
+suburb:BONDI JUNCTION,suburb,Bondi Junction,Waverley / Woollahra,250-449,2004,4,,,,
+suburb:BONDI JUNCTION,suburb,Bondi Junction,Waverley / Woollahra,250-449,2005,8,1133500,1037500,1267500,292
+suburb:BONDI JUNCTION,suburb,Bondi Junction,Waverley / Woollahra,250-449,2006,14,937500,765000,1436325,294
+suburb:BONDI JUNCTION,suburb,Bondi Junction,Waverley / Woollahra,250-449,2007,14,1432500,1287500,1595250,304
+suburb:BONDI JUNCTION,suburb,Bondi Junction,Waverley / Woollahra,250-449,2008,6,1252500,1115000,1487500,278
+suburb:BONDI JUNCTION,suburb,Bondi Junction,Waverley / Woollahra,250-449,2009,7,1350000,1275000,2335000,373
+suburb:BONDI JUNCTION,suburb,Bondi Junction,Waverley / Woollahra,250-449,2010,18,1670000,1277500,2028750,323
+suburb:BONDI JUNCTION,suburb,Bondi Junction,Waverley / Woollahra,250-449,2011,9,1651000,1450000,2640000,329
+suburb:BONDI JUNCTION,suburb,Bondi Junction,Waverley / Woollahra,250-449,2012,10,1532500,1326250,1985000,306
+suburb:BONDI JUNCTION,suburb,Bondi Junction,Waverley / Woollahra,250-449,2013,9,1507500,1500000,1660000,279
+suburb:BONDI JUNCTION,suburb,Bondi Junction,Waverley / Woollahra,250-449,2014,15,2050000,1700000,2262500,294
+suburb:BONDI JUNCTION,suburb,Bondi Junction,Waverley / Woollahra,250-449,2015,15,2030000,1654000,2380000,342
+suburb:BONDI JUNCTION,suburb,Bondi Junction,Waverley / Woollahra,250-449,2016,7,2550000,2150250,2735000,279
+suburb:BONDI JUNCTION,suburb,Bondi Junction,Waverley / Woollahra,250-449,2017,10,2687500,2232500,3437500,299
+suburb:BONDI JUNCTION,suburb,Bondi Junction,Waverley / Woollahra,250-449,2018,15,2775000,2250000,3337500,282
+suburb:BONDI JUNCTION,suburb,Bondi Junction,Waverley / Woollahra,250-449,2019,15,2350000,2202500,2675000,274
+suburb:BONDI JUNCTION,suburb,Bondi Junction,Waverley / Woollahra,250-449,2020,9,3125000,2818000,3630000,304
+suburb:BONDI JUNCTION,suburb,Bondi Junction,Waverley / Woollahra,250-449,2021,10,3612500,3176250,4107500,281
+suburb:BONDI JUNCTION,suburb,Bondi Junction,Waverley / Woollahra,250-449,2022,10,4350000,3196250,5537500,360
+suburb:BONDI JUNCTION,suburb,Bondi Junction,Waverley / Woollahra,250-449,2023,7,4360000,3236000,4962500,360
+suburb:BONDI JUNCTION,suburb,Bondi Junction,Waverley / Woollahra,250-449,2024,9,3750000,3020000,4500000,284
+suburb:BONDI JUNCTION,suburb,Bondi Junction,Waverley / Woollahra,250-449,2025,7,5175000,4321500,6375000,284
+suburb:BONDI JUNCTION,suburb,Bondi Junction,Waverley / Woollahra,250-449,2026,8,5427500,4282500,6887500,327
+suburb:BONDI JUNCTION,suburb,Bondi Junction,Waverley / Woollahra,450-699,2001,3,,,,
+suburb:BONDI JUNCTION,suburb,Bondi Junction,Waverley / Woollahra,450-699,2003,2,,,,
+suburb:BONDI JUNCTION,suburb,Bondi Junction,Waverley / Woollahra,450-699,2004,1,,,,
+suburb:BONDI JUNCTION,suburb,Bondi Junction,Waverley / Woollahra,450-699,2005,2,,,,
+suburb:BONDI JUNCTION,suburb,Bondi Junction,Waverley / Woollahra,450-699,2007,1,,,,
+suburb:BONDI JUNCTION,suburb,Bondi Junction,Waverley / Woollahra,450-699,2008,1,,,,
+suburb:BONDI JUNCTION,suburb,Bondi Junction,Waverley / Woollahra,450-699,2009,1,,,,
+suburb:BONDI JUNCTION,suburb,Bondi Junction,Waverley / Woollahra,450-699,2010,1,,,,
+suburb:BONDI JUNCTION,suburb,Bondi Junction,Waverley / Woollahra,450-699,2012,1,,,,
+suburb:BONDI JUNCTION,suburb,Bondi Junction,Waverley / Woollahra,450-699,2013,7,2525000,1832500,4325000,500
+suburb:BONDI JUNCTION,suburb,Bondi Junction,Waverley / Woollahra,450-699,2014,3,,,,
+suburb:BONDI JUNCTION,suburb,Bondi Junction,Waverley / Woollahra,450-699,2015,3,,,,
+suburb:BONDI JUNCTION,suburb,Bondi Junction,Waverley / Woollahra,450-699,2016,1,,,,
+suburb:BONDI JUNCTION,suburb,Bondi Junction,Waverley / Woollahra,450-699,2018,4,,,,
+suburb:BONDI JUNCTION,suburb,Bondi Junction,Waverley / Woollahra,450-699,2019,2,,,,
+suburb:BONDI JUNCTION,suburb,Bondi Junction,Waverley / Woollahra,450-699,2020,1,,,,
+suburb:BONDI JUNCTION,suburb,Bondi Junction,Waverley / Woollahra,450-699,2021,1,,,,
+suburb:BONDI JUNCTION,suburb,Bondi Junction,Waverley / Woollahra,450-699,2022,1,,,,
+suburb:BONDI JUNCTION,suburb,Bondi Junction,Waverley / Woollahra,450-699,2023,2,,,,
+suburb:BONDI JUNCTION,suburb,Bondi Junction,Waverley / Woollahra,450-699,2024,1,,,,
+suburb:BONDI JUNCTION,suburb,Bondi Junction,Waverley / Woollahra,450-699,2025,2,,,,
+suburb:BONDI JUNCTION,suburb,Bondi Junction,Waverley / Woollahra,700-999,2006,1,,,,
+suburb:BONDI JUNCTION,suburb,Bondi Junction,Waverley / Woollahra,700-999,2015,1,,,,
+suburb:BONDI JUNCTION,suburb,Bondi Junction,Waverley / Woollahra,700-999,2019,1,,,,
+suburb:BONDI JUNCTION,suburb,Bondi Junction,Waverley / Woollahra,700-999,2024,1,,,,
+suburb:BONDI JUNCTION,suburb,Bondi Junction,Waverley / Woollahra,1000-3999,2002,1,,,,
+suburb:BONDI JUNCTION,suburb,Bondi Junction,Waverley / Woollahra,1000-3999,2009,1,,,,
+suburb:BONDI JUNCTION,suburb,Bondi Junction,Waverley / Woollahra,1000-3999,2020,1,,,,
+suburb:BONDI JUNCTION,suburb,Bondi Junction,Waverley / Woollahra,1000-3999,2022,1,,,,
+suburb:BONDI JUNCTION,suburb,Bondi Junction,Waverley / Woollahra,1000-3999,2023,1,,,,
+
+area_id,quarter,index_nominal,index_real,lo95,hi95,pairs
+suburb:BONDI JUNCTION,2001-Q1,100.0,100.0,100.0,100.0,6
+suburb:BONDI JUNCTION,2001-Q2,109.4,108.6,94.8,128.2,16
+suburb:BONDI JUNCTION,2001-Q3,112.8,111.6,97.7,132.5,23
+suburb:BONDI JUNCTION,2001-Q4,113.6,111.4,95.9,127.8,17
+suburb:BONDI JUNCTION,2002-Q1,122.9,119.4,107.1,140.2,17
+suburb:BONDI JUNCTION,2002-Q2,142.7,137.7,125.4,161.3,17
+suburb:BONDI JUNCTION,2002-Q3,133.4,128.1,111.2,152.6,15
+suburb:BONDI JUNCTION,2002-Q4,144.6,138.0,129.4,163.0,15
+suburb:BONDI JUNCTION,2003-Q1,154.2,145.3,127.8,178.0,11
+suburb:BONDI JUNCTION,2003-Q2,146.5,138.1,128.7,168.4,21
+suburb:BONDI JUNCTION,2003-Q3,150.5,141.6,130.6,170.0,27
+suburb:BONDI JUNCTION,2003-Q4,159.4,148.8,139.6,181.4,14
+suburb:BONDI JUNCTION,2004-Q1,148.0,136.8,126.6,177.3,9
+suburb:BONDI JUNCTION,2004-Q2,159.4,146.8,136.8,182.0,12
+suburb:BONDI JUNCTION,2004-Q3,165.2,151.4,143.6,192.4,16
+suburb:BONDI JUNCTION,2004-Q4,146.6,133.3,128.3,166.5,13
+suburb:BONDI JUNCTION,2005-Q1,145.8,131.9,127.4,169.7,11
+suburb:BONDI JUNCTION,2005-Q2,156.5,140.7,137.3,179.7,14
+suburb:BONDI JUNCTION,2005-Q3,151.7,135.1,133.5,172.9,20
+suburb:BONDI JUNCTION,2005-Q4,149.0,132.2,126.8,172.5,14
+suburb:BONDI JUNCTION,2006-Q1,156.6,137.9,138.0,176.3,22
+suburb:BONDI JUNCTION,2006-Q2,157.4,136.3,137.1,183.4,20
+suburb:BONDI JUNCTION,2006-Q3,163.0,139.9,139.6,190.6,14
+suburb:BONDI JUNCTION,2006-Q4,156.6,134.6,136.9,176.9,28
+suburb:BONDI JUNCTION,2007-Q1,170.3,146.7,149.5,194.7,14
+suburb:BONDI JUNCTION,2007-Q2,166.4,141.7,147.0,188.1,28
+suburb:BONDI JUNCTION,2007-Q3,180.1,152.6,156.9,201.2,24
+suburb:BONDI JUNCTION,2007-Q4,188.5,158.3,161.1,217.3,22
+suburb:BONDI JUNCTION,2008-Q1,182.9,151.6,160.0,210.3,21
+suburb:BONDI JUNCTION,2008-Q2,185.0,151.0,163.6,213.5,19
+suburb:BONDI JUNCTION,2008-Q3,193.3,156.1,165.0,230.2,12
+suburb:BONDI JUNCTION,2008-Q4,168.7,136.5,146.1,193.0,19
+suburb:BONDI JUNCTION,2009-Q1,172.3,139.4,142.2,202.0,7
+suburb:BONDI JUNCTION,2009-Q2,171.6,138.3,151.9,195.2,18
+suburb:BONDI JUNCTION,2009-Q3,193.3,154.1,163.1,218.0,12
+suburb:BONDI JUNCTION,2009-Q4,208.4,165.1,183.3,239.8,25
+suburb:BONDI JUNCTION,2010-Q1,220.1,172.9,189.7,254.8,17
+suburb:BONDI JUNCTION,2010-Q2,207.7,162.6,183.7,237.3,26
+suburb:BONDI JUNCTION,2010-Q3,210.0,163.1,181.6,246.0,19
+suburb:BONDI JUNCTION,2010-Q4,210.5,162.9,179.5,244.8,13
+suburb:BONDI JUNCTION,2011-Q1,203.4,154.9,174.0,234.5,13
+suburb:BONDI JUNCTION,2011-Q2,220.7,166.6,189.6,253.0,22
+suburb:BONDI JUNCTION,2011-Q3,206.5,154.7,178.9,236.0,18
+suburb:BONDI JUNCTION,2011-Q4,204.2,153.1,174.5,243.4,14
+suburb:BONDI JUNCTION,2012-Q1,212.3,159.0,182.9,240.6,15
+suburb:BONDI JUNCTION,2012-Q2,199.5,148.6,166.8,240.9,9
+suburb:BONDI JUNCTION,2012-Q3,195.0,142.7,173.0,226.7,19
+suburb:BONDI JUNCTION,2012-Q4,213.3,156.0,184.9,241.9,12
+suburb:BONDI JUNCTION,2013-Q1,203.6,148.4,173.7,235.4,15
+suburb:BONDI JUNCTION,2013-Q2,214.1,155.3,188.3,244.6,17
+suburb:BONDI JUNCTION,2013-Q3,236.0,169.2,206.5,268.6,25
+suburb:BONDI JUNCTION,2013-Q4,240.3,171.3,205.7,280.3,21
+suburb:BONDI JUNCTION,2014-Q1,250.9,177.7,217.3,288.2,16
+suburb:BONDI JUNCTION,2014-Q2,255.6,180.4,216.3,298.0,17
+suburb:BONDI JUNCTION,2014-Q3,261.5,183.5,231.0,302.4,18
+suburb:BONDI JUNCTION,2014-Q4,263.8,184.8,229.1,303.2,23
+suburb:BONDI JUNCTION,2015-Q1,281.1,195.9,247.5,322.1,22
+suburb:BONDI JUNCTION,2015-Q2,301.1,207.9,259.4,345.7,13
+suburb:BONDI JUNCTION,2015-Q3,325.8,224.4,282.1,378.5,22
+suburb:BONDI JUNCTION,2015-Q4,292.8,201.2,256.8,336.4,17
+suburb:BONDI JUNCTION,2016-Q1,344.9,237.5,303.3,395.8,22
+suburb:BONDI JUNCTION,2016-Q2,348.3,238.5,289.4,419.1,7
+suburb:BONDI JUNCTION,2016-Q3,349.9,237.2,302.8,403.3,15
+suburb:BONDI JUNCTION,2016-Q4,354.3,238.9,310.3,400.8,9
+suburb:BONDI JUNCTION,2017-Q1,352.6,236.9,300.5,406.0,13
+suburb:BONDI JUNCTION,2017-Q2,392.0,262.7,339.9,467.5,15
+suburb:BONDI JUNCTION,2017-Q3,385.8,256.5,331.2,452.0,16
+suburb:BONDI JUNCTION,2017-Q4,392.0,258.9,338.6,457.5,14
+suburb:BONDI JUNCTION,2018-Q1,407.0,268.1,355.5,469.8,19
+suburb:BONDI JUNCTION,2018-Q2,392.5,257.6,343.6,453.2,19
+suburb:BONDI JUNCTION,2018-Q3,361.5,235.9,315.3,427.5,14
+suburb:BONDI JUNCTION,2018-Q4,356.5,231.5,295.2,408.6,5
+suburb:BONDI JUNCTION,2019-Q1,356.4,231.6,309.7,408.9,16
+suburb:BONDI JUNCTION,2019-Q2,364.0,235.0,318.8,416.7,22
+suburb:BONDI JUNCTION,2019-Q3,382.3,245.5,323.9,449.7,11
+suburb:BONDI JUNCTION,2019-Q4,402.5,257.1,342.4,475.9,11
+suburb:BONDI JUNCTION,2020-Q1,408.2,260.1,346.8,464.2,9
+suburb:BONDI JUNCTION,2020-Q2,443.0,289.1,382.8,502.4,14
+suburb:BONDI JUNCTION,2020-Q3,387.1,248.0,327.0,467.6,11
+suburb:BONDI JUNCTION,2020-Q4,411.5,260.8,346.9,488.1,13
+suburb:BONDI JUNCTION,2021-Q1,461.7,291.4,405.3,524.1,17
+suburb:BONDI JUNCTION,2021-Q2,499.9,313.4,437.5,587.0,16
+suburb:BONDI JUNCTION,2021-Q3,520.3,323.9,451.3,595.2,13
+suburb:BONDI JUNCTION,2021-Q4,549.0,337.8,482.9,620.0,24
+suburb:BONDI JUNCTION,2022-Q1,603.1,364.9,520.2,708.4,10
+suburb:BONDI JUNCTION,2022-Q2,520.9,310.0,463.8,587.5,11
+suburb:BONDI JUNCTION,2022-Q3,480.1,279.2,398.1,607.2,7
+suburb:BONDI JUNCTION,2022-Q4,450.2,257.3,390.7,508.4,15
+suburb:BONDI JUNCTION,2023-Q1,465.7,262.5,393.4,564.6,7
+suburb:BONDI JUNCTION,2023-Q2,571.5,319.2,471.1,649.6,11
+suburb:BONDI JUNCTION,2023-Q3,567.8,312.7,489.1,660.4,16
+suburb:BONDI JUNCTION,2023-Q4,579.3,317.8,489.1,656.4,9
+suburb:BONDI JUNCTION,2024-Q1,614.5,334.0,525.7,744.5,6
+suburb:BONDI JUNCTION,2024-Q2,521.0,280.2,452.3,600.4,11
+suburb:BONDI JUNCTION,2024-Q3,637.8,341.3,550.0,747.7,11
+suburb:BONDI JUNCTION,2024-Q4,577.9,309.5,486.6,671.8,8
+suburb:BONDI JUNCTION,2025-Q1,515.1,273.6,415.2,621.7,7
+suburb:BONDI JUNCTION,2025-Q2,589.3,311.0,516.1,723.5,9
+suburb:BONDI JUNCTION,2025-Q3,558.0,290.2,480.9,635.3,12
+suburb:BONDI JUNCTION,2025-Q4,723.8,374.7,586.5,862.1,8
+suburb:BONDI JUNCTION,2026-Q1,581.7,296.9,494.3,681.7,12
+suburb:BONDI JUNCTION,2026-Q2,589.0,298.6,486.8,729.1,10
+suburb:BONDI JUNCTION,2026-Q3,542.6,271.9,464.2,658.3,3

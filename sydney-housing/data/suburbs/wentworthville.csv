@@ -1,0 +1,264 @@
+area_id,level,area,council,lot_band,year,sales,median_price,p25,p75,median_land_m2
+suburb:WENTWORTHVILLE,suburb,Wentworthville,Cumberland / City of Parramatta,all,2001,368,305000,269750,345000,582
+suburb:WENTWORTHVILLE,suburb,Wentworthville,Cumberland / City of Parramatta,all,2002,407,370000,325000,431264,582
+suburb:WENTWORTHVILLE,suburb,Wentworthville,Cumberland / City of Parramatta,all,2003,348,438750,399500,500875,594
+suburb:WENTWORTHVILLE,suburb,Wentworthville,Cumberland / City of Parramatta,all,2004,209,437000,399000,480000,576
+suburb:WENTWORTHVILLE,suburb,Wentworthville,Cumberland / City of Parramatta,all,2005,129,418000,375000,460000,585
+suburb:WENTWORTHVILLE,suburb,Wentworthville,Cumberland / City of Parramatta,all,2006,125,420000,366000,485000,628
+suburb:WENTWORTHVILLE,suburb,Wentworthville,Cumberland / City of Parramatta,all,2007,144,426500,375375,465000,642
+suburb:WENTWORTHVILLE,suburb,Wentworthville,Cumberland / City of Parramatta,all,2008,95,429000,385000,483500,639
+suburb:WENTWORTHVILLE,suburb,Wentworthville,Cumberland / City of Parramatta,all,2009,119,469000,420000,550000,607
+suburb:WENTWORTHVILLE,suburb,Wentworthville,Cumberland / City of Parramatta,all,2010,102,550000,484625,612500,642
+suburb:WENTWORTHVILLE,suburb,Wentworthville,Cumberland / City of Parramatta,all,2011,91,560000,495000,631000,669
+suburb:WENTWORTHVILLE,suburb,Wentworthville,Cumberland / City of Parramatta,all,2012,106,554000,502000,600750,610
+suburb:WENTWORTHVILLE,suburb,Wentworthville,Cumberland / City of Parramatta,all,2013,103,620000,551750,700500,638
+suburb:WENTWORTHVILLE,suburb,Wentworthville,Cumberland / City of Parramatta,all,2014,140,776500,669250,962500,656
+suburb:WENTWORTHVILLE,suburb,Wentworthville,Cumberland / City of Parramatta,all,2015,149,1020000,870000,1325000,656
+suburb:WENTWORTHVILLE,suburb,Wentworthville,Cumberland / City of Parramatta,all,2016,98,950000,816250,1137750,667
+suburb:WENTWORTHVILLE,suburb,Wentworthville,Cumberland / City of Parramatta,all,2017,89,1100000,950000,1270000,674
+suburb:WENTWORTHVILLE,suburb,Wentworthville,Cumberland / City of Parramatta,all,2018,76,971000,860000,1037500,600
+suburb:WENTWORTHVILLE,suburb,Wentworthville,Cumberland / City of Parramatta,all,2019,65,900000,775000,1110000,607
+suburb:WENTWORTHVILLE,suburb,Wentworthville,Cumberland / City of Parramatta,all,2020,82,1037500,896342,1236250,688
+suburb:WENTWORTHVILLE,suburb,Wentworthville,Cumberland / City of Parramatta,all,2021,86,1247500,1120000,1400000,618
+suburb:WENTWORTHVILLE,suburb,Wentworthville,Cumberland / City of Parramatta,all,2022,98,1312500,1120500,1543750,623
+suburb:WENTWORTHVILLE,suburb,Wentworthville,Cumberland / City of Parramatta,all,2023,84,1352750,1100000,1588750,575
+suburb:WENTWORTHVILLE,suburb,Wentworthville,Cumberland / City of Parramatta,all,2024,91,1430000,1302500,1684000,601
+suburb:WENTWORTHVILLE,suburb,Wentworthville,Cumberland / City of Parramatta,all,2025,99,1500000,1251250,1767500,607
+suburb:WENTWORTHVILLE,suburb,Wentworthville,Cumberland / City of Parramatta,all,2026,48,1503500,1230000,1708750,569
+suburb:WENTWORTHVILLE,suburb,Wentworthville,Cumberland / City of Parramatta,<250,2001,3,,,,
+suburb:WENTWORTHVILLE,suburb,Wentworthville,Cumberland / City of Parramatta,<250,2002,5,338000,310000,372000,82
+suburb:WENTWORTHVILLE,suburb,Wentworthville,Cumberland / City of Parramatta,<250,2003,2,,,,
+suburb:WENTWORTHVILLE,suburb,Wentworthville,Cumberland / City of Parramatta,<250,2004,2,,,,
+suburb:WENTWORTHVILLE,suburb,Wentworthville,Cumberland / City of Parramatta,<250,2005,5,360000,330000,365000,224
+suburb:WENTWORTHVILLE,suburb,Wentworthville,Cumberland / City of Parramatta,<250,2006,2,,,,
+suburb:WENTWORTHVILLE,suburb,Wentworthville,Cumberland / City of Parramatta,<250,2007,5,400000,365000,401000,224
+suburb:WENTWORTHVILLE,suburb,Wentworthville,Cumberland / City of Parramatta,<250,2008,10,364000,351375,383125,225
+suburb:WENTWORTHVILLE,suburb,Wentworthville,Cumberland / City of Parramatta,<250,2009,5,392000,382000,415000,230
+suburb:WENTWORTHVILLE,suburb,Wentworthville,Cumberland / City of Parramatta,<250,2010,1,,,,
+suburb:WENTWORTHVILLE,suburb,Wentworthville,Cumberland / City of Parramatta,<250,2011,2,,,,
+suburb:WENTWORTHVILLE,suburb,Wentworthville,Cumberland / City of Parramatta,<250,2013,3,,,,
+suburb:WENTWORTHVILLE,suburb,Wentworthville,Cumberland / City of Parramatta,<250,2014,4,,,,
+suburb:WENTWORTHVILLE,suburb,Wentworthville,Cumberland / City of Parramatta,<250,2015,3,,,,
+suburb:WENTWORTHVILLE,suburb,Wentworthville,Cumberland / City of Parramatta,<250,2016,3,,,,
+suburb:WENTWORTHVILLE,suburb,Wentworthville,Cumberland / City of Parramatta,<250,2017,2,,,,
+suburb:WENTWORTHVILLE,suburb,Wentworthville,Cumberland / City of Parramatta,<250,2019,1,,,,
+suburb:WENTWORTHVILLE,suburb,Wentworthville,Cumberland / City of Parramatta,<250,2020,1,,,,
+suburb:WENTWORTHVILLE,suburb,Wentworthville,Cumberland / City of Parramatta,<250,2021,3,,,,
+suburb:WENTWORTHVILLE,suburb,Wentworthville,Cumberland / City of Parramatta,<250,2022,1,,,,
+suburb:WENTWORTHVILLE,suburb,Wentworthville,Cumberland / City of Parramatta,<250,2023,2,,,,
+suburb:WENTWORTHVILLE,suburb,Wentworthville,Cumberland / City of Parramatta,<250,2024,2,,,,
+suburb:WENTWORTHVILLE,suburb,Wentworthville,Cumberland / City of Parramatta,<250,2025,2,,,,
+suburb:WENTWORTHVILLE,suburb,Wentworthville,Cumberland / City of Parramatta,<250,2026,2,,,,
+suburb:WENTWORTHVILLE,suburb,Wentworthville,Cumberland / City of Parramatta,250-449,2001,18,315500,292250,333750,315
+suburb:WENTWORTHVILLE,suburb,Wentworthville,Cumberland / City of Parramatta,250-449,2002,13,352500,335000,398000,392
+suburb:WENTWORTHVILLE,suburb,Wentworthville,Cumberland / City of Parramatta,250-449,2003,18,420000,401250,437500,326
+suburb:WENTWORTHVILLE,suburb,Wentworthville,Cumberland / City of Parramatta,250-449,2004,21,405000,360000,435000,320
+suburb:WENTWORTHVILLE,suburb,Wentworthville,Cumberland / City of Parramatta,250-449,2005,22,393475,352500,434375,311
+suburb:WENTWORTHVILLE,suburb,Wentworthville,Cumberland / City of Parramatta,250-449,2006,11,424000,357500,438750,333
+suburb:WENTWORTHVILLE,suburb,Wentworthville,Cumberland / City of Parramatta,250-449,2007,12,427000,347250,467500,323
+suburb:WENTWORTHVILLE,suburb,Wentworthville,Cumberland / City of Parramatta,250-449,2008,22,404975,357500,438375,342
+suburb:WENTWORTHVILLE,suburb,Wentworthville,Cumberland / City of Parramatta,250-449,2009,26,443500,425738,518000,342
+suburb:WENTWORTHVILLE,suburb,Wentworthville,Cumberland / City of Parramatta,250-449,2010,10,582500,552250,599750,380
+suburb:WENTWORTHVILLE,suburb,Wentworthville,Cumberland / City of Parramatta,250-449,2011,20,497000,433750,541500,351
+suburb:WENTWORTHVILLE,suburb,Wentworthville,Cumberland / City of Parramatta,250-449,2012,27,551501,490000,596000,322
+suburb:WENTWORTHVILLE,suburb,Wentworthville,Cumberland / City of Parramatta,250-449,2013,18,575000,519750,641000,318
+suburb:WENTWORTHVILLE,suburb,Wentworthville,Cumberland / City of Parramatta,250-449,2014,25,699990,655000,751000,310
+suburb:WENTWORTHVILLE,suburb,Wentworthville,Cumberland / City of Parramatta,250-449,2015,16,830000,768750,900000,350
+suburb:WENTWORTHVILLE,suburb,Wentworthville,Cumberland / City of Parramatta,250-449,2016,15,810000,757500,912500,372
+suburb:WENTWORTHVILLE,suburb,Wentworthville,Cumberland / City of Parramatta,250-449,2017,16,1000000,863750,1059265,357
+suburb:WENTWORTHVILLE,suburb,Wentworthville,Cumberland / City of Parramatta,250-449,2018,21,930000,820000,1020000,332
+suburb:WENTWORTHVILLE,suburb,Wentworthville,Cumberland / City of Parramatta,250-449,2019,18,781500,747500,888750,384
+suburb:WENTWORTHVILLE,suburb,Wentworthville,Cumberland / City of Parramatta,250-449,2020,18,945000,760250,1011500,342
+suburb:WENTWORTHVILLE,suburb,Wentworthville,Cumberland / City of Parramatta,250-449,2021,17,1035000,980000,1160000,329
+suburb:WENTWORTHVILLE,suburb,Wentworthville,Cumberland / City of Parramatta,250-449,2022,23,1120000,822500,1302500,337
+suburb:WENTWORTHVILLE,suburb,Wentworthville,Cumberland / City of Parramatta,250-449,2023,25,1249000,976000,1366000,348
+suburb:WENTWORTHVILLE,suburb,Wentworthville,Cumberland / City of Parramatta,250-449,2024,28,1350500,1272500,1438750,332
+suburb:WENTWORTHVILLE,suburb,Wentworthville,Cumberland / City of Parramatta,250-449,2025,24,1329444,1124000,1547750,341
+suburb:WENTWORTHVILLE,suburb,Wentworthville,Cumberland / City of Parramatta,250-449,2026,13,1345000,1201000,1650000,348
+suburb:WENTWORTHVILLE,suburb,Wentworthville,Cumberland / City of Parramatta,450-699,2001,197,288000,262000,330000,565
+suburb:WENTWORTHVILLE,suburb,Wentworthville,Cumberland / City of Parramatta,450-699,2002,193,350000,312000,385000,567
+suburb:WENTWORTHVILLE,suburb,Wentworthville,Cumberland / City of Parramatta,450-699,2003,166,411000,380000,445000,575
+suburb:WENTWORTHVILLE,suburb,Wentworthville,Cumberland / City of Parramatta,450-699,2004,106,425000,391250,465375,566
+suburb:WENTWORTHVILLE,suburb,Wentworthville,Cumberland / City of Parramatta,450-699,2005,68,413500,380000,443125,594
+suburb:WENTWORTHVILLE,suburb,Wentworthville,Cumberland / City of Parramatta,450-699,2006,65,400000,360000,478500,588
+suburb:WENTWORTHVILLE,suburb,Wentworthville,Cumberland / City of Parramatta,450-699,2007,67,401400,347500,450000,601
+suburb:WENTWORTHVILLE,suburb,Wentworthville,Cumberland / City of Parramatta,450-699,2008,34,412500,396000,455001,672
+suburb:WENTWORTHVILLE,suburb,Wentworthville,Cumberland / City of Parramatta,450-699,2009,54,458000,420000,503125,600
+suburb:WENTWORTHVILLE,suburb,Wentworthville,Cumberland / City of Parramatta,450-699,2010,61,510109,450000,572000,613
+suburb:WENTWORTHVILLE,suburb,Wentworthville,Cumberland / City of Parramatta,450-699,2011,31,530000,478000,607000,622
+suburb:WENTWORTHVILLE,suburb,Wentworthville,Cumberland / City of Parramatta,450-699,2012,51,535000,492750,573750,607
+suburb:WENTWORTHVILLE,suburb,Wentworthville,Cumberland / City of Parramatta,450-699,2013,46,612500,558500,715500,575
+suburb:WENTWORTHVILLE,suburb,Wentworthville,Cumberland / City of Parramatta,450-699,2014,54,755000,665250,926875,604
+suburb:WENTWORTHVILLE,suburb,Wentworthville,Cumberland / City of Parramatta,450-699,2015,75,948000,850000,1153000,630
+suburb:WENTWORTHVILLE,suburb,Wentworthville,Cumberland / City of Parramatta,450-699,2016,48,950000,832500,1010000,637
+suburb:WENTWORTHVILLE,suburb,Wentworthville,Cumberland / City of Parramatta,450-699,2017,35,1030000,940000,1130000,607
+suburb:WENTWORTHVILLE,suburb,Wentworthville,Cumberland / City of Parramatta,450-699,2018,36,925000,857500,983750,607
+suburb:WENTWORTHVILLE,suburb,Wentworthville,Cumberland / City of Parramatta,450-699,2019,29,920000,798000,1296000,620
+suburb:WENTWORTHVILLE,suburb,Wentworthville,Cumberland / City of Parramatta,450-699,2020,30,992500,894750,1188750,654
+suburb:WENTWORTHVILLE,suburb,Wentworthville,Cumberland / City of Parramatta,450-699,2021,49,1250000,1180000,1350000,626
+suburb:WENTWORTHVILLE,suburb,Wentworthville,Cumberland / City of Parramatta,450-699,2022,45,1266500,1085000,1375000,601
+suburb:WENTWORTHVILLE,suburb,Wentworthville,Cumberland / City of Parramatta,450-699,2023,34,1320000,1112500,1406750,614
+suburb:WENTWORTHVILLE,suburb,Wentworthville,Cumberland / City of Parramatta,450-699,2024,32,1432500,1295000,1617500,607
+suburb:WENTWORTHVILLE,suburb,Wentworthville,Cumberland / City of Parramatta,450-699,2025,50,1501000,1366250,1599825,615
+suburb:WENTWORTHVILLE,suburb,Wentworthville,Cumberland / City of Parramatta,450-699,2026,21,1430000,1230000,1700000,588
+suburb:WENTWORTHVILLE,suburb,Wentworthville,Cumberland / City of Parramatta,700-999,2001,48,322000,286750,344125,809
+suburb:WENTWORTHVILLE,suburb,Wentworthville,Cumberland / City of Parramatta,700-999,2002,39,394000,355000,435000,828
+suburb:WENTWORTHVILLE,suburb,Wentworthville,Cumberland / City of Parramatta,700-999,2003,37,486000,437938,554000,809
+suburb:WENTWORTHVILLE,suburb,Wentworthville,Cumberland / City of Parramatta,700-999,2004,28,475000,434250,504000,805
+suburb:WENTWORTHVILLE,suburb,Wentworthville,Cumberland / City of Parramatta,700-999,2005,11,460000,415500,475000,817
+suburb:WENTWORTHVILLE,suburb,Wentworthville,Cumberland / City of Parramatta,700-999,2006,28,435000,383750,476250,803
+suburb:WENTWORTHVILLE,suburb,Wentworthville,Cumberland / City of Parramatta,700-999,2007,32,440000,395375,462250,875
+suburb:WENTWORTHVILLE,suburb,Wentworthville,Cumberland / City of Parramatta,700-999,2008,17,442500,427500,530000,809
+suburb:WENTWORTHVILLE,suburb,Wentworthville,Cumberland / City of Parramatta,700-999,2009,23,500000,454500,563500,864
+suburb:WENTWORTHVILLE,suburb,Wentworthville,Cumberland / City of Parramatta,700-999,2010,20,575500,528000,673500,772
+suburb:WENTWORTHVILLE,suburb,Wentworthville,Cumberland / City of Parramatta,700-999,2011,27,595000,553000,674750,809
+suburb:WENTWORTHVILLE,suburb,Wentworthville,Cumberland / City of Parramatta,700-999,2012,21,580000,550000,630000,919
+suburb:WENTWORTHVILLE,suburb,Wentworthville,Cumberland / City of Parramatta,700-999,2013,27,649950,600000,735000,797
+suburb:WENTWORTHVILLE,suburb,Wentworthville,Cumberland / City of Parramatta,700-999,2014,41,893500,730000,1100000,841
+suburb:WENTWORTHVILLE,suburb,Wentworthville,Cumberland / City of Parramatta,700-999,2015,47,1175000,1052500,1600000,835
+suburb:WENTWORTHVILLE,suburb,Wentworthville,Cumberland / City of Parramatta,700-999,2016,27,1140000,934500,1297000,809
+suburb:WENTWORTHVILLE,suburb,Wentworthville,Cumberland / City of Parramatta,700-999,2017,30,1250000,1135000,1359000,809
+suburb:WENTWORTHVILLE,suburb,Wentworthville,Cumberland / City of Parramatta,700-999,2018,17,1070000,1000000,1110000,920
+suburb:WENTWORTHVILLE,suburb,Wentworthville,Cumberland / City of Parramatta,700-999,2019,13,1000000,817000,1070000,855
+suburb:WENTWORTHVILLE,suburb,Wentworthville,Cumberland / City of Parramatta,700-999,2020,24,1105000,975000,1277750,794
+suburb:WENTWORTHVILLE,suburb,Wentworthville,Cumberland / City of Parramatta,700-999,2021,14,1490000,1450000,1528750,760
+suburb:WENTWORTHVILLE,suburb,Wentworthville,Cumberland / City of Parramatta,700-999,2022,21,1525000,1470000,1731000,841
+suburb:WENTWORTHVILLE,suburb,Wentworthville,Cumberland / City of Parramatta,700-999,2023,14,1625000,1366750,1858750,858
+suburb:WENTWORTHVILLE,suburb,Wentworthville,Cumberland / City of Parramatta,700-999,2024,19,1650000,1401000,2007500,836
+suburb:WENTWORTHVILLE,suburb,Wentworthville,Cumberland / City of Parramatta,700-999,2025,18,1785000,1448750,2007750,803
+suburb:WENTWORTHVILLE,suburb,Wentworthville,Cumberland / City of Parramatta,700-999,2026,10,1663500,1539500,1842750,879
+suburb:WENTWORTHVILLE,suburb,Wentworthville,Cumberland / City of Parramatta,1000-3999,2001,17,385000,355000,450000,1239
+suburb:WENTWORTHVILLE,suburb,Wentworthville,Cumberland / City of Parramatta,1000-3999,2002,25,532000,420000,690440,1204
+suburb:WENTWORTHVILLE,suburb,Wentworthville,Cumberland / City of Parramatta,1000-3999,2003,16,605000,542250,713875,1318
+suburb:WENTWORTHVILLE,suburb,Wentworthville,Cumberland / City of Parramatta,1000-3999,2004,3,,,,
+suburb:WENTWORTHVILLE,suburb,Wentworthville,Cumberland / City of Parramatta,1000-3999,2005,4,,,,
+suburb:WENTWORTHVILLE,suburb,Wentworthville,Cumberland / City of Parramatta,1000-3999,2006,12,552500,533750,636250,1170
+suburb:WENTWORTHVILLE,suburb,Wentworthville,Cumberland / City of Parramatta,1000-3999,2007,10,455000,447125,519375,1012
+suburb:WENTWORTHVILLE,suburb,Wentworthville,Cumberland / City of Parramatta,1000-3999,2008,9,500000,470000,518000,1013
+suburb:WENTWORTHVILLE,suburb,Wentworthville,Cumberland / City of Parramatta,1000-3999,2009,11,565000,535000,646500,1315
+suburb:WENTWORTHVILLE,suburb,Wentworthville,Cumberland / City of Parramatta,1000-3999,2010,9,630000,605000,770000,1062
+suburb:WENTWORTHVILLE,suburb,Wentworthville,Cumberland / City of Parramatta,1000-3999,2011,9,675000,651000,760000,1012
+suburb:WENTWORTHVILLE,suburb,Wentworthville,Cumberland / City of Parramatta,1000-3999,2012,6,689000,632500,1197000,1015
+suburb:WENTWORTHVILLE,suburb,Wentworthville,Cumberland / City of Parramatta,1000-3999,2013,9,690000,650000,1065000,1033
+suburb:WENTWORTHVILLE,suburb,Wentworthville,Cumberland / City of Parramatta,1000-3999,2014,14,952500,925000,1520000,1054
+suburb:WENTWORTHVILLE,suburb,Wentworthville,Cumberland / City of Parramatta,1000-3999,2015,8,1657500,1333500,1880000,1186
+suburb:WENTWORTHVILLE,suburb,Wentworthville,Cumberland / City of Parramatta,1000-3999,2016,5,1425000,1245000,7100000,1280
+suburb:WENTWORTHVILLE,suburb,Wentworthville,Cumberland / City of Parramatta,1000-3999,2017,6,1701500,1342000,1826250,1012
+suburb:WENTWORTHVILLE,suburb,Wentworthville,Cumberland / City of Parramatta,1000-3999,2018,2,,,,
+suburb:WENTWORTHVILLE,suburb,Wentworthville,Cumberland / City of Parramatta,1000-3999,2019,3,,,,
+suburb:WENTWORTHVILLE,suburb,Wentworthville,Cumberland / City of Parramatta,1000-3999,2020,8,1567500,1187500,1711250,1046
+suburb:WENTWORTHVILLE,suburb,Wentworthville,Cumberland / City of Parramatta,1000-3999,2021,3,,,,
+suburb:WENTWORTHVILLE,suburb,Wentworthville,Cumberland / City of Parramatta,1000-3999,2022,8,2312500,1828750,2707500,1186
+suburb:WENTWORTHVILLE,suburb,Wentworthville,Cumberland / City of Parramatta,1000-3999,2023,9,2291000,1750000,2425000,1058
+suburb:WENTWORTHVILLE,suburb,Wentworthville,Cumberland / City of Parramatta,1000-3999,2024,10,1825000,1658750,2247500,1016
+suburb:WENTWORTHVILLE,suburb,Wentworthville,Cumberland / City of Parramatta,1000-3999,2025,5,2300000,2200000,2470000,1505
+suburb:WENTWORTHVILLE,suburb,Wentworthville,Cumberland / City of Parramatta,1000-3999,2026,2,,,,
+suburb:WENTWORTHVILLE,suburb,Wentworthville,Cumberland / City of Parramatta,4000+,2010,1,,,,
+suburb:WENTWORTHVILLE,suburb,Wentworthville,Cumberland / City of Parramatta,4000+,2012,1,,,,
+suburb:WENTWORTHVILLE,suburb,Wentworthville,Cumberland / City of Parramatta,4000+,2014,2,,,,
+suburb:WENTWORTHVILLE,suburb,Wentworthville,Cumberland / City of Parramatta,4000+,2020,1,,,,
+
+area_id,quarter,index_nominal,index_real,lo95,hi95,pairs
+suburb:WENTWORTHVILLE,2001-Q1,100.0,100.0,100.0,100.0,14
+suburb:WENTWORTHVILLE,2001-Q2,105.9,105.1,97.0,116.2,16
+suburb:WENTWORTHVILLE,2001-Q3,115.5,114.3,105.5,127.0,24
+suburb:WENTWORTHVILLE,2001-Q4,122.8,120.4,113.3,134.8,34
+suburb:WENTWORTHVILLE,2002-Q1,131.7,128.0,120.2,143.6,25
+suburb:WENTWORTHVILLE,2002-Q2,137.4,132.7,125.5,149.5,30
+suburb:WENTWORTHVILLE,2002-Q3,143.1,137.3,132.5,157.0,34
+suburb:WENTWORTHVILLE,2002-Q4,154.7,147.6,139.2,171.4,26
+suburb:WENTWORTHVILLE,2003-Q1,155.4,146.5,143.2,170.2,21
+suburb:WENTWORTHVILLE,2003-Q2,166.5,156.9,152.9,181.6,26
+suburb:WENTWORTHVILLE,2003-Q3,174.0,163.7,160.4,189.5,29
+suburb:WENTWORTHVILLE,2003-Q4,172.8,161.3,157.6,189.7,14
+suburb:WENTWORTHVILLE,2004-Q1,172.9,159.8,158.1,193.3,18
+suburb:WENTWORTHVILLE,2004-Q2,167.5,154.2,152.8,186.4,21
+suburb:WENTWORTHVILLE,2004-Q3,162.5,148.9,146.8,177.6,14
+suburb:WENTWORTHVILLE,2004-Q4,170.9,155.4,157.7,186.0,14
+suburb:WENTWORTHVILLE,2005-Q1,166.5,150.6,153.2,187.2,21
+suburb:WENTWORTHVILLE,2005-Q2,156.1,140.4,142.2,173.8,15
+suburb:WENTWORTHVILLE,2005-Q3,160.4,142.8,146.1,175.7,17
+suburb:WENTWORTHVILLE,2005-Q4,161.3,143.2,142.7,178.4,10
+suburb:WENTWORTHVILLE,2006-Q1,161.8,142.5,142.6,185.7,14
+suburb:WENTWORTHVILLE,2006-Q2,161.3,139.7,148.1,175.9,10
+suburb:WENTWORTHVILLE,2006-Q3,153.9,132.1,136.4,172.2,12
+suburb:WENTWORTHVILLE,2006-Q4,156.4,134.4,141.6,175.8,12
+suburb:WENTWORTHVILLE,2007-Q1,145.0,124.9,132.1,159.2,13
+suburb:WENTWORTHVILLE,2007-Q2,159.0,135.4,144.7,177.4,22
+suburb:WENTWORTHVILLE,2007-Q3,163.5,138.5,148.7,179.8,26
+suburb:WENTWORTHVILLE,2007-Q4,167.6,140.8,151.7,185.9,15
+suburb:WENTWORTHVILLE,2008-Q1,169.7,140.6,150.7,201.1,12
+suburb:WENTWORTHVILLE,2008-Q2,161.2,131.6,146.3,176.5,24
+suburb:WENTWORTHVILLE,2008-Q3,161.3,130.2,146.7,178.7,16
+suburb:WENTWORTHVILLE,2008-Q4,171.4,138.7,154.7,187.1,10
+suburb:WENTWORTHVILLE,2009-Q1,182.7,147.8,165.8,204.9,8
+suburb:WENTWORTHVILLE,2009-Q2,178.9,144.2,154.2,204.9,14
+suburb:WENTWORTHVILLE,2009-Q3,177.2,141.2,161.2,197.1,25
+suburb:WENTWORTHVILLE,2009-Q4,184.3,146.0,159.7,211.1,12
+suburb:WENTWORTHVILLE,2010-Q1,184.2,144.8,166.1,204.5,12
+suburb:WENTWORTHVILLE,2010-Q2,196.6,153.9,175.4,219.1,24
+suburb:WENTWORTHVILLE,2010-Q3,188.3,146.2,170.8,207.6,21
+suburb:WENTWORTHVILLE,2010-Q4,184.7,143.0,165.5,207.0,8
+suburb:WENTWORTHVILLE,2011-Q1,208.5,158.8,186.0,227.3,7
+suburb:WENTWORTHVILLE,2011-Q2,188.9,142.6,168.9,219.3,7
+suburb:WENTWORTHVILLE,2011-Q3,200.6,150.3,176.1,225.7,9
+suburb:WENTWORTHVILLE,2011-Q4,199.7,149.8,182.2,219.4,16
+suburb:WENTWORTHVILLE,2012-Q1,203.7,152.6,183.9,229.6,11
+suburb:WENTWORTHVILLE,2012-Q2,211.0,157.1,188.3,233.7,18
+suburb:WENTWORTHVILLE,2012-Q3,211.2,154.6,190.7,233.2,21
+suburb:WENTWORTHVILLE,2012-Q4,212.8,155.6,195.2,232.7,12
+suburb:WENTWORTHVILLE,2013-Q1,208.4,151.9,189.5,230.6,7
+suburb:WENTWORTHVILLE,2013-Q2,243.3,176.5,211.2,279.4,8
+suburb:WENTWORTHVILLE,2013-Q3,246.5,176.7,220.0,273.4,23
+suburb:WENTWORTHVILLE,2013-Q4,238.4,169.9,209.2,273.6,13
+suburb:WENTWORTHVILLE,2014-Q1,256.6,181.7,230.1,296.3,18
+suburb:WENTWORTHVILLE,2014-Q2,248.7,175.5,227.7,279.0,26
+suburb:WENTWORTHVILLE,2014-Q3,290.6,203.9,264.8,321.9,20
+suburb:WENTWORTHVILLE,2014-Q4,298.1,208.8,271.8,328.4,23
+suburb:WENTWORTHVILLE,2015-Q1,335.8,234.1,298.5,394.5,12
+suburb:WENTWORTHVILLE,2015-Q2,347.5,240.0,315.5,389.4,17
+suburb:WENTWORTHVILLE,2015-Q3,350.5,241.4,312.7,386.6,19
+suburb:WENTWORTHVILLE,2015-Q4,339.5,233.3,306.4,387.3,15
+suburb:WENTWORTHVILLE,2016-Q1,330.8,227.7,295.4,363.0,14
+suburb:WENTWORTHVILLE,2016-Q2,353.4,242.0,312.1,402.3,7
+suburb:WENTWORTHVILLE,2016-Q3,385.2,261.1,346.0,428.4,17
+suburb:WENTWORTHVILLE,2016-Q4,344.6,232.4,311.1,380.1,17
+suburb:WENTWORTHVILLE,2017-Q1,354.5,238.2,322.8,393.5,15
+suburb:WENTWORTHVILLE,2017-Q2,380.3,254.8,347.1,422.3,16
+suburb:WENTWORTHVILLE,2017-Q3,385.8,256.5,349.2,429.0,17
+suburb:WENTWORTHVILLE,2017-Q4,382.0,252.3,329.9,485.3,6
+suburb:WENTWORTHVILLE,2018-Q1,376.3,247.9,339.9,426.2,9
+suburb:WENTWORTHVILLE,2018-Q2,340.5,223.4,303.7,379.1,8
+suburb:WENTWORTHVILLE,2018-Q3,324.4,211.7,273.6,375.8,5
+suburb:WENTWORTHVILLE,2018-Q4,298.7,193.9,250.9,365.0,6
+suburb:WENTWORTHVILLE,2019-Q1,327.1,212.5,290.6,367.4,11
+suburb:WENTWORTHVILLE,2019-Q2,322.1,208.0,290.4,368.8,7
+suburb:WENTWORTHVILLE,2019-Q3,317.2,203.7,243.5,381.6,5
+suburb:WENTWORTHVILLE,2019-Q4,370.2,236.5,315.8,421.6,10
+suburb:WENTWORTHVILLE,2020-Q1,394.2,251.2,356.6,446.4,13
+suburb:WENTWORTHVILLE,2020-Q2,366.0,238.8,310.5,423.6,9
+suburb:WENTWORTHVILLE,2020-Q3,366.2,234.6,311.0,427.5,8
+suburb:WENTWORTHVILLE,2020-Q4,380.7,241.3,343.2,419.5,17
+suburb:WENTWORTHVILLE,2021-Q1,406.5,256.6,369.0,452.7,13
+suburb:WENTWORTHVILLE,2021-Q2,443.7,278.1,399.3,505.9,15
+suburb:WENTWORTHVILLE,2021-Q3,459.2,285.8,415.8,523.6,13
+suburb:WENTWORTHVILLE,2021-Q4,482.4,296.8,439.4,534.9,12
+suburb:WENTWORTHVILLE,2022-Q1,449.5,272.0,398.7,497.5,11
+suburb:WENTWORTHVILLE,2022-Q2,462.3,275.1,416.9,518.6,23
+suburb:WENTWORTHVILLE,2022-Q3,464.2,270.0,404.3,529.0,7
+suburb:WENTWORTHVILLE,2022-Q4,420.8,240.5,379.3,470.1,13
+suburb:WENTWORTHVILLE,2023-Q1,427.1,240.7,369.0,502.5,8
+suburb:WENTWORTHVILLE,2023-Q2,441.6,246.6,388.5,487.2,15
+suburb:WENTWORTHVILLE,2023-Q3,483.8,266.5,431.2,538.9,10
+suburb:WENTWORTHVILLE,2023-Q4,476.5,261.4,433.1,535.7,9
+suburb:WENTWORTHVILLE,2024-Q1,509.4,276.9,447.9,571.2,15
+suburb:WENTWORTHVILLE,2024-Q2,490.2,263.6,428.1,558.3,8
+suburb:WENTWORTHVILLE,2024-Q3,523.1,279.9,468.7,583.5,13
+suburb:WENTWORTHVILLE,2024-Q4,483.4,258.9,444.8,533.5,17
+suburb:WENTWORTHVILLE,2025-Q1,511.8,271.9,464.2,580.2,13
+suburb:WENTWORTHVILLE,2025-Q2,572.7,302.2,506.7,644.0,10
+suburb:WENTWORTHVILLE,2025-Q3,542.7,282.2,482.5,616.5,12
+suburb:WENTWORTHVILLE,2025-Q4,551.7,285.6,492.6,628.5,11
+suburb:WENTWORTHVILLE,2026-Q1,561.0,286.3,496.2,614.7,10
+suburb:WENTWORTHVILLE,2026-Q2,644.8,326.9,545.3,786.5,6
+suburb:WENTWORTHVILLE,2026-Q3,485.3,243.1,420.9,541.6,6

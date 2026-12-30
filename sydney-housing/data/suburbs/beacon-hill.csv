@@ -1,0 +1,257 @@
+area_id,level,area,council,lot_band,year,sales,median_price,p25,p75,median_land_m2
+suburb:BEACON HILL,suburb,Beacon Hill,Northern Beaches,all,2001,127,517500,457500,597000,575
+suburb:BEACON HILL,suburb,Beacon Hill,Northern Beaches,all,2002,112,622500,557500,724000,588
+suburb:BEACON HILL,suburb,Beacon Hill,Northern Beaches,all,2003,92,672500,622250,762250,582
+suburb:BEACON HILL,suburb,Beacon Hill,Northern Beaches,all,2004,81,698000,635000,780000,572
+suburb:BEACON HILL,suburb,Beacon Hill,Northern Beaches,all,2005,83,690000,633750,803750,563
+suburb:BEACON HILL,suburb,Beacon Hill,Northern Beaches,all,2006,84,708500,645000,827125,582
+suburb:BEACON HILL,suburb,Beacon Hill,Northern Beaches,all,2007,87,765000,710000,850250,583
+suburb:BEACON HILL,suburb,Beacon Hill,Northern Beaches,all,2008,61,780000,715000,1000000,589
+suburb:BEACON HILL,suburb,Beacon Hill,Northern Beaches,all,2009,113,765000,700000,865000,563
+suburb:BEACON HILL,suburb,Beacon Hill,Northern Beaches,all,2010,108,858750,780000,991250,575
+suburb:BEACON HILL,suburb,Beacon Hill,Northern Beaches,all,2011,89,820000,765000,905000,588
+suburb:BEACON HILL,suburb,Beacon Hill,Northern Beaches,all,2012,96,857250,785485,1053125,560
+suburb:BEACON HILL,suburb,Beacon Hill,Northern Beaches,all,2013,116,922500,836876,1071250,582
+suburb:BEACON HILL,suburb,Beacon Hill,Northern Beaches,all,2014,108,1109500,967500,1285625,572
+suburb:BEACON HILL,suburb,Beacon Hill,Northern Beaches,all,2015,95,1300000,1157500,1452500,600
+suburb:BEACON HILL,suburb,Beacon Hill,Northern Beaches,all,2016,89,1397500,1265000,1525000,575
+suburb:BEACON HILL,suburb,Beacon Hill,Northern Beaches,all,2017,78,1573250,1462500,1708750,572
+suburb:BEACON HILL,suburb,Beacon Hill,Northern Beaches,all,2018,68,1490000,1345000,1631250,556
+suburb:BEACON HILL,suburb,Beacon Hill,Northern Beaches,all,2019,68,1405000,1252500,1662500,566
+suburb:BEACON HILL,suburb,Beacon Hill,Northern Beaches,all,2020,86,1595000,1478750,1804500,588
+suburb:BEACON HILL,suburb,Beacon Hill,Northern Beaches,all,2021,120,2305000,2026325,2696250,575
+suburb:BEACON HILL,suburb,Beacon Hill,Northern Beaches,all,2022,73,2001000,1840000,2550000,575
+suburb:BEACON HILL,suburb,Beacon Hill,Northern Beaches,all,2023,76,2199000,1950000,2488750,606
+suburb:BEACON HILL,suburb,Beacon Hill,Northern Beaches,all,2024,81,2295000,2100000,2610000,601
+suburb:BEACON HILL,suburb,Beacon Hill,Northern Beaches,all,2025,83,2410000,2105500,2775000,575
+suburb:BEACON HILL,suburb,Beacon Hill,Northern Beaches,all,2026,41,2260000,2175000,2560000,582
+suburb:BEACON HILL,suburb,Beacon Hill,Northern Beaches,<250,2005,1,,,,
+suburb:BEACON HILL,suburb,Beacon Hill,Northern Beaches,<250,2006,1,,,,
+suburb:BEACON HILL,suburb,Beacon Hill,Northern Beaches,<250,2012,1,,,,
+suburb:BEACON HILL,suburb,Beacon Hill,Northern Beaches,<250,2014,2,,,,
+suburb:BEACON HILL,suburb,Beacon Hill,Northern Beaches,<250,2020,1,,,,
+suburb:BEACON HILL,suburb,Beacon Hill,Northern Beaches,<250,2025,1,,,,
+suburb:BEACON HILL,suburb,Beacon Hill,Northern Beaches,250-449,2001,18,453000,436500,522250,391
+suburb:BEACON HILL,suburb,Beacon Hill,Northern Beaches,250-449,2002,9,534000,520000,570000,367
+suburb:BEACON HILL,suburb,Beacon Hill,Northern Beaches,250-449,2003,8,661000,590250,787500,384
+suburb:BEACON HILL,suburb,Beacon Hill,Northern Beaches,250-449,2004,5,630000,595000,630000,302
+suburb:BEACON HILL,suburb,Beacon Hill,Northern Beaches,250-449,2005,7,601000,555000,682000,391
+suburb:BEACON HILL,suburb,Beacon Hill,Northern Beaches,250-449,2006,7,678500,550000,695000,334
+suburb:BEACON HILL,suburb,Beacon Hill,Northern Beaches,250-449,2007,9,638000,603500,735000,339
+suburb:BEACON HILL,suburb,Beacon Hill,Northern Beaches,250-449,2008,3,,,,
+suburb:BEACON HILL,suburb,Beacon Hill,Northern Beaches,250-449,2009,9,670000,635000,675000,367
+suburb:BEACON HILL,suburb,Beacon Hill,Northern Beaches,250-449,2010,15,785000,736278,812500,355
+suburb:BEACON HILL,suburb,Beacon Hill,Northern Beaches,250-449,2011,8,769287,739275,843125,356
+suburb:BEACON HILL,suburb,Beacon Hill,Northern Beaches,250-449,2012,9,745000,710000,825000,397
+suburb:BEACON HILL,suburb,Beacon Hill,Northern Beaches,250-449,2013,4,,,,
+suburb:BEACON HILL,suburb,Beacon Hill,Northern Beaches,250-449,2014,9,950000,900000,975000,324
+suburb:BEACON HILL,suburb,Beacon Hill,Northern Beaches,250-449,2015,6,1060000,1008742,1129000,383
+suburb:BEACON HILL,suburb,Beacon Hill,Northern Beaches,250-449,2016,5,1170000,1015000,1185000,398
+suburb:BEACON HILL,suburb,Beacon Hill,Northern Beaches,250-449,2017,5,1360000,1312500,1460000,357
+suburb:BEACON HILL,suburb,Beacon Hill,Northern Beaches,250-449,2018,8,1225000,1189250,1436250,401
+suburb:BEACON HILL,suburb,Beacon Hill,Northern Beaches,250-449,2019,6,1267500,1205000,1363750,390
+suburb:BEACON HILL,suburb,Beacon Hill,Northern Beaches,250-449,2020,7,1440000,1387750,1575000,398
+suburb:BEACON HILL,suburb,Beacon Hill,Northern Beaches,250-449,2021,4,,,,
+suburb:BEACON HILL,suburb,Beacon Hill,Northern Beaches,250-449,2022,8,2000000,1801500,2256250,401
+suburb:BEACON HILL,suburb,Beacon Hill,Northern Beaches,250-449,2023,5,1650000,1615000,1900000,398
+suburb:BEACON HILL,suburb,Beacon Hill,Northern Beaches,250-449,2024,5,1530000,1200000,1920000,397
+suburb:BEACON HILL,suburb,Beacon Hill,Northern Beaches,250-449,2025,4,,,,
+suburb:BEACON HILL,suburb,Beacon Hill,Northern Beaches,250-449,2026,3,,,,
+suburb:BEACON HILL,suburb,Beacon Hill,Northern Beaches,450-699,2001,73,508000,467000,583000,575
+suburb:BEACON HILL,suburb,Beacon Hill,Northern Beaches,450-699,2002,67,630000,583000,726000,575
+suburb:BEACON HILL,suburb,Beacon Hill,Northern Beaches,450-699,2003,53,670000,625275,741000,582
+suburb:BEACON HILL,suburb,Beacon Hill,Northern Beaches,450-699,2004,48,692500,647500,742500,566
+suburb:BEACON HILL,suburb,Beacon Hill,Northern Beaches,450-699,2005,57,683000,637500,780000,556
+suburb:BEACON HILL,suburb,Beacon Hill,Northern Beaches,450-699,2006,57,707000,645000,761750,569
+suburb:BEACON HILL,suburb,Beacon Hill,Northern Beaches,450-699,2007,60,750000,710000,790000,575
+suburb:BEACON HILL,suburb,Beacon Hill,Northern Beaches,450-699,2008,41,760000,710000,860000,563
+suburb:BEACON HILL,suburb,Beacon Hill,Northern Beaches,450-699,2009,82,775000,712750,857500,556
+suburb:BEACON HILL,suburb,Beacon Hill,Northern Beaches,450-699,2010,73,870000,805000,990000,563
+suburb:BEACON HILL,suburb,Beacon Hill,Northern Beaches,450-699,2011,59,815255,765000,887500,574
+suburb:BEACON HILL,suburb,Beacon Hill,Northern Beaches,450-699,2012,64,852500,778750,972000,556
+suburb:BEACON HILL,suburb,Beacon Hill,Northern Beaches,450-699,2013,85,920000,835000,1050000,563
+suburb:BEACON HILL,suburb,Beacon Hill,Northern Beaches,450-699,2014,78,1097000,976250,1230000,563
+suburb:BEACON HILL,suburb,Beacon Hill,Northern Beaches,450-699,2015,62,1300000,1165625,1433750,566
+suburb:BEACON HILL,suburb,Beacon Hill,Northern Beaches,450-699,2016,67,1400000,1282000,1515000,563
+suburb:BEACON HILL,suburb,Beacon Hill,Northern Beaches,450-699,2017,51,1575000,1500000,1701500,556
+suburb:BEACON HILL,suburb,Beacon Hill,Northern Beaches,450-699,2018,44,1478500,1353750,1607500,556
+suburb:BEACON HILL,suburb,Beacon Hill,Northern Beaches,450-699,2019,49,1430000,1280000,1611000,563
+suburb:BEACON HILL,suburb,Beacon Hill,Northern Beaches,450-699,2020,60,1587500,1497500,1790000,579
+suburb:BEACON HILL,suburb,Beacon Hill,Northern Beaches,450-699,2021,96,2300000,2030775,2621250,563
+suburb:BEACON HILL,suburb,Beacon Hill,Northern Beaches,450-699,2022,44,2040000,1858750,2457500,556
+suburb:BEACON HILL,suburb,Beacon Hill,Northern Beaches,450-699,2023,53,2260000,2000000,2475000,581
+suburb:BEACON HILL,suburb,Beacon Hill,Northern Beaches,450-699,2024,54,2220000,2106250,2526250,575
+suburb:BEACON HILL,suburb,Beacon Hill,Northern Beaches,450-699,2025,59,2410000,2120000,2760000,563
+suburb:BEACON HILL,suburb,Beacon Hill,Northern Beaches,450-699,2026,27,2260000,2185000,2517500,556
+suburb:BEACON HILL,suburb,Beacon Hill,Northern Beaches,700-999,2001,14,547000,486000,843750,771
+suburb:BEACON HILL,suburb,Beacon Hill,Northern Beaches,700-999,2002,15,676000,591250,910000,809
+suburb:BEACON HILL,suburb,Beacon Hill,Northern Beaches,700-999,2003,7,629995,583375,1011250,790
+suburb:BEACON HILL,suburb,Beacon Hill,Northern Beaches,700-999,2004,12,830000,676250,1025000,820
+suburb:BEACON HILL,suburb,Beacon Hill,Northern Beaches,700-999,2005,13,820000,690000,1105000,752
+suburb:BEACON HILL,suburb,Beacon Hill,Northern Beaches,700-999,2006,11,868000,686000,1179000,809
+suburb:BEACON HILL,suburb,Beacon Hill,Northern Beaches,700-999,2007,12,977500,743750,1166500,756
+suburb:BEACON HILL,suburb,Beacon Hill,Northern Beaches,700-999,2008,13,1100000,780000,1250000,778
+suburb:BEACON HILL,suburb,Beacon Hill,Northern Beaches,700-999,2009,17,870000,750000,1228600,803
+suburb:BEACON HILL,suburb,Beacon Hill,Northern Beaches,700-999,2010,10,935500,834375,1107750,803
+suburb:BEACON HILL,suburb,Beacon Hill,Northern Beaches,700-999,2011,14,827250,791250,886000,807
+suburb:BEACON HILL,suburb,Beacon Hill,Northern Beaches,700-999,2012,18,1052500,850500,1218750,786
+suburb:BEACON HILL,suburb,Beacon Hill,Northern Beaches,700-999,2013,19,901500,863500,1145000,816
+suburb:BEACON HILL,suburb,Beacon Hill,Northern Beaches,700-999,2014,13,1230000,1151500,1400000,874
+suburb:BEACON HILL,suburb,Beacon Hill,Northern Beaches,700-999,2015,14,1390000,1195500,1535000,782
+suburb:BEACON HILL,suburb,Beacon Hill,Northern Beaches,700-999,2016,11,1445000,1300500,1587500,841
+suburb:BEACON HILL,suburb,Beacon Hill,Northern Beaches,700-999,2017,19,1570000,1365250,1851000,809
+suburb:BEACON HILL,suburb,Beacon Hill,Northern Beaches,700-999,2018,10,1532500,1502750,1559250,803
+suburb:BEACON HILL,suburb,Beacon Hill,Northern Beaches,700-999,2019,12,1657500,1316250,1830000,825
+suburb:BEACON HILL,suburb,Beacon Hill,Northern Beaches,700-999,2020,12,1765000,1525187,2012500,753
+suburb:BEACON HILL,suburb,Beacon Hill,Northern Beaches,700-999,2021,13,2675000,2230000,2915000,765
+suburb:BEACON HILL,suburb,Beacon Hill,Northern Beaches,700-999,2022,18,1985500,1885000,2565000,737
+suburb:BEACON HILL,suburb,Beacon Hill,Northern Beaches,700-999,2023,13,2200000,2100000,2850000,849
+suburb:BEACON HILL,suburb,Beacon Hill,Northern Beaches,700-999,2024,18,2456250,2187500,2891250,835
+suburb:BEACON HILL,suburb,Beacon Hill,Northern Beaches,700-999,2025,12,2642500,2046750,3055666,750
+suburb:BEACON HILL,suburb,Beacon Hill,Northern Beaches,700-999,2026,10,2477500,2202500,2567500,787
+suburb:BEACON HILL,suburb,Beacon Hill,Northern Beaches,1000-3999,2001,5,562000,535000,685000,1126
+suburb:BEACON HILL,suburb,Beacon Hill,Northern Beaches,1000-3999,2002,6,572500,564250,646000,1115
+suburb:BEACON HILL,suburb,Beacon Hill,Northern Beaches,1000-3999,2003,2,,,,
+suburb:BEACON HILL,suburb,Beacon Hill,Northern Beaches,1000-3999,2004,2,,,,
+suburb:BEACON HILL,suburb,Beacon Hill,Northern Beaches,1000-3999,2005,1,,,,
+suburb:BEACON HILL,suburb,Beacon Hill,Northern Beaches,1000-3999,2006,6,922000,847875,1081250,1145
+suburb:BEACON HILL,suburb,Beacon Hill,Northern Beaches,1000-3999,2007,5,880000,875000,960000,1248
+suburb:BEACON HILL,suburb,Beacon Hill,Northern Beaches,1000-3999,2008,2,,,,
+suburb:BEACON HILL,suburb,Beacon Hill,Northern Beaches,1000-3999,2009,4,,,,
+suburb:BEACON HILL,suburb,Beacon Hill,Northern Beaches,1000-3999,2010,8,962500,849250,1250000,1186
+suburb:BEACON HILL,suburb,Beacon Hill,Northern Beaches,1000-3999,2011,6,917500,865000,1120000,1114
+suburb:BEACON HILL,suburb,Beacon Hill,Northern Beaches,1000-3999,2012,3,,,,
+suburb:BEACON HILL,suburb,Beacon Hill,Northern Beaches,1000-3999,2013,8,1010000,793750,1248750,1208
+suburb:BEACON HILL,suburb,Beacon Hill,Northern Beaches,1000-3999,2014,5,1550000,1350000,1600000,1246
+suburb:BEACON HILL,suburb,Beacon Hill,Northern Beaches,1000-3999,2015,12,1434500,1215000,1492500,1126
+suburb:BEACON HILL,suburb,Beacon Hill,Northern Beaches,1000-3999,2016,6,1477500,1388750,1693750,1206
+suburb:BEACON HILL,suburb,Beacon Hill,Northern Beaches,1000-3999,2017,3,,,,
+suburb:BEACON HILL,suburb,Beacon Hill,Northern Beaches,1000-3999,2018,5,1900000,1395000,1950000,1125
+suburb:BEACON HILL,suburb,Beacon Hill,Northern Beaches,1000-3999,2019,1,,,,
+suburb:BEACON HILL,suburb,Beacon Hill,Northern Beaches,1000-3999,2020,6,2150000,1687500,2575000,1208
+suburb:BEACON HILL,suburb,Beacon Hill,Northern Beaches,1000-3999,2021,7,2800000,2307500,3650000,1088
+suburb:BEACON HILL,suburb,Beacon Hill,Northern Beaches,1000-3999,2022,2,,,,
+suburb:BEACON HILL,suburb,Beacon Hill,Northern Beaches,1000-3999,2023,4,,,,
+suburb:BEACON HILL,suburb,Beacon Hill,Northern Beaches,1000-3999,2024,4,,,,
+suburb:BEACON HILL,suburb,Beacon Hill,Northern Beaches,1000-3999,2025,6,3482500,2512500,4103750,1302
+suburb:BEACON HILL,suburb,Beacon Hill,Northern Beaches,1000-3999,2026,1,,,,
+suburb:BEACON HILL,suburb,Beacon Hill,Northern Beaches,4000+,2001,1,,,,
+suburb:BEACON HILL,suburb,Beacon Hill,Northern Beaches,4000+,2002,1,,,,
+suburb:BEACON HILL,suburb,Beacon Hill,Northern Beaches,4000+,2004,1,,,,
+suburb:BEACON HILL,suburb,Beacon Hill,Northern Beaches,4000+,2007,1,,,,
+suburb:BEACON HILL,suburb,Beacon Hill,Northern Beaches,4000+,2008,1,,,,
+suburb:BEACON HILL,suburb,Beacon Hill,Northern Beaches,4000+,2009,1,,,,
+suburb:BEACON HILL,suburb,Beacon Hill,Northern Beaches,4000+,2010,1,,,,
+suburb:BEACON HILL,suburb,Beacon Hill,Northern Beaches,4000+,2011,2,,,,
+suburb:BEACON HILL,suburb,Beacon Hill,Northern Beaches,4000+,2012,1,,,,
+suburb:BEACON HILL,suburb,Beacon Hill,Northern Beaches,4000+,2014,1,,,,
+suburb:BEACON HILL,suburb,Beacon Hill,Northern Beaches,4000+,2015,1,,,,
+suburb:BEACON HILL,suburb,Beacon Hill,Northern Beaches,4000+,2018,1,,,,
+suburb:BEACON HILL,suburb,Beacon Hill,Northern Beaches,4000+,2022,1,,,,
+suburb:BEACON HILL,suburb,Beacon Hill,Northern Beaches,4000+,2023,1,,,,
+suburb:BEACON HILL,suburb,Beacon Hill,Northern Beaches,4000+,2025,1,,,,
+
+area_id,quarter,index_nominal,index_real,lo95,hi95,pairs
+suburb:BEACON HILL,2001-Q1,100.0,100.0,100.0,100.0,18
+suburb:BEACON HILL,2001-Q2,106.1,105.3,98.8,115.2,25
+suburb:BEACON HILL,2001-Q3,116.9,115.7,110.0,125.1,17
+suburb:BEACON HILL,2001-Q4,115.3,113.1,108.2,124.9,16
+suburb:BEACON HILL,2002-Q1,122.0,118.6,113.7,134.0,18
+suburb:BEACON HILL,2002-Q2,125.9,121.5,115.0,139.7,19
+suburb:BEACON HILL,2002-Q3,134.5,129.1,125.7,145.5,19
+suburb:BEACON HILL,2002-Q4,124.5,118.8,114.8,136.0,11
+suburb:BEACON HILL,2003-Q1,135.6,127.8,123.0,145.6,14
+suburb:BEACON HILL,2003-Q2,146.2,137.8,137.6,159.1,15
+suburb:BEACON HILL,2003-Q3,148.0,139.2,134.5,161.0,24
+suburb:BEACON HILL,2003-Q4,155.4,145.0,138.6,185.5,8
+suburb:BEACON HILL,2004-Q1,158.2,146.2,138.7,178.5,11
+suburb:BEACON HILL,2004-Q2,142.9,131.6,125.3,162.0,12
+suburb:BEACON HILL,2004-Q3,146.5,134.3,136.6,156.7,16
+suburb:BEACON HILL,2004-Q4,148.9,135.4,138.0,163.6,18
+suburb:BEACON HILL,2005-Q1,140.4,127.0,130.0,153.6,9
+suburb:BEACON HILL,2005-Q2,143.4,128.9,134.6,154.0,15
+suburb:BEACON HILL,2005-Q3,142.8,127.2,132.5,154.5,14
+suburb:BEACON HILL,2005-Q4,144.7,128.4,136.6,154.6,25
+suburb:BEACON HILL,2006-Q1,146.0,128.5,134.4,158.8,12
+suburb:BEACON HILL,2006-Q2,149.4,129.4,140.6,159.0,18
+suburb:BEACON HILL,2006-Q3,154.4,132.5,140.7,175.5,11
+suburb:BEACON HILL,2006-Q4,148.6,127.8,137.3,161.8,24
+suburb:BEACON HILL,2007-Q1,155.6,134.0,145.9,167.6,13
+suburb:BEACON HILL,2007-Q2,164.4,140.0,148.3,181.6,15
+suburb:BEACON HILL,2007-Q3,156.5,132.6,144.2,173.6,15
+suburb:BEACON HILL,2007-Q4,160.2,134.6,149.6,173.4,15
+suburb:BEACON HILL,2008-Q1,161.8,134.1,147.9,178.3,14
+suburb:BEACON HILL,2008-Q2,160.4,130.9,143.3,179.4,13
+suburb:BEACON HILL,2008-Q3,161.8,130.7,147.8,181.8,5
+suburb:BEACON HILL,2008-Q4,163.9,132.7,152.4,177.4,10
+suburb:BEACON HILL,2009-Q1,161.6,130.7,150.6,176.8,30
+suburb:BEACON HILL,2009-Q2,155.5,125.3,143.1,168.2,14
+suburb:BEACON HILL,2009-Q3,162.3,129.3,145.8,175.0,13
+suburb:BEACON HILL,2009-Q4,175.5,139.0,163.2,189.0,29
+suburb:BEACON HILL,2010-Q1,174.0,136.7,159.1,189.8,17
+suburb:BEACON HILL,2010-Q2,179.7,140.7,167.7,192.2,25
+suburb:BEACON HILL,2010-Q3,185.1,143.8,173.5,199.8,22
+suburb:BEACON HILL,2010-Q4,179.0,138.6,166.5,191.5,28
+suburb:BEACON HILL,2011-Q1,177.3,135.0,166.2,190.6,21
+suburb:BEACON HILL,2011-Q2,183.2,138.2,170.2,199.3,22
+suburb:BEACON HILL,2011-Q3,185.1,138.7,164.3,201.9,14
+suburb:BEACON HILL,2011-Q4,176.1,132.0,162.5,190.3,19
+suburb:BEACON HILL,2012-Q1,179.0,134.1,164.3,196.7,16
+suburb:BEACON HILL,2012-Q2,179.3,133.6,166.1,195.4,21
+suburb:BEACON HILL,2012-Q3,186.3,136.4,174.0,203.1,14
+suburb:BEACON HILL,2012-Q4,183.5,134.2,170.9,200.1,17
+suburb:BEACON HILL,2013-Q1,185.5,135.2,171.2,204.3,11
+suburb:BEACON HILL,2013-Q2,190.8,138.4,177.5,207.3,21
+suburb:BEACON HILL,2013-Q3,191.9,137.6,180.0,206.0,32
+suburb:BEACON HILL,2013-Q4,200.8,143.1,187.0,217.4,34
+suburb:BEACON HILL,2014-Q1,224.1,158.8,210.2,240.1,16
+suburb:BEACON HILL,2014-Q2,210.2,148.4,195.5,225.1,25
+suburb:BEACON HILL,2014-Q3,231.0,162.1,201.9,264.6,13
+suburb:BEACON HILL,2014-Q4,233.3,163.5,215.3,256.3,14
+suburb:BEACON HILL,2015-Q1,265.3,184.9,239.2,293.8,14
+suburb:BEACON HILL,2015-Q2,247.9,171.2,234.9,270.3,18
+suburb:BEACON HILL,2015-Q3,285.3,196.5,264.5,310.8,21
+suburb:BEACON HILL,2015-Q4,272.6,187.3,248.5,306.0,21
+suburb:BEACON HILL,2016-Q1,262.4,180.7,244.8,286.7,17
+suburb:BEACON HILL,2016-Q2,276.9,189.6,254.4,308.8,17
+suburb:BEACON HILL,2016-Q3,301.1,204.1,267.1,340.3,15
+suburb:BEACON HILL,2016-Q4,297.5,200.6,273.6,327.3,18
+suburb:BEACON HILL,2017-Q1,306.9,206.2,283.6,332.6,13
+suburb:BEACON HILL,2017-Q2,346.4,232.1,310.5,378.2,7
+suburb:BEACON HILL,2017-Q3,342.8,227.9,315.8,374.9,17
+suburb:BEACON HILL,2017-Q4,321.7,212.5,297.7,356.2,11
+suburb:BEACON HILL,2018-Q1,322.5,212.4,291.6,349.5,12
+suburb:BEACON HILL,2018-Q2,302.3,198.3,282.1,329.0,11
+suburb:BEACON HILL,2018-Q3,301.2,196.5,271.3,331.8,10
+suburb:BEACON HILL,2018-Q4,312.4,202.8,280.9,347.8,14
+suburb:BEACON HILL,2019-Q1,251.0,163.1,223.5,279.2,10
+suburb:BEACON HILL,2019-Q2,276.2,178.3,255.2,307.2,11
+suburb:BEACON HILL,2019-Q3,289.5,185.9,245.1,329.3,6
+suburb:BEACON HILL,2019-Q4,336.8,215.1,310.2,374.7,12
+suburb:BEACON HILL,2020-Q1,323.0,205.8,283.7,361.0,13
+suburb:BEACON HILL,2020-Q2,345.9,225.7,318.2,383.7,16
+suburb:BEACON HILL,2020-Q3,335.5,214.9,311.5,361.7,16
+suburb:BEACON HILL,2020-Q4,369.9,234.5,328.6,415.5,18
+suburb:BEACON HILL,2021-Q1,419.2,264.5,379.6,464.3,15
+suburb:BEACON HILL,2021-Q2,471.5,295.5,433.2,515.3,26
+suburb:BEACON HILL,2021-Q3,458.1,285.1,420.6,510.2,16
+suburb:BEACON HILL,2021-Q4,497.6,306.1,466.3,540.0,19
+suburb:BEACON HILL,2022-Q1,452.8,274.0,409.6,509.8,9
+suburb:BEACON HILL,2022-Q2,462.9,275.5,416.8,507.8,15
+suburb:BEACON HILL,2022-Q3,416.8,242.4,384.9,456.6,9
+suburb:BEACON HILL,2022-Q4,437.1,249.8,394.3,480.9,14
+suburb:BEACON HILL,2023-Q1,403.4,227.4,371.3,446.9,7
+suburb:BEACON HILL,2023-Q2,450.0,251.3,395.3,503.6,10
+suburb:BEACON HILL,2023-Q3,472.2,260.1,418.7,525.8,12
+suburb:BEACON HILL,2023-Q4,475.1,260.6,429.2,535.9,15
+suburb:BEACON HILL,2024-Q1,479.4,260.5,436.5,524.5,11
+suburb:BEACON HILL,2024-Q2,454.5,244.4,308.6,592.4,3
+suburb:BEACON HILL,2024-Q3,462.1,247.3,433.0,505.3,10
+suburb:BEACON HILL,2024-Q4,477.1,255.5,451.1,517.0,10
+suburb:BEACON HILL,2025-Q1,504.6,268.0,453.5,572.0,9
+suburb:BEACON HILL,2025-Q2,512.2,270.3,463.5,565.8,11
+suburb:BEACON HILL,2025-Q3,520.6,270.7,479.9,571.2,12
+suburb:BEACON HILL,2025-Q4,524.9,271.7,483.2,573.1,14
+suburb:BEACON HILL,2026-Q1,520.5,265.6,468.2,587.3,11
+suburb:BEACON HILL,2026-Q2,517.0,262.1,460.0,577.2,9
+suburb:BEACON HILL,2026-Q3,525.7,263.4,376.6,724.1,4

@@ -1,0 +1,283 @@
+area_id,level,area,council,lot_band,year,sales,median_price,p25,p75,median_land_m2
+suburb:INGLEBURN,suburb,Ingleburn,Campbelltown / Liverpool,all,2001,288,224000,190000,263250,594
+suburb:INGLEBURN,suburb,Ingleburn,Campbelltown / Liverpool,all,2002,299,271000,247000,325000,581
+suburb:INGLEBURN,suburb,Ingleburn,Campbelltown / Liverpool,all,2003,277,326000,289000,372000,572
+suburb:INGLEBURN,suburb,Ingleburn,Campbelltown / Liverpool,all,2004,168,348000,312500,396250,570
+suburb:INGLEBURN,suburb,Ingleburn,Campbelltown / Liverpool,all,2005,177,330000,295000,370000,601
+suburb:INGLEBURN,suburb,Ingleburn,Campbelltown / Liverpool,all,2006,165,305000,268000,350000,575
+suburb:INGLEBURN,suburb,Ingleburn,Campbelltown / Liverpool,all,2007,183,315000,279500,352500,585
+suburb:INGLEBURN,suburb,Ingleburn,Campbelltown / Liverpool,all,2008,178,307000,279250,345750,584
+suburb:INGLEBURN,suburb,Ingleburn,Campbelltown / Liverpool,all,2009,199,332000,310000,380000,562
+suburb:INGLEBURN,suburb,Ingleburn,Campbelltown / Liverpool,all,2010,189,350000,315000,390000,561
+suburb:INGLEBURN,suburb,Ingleburn,Campbelltown / Liverpool,all,2011,194,352250,315000,389500,573
+suburb:INGLEBURN,suburb,Ingleburn,Campbelltown / Liverpool,all,2012,184,367500,327375,404000,559
+suburb:INGLEBURN,suburb,Ingleburn,Campbelltown / Liverpool,all,2013,207,410000,370000,465500,576
+suburb:INGLEBURN,suburb,Ingleburn,Campbelltown / Liverpool,all,2014,251,492000,440000,580000,601
+suburb:INGLEBURN,suburb,Ingleburn,Campbelltown / Liverpool,all,2015,286,613000,547000,700075,580
+suburb:INGLEBURN,suburb,Ingleburn,Campbelltown / Liverpool,all,2016,205,640000,582000,700000,571
+suburb:INGLEBURN,suburb,Ingleburn,Campbelltown / Liverpool,all,2017,205,685000,630000,770000,578
+suburb:INGLEBURN,suburb,Ingleburn,Campbelltown / Liverpool,all,2018,154,680000,620000,741500,591
+suburb:INGLEBURN,suburb,Ingleburn,Campbelltown / Liverpool,all,2019,153,645000,586750,735000,573
+suburb:INGLEBURN,suburb,Ingleburn,Campbelltown / Liverpool,all,2020,167,655000,600000,731000,557
+suburb:INGLEBURN,suburb,Ingleburn,Campbelltown / Liverpool,all,2021,224,803750,713050,906250,572
+suburb:INGLEBURN,suburb,Ingleburn,Campbelltown / Liverpool,all,2022,180,847500,765000,951500,562
+suburb:INGLEBURN,suburb,Ingleburn,Campbelltown / Liverpool,all,2023,191,881500,789000,961500,568
+suburb:INGLEBURN,suburb,Ingleburn,Campbelltown / Liverpool,all,2024,170,939250,850000,1095000,563
+suburb:INGLEBURN,suburb,Ingleburn,Campbelltown / Liverpool,all,2025,188,1050000,900000,1200125,570
+suburb:INGLEBURN,suburb,Ingleburn,Campbelltown / Liverpool,all,2026,106,1060000,937000,1200000,561
+suburb:INGLEBURN,suburb,Ingleburn,Campbelltown / Liverpool,<250,2001,15,250000,214250,254000,208
+suburb:INGLEBURN,suburb,Ingleburn,Campbelltown / Liverpool,<250,2002,19,275000,260000,297500,196
+suburb:INGLEBURN,suburb,Ingleburn,Campbelltown / Liverpool,<250,2003,21,299000,290000,329950,221
+suburb:INGLEBURN,suburb,Ingleburn,Campbelltown / Liverpool,<250,2004,16,332475,311250,355000,197
+suburb:INGLEBURN,suburb,Ingleburn,Campbelltown / Liverpool,<250,2005,16,312500,297462,326250,221
+suburb:INGLEBURN,suburb,Ingleburn,Campbelltown / Liverpool,<250,2006,14,315000,279000,321500,221
+suburb:INGLEBURN,suburb,Ingleburn,Campbelltown / Liverpool,<250,2007,12,292500,243750,320000,209
+suburb:INGLEBURN,suburb,Ingleburn,Campbelltown / Liverpool,<250,2008,20,302500,290000,311250,196
+suburb:INGLEBURN,suburb,Ingleburn,Campbelltown / Liverpool,<250,2009,15,316000,310000,325000,197
+suburb:INGLEBURN,suburb,Ingleburn,Campbelltown / Liverpool,<250,2010,33,345000,330000,359950,221
+suburb:INGLEBURN,suburb,Ingleburn,Campbelltown / Liverpool,<250,2011,17,355000,313500,360000,221
+suburb:INGLEBURN,suburb,Ingleburn,Campbelltown / Liverpool,<250,2012,33,372500,348000,399950,221
+suburb:INGLEBURN,suburb,Ingleburn,Campbelltown / Liverpool,<250,2013,16,389000,371875,400000,215
+suburb:INGLEBURN,suburb,Ingleburn,Campbelltown / Liverpool,<250,2014,23,492000,442000,540000,221
+suburb:INGLEBURN,suburb,Ingleburn,Campbelltown / Liverpool,<250,2015,30,569000,510000,630000,219
+suburb:INGLEBURN,suburb,Ingleburn,Campbelltown / Liverpool,<250,2016,36,601250,563750,665000,208
+suburb:INGLEBURN,suburb,Ingleburn,Campbelltown / Liverpool,<250,2017,23,655500,593750,680000,196
+suburb:INGLEBURN,suburb,Ingleburn,Campbelltown / Liverpool,<250,2018,25,650000,615000,658500,221
+suburb:INGLEBURN,suburb,Ingleburn,Campbelltown / Liverpool,<250,2019,21,636000,586750,645000,218
+suburb:INGLEBURN,suburb,Ingleburn,Campbelltown / Liverpool,<250,2020,25,648000,620000,690000,221
+suburb:INGLEBURN,suburb,Ingleburn,Campbelltown / Liverpool,<250,2021,26,716100,680850,767250,221
+suburb:INGLEBURN,suburb,Ingleburn,Campbelltown / Liverpool,<250,2022,27,755000,703000,780000,221
+suburb:INGLEBURN,suburb,Ingleburn,Campbelltown / Liverpool,<250,2023,22,767500,746250,790000,203
+suburb:INGLEBURN,suburb,Ingleburn,Campbelltown / Liverpool,<250,2024,26,872250,851000,903925,208
+suburb:INGLEBURN,suburb,Ingleburn,Campbelltown / Liverpool,<250,2025,24,900000,863750,936500,221
+suburb:INGLEBURN,suburb,Ingleburn,Campbelltown / Liverpool,<250,2026,18,935000,907625,1046556,221
+suburb:INGLEBURN,suburb,Ingleburn,Campbelltown / Liverpool,250-449,2001,48,203750,169375,232125,386
+suburb:INGLEBURN,suburb,Ingleburn,Campbelltown / Liverpool,250-449,2002,50,255000,225000,271500,391
+suburb:INGLEBURN,suburb,Ingleburn,Campbelltown / Liverpool,250-449,2003,35,275000,253000,292500,383
+suburb:INGLEBURN,suburb,Ingleburn,Campbelltown / Liverpool,250-449,2004,28,307000,285250,339000,371
+suburb:INGLEBURN,suburb,Ingleburn,Campbelltown / Liverpool,250-449,2005,17,295000,267000,308000,356
+suburb:INGLEBURN,suburb,Ingleburn,Campbelltown / Liverpool,250-449,2006,19,275000,256000,282750,389
+suburb:INGLEBURN,suburb,Ingleburn,Campbelltown / Liverpool,250-449,2007,28,292500,244000,322250,375
+suburb:INGLEBURN,suburb,Ingleburn,Campbelltown / Liverpool,250-449,2008,22,279500,265500,313212,388
+suburb:INGLEBURN,suburb,Ingleburn,Campbelltown / Liverpool,250-449,2009,44,317000,275625,343000,396
+suburb:INGLEBURN,suburb,Ingleburn,Campbelltown / Liverpool,250-449,2010,36,313500,284750,352375,392
+suburb:INGLEBURN,suburb,Ingleburn,Campbelltown / Liverpool,250-449,2011,35,305000,280000,346250,389
+suburb:INGLEBURN,suburb,Ingleburn,Campbelltown / Liverpool,250-449,2012,27,320000,293000,369000,383
+suburb:INGLEBURN,suburb,Ingleburn,Campbelltown / Liverpool,250-449,2013,27,390000,346250,417250,417
+suburb:INGLEBURN,suburb,Ingleburn,Campbelltown / Liverpool,250-449,2014,41,430000,380000,460000,366
+suburb:INGLEBURN,suburb,Ingleburn,Campbelltown / Liverpool,250-449,2015,34,536500,496250,591250,394
+suburb:INGLEBURN,suburb,Ingleburn,Campbelltown / Liverpool,250-449,2016,28,581000,540000,601250,391
+suburb:INGLEBURN,suburb,Ingleburn,Campbelltown / Liverpool,250-449,2017,29,622000,600000,652500,378
+suburb:INGLEBURN,suburb,Ingleburn,Campbelltown / Liverpool,250-449,2018,17,630000,552000,685000,392
+suburb:INGLEBURN,suburb,Ingleburn,Campbelltown / Liverpool,250-449,2019,25,596000,520000,617500,367
+suburb:INGLEBURN,suburb,Ingleburn,Campbelltown / Liverpool,250-449,2020,21,622000,580000,650000,391
+suburb:INGLEBURN,suburb,Ingleburn,Campbelltown / Liverpool,250-449,2021,31,700000,670175,795166,398
+suburb:INGLEBURN,suburb,Ingleburn,Campbelltown / Liverpool,250-449,2022,28,757500,707750,833500,357
+suburb:INGLEBURN,suburb,Ingleburn,Campbelltown / Liverpool,250-449,2023,33,760000,720000,830000,415
+suburb:INGLEBURN,suburb,Ingleburn,Campbelltown / Liverpool,250-449,2024,32,834000,788750,870000,367
+suburb:INGLEBURN,suburb,Ingleburn,Campbelltown / Liverpool,250-449,2025,23,900000,875500,1006500,439
+suburb:INGLEBURN,suburb,Ingleburn,Campbelltown / Liverpool,250-449,2026,10,958000,910000,1009000,395
+suburb:INGLEBURN,suburb,Ingleburn,Campbelltown / Liverpool,450-699,2001,146,220000,190000,264500,600
+suburb:INGLEBURN,suburb,Ingleburn,Campbelltown / Liverpool,450-699,2002,141,275000,250000,324000,593
+suburb:INGLEBURN,suburb,Ingleburn,Campbelltown / Liverpool,450-699,2003,150,325500,295250,360000,574
+suburb:INGLEBURN,suburb,Ingleburn,Campbelltown / Liverpool,450-699,2004,89,360000,327000,400000,582
+suburb:INGLEBURN,suburb,Ingleburn,Campbelltown / Liverpool,450-699,2005,106,330000,293500,370000,603
+suburb:INGLEBURN,suburb,Ingleburn,Campbelltown / Liverpool,450-699,2006,99,300000,270000,340000,579
+suburb:INGLEBURN,suburb,Ingleburn,Campbelltown / Liverpool,450-699,2007,103,325000,285000,356500,589
+suburb:INGLEBURN,suburb,Ingleburn,Campbelltown / Liverpool,450-699,2008,114,309500,280000,355000,612
+suburb:INGLEBURN,suburb,Ingleburn,Campbelltown / Liverpool,450-699,2009,106,332500,315000,381875,576
+suburb:INGLEBURN,suburb,Ingleburn,Campbelltown / Liverpool,450-699,2010,88,361000,317375,410500,601
+suburb:INGLEBURN,suburb,Ingleburn,Campbelltown / Liverpool,450-699,2011,107,355000,325000,380000,582
+suburb:INGLEBURN,suburb,Ingleburn,Campbelltown / Liverpool,450-699,2012,92,371000,334250,415000,564
+suburb:INGLEBURN,suburb,Ingleburn,Campbelltown / Liverpool,450-699,2013,122,407000,365000,462375,577
+suburb:INGLEBURN,suburb,Ingleburn,Campbelltown / Liverpool,450-699,2014,124,490000,450000,550000,602
+suburb:INGLEBURN,suburb,Ingleburn,Campbelltown / Liverpool,450-699,2015,155,605000,547000,680000,578
+suburb:INGLEBURN,suburb,Ingleburn,Campbelltown / Liverpool,450-699,2016,106,645000,592500,689500,600
+suburb:INGLEBURN,suburb,Ingleburn,Campbelltown / Liverpool,450-699,2017,107,680000,640000,739975,588
+suburb:INGLEBURN,suburb,Ingleburn,Campbelltown / Liverpool,450-699,2018,74,680000,616250,718000,600
+suburb:INGLEBURN,suburb,Ingleburn,Campbelltown / Liverpool,450-699,2019,77,650000,580000,725000,592
+suburb:INGLEBURN,suburb,Ingleburn,Campbelltown / Liverpool,450-699,2020,96,664000,523750,735375,562
+suburb:INGLEBURN,suburb,Ingleburn,Campbelltown / Liverpool,450-699,2021,112,800000,727500,856850,572
+suburb:INGLEBURN,suburb,Ingleburn,Campbelltown / Liverpool,450-699,2022,93,860000,792000,945000,570
+suburb:INGLEBURN,suburb,Ingleburn,Campbelltown / Liverpool,450-699,2023,102,900000,821250,961750,590
+suburb:INGLEBURN,suburb,Ingleburn,Campbelltown / Liverpool,450-699,2024,76,970000,878750,1055000,588
+suburb:INGLEBURN,suburb,Ingleburn,Campbelltown / Liverpool,450-699,2025,93,1060000,930000,1200000,569
+suburb:INGLEBURN,suburb,Ingleburn,Campbelltown / Liverpool,450-699,2026,60,1097500,960000,1199250,576
+suburb:INGLEBURN,suburb,Ingleburn,Campbelltown / Liverpool,700-999,2001,46,246500,211250,277500,774
+suburb:INGLEBURN,suburb,Ingleburn,Campbelltown / Liverpool,700-999,2002,33,322500,235000,365000,805
+suburb:INGLEBURN,suburb,Ingleburn,Campbelltown / Liverpool,700-999,2003,31,364950,325000,422750,809
+suburb:INGLEBURN,suburb,Ingleburn,Campbelltown / Liverpool,700-999,2004,15,367000,331250,427750,765
+suburb:INGLEBURN,suburb,Ingleburn,Campbelltown / Liverpool,700-999,2005,20,358000,327500,387500,834
+suburb:INGLEBURN,suburb,Ingleburn,Campbelltown / Liverpool,700-999,2006,22,368250,328250,411875,803
+suburb:INGLEBURN,suburb,Ingleburn,Campbelltown / Liverpool,700-999,2007,32,322000,298750,380000,827
+suburb:INGLEBURN,suburb,Ingleburn,Campbelltown / Liverpool,700-999,2008,17,355000,315000,385000,739
+suburb:INGLEBURN,suburb,Ingleburn,Campbelltown / Liverpool,700-999,2009,26,370500,342500,430000,793
+suburb:INGLEBURN,suburb,Ingleburn,Campbelltown / Liverpool,700-999,2010,22,357500,326250,412250,813
+suburb:INGLEBURN,suburb,Ingleburn,Campbelltown / Liverpool,700-999,2011,29,370000,345000,426000,762
+suburb:INGLEBURN,suburb,Ingleburn,Campbelltown / Liverpool,700-999,2012,27,375000,328500,427500,765
+suburb:INGLEBURN,suburb,Ingleburn,Campbelltown / Liverpool,700-999,2013,31,460000,407500,502500,805
+suburb:INGLEBURN,suburb,Ingleburn,Campbelltown / Liverpool,700-999,2014,45,590000,490000,660000,784
+suburb:INGLEBURN,suburb,Ingleburn,Campbelltown / Liverpool,700-999,2015,51,715000,640000,751500,797
+suburb:INGLEBURN,suburb,Ingleburn,Campbelltown / Liverpool,700-999,2016,26,689000,624375,864700,794
+suburb:INGLEBURN,suburb,Ingleburn,Campbelltown / Liverpool,700-999,2017,32,799000,731875,850000,775
+suburb:INGLEBURN,suburb,Ingleburn,Campbelltown / Liverpool,700-999,2018,27,780000,718000,846250,771
+suburb:INGLEBURN,suburb,Ingleburn,Campbelltown / Liverpool,700-999,2019,20,762500,716250,821000,768
+suburb:INGLEBURN,suburb,Ingleburn,Campbelltown / Liverpool,700-999,2020,19,740000,678000,802500,787
+suburb:INGLEBURN,suburb,Ingleburn,Campbelltown / Liverpool,700-999,2021,35,910000,820000,1003000,797
+suburb:INGLEBURN,suburb,Ingleburn,Campbelltown / Liverpool,700-999,2022,23,975000,884500,1000000,794
+suburb:INGLEBURN,suburb,Ingleburn,Campbelltown / Liverpool,700-999,2023,25,960000,910000,1065000,798
+suburb:INGLEBURN,suburb,Ingleburn,Campbelltown / Liverpool,700-999,2024,28,1153000,1075000,1275250,771
+suburb:INGLEBURN,suburb,Ingleburn,Campbelltown / Liverpool,700-999,2025,34,1195000,1076250,1259750,766
+suburb:INGLEBURN,suburb,Ingleburn,Campbelltown / Liverpool,700-999,2026,10,1175500,1017500,1332500,749
+suburb:INGLEBURN,suburb,Ingleburn,Campbelltown / Liverpool,1000-3999,2001,9,320000,220000,353000,1478
+suburb:INGLEBURN,suburb,Ingleburn,Campbelltown / Liverpool,1000-3999,2002,13,500000,425000,600000,1227
+suburb:INGLEBURN,suburb,Ingleburn,Campbelltown / Liverpool,1000-3999,2003,16,495000,418750,577375,1286
+suburb:INGLEBURN,suburb,Ingleburn,Campbelltown / Liverpool,1000-3999,2004,4,,,,
+suburb:INGLEBURN,suburb,Ingleburn,Campbelltown / Liverpool,1000-3999,2005,9,617000,460000,625000,1227
+suburb:INGLEBURN,suburb,Ingleburn,Campbelltown / Liverpool,1000-3999,2006,6,485000,276500,1017500,2444
+suburb:INGLEBURN,suburb,Ingleburn,Campbelltown / Liverpool,1000-3999,2007,2,,,,
+suburb:INGLEBURN,suburb,Ingleburn,Campbelltown / Liverpool,1000-3999,2008,3,,,,
+suburb:INGLEBURN,suburb,Ingleburn,Campbelltown / Liverpool,1000-3999,2009,7,450000,392500,494250,1197
+suburb:INGLEBURN,suburb,Ingleburn,Campbelltown / Liverpool,1000-3999,2010,10,438500,385125,527500,1291
+suburb:INGLEBURN,suburb,Ingleburn,Campbelltown / Liverpool,1000-3999,2011,5,435000,410000,655000,1214
+suburb:INGLEBURN,suburb,Ingleburn,Campbelltown / Liverpool,1000-3999,2012,5,396000,390000,410000,1157
+suburb:INGLEBURN,suburb,Ingleburn,Campbelltown / Liverpool,1000-3999,2013,10,525000,420375,1295000,1274
+suburb:INGLEBURN,suburb,Ingleburn,Campbelltown / Liverpool,1000-3999,2014,18,635000,500500,773270,1160
+suburb:INGLEBURN,suburb,Ingleburn,Campbelltown / Liverpool,1000-3999,2015,13,852300,750000,1300000,1161
+suburb:INGLEBURN,suburb,Ingleburn,Campbelltown / Liverpool,1000-3999,2016,8,945000,747500,1160000,1172
+suburb:INGLEBURN,suburb,Ingleburn,Campbelltown / Liverpool,1000-3999,2017,10,874000,738750,1393750,1251
+suburb:INGLEBURN,suburb,Ingleburn,Campbelltown / Liverpool,1000-3999,2018,7,1250000,852000,1440000,1461
+suburb:INGLEBURN,suburb,Ingleburn,Campbelltown / Liverpool,1000-3999,2019,8,925000,800000,1500000,1390
+suburb:INGLEBURN,suburb,Ingleburn,Campbelltown / Liverpool,1000-3999,2020,5,891000,840000,1600000,1225
+suburb:INGLEBURN,suburb,Ingleburn,Campbelltown / Liverpool,1000-3999,2021,19,1415000,1039000,2100000,1391
+suburb:INGLEBURN,suburb,Ingleburn,Campbelltown / Liverpool,1000-3999,2022,8,1662500,1190000,4762500,1688
+suburb:INGLEBURN,suburb,Ingleburn,Campbelltown / Liverpool,1000-3999,2023,8,1975000,1570250,2612500,1676
+suburb:INGLEBURN,suburb,Ingleburn,Campbelltown / Liverpool,1000-3999,2024,7,1749000,1492500,3365000,2052
+suburb:INGLEBURN,suburb,Ingleburn,Campbelltown / Liverpool,1000-3999,2025,12,1275000,992000,1832500,1236
+suburb:INGLEBURN,suburb,Ingleburn,Campbelltown / Liverpool,1000-3999,2026,6,2051000,1493750,2731250,1519
+suburb:INGLEBURN,suburb,Ingleburn,Campbelltown / Liverpool,4000+,2001,1,,,,
+suburb:INGLEBURN,suburb,Ingleburn,Campbelltown / Liverpool,4000+,2002,2,,,,
+suburb:INGLEBURN,suburb,Ingleburn,Campbelltown / Liverpool,4000+,2003,4,,,,
+suburb:INGLEBURN,suburb,Ingleburn,Campbelltown / Liverpool,4000+,2004,3,,,,
+suburb:INGLEBURN,suburb,Ingleburn,Campbelltown / Liverpool,4000+,2006,1,,,,
+suburb:INGLEBURN,suburb,Ingleburn,Campbelltown / Liverpool,4000+,2007,1,,,,
+suburb:INGLEBURN,suburb,Ingleburn,Campbelltown / Liverpool,4000+,2009,1,,,,
+suburb:INGLEBURN,suburb,Ingleburn,Campbelltown / Liverpool,4000+,2011,1,,,,
+suburb:INGLEBURN,suburb,Ingleburn,Campbelltown / Liverpool,4000+,2013,1,,,,
+suburb:INGLEBURN,suburb,Ingleburn,Campbelltown / Liverpool,4000+,2015,3,,,,
+suburb:INGLEBURN,suburb,Ingleburn,Campbelltown / Liverpool,4000+,2016,1,,,,
+suburb:INGLEBURN,suburb,Ingleburn,Campbelltown / Liverpool,4000+,2017,4,,,,
+suburb:INGLEBURN,suburb,Ingleburn,Campbelltown / Liverpool,4000+,2018,3,,,,
+suburb:INGLEBURN,suburb,Ingleburn,Campbelltown / Liverpool,4000+,2019,2,,,,
+suburb:INGLEBURN,suburb,Ingleburn,Campbelltown / Liverpool,4000+,2020,1,,,,
+suburb:INGLEBURN,suburb,Ingleburn,Campbelltown / Liverpool,4000+,2021,1,,,,
+suburb:INGLEBURN,suburb,Ingleburn,Campbelltown / Liverpool,4000+,2022,1,,,,
+suburb:INGLEBURN,suburb,Ingleburn,Campbelltown / Liverpool,4000+,2023,1,,,,
+suburb:INGLEBURN,suburb,Ingleburn,Campbelltown / Liverpool,4000+,2024,1,,,,
+suburb:INGLEBURN,suburb,Ingleburn,Campbelltown / Liverpool,4000+,2025,2,,,,
+suburb:INGLEBURN,suburb,Ingleburn,Campbelltown / Liverpool,4000+,2026,2,,,,
+
+area_id,quarter,index_nominal,index_real,lo95,hi95,pairs
+suburb:INGLEBURN,2001-Q1,100.0,100.0,100.0,100.0,29
+suburb:INGLEBURN,2001-Q2,99.8,99.0,95.5,105.2,49
+suburb:INGLEBURN,2001-Q3,106.5,105.4,100.1,112.0,53
+suburb:INGLEBURN,2001-Q4,116.5,114.3,110.8,122.7,38
+suburb:INGLEBURN,2002-Q1,121.3,117.9,114.1,128.5,47
+suburb:INGLEBURN,2002-Q2,127.7,123.3,122.3,134.3,56
+suburb:INGLEBURN,2002-Q3,138.5,133.0,130.1,146.4,47
+suburb:INGLEBURN,2002-Q4,145.9,139.2,138.8,153.3,45
+suburb:INGLEBURN,2003-Q1,150.7,142.0,142.5,160.2,40
+suburb:INGLEBURN,2003-Q2,149.6,141.0,142.3,156.7,67
+suburb:INGLEBURN,2003-Q3,158.4,149.0,150.6,165.7,54
+suburb:INGLEBURN,2003-Q4,169.1,157.8,161.4,177.6,31
+suburb:INGLEBURN,2004-Q1,169.8,156.9,160.5,180.8,41
+suburb:INGLEBURN,2004-Q2,160.7,148.1,149.5,171.2,37
+suburb:INGLEBURN,2004-Q3,162.9,149.3,156.1,170.5,33
+suburb:INGLEBURN,2004-Q4,160.2,145.7,153.2,168.3,31
+suburb:INGLEBURN,2005-Q1,159.8,144.5,150.6,170.7,35
+suburb:INGLEBURN,2005-Q2,153.2,137.8,143.6,164.4,37
+suburb:INGLEBURN,2005-Q3,153.4,136.6,144.5,161.4,37
+suburb:INGLEBURN,2005-Q4,153.2,136.0,144.7,161.4,33
+suburb:INGLEBURN,2006-Q1,148.3,130.5,139.3,155.6,29
+suburb:INGLEBURN,2006-Q2,145.8,126.3,139.7,152.9,32
+suburb:INGLEBURN,2006-Q3,150.1,128.8,141.5,158.2,40
+suburb:INGLEBURN,2006-Q4,142.4,122.4,134.0,153.3,29
+suburb:INGLEBURN,2007-Q1,147.7,127.1,141.1,155.2,52
+suburb:INGLEBURN,2007-Q2,144.5,123.1,136.4,152.3,45
+suburb:INGLEBURN,2007-Q3,146.3,123.9,138.1,156.2,39
+suburb:INGLEBURN,2007-Q4,146.6,123.2,138.6,153.7,27
+suburb:INGLEBURN,2008-Q1,149.2,123.7,140.3,158.5,30
+suburb:INGLEBURN,2008-Q2,151.9,124.0,141.7,162.6,34
+suburb:INGLEBURN,2008-Q3,152.4,123.1,144.6,159.7,37
+suburb:INGLEBURN,2008-Q4,146.6,118.6,140.0,154.3,47
+suburb:INGLEBURN,2009-Q1,150.8,122.0,143.4,159.6,36
+suburb:INGLEBURN,2009-Q2,159.7,128.7,152.0,167.8,55
+suburb:INGLEBURN,2009-Q3,157.7,125.7,149.4,164.4,53
+suburb:INGLEBURN,2009-Q4,161.9,128.3,154.4,170.9,38
+suburb:INGLEBURN,2010-Q1,163.0,128.1,154.8,171.6,44
+suburb:INGLEBURN,2010-Q2,170.7,133.6,161.4,179.9,37
+suburb:INGLEBURN,2010-Q3,168.4,130.8,160.0,177.7,51
+suburb:INGLEBURN,2010-Q4,170.3,131.8,161.1,178.2,32
+suburb:INGLEBURN,2011-Q1,165.6,126.1,157.8,175.9,42
+suburb:INGLEBURN,2011-Q2,166.2,125.4,157.7,175.8,36
+suburb:INGLEBURN,2011-Q3,166.8,125.0,156.8,178.1,37
+suburb:INGLEBURN,2011-Q4,170.1,127.6,162.8,178.2,57
+suburb:INGLEBURN,2012-Q1,168.9,126.5,157.4,178.4,29
+suburb:INGLEBURN,2012-Q2,178.3,132.8,169.9,188.7,39
+suburb:INGLEBURN,2012-Q3,172.7,126.5,164.8,183.2,49
+suburb:INGLEBURN,2012-Q4,174.5,127.6,166.2,183.5,39
+suburb:INGLEBURN,2013-Q1,178.0,129.7,170.0,186.8,45
+suburb:INGLEBURN,2013-Q2,183.8,133.3,172.3,196.4,37
+suburb:INGLEBURN,2013-Q3,193.9,139.0,184.5,204.3,42
+suburb:INGLEBURN,2013-Q4,197.9,141.1,188.0,206.2,58
+suburb:INGLEBURN,2014-Q1,214.9,152.3,203.1,226.7,36
+suburb:INGLEBURN,2014-Q2,220.2,155.4,209.4,231.9,56
+suburb:INGLEBURN,2014-Q3,220.6,154.8,210.8,232.0,62
+suburb:INGLEBURN,2014-Q4,230.6,161.5,217.1,244.0,51
+suburb:INGLEBURN,2015-Q1,254.1,177.1,241.1,267.1,71
+suburb:INGLEBURN,2015-Q2,288.4,199.2,275.0,304.0,64
+suburb:INGLEBURN,2015-Q3,286.9,197.6,274.4,299.9,59
+suburb:INGLEBURN,2015-Q4,276.5,189.9,263.8,292.7,56
+suburb:INGLEBURN,2016-Q1,271.8,187.2,256.5,287.8,33
+suburb:INGLEBURN,2016-Q2,291.2,199.4,277.7,308.5,46
+suburb:INGLEBURN,2016-Q3,282.4,191.4,270.4,298.9,51
+suburb:INGLEBURN,2016-Q4,301.4,203.3,283.0,324.9,37
+suburb:INGLEBURN,2017-Q1,322.2,216.5,306.7,340.7,50
+suburb:INGLEBURN,2017-Q2,309.2,207.2,291.1,326.6,39
+suburb:INGLEBURN,2017-Q3,324.3,215.6,308.4,343.3,47
+suburb:INGLEBURN,2017-Q4,332.2,219.4,311.1,351.6,40
+suburb:INGLEBURN,2018-Q1,312.7,206.0,295.1,331.2,35
+suburb:INGLEBURN,2018-Q2,317.3,208.2,299.5,334.7,35
+suburb:INGLEBURN,2018-Q3,289.6,188.9,266.7,313.5,21
+suburb:INGLEBURN,2018-Q4,279.9,181.7,260.8,300.6,23
+suburb:INGLEBURN,2019-Q1,274.1,178.1,252.2,295.7,16
+suburb:INGLEBURN,2019-Q2,278.6,179.9,261.6,295.8,32
+suburb:INGLEBURN,2019-Q3,288.8,185.5,271.3,309.3,35
+suburb:INGLEBURN,2019-Q4,308.0,196.7,293.4,326.4,31
+suburb:INGLEBURN,2020-Q1,309.1,197.0,294.6,328.3,20
+suburb:INGLEBURN,2020-Q2,305.2,199.1,286.8,326.5,15
+suburb:INGLEBURN,2020-Q3,316.5,202.8,298.6,334.2,26
+suburb:INGLEBURN,2020-Q4,310.2,196.6,290.8,326.6,36
+suburb:INGLEBURN,2021-Q1,338.4,213.6,318.9,358.5,29
+suburb:INGLEBURN,2021-Q2,370.1,232.0,350.3,391.6,40
+suburb:INGLEBURN,2021-Q3,376.6,234.4,356.7,399.2,52
+suburb:INGLEBURN,2021-Q4,378.2,232.7,358.9,401.2,43
+suburb:INGLEBURN,2022-Q1,412.0,249.2,387.0,442.2,36
+suburb:INGLEBURN,2022-Q2,401.5,239.0,379.9,425.9,43
+suburb:INGLEBURN,2022-Q3,386.7,224.9,363.6,411.5,30
+suburb:INGLEBURN,2022-Q4,389.5,222.6,369.4,414.6,30
+suburb:INGLEBURN,2023-Q1,387.9,218.6,366.4,406.4,26
+suburb:INGLEBURN,2023-Q2,411.0,229.5,380.9,443.5,30
+suburb:INGLEBURN,2023-Q3,416.2,229.2,395.8,440.4,35
+suburb:INGLEBURN,2023-Q4,422.5,231.8,401.8,445.6,39
+suburb:INGLEBURN,2024-Q1,423.7,230.3,398.3,457.4,35
+suburb:INGLEBURN,2024-Q2,431.9,232.2,404.4,474.6,22
+suburb:INGLEBURN,2024-Q3,444.9,238.1,419.8,473.1,31
+suburb:INGLEBURN,2024-Q4,461.2,247.0,433.5,496.1,29
+suburb:INGLEBURN,2025-Q1,464.7,246.8,437.2,504.1,20
+suburb:INGLEBURN,2025-Q2,484.0,255.4,453.2,516.2,23
+suburb:INGLEBURN,2025-Q3,501.1,260.6,473.5,535.8,41
+suburb:INGLEBURN,2025-Q4,488.2,252.7,454.7,519.3,31
+suburb:INGLEBURN,2026-Q1,503.0,256.7,470.4,536.1,23
+suburb:INGLEBURN,2026-Q2,507.5,257.3,460.1,551.5,19
+suburb:INGLEBURN,2026-Q3,474.9,237.9,449.2,498.1,19

@@ -1,0 +1,248 @@
+area_id,level,area,council,lot_band,year,sales,median_price,p25,p75,median_land_m2
+suburb:KINGSGROVE,suburb,Kingsgrove,Canterbury-Bankstown / Georges River,all,2001,150,400000,350000,468000,469
+suburb:KINGSGROVE,suburb,Kingsgrove,Canterbury-Bankstown / Georges River,all,2002,157,520000,440000,570000,474
+suburb:KINGSGROVE,suburb,Kingsgrove,Canterbury-Bankstown / Georges River,all,2003,135,577000,505000,650000,487
+suburb:KINGSGROVE,suburb,Kingsgrove,Canterbury-Bankstown / Georges River,all,2004,102,575000,512750,647500,474
+suburb:KINGSGROVE,suburb,Kingsgrove,Canterbury-Bankstown / Georges River,all,2005,94,552500,507000,620000,502
+suburb:KINGSGROVE,suburb,Kingsgrove,Canterbury-Bankstown / Georges River,all,2006,111,550000,500000,630000,507
+suburb:KINGSGROVE,suburb,Kingsgrove,Canterbury-Bankstown / Georges River,all,2007,145,558000,505000,640000,513
+suburb:KINGSGROVE,suburb,Kingsgrove,Canterbury-Bankstown / Georges River,all,2008,132,566500,499500,635000,521
+suburb:KINGSGROVE,suburb,Kingsgrove,Canterbury-Bankstown / Georges River,all,2009,148,590000,538000,684750,506
+suburb:KINGSGROVE,suburb,Kingsgrove,Canterbury-Bankstown / Georges River,all,2010,137,710000,620000,798000,518
+suburb:KINGSGROVE,suburb,Kingsgrove,Canterbury-Bankstown / Georges River,all,2011,128,703750,649500,795000,512
+suburb:KINGSGROVE,suburb,Kingsgrove,Canterbury-Bankstown / Georges River,all,2012,134,747125,660000,830750,527
+suburb:KINGSGROVE,suburb,Kingsgrove,Canterbury-Bankstown / Georges River,all,2013,128,800000,750000,911250,516
+suburb:KINGSGROVE,suburb,Kingsgrove,Canterbury-Bankstown / Georges River,all,2014,135,1015000,900000,1185250,506
+suburb:KINGSGROVE,suburb,Kingsgrove,Canterbury-Bankstown / Georges River,all,2015,142,1190500,1005250,1350000,513
+suburb:KINGSGROVE,suburb,Kingsgrove,Canterbury-Bankstown / Georges River,all,2016,125,1220000,1050000,1399000,493
+suburb:KINGSGROVE,suburb,Kingsgrove,Canterbury-Bankstown / Georges River,all,2017,117,1350000,1200000,1600000,490
+suburb:KINGSGROVE,suburb,Kingsgrove,Canterbury-Bankstown / Georges River,all,2018,98,1220000,1056250,1342250,506
+suburb:KINGSGROVE,suburb,Kingsgrove,Canterbury-Bankstown / Georges River,all,2019,112,1155000,950000,1288750,518
+suburb:KINGSGROVE,suburb,Kingsgrove,Canterbury-Bankstown / Georges River,all,2020,103,1240500,1110000,1440000,496
+suburb:KINGSGROVE,suburb,Kingsgrove,Canterbury-Bankstown / Georges River,all,2021,137,1615000,1415000,1850000,506
+suburb:KINGSGROVE,suburb,Kingsgrove,Canterbury-Bankstown / Georges River,all,2022,115,1575000,1377500,1812500,506
+suburb:KINGSGROVE,suburb,Kingsgrove,Canterbury-Bankstown / Georges River,all,2023,133,1625000,1450000,1911000,493
+suburb:KINGSGROVE,suburb,Kingsgrove,Canterbury-Bankstown / Georges River,all,2024,113,1888000,1665000,2125000,490
+suburb:KINGSGROVE,suburb,Kingsgrove,Canterbury-Bankstown / Georges River,all,2025,124,1865000,1700000,2250000,506
+suburb:KINGSGROVE,suburb,Kingsgrove,Canterbury-Bankstown / Georges River,all,2026,62,1878000,1712500,2244500,489
+suburb:KINGSGROVE,suburb,Kingsgrove,Canterbury-Bankstown / Georges River,<250,2003,1,,,,
+suburb:KINGSGROVE,suburb,Kingsgrove,Canterbury-Bankstown / Georges River,<250,2004,1,,,,
+suburb:KINGSGROVE,suburb,Kingsgrove,Canterbury-Bankstown / Georges River,<250,2006,2,,,,
+suburb:KINGSGROVE,suburb,Kingsgrove,Canterbury-Bankstown / Georges River,<250,2007,1,,,,
+suburb:KINGSGROVE,suburb,Kingsgrove,Canterbury-Bankstown / Georges River,<250,2008,2,,,,
+suburb:KINGSGROVE,suburb,Kingsgrove,Canterbury-Bankstown / Georges River,<250,2009,1,,,,
+suburb:KINGSGROVE,suburb,Kingsgrove,Canterbury-Bankstown / Georges River,<250,2010,2,,,,
+suburb:KINGSGROVE,suburb,Kingsgrove,Canterbury-Bankstown / Georges River,<250,2011,1,,,,
+suburb:KINGSGROVE,suburb,Kingsgrove,Canterbury-Bankstown / Georges River,<250,2012,1,,,,
+suburb:KINGSGROVE,suburb,Kingsgrove,Canterbury-Bankstown / Georges River,<250,2013,1,,,,
+suburb:KINGSGROVE,suburb,Kingsgrove,Canterbury-Bankstown / Georges River,<250,2014,2,,,,
+suburb:KINGSGROVE,suburb,Kingsgrove,Canterbury-Bankstown / Georges River,<250,2015,3,,,,
+suburb:KINGSGROVE,suburb,Kingsgrove,Canterbury-Bankstown / Georges River,<250,2016,5,1315000,985000,1400000,240
+suburb:KINGSGROVE,suburb,Kingsgrove,Canterbury-Bankstown / Georges River,<250,2018,3,,,,
+suburb:KINGSGROVE,suburb,Kingsgrove,Canterbury-Bankstown / Georges River,<250,2021,2,,,,
+suburb:KINGSGROVE,suburb,Kingsgrove,Canterbury-Bankstown / Georges River,<250,2022,1,,,,
+suburb:KINGSGROVE,suburb,Kingsgrove,Canterbury-Bankstown / Georges River,<250,2023,5,1860000,1600000,2035000,224
+suburb:KINGSGROVE,suburb,Kingsgrove,Canterbury-Bankstown / Georges River,<250,2024,11,1810000,1440250,1865000,210
+suburb:KINGSGROVE,suburb,Kingsgrove,Canterbury-Bankstown / Georges River,<250,2025,3,,,,
+suburb:KINGSGROVE,suburb,Kingsgrove,Canterbury-Bankstown / Georges River,<250,2026,3,,,,
+suburb:KINGSGROVE,suburb,Kingsgrove,Canterbury-Bankstown / Georges River,250-449,2001,20,410000,371250,421250,424
+suburb:KINGSGROVE,suburb,Kingsgrove,Canterbury-Bankstown / Georges River,250-449,2002,18,509000,412500,569000,424
+suburb:KINGSGROVE,suburb,Kingsgrove,Canterbury-Bankstown / Georges River,250-449,2003,17,500000,437000,557000,424
+suburb:KINGSGROVE,suburb,Kingsgrove,Canterbury-Bankstown / Georges River,250-449,2004,13,530000,485000,595000,424
+suburb:KINGSGROVE,suburb,Kingsgrove,Canterbury-Bankstown / Georges River,250-449,2005,23,540000,502500,574275,409
+suburb:KINGSGROVE,suburb,Kingsgrove,Canterbury-Bankstown / Georges River,250-449,2006,21,535000,485000,565000,417
+suburb:KINGSGROVE,suburb,Kingsgrove,Canterbury-Bankstown / Georges River,250-449,2007,24,517500,494962,562500,430
+suburb:KINGSGROVE,suburb,Kingsgrove,Canterbury-Bankstown / Georges River,250-449,2008,33,533000,495000,612000,411
+suburb:KINGSGROVE,suburb,Kingsgrove,Canterbury-Bankstown / Georges River,250-449,2009,34,575500,530000,642500,427
+suburb:KINGSGROVE,suburb,Kingsgrove,Canterbury-Bankstown / Georges River,250-449,2010,30,663500,611000,787500,410
+suburb:KINGSGROVE,suburb,Kingsgrove,Canterbury-Bankstown / Georges River,250-449,2011,28,703500,646000,791500,417
+suburb:KINGSGROVE,suburb,Kingsgrove,Canterbury-Bankstown / Georges River,250-449,2012,29,731000,680000,815000,435
+suburb:KINGSGROVE,suburb,Kingsgrove,Canterbury-Bankstown / Georges River,250-449,2013,29,795000,750000,885000,414
+suburb:KINGSGROVE,suburb,Kingsgrove,Canterbury-Bankstown / Georges River,250-449,2014,33,1050000,920000,1125000,409
+suburb:KINGSGROVE,suburb,Kingsgrove,Canterbury-Bankstown / Georges River,250-449,2015,30,1150000,974250,1233250,424
+suburb:KINGSGROVE,suburb,Kingsgrove,Canterbury-Bankstown / Georges River,250-449,2016,32,1201500,1120000,1288750,411
+suburb:KINGSGROVE,suburb,Kingsgrove,Canterbury-Bankstown / Georges River,250-449,2017,31,1370000,1222500,1530000,430
+suburb:KINGSGROVE,suburb,Kingsgrove,Canterbury-Bankstown / Georges River,250-449,2018,25,1185000,1075000,1311000,411
+suburb:KINGSGROVE,suburb,Kingsgrove,Canterbury-Bankstown / Georges River,250-449,2019,31,1090000,940000,1250500,411
+suburb:KINGSGROVE,suburb,Kingsgrove,Canterbury-Bankstown / Georges River,250-449,2020,29,1210000,1033000,1400000,436
+suburb:KINGSGROVE,suburb,Kingsgrove,Canterbury-Bankstown / Georges River,250-449,2021,39,1485000,1355000,1653500,409
+suburb:KINGSGROVE,suburb,Kingsgrove,Canterbury-Bankstown / Georges River,250-449,2022,29,1520000,1345000,1750000,436
+suburb:KINGSGROVE,suburb,Kingsgrove,Canterbury-Bankstown / Georges River,250-449,2023,36,1575000,1410750,1881250,421
+suburb:KINGSGROVE,suburb,Kingsgrove,Canterbury-Bankstown / Georges River,250-449,2024,30,1830000,1666250,2175500,410
+suburb:KINGSGROVE,suburb,Kingsgrove,Canterbury-Bankstown / Georges River,250-449,2025,27,1800000,1597500,2138000,392
+suburb:KINGSGROVE,suburb,Kingsgrove,Canterbury-Bankstown / Georges River,250-449,2026,24,1825000,1717500,2372500,394
+suburb:KINGSGROVE,suburb,Kingsgrove,Canterbury-Bankstown / Georges River,450-699,2001,31,402500,369000,472500,563
+suburb:KINGSGROVE,suburb,Kingsgrove,Canterbury-Bankstown / Georges River,450-699,2002,30,469500,417750,561000,500
+suburb:KINGSGROVE,suburb,Kingsgrove,Canterbury-Bankstown / Georges River,450-699,2003,34,589500,533000,654500,515
+suburb:KINGSGROVE,suburb,Kingsgrove,Canterbury-Bankstown / Georges River,450-699,2004,25,575000,530000,605000,493
+suburb:KINGSGROVE,suburb,Kingsgrove,Canterbury-Bankstown / Georges River,450-699,2005,41,547500,500000,610000,527
+suburb:KINGSGROVE,suburb,Kingsgrove,Canterbury-Bankstown / Georges River,450-699,2006,63,560000,500000,637500,544
+suburb:KINGSGROVE,suburb,Kingsgrove,Canterbury-Bankstown / Georges River,450-699,2007,103,553000,505000,631250,527
+suburb:KINGSGROVE,suburb,Kingsgrove,Canterbury-Bankstown / Georges River,450-699,2008,85,570000,498000,632500,546
+suburb:KINGSGROVE,suburb,Kingsgrove,Canterbury-Bankstown / Georges River,450-699,2009,103,585500,536500,698500,527
+suburb:KINGSGROVE,suburb,Kingsgrove,Canterbury-Bankstown / Georges River,450-699,2010,93,715000,625000,790000,540
+suburb:KINGSGROVE,suburb,Kingsgrove,Canterbury-Bankstown / Georges River,450-699,2011,88,700000,648750,780000,527
+suburb:KINGSGROVE,suburb,Kingsgrove,Canterbury-Bankstown / Georges River,450-699,2012,90,749500,662750,815750,537
+suburb:KINGSGROVE,suburb,Kingsgrove,Canterbury-Bankstown / Georges River,450-699,2013,87,801000,751500,912500,538
+suburb:KINGSGROVE,suburb,Kingsgrove,Canterbury-Bankstown / Georges River,450-699,2014,84,976500,899125,1161250,527
+suburb:KINGSGROVE,suburb,Kingsgrove,Canterbury-Bankstown / Georges River,450-699,2015,98,1195000,1005250,1330000,529
+suburb:KINGSGROVE,suburb,Kingsgrove,Canterbury-Bankstown / Georges River,450-699,2016,77,1190000,1015000,1390000,527
+suburb:KINGSGROVE,suburb,Kingsgrove,Canterbury-Bankstown / Georges River,450-699,2017,76,1322500,1133000,1492500,523
+suburb:KINGSGROVE,suburb,Kingsgrove,Canterbury-Bankstown / Georges River,450-699,2018,65,1235000,1020000,1380000,541
+suburb:KINGSGROVE,suburb,Kingsgrove,Canterbury-Bankstown / Georges River,450-699,2019,67,1150000,947500,1310000,540
+suburb:KINGSGROVE,suburb,Kingsgrove,Canterbury-Bankstown / Georges River,450-699,2020,67,1270000,1125000,1440000,540
+suburb:KINGSGROVE,suburb,Kingsgrove,Canterbury-Bankstown / Georges River,450-699,2021,81,1650000,1432000,1850000,538
+suburb:KINGSGROVE,suburb,Kingsgrove,Canterbury-Bankstown / Georges River,450-699,2022,76,1573500,1348250,1781250,531
+suburb:KINGSGROVE,suburb,Kingsgrove,Canterbury-Bankstown / Georges River,450-699,2023,82,1600000,1484250,1824500,532
+suburb:KINGSGROVE,suburb,Kingsgrove,Canterbury-Bankstown / Georges River,450-699,2024,61,1930000,1725000,2110000,540
+suburb:KINGSGROVE,suburb,Kingsgrove,Canterbury-Bankstown / Georges River,450-699,2025,86,1877500,1703750,2250000,531
+suburb:KINGSGROVE,suburb,Kingsgrove,Canterbury-Bankstown / Georges River,450-699,2026,31,1970000,1727500,2219000,554
+suburb:KINGSGROVE,suburb,Kingsgrove,Canterbury-Bankstown / Georges River,700-999,2001,6,541000,460625,588000,901
+suburb:KINGSGROVE,suburb,Kingsgrove,Canterbury-Bankstown / Georges River,700-999,2002,5,550000,500000,690000,797
+suburb:KINGSGROVE,suburb,Kingsgrove,Canterbury-Bankstown / Georges River,700-999,2003,4,,,,
+suburb:KINGSGROVE,suburb,Kingsgrove,Canterbury-Bankstown / Georges River,700-999,2004,3,,,,
+suburb:KINGSGROVE,suburb,Kingsgrove,Canterbury-Bankstown / Georges River,700-999,2005,7,680000,600000,722000,776
+suburb:KINGSGROVE,suburb,Kingsgrove,Canterbury-Bankstown / Georges River,700-999,2006,4,,,,
+suburb:KINGSGROVE,suburb,Kingsgrove,Canterbury-Bankstown / Georges River,700-999,2007,10,715000,671250,748750,764
+suburb:KINGSGROVE,suburb,Kingsgrove,Canterbury-Bankstown / Georges River,700-999,2008,8,665000,571750,785250,775
+suburb:KINGSGROVE,suburb,Kingsgrove,Canterbury-Bankstown / Georges River,700-999,2009,5,775000,747000,785000,771
+suburb:KINGSGROVE,suburb,Kingsgrove,Canterbury-Bankstown / Georges River,700-999,2010,12,771500,679000,902000,776
+suburb:KINGSGROVE,suburb,Kingsgrove,Canterbury-Bankstown / Georges River,700-999,2011,8,772500,688750,956250,752
+suburb:KINGSGROVE,suburb,Kingsgrove,Canterbury-Bankstown / Georges River,700-999,2012,13,800000,660000,890000,752
+suburb:KINGSGROVE,suburb,Kingsgrove,Canterbury-Bankstown / Georges River,700-999,2013,11,880000,740000,1050000,752
+suburb:KINGSGROVE,suburb,Kingsgrove,Canterbury-Bankstown / Georges River,700-999,2014,16,1315000,1052500,1366250,780
+suburb:KINGSGROVE,suburb,Kingsgrove,Canterbury-Bankstown / Georges River,700-999,2015,11,1500000,1255500,1572500,776
+suburb:KINGSGROVE,suburb,Kingsgrove,Canterbury-Bankstown / Georges River,700-999,2016,7,1475000,1370000,1532500,835
+suburb:KINGSGROVE,suburb,Kingsgrove,Canterbury-Bankstown / Georges River,700-999,2017,7,1701000,1450000,2200000,778
+suburb:KINGSGROVE,suburb,Kingsgrove,Canterbury-Bankstown / Georges River,700-999,2018,5,1240000,1105526,1400000,797
+suburb:KINGSGROVE,suburb,Kingsgrove,Canterbury-Bankstown / Georges River,700-999,2019,12,1257500,1113750,1448125,786
+suburb:KINGSGROVE,suburb,Kingsgrove,Canterbury-Bankstown / Georges River,700-999,2020,4,,,,
+suburb:KINGSGROVE,suburb,Kingsgrove,Canterbury-Bankstown / Georges River,700-999,2021,13,2000000,1637500,2100000,776
+suburb:KINGSGROVE,suburb,Kingsgrove,Canterbury-Bankstown / Georges River,700-999,2022,7,2020000,1895250,2217500,776
+suburb:KINGSGROVE,suburb,Kingsgrove,Canterbury-Bankstown / Georges River,700-999,2023,8,2132500,1537500,2342750,812
+suburb:KINGSGROVE,suburb,Kingsgrove,Canterbury-Bankstown / Georges River,700-999,2024,9,2025000,1900000,2550000,873
+suburb:KINGSGROVE,suburb,Kingsgrove,Canterbury-Bankstown / Georges River,700-999,2025,7,2556000,2065000,2883500,778
+suburb:KINGSGROVE,suburb,Kingsgrove,Canterbury-Bankstown / Georges River,700-999,2026,3,,,,
+suburb:KINGSGROVE,suburb,Kingsgrove,Canterbury-Bankstown / Georges River,1000-3999,2003,1,,,,
+suburb:KINGSGROVE,suburb,Kingsgrove,Canterbury-Bankstown / Georges River,1000-3999,2004,1,,,,
+suburb:KINGSGROVE,suburb,Kingsgrove,Canterbury-Bankstown / Georges River,1000-3999,2006,1,,,,
+suburb:KINGSGROVE,suburb,Kingsgrove,Canterbury-Bankstown / Georges River,1000-3999,2007,3,,,,
+suburb:KINGSGROVE,suburb,Kingsgrove,Canterbury-Bankstown / Georges River,1000-3999,2008,1,,,,
+suburb:KINGSGROVE,suburb,Kingsgrove,Canterbury-Bankstown / Georges River,1000-3999,2009,1,,,,
+suburb:KINGSGROVE,suburb,Kingsgrove,Canterbury-Bankstown / Georges River,1000-3999,2011,3,,,,
+suburb:KINGSGROVE,suburb,Kingsgrove,Canterbury-Bankstown / Georges River,1000-3999,2012,1,,,,
+suburb:KINGSGROVE,suburb,Kingsgrove,Canterbury-Bankstown / Georges River,1000-3999,2016,4,,,,
+suburb:KINGSGROVE,suburb,Kingsgrove,Canterbury-Bankstown / Georges River,1000-3999,2017,3,,,,
+suburb:KINGSGROVE,suburb,Kingsgrove,Canterbury-Bankstown / Georges River,1000-3999,2019,2,,,,
+suburb:KINGSGROVE,suburb,Kingsgrove,Canterbury-Bankstown / Georges River,1000-3999,2020,2,,,,
+suburb:KINGSGROVE,suburb,Kingsgrove,Canterbury-Bankstown / Georges River,1000-3999,2021,2,,,,
+suburb:KINGSGROVE,suburb,Kingsgrove,Canterbury-Bankstown / Georges River,1000-3999,2022,1,,,,
+suburb:KINGSGROVE,suburb,Kingsgrove,Canterbury-Bankstown / Georges River,1000-3999,2023,2,,,,
+suburb:KINGSGROVE,suburb,Kingsgrove,Canterbury-Bankstown / Georges River,1000-3999,2024,2,,,,
+suburb:KINGSGROVE,suburb,Kingsgrove,Canterbury-Bankstown / Georges River,1000-3999,2025,1,,,,
+suburb:KINGSGROVE,suburb,Kingsgrove,Canterbury-Bankstown / Georges River,1000-3999,2026,1,,,,
+
+area_id,quarter,index_nominal,index_real,lo95,hi95,pairs
+suburb:KINGSGROVE,2001-Q1,100.0,100.0,100.0,100.0,12
+suburb:KINGSGROVE,2001-Q2,105.2,104.4,96.0,116.3,18
+suburb:KINGSGROVE,2001-Q3,108.6,107.4,96.2,122.2,20
+suburb:KINGSGROVE,2001-Q4,111.7,109.6,100.9,125.8,18
+suburb:KINGSGROVE,2002-Q1,120.4,117.0,107.9,132.9,20
+suburb:KINGSGROVE,2002-Q2,125.7,121.3,114.3,141.0,22
+suburb:KINGSGROVE,2002-Q3,138.6,133.1,126.4,155.3,21
+suburb:KINGSGROVE,2002-Q4,148.0,141.2,133.9,165.1,17
+suburb:KINGSGROVE,2003-Q1,145.0,136.6,130.4,164.7,8
+suburb:KINGSGROVE,2003-Q2,151.4,142.7,136.6,167.6,19
+suburb:KINGSGROVE,2003-Q3,155.1,145.9,140.6,172.4,22
+suburb:KINGSGROVE,2003-Q4,168.0,156.8,152.2,188.3,19
+suburb:KINGSGROVE,2004-Q1,166.1,153.5,147.7,191.8,8
+suburb:KINGSGROVE,2004-Q2,152.4,140.4,136.7,168.7,16
+suburb:KINGSGROVE,2004-Q3,146.8,134.5,131.5,165.9,15
+suburb:KINGSGROVE,2004-Q4,141.7,128.8,126.7,158.7,14
+suburb:KINGSGROVE,2005-Q1,143.5,129.8,129.8,158.5,12
+suburb:KINGSGROVE,2005-Q2,138.5,124.6,125.7,154.6,11
+suburb:KINGSGROVE,2005-Q3,142.1,126.6,127.2,159.4,16
+suburb:KINGSGROVE,2005-Q4,142.0,126.0,128.4,156.6,17
+suburb:KINGSGROVE,2006-Q1,142.7,125.6,130.4,155.6,17
+suburb:KINGSGROVE,2006-Q2,133.0,115.2,117.1,150.1,10
+suburb:KINGSGROVE,2006-Q3,139.7,119.9,126.0,155.6,14
+suburb:KINGSGROVE,2006-Q4,145.2,124.8,128.8,163.2,13
+suburb:KINGSGROVE,2007-Q1,142.1,122.3,129.3,157.6,27
+suburb:KINGSGROVE,2007-Q2,140.1,119.3,127.0,160.9,14
+suburb:KINGSGROVE,2007-Q3,155.0,131.3,140.4,170.1,13
+suburb:KINGSGROVE,2007-Q4,152.5,128.1,131.7,170.6,18
+suburb:KINGSGROVE,2008-Q1,149.9,124.2,134.9,168.6,15
+suburb:KINGSGROVE,2008-Q2,140.1,114.4,126.2,156.6,16
+suburb:KINGSGROVE,2008-Q3,148.7,120.1,135.2,164.5,24
+suburb:KINGSGROVE,2008-Q4,155.0,125.5,139.9,173.0,16
+suburb:KINGSGROVE,2009-Q1,155.0,125.4,138.6,172.4,14
+suburb:KINGSGROVE,2009-Q2,156.7,126.3,142.7,176.8,19
+suburb:KINGSGROVE,2009-Q3,164.1,130.8,147.1,181.9,32
+suburb:KINGSGROVE,2009-Q4,171.7,136.0,154.0,190.9,15
+suburb:KINGSGROVE,2010-Q1,173.3,136.2,156.1,194.6,18
+suburb:KINGSGROVE,2010-Q2,195.8,153.3,179.1,216.6,29
+suburb:KINGSGROVE,2010-Q3,184.3,143.1,166.6,207.4,8
+suburb:KINGSGROVE,2010-Q4,179.8,139.2,162.0,200.5,15
+suburb:KINGSGROVE,2011-Q1,180.9,137.8,144.4,214.2,8
+suburb:KINGSGROVE,2011-Q2,188.4,142.2,168.7,211.8,26
+suburb:KINGSGROVE,2011-Q3,194.8,145.9,172.9,218.5,19
+suburb:KINGSGROVE,2011-Q4,188.3,141.2,171.0,210.6,19
+suburb:KINGSGROVE,2012-Q1,196.5,147.2,170.8,224.6,14
+suburb:KINGSGROVE,2012-Q2,188.5,140.4,168.7,212.4,15
+suburb:KINGSGROVE,2012-Q3,199.6,146.2,181.1,224.2,25
+suburb:KINGSGROVE,2012-Q4,193.5,141.5,171.3,217.0,25
+suburb:KINGSGROVE,2013-Q1,199.8,145.6,178.9,225.9,14
+suburb:KINGSGROVE,2013-Q2,218.7,158.7,196.6,241.3,12
+suburb:KINGSGROVE,2013-Q3,230.9,165.6,206.8,259.3,28
+suburb:KINGSGROVE,2013-Q4,229.9,163.9,206.1,256.1,25
+suburb:KINGSGROVE,2014-Q1,237.5,168.3,207.3,268.1,7
+suburb:KINGSGROVE,2014-Q2,263.6,186.0,238.1,293.6,20
+suburb:KINGSGROVE,2014-Q3,270.0,189.5,242.2,303.7,30
+suburb:KINGSGROVE,2014-Q4,283.6,198.6,252.2,325.4,15
+suburb:KINGSGROVE,2015-Q1,286.9,199.9,257.7,316.4,15
+suburb:KINGSGROVE,2015-Q2,326.6,225.5,292.4,364.8,19
+suburb:KINGSGROVE,2015-Q3,324.3,223.3,288.5,361.7,19
+suburb:KINGSGROVE,2015-Q4,332.7,228.5,294.4,369.6,17
+suburb:KINGSGROVE,2016-Q1,297.5,204.8,269.3,331.3,14
+suburb:KINGSGROVE,2016-Q2,313.8,214.9,281.0,348.7,20
+suburb:KINGSGROVE,2016-Q3,336.6,228.2,301.7,378.7,16
+suburb:KINGSGROVE,2016-Q4,340.3,229.5,308.6,377.5,19
+suburb:KINGSGROVE,2017-Q1,334.8,225.0,301.7,371.9,21
+suburb:KINGSGROVE,2017-Q2,359.5,240.9,322.5,405.3,22
+suburb:KINGSGROVE,2017-Q3,378.7,251.8,327.9,425.9,14
+suburb:KINGSGROVE,2017-Q4,339.3,224.1,308.7,384.4,8
+suburb:KINGSGROVE,2018-Q1,319.6,210.5,265.8,372.8,8
+suburb:KINGSGROVE,2018-Q2,328.6,215.6,294.7,365.8,19
+suburb:KINGSGROVE,2018-Q3,311.3,203.1,273.4,359.5,8
+suburb:KINGSGROVE,2018-Q4,310.2,201.4,269.7,357.6,8
+suburb:KINGSGROVE,2019-Q1,290.4,188.7,251.5,328.4,7
+suburb:KINGSGROVE,2019-Q2,291.8,188.4,259.0,330.0,16
+suburb:KINGSGROVE,2019-Q3,319.8,205.4,284.0,355.7,15
+suburb:KINGSGROVE,2019-Q4,320.0,204.4,291.4,362.1,16
+suburb:KINGSGROVE,2020-Q1,343.9,219.1,302.6,391.7,14
+suburb:KINGSGROVE,2020-Q2,336.9,219.8,293.1,373.8,12
+suburb:KINGSGROVE,2020-Q3,327.9,210.1,286.5,374.7,8
+suburb:KINGSGROVE,2020-Q4,326.3,206.9,289.0,370.6,13
+suburb:KINGSGROVE,2021-Q1,411.6,259.8,363.4,461.0,14
+suburb:KINGSGROVE,2021-Q2,418.4,262.3,372.8,471.8,20
+suburb:KINGSGROVE,2021-Q3,414.8,258.2,367.0,462.8,16
+suburb:KINGSGROVE,2021-Q4,441.8,271.8,398.0,495.7,20
+suburb:KINGSGROVE,2022-Q1,436.9,264.3,368.1,504.7,15
+suburb:KINGSGROVE,2022-Q2,444.4,264.5,404.4,502.1,13
+suburb:KINGSGROVE,2022-Q3,421.8,245.3,373.8,468.1,11
+suburb:KINGSGROVE,2022-Q4,406.3,232.2,361.4,466.1,14
+suburb:KINGSGROVE,2023-Q1,400.2,225.6,350.1,450.1,9
+suburb:KINGSGROVE,2023-Q2,433.3,242.0,387.3,493.5,15
+suburb:KINGSGROVE,2023-Q3,475.0,261.7,423.9,529.6,27
+suburb:KINGSGROVE,2023-Q4,513.7,281.8,441.9,576.2,14
+suburb:KINGSGROVE,2024-Q1,473.4,257.3,412.4,539.5,9
+suburb:KINGSGROVE,2024-Q2,483.0,259.7,430.7,534.1,16
+suburb:KINGSGROVE,2024-Q3,523.6,280.2,471.1,586.7,14
+suburb:KINGSGROVE,2024-Q4,510.2,273.2,440.5,604.6,8
+suburb:KINGSGROVE,2025-Q1,514.8,273.5,440.0,582.7,11
+suburb:KINGSGROVE,2025-Q2,493.7,260.5,434.7,555.7,15
+suburb:KINGSGROVE,2025-Q3,550.0,286.0,485.7,625.5,17
+suburb:KINGSGROVE,2025-Q4,529.9,274.3,464.9,613.7,14
+suburb:KINGSGROVE,2026-Q1,527.5,269.2,465.3,605.4,13
+suburb:KINGSGROVE,2026-Q2,503.6,255.3,433.9,573.3,11
+suburb:KINGSGROVE,2026-Q3,437.2,219.0,359.4,540.6,4

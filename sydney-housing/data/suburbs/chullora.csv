@@ -1,0 +1,25 @@
+area_id,level,area,council,lot_band,year,sales,median_price,p25,p75,median_land_m2
+suburb:CHULLORA,suburb,Chullora,Canterbury-Bankstown / Strathfield,all,2001,15,312000,270000,334500,594
+suburb:CHULLORA,suburb,Chullora,Canterbury-Bankstown / Strathfield,all,2002,7,380000,347500,413750,633
+suburb:CHULLORA,suburb,Chullora,Canterbury-Bankstown / Strathfield,all,2003,13,440000,390000,455000,626
+suburb:CHULLORA,suburb,Chullora,Canterbury-Bankstown / Strathfield,all,2004,9,488000,465000,500000,661
+suburb:CHULLORA,suburb,Chullora,Canterbury-Bankstown / Strathfield,all,2005,3,,,,
+suburb:CHULLORA,suburb,Chullora,Canterbury-Bankstown / Strathfield,all,2006,1,,,,
+suburb:CHULLORA,suburb,Chullora,Canterbury-Bankstown / Strathfield,all,2007,2,,,,
+suburb:CHULLORA,suburb,Chullora,Canterbury-Bankstown / Strathfield,250-449,2001,2,,,,
+suburb:CHULLORA,suburb,Chullora,Canterbury-Bankstown / Strathfield,250-449,2003,1,,,,
+suburb:CHULLORA,suburb,Chullora,Canterbury-Bankstown / Strathfield,250-449,2004,1,,,,
+suburb:CHULLORA,suburb,Chullora,Canterbury-Bankstown / Strathfield,450-699,2001,6,333000,299500,338000,594
+suburb:CHULLORA,suburb,Chullora,Canterbury-Bankstown / Strathfield,450-699,2002,3,,,,
+suburb:CHULLORA,suburb,Chullora,Canterbury-Bankstown / Strathfield,450-699,2003,4,,,,
+suburb:CHULLORA,suburb,Chullora,Canterbury-Bankstown / Strathfield,450-699,2004,1,,,,
+suburb:CHULLORA,suburb,Chullora,Canterbury-Bankstown / Strathfield,450-699,2005,1,,,,
+suburb:CHULLORA,suburb,Chullora,Canterbury-Bankstown / Strathfield,450-699,2006,1,,,,
+suburb:CHULLORA,suburb,Chullora,Canterbury-Bankstown / Strathfield,450-699,2007,2,,,,
+suburb:CHULLORA,suburb,Chullora,Canterbury-Bankstown / Strathfield,700-999,2001,2,,,,
+suburb:CHULLORA,suburb,Chullora,Canterbury-Bankstown / Strathfield,700-999,2002,1,,,,
+suburb:CHULLORA,suburb,Chullora,Canterbury-Bankstown / Strathfield,700-999,2003,2,,,,
+suburb:CHULLORA,suburb,Chullora,Canterbury-Bankstown / Strathfield,700-999,2004,2,,,,
+suburb:CHULLORA,suburb,Chullora,Canterbury-Bankstown / Strathfield,700-999,2005,1,,,,
+
+area_id,quarter,index_nominal,index_real,lo95,hi95,pairs

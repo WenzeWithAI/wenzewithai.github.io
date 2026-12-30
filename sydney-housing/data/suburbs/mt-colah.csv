@@ -1,0 +1,16 @@
+area_id,level,area,council,lot_band,year,sales,median_price,p25,p75,median_land_m2
+suburb:MT COLAH,suburb,Mt Colah,Hornsby,all,2002,62,452500,419125,500000,812
+suburb:MT COLAH,suburb,Mt Colah,Hornsby,all,2003,58,455000,430500,495000,746
+suburb:MT COLAH,suburb,Mt Colah,Hornsby,<250,2002,1,,,,
+suburb:MT COLAH,suburb,Mt Colah,Hornsby,<250,2003,2,,,,
+suburb:MT COLAH,suburb,Mt Colah,Hornsby,250-449,2002,5,422500,403000,455000,428
+suburb:MT COLAH,suburb,Mt Colah,Hornsby,250-449,2003,1,,,,
+suburb:MT COLAH,suburb,Mt Colah,Hornsby,450-699,2002,4,,,,
+suburb:MT COLAH,suburb,Mt Colah,Hornsby,450-699,2003,14,452500,432500,505000,601
+suburb:MT COLAH,suburb,Mt Colah,Hornsby,700-999,2002,30,452500,421250,507250,785
+suburb:MT COLAH,suburb,Mt Colah,Hornsby,700-999,2003,28,455000,420799,491250,752
+suburb:MT COLAH,suburb,Mt Colah,Hornsby,1000-3999,2002,18,450000,417500,495000,1439
+suburb:MT COLAH,suburb,Mt Colah,Hornsby,1000-3999,2003,11,477500,446250,527500,1182
+suburb:MT COLAH,suburb,Mt Colah,Hornsby,4000+,2002,2,,,,
+
+area_id,quarter,index_nominal,index_real,lo95,hi95,pairs

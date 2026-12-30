@@ -1,0 +1,251 @@
+area_id,level,area,council,lot_band,year,sales,median_price,p25,p75,median_land_m2
+suburb:ERMINGTON,suburb,Ermington,City of Parramatta / Ryde,all,2001,140,351000,309000,390250,670
+suburb:ERMINGTON,suburb,Ermington,City of Parramatta / Ryde,all,2002,108,425000,398000,475875,670
+suburb:ERMINGTON,suburb,Ermington,City of Parramatta / Ryde,all,2003,137,500000,440000,559000,689
+suburb:ERMINGTON,suburb,Ermington,City of Parramatta / Ryde,all,2004,84,521000,478750,590250,620
+suburb:ERMINGTON,suburb,Ermington,City of Parramatta / Ryde,all,2005,81,492000,445000,540000,658
+suburb:ERMINGTON,suburb,Ermington,City of Parramatta / Ryde,all,2006,89,500000,440000,550000,583
+suburb:ERMINGTON,suburb,Ermington,City of Parramatta / Ryde,all,2007,149,510000,455000,600000,632
+suburb:ERMINGTON,suburb,Ermington,City of Parramatta / Ryde,all,2008,136,543500,478750,644250,607
+suburb:ERMINGTON,suburb,Ermington,City of Parramatta / Ryde,all,2009,163,575000,508500,645000,585
+suburb:ERMINGTON,suburb,Ermington,City of Parramatta / Ryde,all,2010,104,642500,576500,715625,638
+suburb:ERMINGTON,suburb,Ermington,City of Parramatta / Ryde,all,2011,101,646000,578000,715000,624
+suburb:ERMINGTON,suburb,Ermington,City of Parramatta / Ryde,all,2012,99,690000,637000,750500,601
+suburb:ERMINGTON,suburb,Ermington,City of Parramatta / Ryde,all,2013,137,770000,708000,830000,607
+suburb:ERMINGTON,suburb,Ermington,City of Parramatta / Ryde,all,2014,161,931000,850000,1051000,613
+suburb:ERMINGTON,suburb,Ermington,City of Parramatta / Ryde,all,2015,169,1110000,930000,1250000,557
+suburb:ERMINGTON,suburb,Ermington,City of Parramatta / Ryde,all,2016,136,1250000,1059875,1355000,585
+suburb:ERMINGTON,suburb,Ermington,City of Parramatta / Ryde,all,2017,138,1355250,1215750,1512500,569
+suburb:ERMINGTON,suburb,Ermington,City of Parramatta / Ryde,all,2018,109,1265000,1125000,1400000,520
+suburb:ERMINGTON,suburb,Ermington,City of Parramatta / Ryde,all,2019,124,1145500,987500,1327500,557
+suburb:ERMINGTON,suburb,Ermington,City of Parramatta / Ryde,all,2020,119,1260000,1150000,1390000,518
+suburb:ERMINGTON,suburb,Ermington,City of Parramatta / Ryde,all,2021,190,1550500,1341250,1783750,520
+suburb:ERMINGTON,suburb,Ermington,City of Parramatta / Ryde,all,2022,129,1750000,1470000,2080000,581
+suburb:ERMINGTON,suburb,Ermington,City of Parramatta / Ryde,all,2023,119,1800000,1580000,2050000,519
+suburb:ERMINGTON,suburb,Ermington,City of Parramatta / Ryde,all,2024,152,1965000,1718000,2271000,519
+suburb:ERMINGTON,suburb,Ermington,City of Parramatta / Ryde,all,2025,137,1950000,1750000,2220000,500
+suburb:ERMINGTON,suburb,Ermington,City of Parramatta / Ryde,all,2026,78,1955000,1725000,2168750,502
+suburb:ERMINGTON,suburb,Ermington,City of Parramatta / Ryde,<250,2008,9,645000,644000,655000,233
+suburb:ERMINGTON,suburb,Ermington,City of Parramatta / Ryde,<250,2009,8,675000,596500,675000,220
+suburb:ERMINGTON,suburb,Ermington,City of Parramatta / Ryde,<250,2010,2,,,,
+suburb:ERMINGTON,suburb,Ermington,City of Parramatta / Ryde,<250,2012,3,,,,
+suburb:ERMINGTON,suburb,Ermington,City of Parramatta / Ryde,<250,2013,3,,,,
+suburb:ERMINGTON,suburb,Ermington,City of Parramatta / Ryde,<250,2015,3,,,,
+suburb:ERMINGTON,suburb,Ermington,City of Parramatta / Ryde,<250,2017,2,,,,
+suburb:ERMINGTON,suburb,Ermington,City of Parramatta / Ryde,<250,2019,3,,,,
+suburb:ERMINGTON,suburb,Ermington,City of Parramatta / Ryde,<250,2020,3,,,,
+suburb:ERMINGTON,suburb,Ermington,City of Parramatta / Ryde,<250,2021,4,,,,
+suburb:ERMINGTON,suburb,Ermington,City of Parramatta / Ryde,<250,2022,2,,,,
+suburb:ERMINGTON,suburb,Ermington,City of Parramatta / Ryde,<250,2023,5,1420000,1350000,1550000,234
+suburb:ERMINGTON,suburb,Ermington,City of Parramatta / Ryde,<250,2024,6,1655000,1460000,1700750,228
+suburb:ERMINGTON,suburb,Ermington,City of Parramatta / Ryde,<250,2025,3,,,,
+suburb:ERMINGTON,suburb,Ermington,City of Parramatta / Ryde,250-449,2001,10,301000,273800,338750,397
+suburb:ERMINGTON,suburb,Ermington,City of Parramatta / Ryde,250-449,2002,7,329600,308750,365000,354
+suburb:ERMINGTON,suburb,Ermington,City of Parramatta / Ryde,250-449,2003,11,430000,376250,460000,354
+suburb:ERMINGTON,suburb,Ermington,City of Parramatta / Ryde,250-449,2004,4,,,,
+suburb:ERMINGTON,suburb,Ermington,City of Parramatta / Ryde,250-449,2005,12,421000,375000,457500,350
+suburb:ERMINGTON,suburb,Ermington,City of Parramatta / Ryde,250-449,2006,20,537500,439750,597500,328
+suburb:ERMINGTON,suburb,Ermington,City of Parramatta / Ryde,250-449,2007,26,690000,556250,785000,349
+suburb:ERMINGTON,suburb,Ermington,City of Parramatta / Ryde,250-449,2008,21,582500,440000,715000,377
+suburb:ERMINGTON,suburb,Ermington,City of Parramatta / Ryde,250-449,2009,29,650000,600000,695000,309
+suburb:ERMINGTON,suburb,Ermington,City of Parramatta / Ryde,250-449,2010,13,649000,512000,700000,327
+suburb:ERMINGTON,suburb,Ermington,City of Parramatta / Ryde,250-449,2011,16,692500,548375,785250,354
+suburb:ERMINGTON,suburb,Ermington,City of Parramatta / Ryde,250-449,2012,23,680000,572500,751000,352
+suburb:ERMINGTON,suburb,Ermington,City of Parramatta / Ryde,250-449,2013,44,775000,714375,788500,332
+suburb:ERMINGTON,suburb,Ermington,City of Parramatta / Ryde,250-449,2014,43,910000,805000,955000,344
+suburb:ERMINGTON,suburb,Ermington,City of Parramatta / Ryde,250-449,2015,62,1100000,850000,1236250,325
+suburb:ERMINGTON,suburb,Ermington,City of Parramatta / Ryde,250-449,2016,45,1255000,1200000,1350000,339
+suburb:ERMINGTON,suburb,Ermington,City of Parramatta / Ryde,250-449,2017,40,1315000,1171250,1420000,328
+suburb:ERMINGTON,suburb,Ermington,City of Parramatta / Ryde,250-449,2018,46,1257944,1192500,1361000,347
+suburb:ERMINGTON,suburb,Ermington,City of Parramatta / Ryde,250-449,2019,40,1198500,1075000,1292500,332
+suburb:ERMINGTON,suburb,Ermington,City of Parramatta / Ryde,250-449,2020,47,1260000,1150000,1352500,340
+suburb:ERMINGTON,suburb,Ermington,City of Parramatta / Ryde,250-449,2021,65,1500000,1340000,1620000,332
+suburb:ERMINGTON,suburb,Ermington,City of Parramatta / Ryde,250-449,2022,40,1630000,1373250,1809750,347
+suburb:ERMINGTON,suburb,Ermington,City of Parramatta / Ryde,250-449,2023,39,1716000,1545000,1870000,330
+suburb:ERMINGTON,suburb,Ermington,City of Parramatta / Ryde,250-449,2024,53,1880000,1710000,2088000,340
+suburb:ERMINGTON,suburb,Ermington,City of Parramatta / Ryde,250-449,2025,58,1917500,1710000,2032500,339
+suburb:ERMINGTON,suburb,Ermington,City of Parramatta / Ryde,250-449,2026,33,1850000,1680000,2020000,325
+suburb:ERMINGTON,suburb,Ermington,City of Parramatta / Ryde,450-699,2001,33,345000,300000,370000,594
+suburb:ERMINGTON,suburb,Ermington,City of Parramatta / Ryde,450-699,2002,22,432500,407062,484500,639
+suburb:ERMINGTON,suburb,Ermington,City of Parramatta / Ryde,450-699,2003,34,523750,472000,565000,651
+suburb:ERMINGTON,suburb,Ermington,City of Parramatta / Ryde,450-699,2004,22,508500,450500,567750,594
+suburb:ERMINGTON,suburb,Ermington,City of Parramatta / Ryde,450-699,2005,29,487500,410000,540000,601
+suburb:ERMINGTON,suburb,Ermington,City of Parramatta / Ryde,450-699,2006,30,470000,438750,515250,602
+suburb:ERMINGTON,suburb,Ermington,City of Parramatta / Ryde,450-699,2007,49,495000,449500,540000,624
+suburb:ERMINGTON,suburb,Ermington,City of Parramatta / Ryde,450-699,2008,59,505000,443375,555500,582
+suburb:ERMINGTON,suburb,Ermington,City of Parramatta / Ryde,450-699,2009,93,545000,500000,585000,588
+suburb:ERMINGTON,suburb,Ermington,City of Parramatta / Ryde,450-699,2010,53,606000,572500,651000,601
+suburb:ERMINGTON,suburb,Ermington,City of Parramatta / Ryde,450-699,2011,50,622500,578500,677250,582
+suburb:ERMINGTON,suburb,Ermington,City of Parramatta / Ryde,450-699,2012,50,685250,636250,796250,607
+suburb:ERMINGTON,suburb,Ermington,City of Parramatta / Ryde,450-699,2013,55,750000,682500,830000,626
+suburb:ERMINGTON,suburb,Ermington,City of Parramatta / Ryde,450-699,2014,65,900000,850000,970000,594
+suburb:ERMINGTON,suburb,Ermington,City of Parramatta / Ryde,450-699,2015,61,1050000,940000,1172000,606
+suburb:ERMINGTON,suburb,Ermington,City of Parramatta / Ryde,450-699,2016,47,1125000,990000,1320000,594
+suburb:ERMINGTON,suburb,Ermington,City of Parramatta / Ryde,450-699,2017,66,1345000,1211250,1500000,585
+suburb:ERMINGTON,suburb,Ermington,City of Parramatta / Ryde,450-699,2018,41,1195000,1060000,1400000,557
+suburb:ERMINGTON,suburb,Ermington,City of Parramatta / Ryde,450-699,2019,54,1025000,851250,1320000,588
+suburb:ERMINGTON,suburb,Ermington,City of Parramatta / Ryde,450-699,2020,44,1244444,1144250,1390000,557
+suburb:ERMINGTON,suburb,Ermington,City of Parramatta / Ryde,450-699,2021,82,1525000,1315000,1770000,557
+suburb:ERMINGTON,suburb,Ermington,City of Parramatta / Ryde,450-699,2022,49,1635000,1350000,1860000,588
+suburb:ERMINGTON,suburb,Ermington,City of Parramatta / Ryde,450-699,2023,49,1830000,1550000,2180000,556
+suburb:ERMINGTON,suburb,Ermington,City of Parramatta / Ryde,450-699,2024,60,1930000,1716250,2282500,557
+suburb:ERMINGTON,suburb,Ermington,City of Parramatta / Ryde,450-699,2025,50,1952500,1771250,2263472,572
+suburb:ERMINGTON,suburb,Ermington,City of Parramatta / Ryde,450-699,2026,28,1955000,1780000,2138500,566
+suburb:ERMINGTON,suburb,Ermington,City of Parramatta / Ryde,700-999,2001,23,420000,375000,452625,930
+suburb:ERMINGTON,suburb,Ermington,City of Parramatta / Ryde,700-999,2002,16,542500,428000,593500,930
+suburb:ERMINGTON,suburb,Ermington,City of Parramatta / Ryde,700-999,2003,21,525000,480000,577500,923
+suburb:ERMINGTON,suburb,Ermington,City of Parramatta / Ryde,700-999,2004,12,602500,530250,646250,930
+suburb:ERMINGTON,suburb,Ermington,City of Parramatta / Ryde,700-999,2005,18,512750,468138,599000,838
+suburb:ERMINGTON,suburb,Ermington,City of Parramatta / Ryde,700-999,2006,10,550000,527500,561250,930
+suburb:ERMINGTON,suburb,Ermington,City of Parramatta / Ryde,700-999,2007,26,551000,491000,600000,924
+suburb:ERMINGTON,suburb,Ermington,City of Parramatta / Ryde,700-999,2008,32,538500,506500,603750,778
+suburb:ERMINGTON,suburb,Ermington,City of Parramatta / Ryde,700-999,2009,25,580000,530000,645000,923
+suburb:ERMINGTON,suburb,Ermington,City of Parramatta / Ryde,700-999,2010,29,670000,600000,745000,809
+suburb:ERMINGTON,suburb,Ermington,City of Parramatta / Ryde,700-999,2011,26,667500,621250,730750,803
+suburb:ERMINGTON,suburb,Ermington,City of Parramatta / Ryde,700-999,2012,20,708500,651200,750250,768
+suburb:ERMINGTON,suburb,Ermington,City of Parramatta / Ryde,700-999,2013,28,812500,737500,900000,792
+suburb:ERMINGTON,suburb,Ermington,City of Parramatta / Ryde,700-999,2014,46,1051000,926500,1122125,923
+suburb:ERMINGTON,suburb,Ermington,City of Parramatta / Ryde,700-999,2015,37,1238000,1135000,1370000,860
+suburb:ERMINGTON,suburb,Ermington,City of Parramatta / Ryde,700-999,2016,38,1285000,1172500,1370000,816
+suburb:ERMINGTON,suburb,Ermington,City of Parramatta / Ryde,700-999,2017,28,1533000,1337500,1762500,930
+suburb:ERMINGTON,suburb,Ermington,City of Parramatta / Ryde,700-999,2018,16,1470500,1243750,1586250,825
+suburb:ERMINGTON,suburb,Ermington,City of Parramatta / Ryde,700-999,2019,23,1170000,1027500,1325000,822
+suburb:ERMINGTON,suburb,Ermington,City of Parramatta / Ryde,700-999,2020,23,1340000,1245000,1610000,752
+suburb:ERMINGTON,suburb,Ermington,City of Parramatta / Ryde,700-999,2021,36,1800000,1585000,2044500,828
+suburb:ERMINGTON,suburb,Ermington,City of Parramatta / Ryde,700-999,2022,31,2080000,1835000,2255000,879
+suburb:ERMINGTON,suburb,Ermington,City of Parramatta / Ryde,700-999,2023,21,2000000,1800000,2220000,790
+suburb:ERMINGTON,suburb,Ermington,City of Parramatta / Ryde,700-999,2024,27,2300000,2025000,2775000,847
+suburb:ERMINGTON,suburb,Ermington,City of Parramatta / Ryde,700-999,2025,22,2390000,1920000,2585500,926
+suburb:ERMINGTON,suburb,Ermington,City of Parramatta / Ryde,700-999,2026,11,2350000,2100000,2585000,767
+suburb:ERMINGTON,suburb,Ermington,City of Parramatta / Ryde,1000-3999,2001,9,440000,350000,457500,1110
+suburb:ERMINGTON,suburb,Ermington,City of Parramatta / Ryde,1000-3999,2002,4,,,,
+suburb:ERMINGTON,suburb,Ermington,City of Parramatta / Ryde,1000-3999,2003,11,572000,485750,649975,1129
+suburb:ERMINGTON,suburb,Ermington,City of Parramatta / Ryde,1000-3999,2004,3,,,,
+suburb:ERMINGTON,suburb,Ermington,City of Parramatta / Ryde,1000-3999,2005,1,,,,
+suburb:ERMINGTON,suburb,Ermington,City of Parramatta / Ryde,1000-3999,2006,4,,,,
+suburb:ERMINGTON,suburb,Ermington,City of Parramatta / Ryde,1000-3999,2007,8,742500,500000,962500,1086
+suburb:ERMINGTON,suburb,Ermington,City of Parramatta / Ryde,1000-3999,2008,4,,,,
+suburb:ERMINGTON,suburb,Ermington,City of Parramatta / Ryde,1000-3999,2009,6,592500,518750,672625,1104
+suburb:ERMINGTON,suburb,Ermington,City of Parramatta / Ryde,1000-3999,2010,7,831000,685000,965000,1144
+suburb:ERMINGTON,suburb,Ermington,City of Parramatta / Ryde,1000-3999,2011,8,643000,510000,828750,1075
+suburb:ERMINGTON,suburb,Ermington,City of Parramatta / Ryde,1000-3999,2012,3,,,,
+suburb:ERMINGTON,suburb,Ermington,City of Parramatta / Ryde,1000-3999,2013,7,940000,823750,1115000,1284
+suburb:ERMINGTON,suburb,Ermington,City of Parramatta / Ryde,1000-3999,2014,7,1060000,937500,1139000,1138
+suburb:ERMINGTON,suburb,Ermington,City of Parramatta / Ryde,1000-3999,2015,6,1377500,1270000,1511250,1148
+suburb:ERMINGTON,suburb,Ermington,City of Parramatta / Ryde,1000-3999,2016,4,,,,
+suburb:ERMINGTON,suburb,Ermington,City of Parramatta / Ryde,1000-3999,2017,2,,,,
+suburb:ERMINGTON,suburb,Ermington,City of Parramatta / Ryde,1000-3999,2018,6,1500000,1301250,1905000,1095
+suburb:ERMINGTON,suburb,Ermington,City of Parramatta / Ryde,1000-3999,2019,3,,,,
+suburb:ERMINGTON,suburb,Ermington,City of Parramatta / Ryde,1000-3999,2020,2,,,,
+suburb:ERMINGTON,suburb,Ermington,City of Parramatta / Ryde,1000-3999,2021,3,,,,
+suburb:ERMINGTON,suburb,Ermington,City of Parramatta / Ryde,1000-3999,2022,6,2180000,2112500,2210000,1072
+suburb:ERMINGTON,suburb,Ermington,City of Parramatta / Ryde,1000-3999,2023,4,,,,
+suburb:ERMINGTON,suburb,Ermington,City of Parramatta / Ryde,1000-3999,2024,5,2000000,1700000,2285000,1252
+suburb:ERMINGTON,suburb,Ermington,City of Parramatta / Ryde,1000-3999,2025,4,,,,
+suburb:ERMINGTON,suburb,Ermington,City of Parramatta / Ryde,1000-3999,2026,4,,,,
+suburb:ERMINGTON,suburb,Ermington,City of Parramatta / Ryde,4000+,2002,1,,,,
+
+area_id,quarter,index_nominal,index_real,lo95,hi95,pairs
+suburb:ERMINGTON,2001-Q1,100.0,100.0,100.0,100.0,16
+suburb:ERMINGTON,2001-Q2,103.1,102.3,94.4,114.9,24
+suburb:ERMINGTON,2001-Q3,108.7,107.6,100.8,119.2,23
+suburb:ERMINGTON,2001-Q4,105.8,103.7,96.1,116.8,25
+suburb:ERMINGTON,2002-Q1,115.7,112.4,107.6,127.0,14
+suburb:ERMINGTON,2002-Q2,123.0,118.7,107.5,137.2,18
+suburb:ERMINGTON,2002-Q3,131.2,126.0,122.1,145.5,22
+suburb:ERMINGTON,2002-Q4,130.7,124.7,116.9,146.2,13
+suburb:ERMINGTON,2003-Q1,140.0,132.0,127.9,154.6,19
+suburb:ERMINGTON,2003-Q2,142.1,133.9,129.1,155.8,31
+suburb:ERMINGTON,2003-Q3,152.0,143.0,140.8,164.5,27
+suburb:ERMINGTON,2003-Q4,165.0,154.0,147.5,182.1,15
+suburb:ERMINGTON,2004-Q1,156.5,144.7,142.6,170.3,16
+suburb:ERMINGTON,2004-Q2,153.3,141.2,136.9,173.5,11
+suburb:ERMINGTON,2004-Q3,146.7,134.4,132.6,161.2,12
+suburb:ERMINGTON,2004-Q4,154.1,140.2,139.1,179.0,12
+suburb:ERMINGTON,2005-Q1,140.3,126.9,130.3,155.9,11
+suburb:ERMINGTON,2005-Q2,145.4,130.8,133.9,161.4,17
+suburb:ERMINGTON,2005-Q3,144.9,129.0,133.9,159.7,21
+suburb:ERMINGTON,2005-Q4,142.3,126.3,131.9,155.0,18
+suburb:ERMINGTON,2006-Q1,142.0,125.0,130.6,157.8,17
+suburb:ERMINGTON,2006-Q2,141.0,122.1,127.2,154.2,9
+suburb:ERMINGTON,2006-Q3,147.0,126.1,131.9,167.9,14
+suburb:ERMINGTON,2006-Q4,146.4,125.8,134.3,165.4,17
+suburb:ERMINGTON,2007-Q1,150.2,129.4,138.0,169.4,15
+suburb:ERMINGTON,2007-Q2,148.1,126.1,135.3,161.7,31
+suburb:ERMINGTON,2007-Q3,150.0,127.1,139.2,163.2,33
+suburb:ERMINGTON,2007-Q4,154.8,130.1,143.1,168.3,23
+suburb:ERMINGTON,2008-Q1,152.9,126.7,139.2,168.9,21
+suburb:ERMINGTON,2008-Q2,161.0,131.4,146.3,179.3,29
+suburb:ERMINGTON,2008-Q3,158.1,127.7,145.2,173.8,30
+suburb:ERMINGTON,2008-Q4,155.2,125.6,140.1,173.3,15
+suburb:ERMINGTON,2009-Q1,158.0,127.8,143.7,172.5,27
+suburb:ERMINGTON,2009-Q2,164.7,132.7,151.4,180.4,31
+suburb:ERMINGTON,2009-Q3,167.8,133.7,156.3,183.5,33
+suburb:ERMINGTON,2009-Q4,173.2,137.2,156.5,192.4,23
+suburb:ERMINGTON,2010-Q1,183.0,143.8,166.4,200.3,22
+suburb:ERMINGTON,2010-Q2,188.5,147.6,174.1,207.3,18
+suburb:ERMINGTON,2010-Q3,186.7,145.0,170.2,206.0,23
+suburb:ERMINGTON,2010-Q4,178.7,138.3,162.3,197.7,20
+suburb:ERMINGTON,2011-Q1,184.3,140.4,168.8,201.8,16
+suburb:ERMINGTON,2011-Q2,189.3,142.8,175.7,208.4,17
+suburb:ERMINGTON,2011-Q3,195.5,146.5,178.4,219.0,13
+suburb:ERMINGTON,2011-Q4,192.2,144.1,177.2,213.8,27
+suburb:ERMINGTON,2012-Q1,193.1,144.6,174.2,218.2,11
+suburb:ERMINGTON,2012-Q2,191.2,142.4,177.2,207.7,18
+suburb:ERMINGTON,2012-Q3,203.7,149.1,186.3,223.8,20
+suburb:ERMINGTON,2012-Q4,192.1,140.5,178.5,210.0,33
+suburb:ERMINGTON,2013-Q1,202.7,147.8,185.3,221.2,22
+suburb:ERMINGTON,2013-Q2,214.5,155.6,197.6,237.6,33
+suburb:ERMINGTON,2013-Q3,221.4,158.8,203.0,243.2,23
+suburb:ERMINGTON,2013-Q4,233.8,166.7,214.6,255.9,27
+suburb:ERMINGTON,2014-Q1,244.6,173.3,222.1,268.0,22
+suburb:ERMINGTON,2014-Q2,256.9,181.3,233.5,285.7,29
+suburb:ERMINGTON,2014-Q3,270.9,190.1,251.0,294.4,33
+suburb:ERMINGTON,2014-Q4,283.8,198.8,262.5,310.0,33
+suburb:ERMINGTON,2015-Q1,287.5,200.4,263.8,312.1,31
+suburb:ERMINGTON,2015-Q2,311.3,215.0,285.6,346.1,20
+suburb:ERMINGTON,2015-Q3,323.5,222.8,297.1,360.5,20
+suburb:ERMINGTON,2015-Q4,320.6,220.3,294.3,351.2,19
+suburb:ERMINGTON,2016-Q1,337.8,232.5,306.3,376.9,15
+suburb:ERMINGTON,2016-Q2,331.9,227.3,307.3,361.4,23
+suburb:ERMINGTON,2016-Q3,368.9,250.0,338.9,403.8,16
+suburb:ERMINGTON,2016-Q4,350.9,236.6,323.3,388.5,21
+suburb:ERMINGTON,2017-Q1,370.5,249.0,340.9,405.5,27
+suburb:ERMINGTON,2017-Q2,428.4,287.1,373.5,479.0,13
+suburb:ERMINGTON,2017-Q3,377.4,250.9,345.3,413.3,21
+suburb:ERMINGTON,2017-Q4,398.1,262.9,359.7,435.8,14
+suburb:ERMINGTON,2018-Q1,367.8,242.3,335.0,416.9,20
+suburb:ERMINGTON,2018-Q2,357.2,234.4,320.9,396.5,14
+suburb:ERMINGTON,2018-Q3,341.6,222.9,295.9,406.0,8
+suburb:ERMINGTON,2018-Q4,350.9,227.8,294.6,395.3,8
+suburb:ERMINGTON,2019-Q1,293.7,190.9,260.5,327.0,9
+suburb:ERMINGTON,2019-Q2,290.8,187.8,263.8,322.3,15
+suburb:ERMINGTON,2019-Q3,326.2,209.5,296.6,364.9,11
+suburb:ERMINGTON,2019-Q4,333.8,213.2,301.6,368.5,16
+suburb:ERMINGTON,2020-Q1,380.4,242.4,341.2,428.9,11
+suburb:ERMINGTON,2020-Q2,334.2,218.1,297.9,378.2,13
+suburb:ERMINGTON,2020-Q3,371.3,237.9,336.8,417.3,20
+suburb:ERMINGTON,2020-Q4,377.4,239.3,341.9,425.3,17
+suburb:ERMINGTON,2021-Q1,396.4,250.2,367.6,435.0,28
+suburb:ERMINGTON,2021-Q2,431.8,270.6,395.6,469.3,34
+suburb:ERMINGTON,2021-Q3,457.0,284.5,409.5,507.4,19
+suburb:ERMINGTON,2021-Q4,486.0,299.0,448.7,548.9,24
+suburb:ERMINGTON,2022-Q1,489.9,296.4,444.1,550.6,13
+suburb:ERMINGTON,2022-Q2,489.6,291.4,430.7,550.5,19
+suburb:ERMINGTON,2022-Q3,482.2,280.5,414.5,545.2,10
+suburb:ERMINGTON,2022-Q4,455.1,260.1,413.6,509.1,29
+suburb:ERMINGTON,2023-Q1,452.4,255.0,398.4,506.6,15
+suburb:ERMINGTON,2023-Q2,511.6,285.8,462.6,559.2,11
+suburb:ERMINGTON,2023-Q3,519.2,286.0,466.5,576.2,19
+suburb:ERMINGTON,2023-Q4,543.2,298.0,475.5,622.1,10
+suburb:ERMINGTON,2024-Q1,535.2,290.9,479.1,601.0,17
+suburb:ERMINGTON,2024-Q2,550.5,296.0,503.3,613.0,14
+suburb:ERMINGTON,2024-Q3,555.5,297.3,481.9,641.5,12
+suburb:ERMINGTON,2024-Q4,564.3,302.2,505.5,624.1,13
+suburb:ERMINGTON,2025-Q1,539.8,286.7,489.7,602.4,13
+suburb:ERMINGTON,2025-Q2,498.0,262.8,463.0,544.4,21
+suburb:ERMINGTON,2025-Q3,581.7,302.5,525.1,661.6,17
+suburb:ERMINGTON,2025-Q4,553.0,286.2,501.0,610.7,12
+suburb:ERMINGTON,2026-Q1,595.0,303.7,539.6,650.9,14
+suburb:ERMINGTON,2026-Q2,561.9,284.9,506.7,631.4,13
+suburb:ERMINGTON,2026-Q3,520.4,260.7,432.1,616.7,6
