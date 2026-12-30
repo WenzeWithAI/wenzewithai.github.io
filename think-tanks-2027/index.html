@@ -155,11 +155,72 @@ figcaption{font-size:var(--t6);color:var(--mut);margin-top:8px;line-height:1.6}
 #toc a[aria-current],#chips button[aria-pressed=true]{border-color:var(--gold)}
 #modes button[aria-pressed=true]{background:var(--gold);color:var(--gold-ink)}
 :focus-visible{outline-color:var(--gold)}
+/* 动效 */
+#dots i{transition:opacity .28s}
+#net{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
+#stage[data-mode=ring] #labels{animation:none}
+.lb.ring{left:0;top:0;width:auto!important;height:28px!important;padding:0 6px;font-size:15px;white-space:nowrap;transition:opacity .28s,color .28s;will-change:transform}
+.lb.ring.far{opacity:.28}.lb.ring.hot{color:var(--gold);font-weight:700}
+#stage.narrow .lb.ring{font-size:12px;height:20px!important;padding:0 3px}
+.ln{width:26px;height:0;flex:none;border-top:3px solid var(--gold)}.ln.dash{border-top:2px dashed var(--ink)}
+#pane .ties{margin:14px 0 18px}#pane .ties h5{margin-bottom:2px}
+.tie{border-top:1px solid var(--line)}.tie summary{display:flex;justify-content:space-between;gap:12px;padding:8px 0}.tie summary:hover b{text-decoration:underline;text-underline-offset:4px}
+.tie summary span{color:var(--mut);font-size:var(--t6)}.tie p{font-size:var(--t6);color:var(--mut);padding-bottom:10px}
+#modes{grid-template-columns:repeat(5,minmax(0,1fr))}
+@media(min-width:641px){#modes{grid-template-columns:repeat(5,auto)}}
+@media(min-width:1001px){#modes button{padding-inline:16px}}
+@media(prefers-reduced-motion:reduce){#dots i,.lb.ring{transition:none}}
+@media(max-width:640px){html:not([lang=en]) #modes button{font-size:clamp(11px,3.35vw,15px);padding-inline:0}}
+/* 第一屏：圆盘独占，报告从下面开始 */
+#open{--sh:clamp(440px,100svh - 172px,860px);width:min(1480px,100% - 48px);margin-inline:auto}
+#open .cover,#s-map,#open .map{display:contents}
+#open .site-back{width:auto;margin:0;color:var(--mut);font-size:var(--t6)}
+#open h1{text-wrap:balance;word-break:keep-all}#open #scope{color:var(--mut)}
+#open #lang{border:0;padding:0 4px;color:var(--mut);font-size:15px}#open #lang:hover{color:var(--ink);background:none}
+/* 排法和筛选用安静的文字按钮，不和圆盘抢 */
+#open #modes{display:flex;flex-wrap:wrap;gap:0 20px;width:auto;margin:0;border:0;border-radius:0;overflow:visible}
+#open #modes button{min-height:44px;padding:0;border:0;border-bottom:2px solid transparent;background:none;color:var(--mut);font-size:16px;font-weight:500}
+#open #modes button:hover{color:var(--ink)}#open #modes button[aria-pressed=true]{color:var(--gold);border-color:var(--gold);font-weight:700}
+#open .tools{display:flex;flex-wrap:wrap;gap:0 24px;align-items:center;margin:0;color:var(--mut);font-size:15px}
+#open #chips{width:auto;gap:0 18px;margin:0}#open #chips button{font-size:15px}
+#open .tools label{display:flex;flex:none;align-items:center;gap:10px;margin:0 0 0 auto;white-space:nowrap}#open .tools select{flex:none;max-width:180px;min-height:36px}#open #play{margin:0}
+#cue{display:flex;flex-direction:column;align-items:center;justify-content:center;min-height:52px;color:var(--ink);text-decoration:none;font-size:15px;line-height:1.3}
+#cue::after{content:"";width:9px;height:9px;margin-top:4px;border:solid var(--gold);border-width:0 2px 2px 0;transform:rotate(45deg);animation:nudge 2.2s ease-in-out infinite}
+@keyframes nudge{50%{transform:translateY(5px) rotate(45deg)}}
+#toc a.up{color:var(--gold);padding-inline-end:20px;border-inline-end:1px solid var(--line)}
+@media(min-width:1001px){
+ #open{display:grid;grid-template-columns:clamp(270px,27vw,370px) minmax(0,1fr) auto;grid-template-rows:44px auto auto minmax(0,1fr) auto auto;column-gap:32px;padding-top:12px}
+ #open .site-back{grid-area:1/1}#open #modes{grid-area:1/2;flex-wrap:nowrap;white-space:nowrap}#open #lang{grid-area:1/3}
+ #open h1{grid-area:2/1;font-size:clamp(34px,3.5vw,50px);margin-top:14px}
+ #open #scope{grid-area:3/1;font-size:var(--t5);line-height:1.65;margin-top:12px}
+ #open #pane{grid-area:4/1;height:0;min-height:100%;max-height:none;position:relative;top:0;margin-top:20px;padding:18px 0 0;background:none;border-top:1px solid var(--line);border-radius:0}
+ #open #pane.detail{background:var(--soft);padding:12px 18px 18px;border:0;border-radius:4px}
+ #open #stage{grid-area:2/2/5/-1;height:var(--sh);align-self:start}
+ #open .tools{grid-area:5/2/6/-1}#cue{grid-area:6/1/7/-1}
+ #open #pane h3{font-size:20px}#open #pane>p,#open #pane li{font-size:16px}#open #pane .key{margin:12px 0}#open #pane .key li{font-size:var(--t6);padding:1px 0}
+}
+/* 高度固定，切换排法时下面的内容不会跳动 */
+@media(min-width:1001px){#open{grid-template-rows:44px auto auto minmax(0,1fr) auto auto}#s-map::after{content:"";grid-area:2/2/5/-1;height:var(--sh);pointer-events:none;visibility:hidden}}
+@media(max-width:1000px){
+ #open{display:flex;flex-direction:column;padding-top:4px;position:relative;width:calc(100% - 40px)}
+ #open #lang{position:absolute;right:0;top:4px}
+ #open h1{font-size:clamp(28px,8.6vw,44px)}#open #scope{font-size:16px;line-height:1.6;margin:6px 0 4px}
+ #open #stage{height:clamp(480px,100svh - 330px,720px);scroll-margin-top:8px}
+ #open #modes{order:2;gap:0 18px;margin-top:4px}#open .tools{order:3;gap:4px 20px}#open #chips{gap:0 18px}#open .tools label{margin:0}
+ #open #note{order:5;margin:16px 0 8px;padding-top:16px;border-top:1px solid var(--line)}#cue{order:4;margin-top:8px}#open #pane{order:6;margin-top:0}
+}
+@media(prefers-reduced-motion:reduce){#cue::after{animation:none}}
+#open #pane{scrollbar-width:thin;scrollbar-color:var(--line) transparent}
+#open .tools select{font-size:15px;color:var(--mut)}
+@media(min-width:1001px) and (max-width:1240px){#open .tools{flex-wrap:nowrap;gap:0 16px}#open #chips{flex-wrap:nowrap;gap:0 14px}#open #chips button{white-space:nowrap;font-size:14px}#open .tools select{max-width:130px;font-size:14px}#open #play{white-space:nowrap;font-size:14px}#open #modes{gap:0 16px}html[lang=en] #open .tools{flex-wrap:wrap}html[lang=en] #open{--sh:clamp(400px,100svh - 218px,860px)}html[lang=en] #open #modes button{font-size:14px}}
+@media(min-width:1001px) and (max-height:860px){#open:has(#pane.detail) #scope{display:none}}
+html{overflow-x:clip}#stage{overflow-x:clip}
+@media(min-width:641px) and (max-width:1000px){#open #pane{max-height:28vh}}
 </style></head><body>
 <style>.site-back{display:flex;align-items:center;width:min(1180px,100% - 40px);min-height:44px;margin:12px auto -28px;text-decoration:none}.site-back:hover{text-decoration:underline}@media(max-width:640px){.site-back{margin-bottom:0}}</style>
-<a class="site-back" href="../" data-en="← Home">← AI 随想</a>
-<header class="cover"><h1 data-en="Global Think Tank Views Tracker">全球知名智库观点追踪</h1><button id="lang" lang="en">English</button>
-<p id="scope"></p></header>
+<div id="open"><a class="site-back" href="../" data-en="← Home">← AI 随想</a>
+<header class="cover"><h1 data-en="Global Think Tank Views Tracker">全球知名智库​观点追踪</h1><button id="lang" lang="en">English</button>
+<p id="scope"></p></header><div id="mapbox" style="display:contents"></div><a id="cue" href="#s-top" data-en="Read the conclusions">往下看结论</a></div>
 <nav class="tocbar"><div id="toc"></div></nav>
 <main id="view"></main>
 <style>
@@ -332,8 +393,10 @@ const tests=()=>`<section id="s-tm"><h2>${L('2027 年，哪些时点会检验这
 const notes=()=>`<section id="s-nt"><h2>${L('怎么读这份报告','How to read this report')}</h2>${$('t-nt').innerHTML}<h3>${L('关于本站','About this site')}</h3>${$('t-ab').innerHTML}</section>`;
 
 // —— 全景图：一个点是一家机构对一个议题的一条看法 ——
-const M={mode:'talk',area:'all',pick:'',topic:'',hit:'',timer:0,seen:false};
+const M={mode:'ring',over:'',next:'',area:'all',pick:'',topic:'',hit:'',timer:0,seen:false};
 const MODES={
+ ring:{b:['谁和谁接近','Who is close'],h:()=>L('世宗、IFANS、PHP 三家，方向相同的议题最多','Sejong, IFANS and PHP agree with each other on the most topics'),
+  p:()=>L('一个点，是一家机构对一个议题的看法。一条线，表示两家至少在 3 个议题上方向相同，越粗越多。谈得越广的机构，线自然越多；线少不等于意见不合。','A dot is a view from one institution on one topic. A line means two institutions agree on at least three topics; thicker means more. Institutions that cover more topics naturally have more lines, so few lines do not mean disagreement.')},
  talk:{b:['在谈什么','What they discuss'],h:()=>{const p=D.filter(t=>t.g=='p').reduce((s,t)=>s+t.v.length,0),all=D.reduce((s,t)=>s+t.v.length,0);return L(`${all} 条看法里，${p} 条在谈政治与安全`,`${p} of ${all} views are about politics and security`)},
   p:()=>L('四个领域都是一致的看法多，有分歧的少。该比例受报告选取范围影响，仅供参考。','In every area, agreed views outnumber disputed ones. The proportions reflect the selection of reports and are indicative only.')},
  agree:{b:['哪里一致','Where they agree'],h:()=>L('欧洲选举谈得最齐，8 家方向相同','European elections draw the widest agreement: eight institutions'),
@@ -343,11 +406,107 @@ const MODES={
  who:{b:['谁谈了什么','Who covers what'],h:()=>L('世宗、IFANS、PHP 谈得最广，都来自韩国和日本','Sejong, IFANS and PHP cover the most ground; all are South Korean or Japanese'),
   p:()=>L('一行是一家机构，一列是一个议题。空白只表示在读过的部分里没找到，不等于反对。','Each row is an institution and each column a topic. A gap only means nothing was found in the parts read, not disagreement.')}};
 let dots=[];
+/* eslint-disable @typescript-eslint/no-unused-vars -- 这些函数由页面里的其他代码调用 */
+// —— 弹簧移动、机构高亮、关系圆盘 ——
+const TAU=Math.PI*2,still=matchMedia('(prefers-reduced-motion:reduce)');
+// 两家的关系：同一议题上站在同一边算"方向相同"，站在两边算"有分歧"；只是谈到、内部不一的都不算
+let ties=[],tieOf=new Map(),least=3;
+function relate(){const m=new Map();
+ for(const t of LV()){if(t.s=='m')continue;const v=t.v.filter(v=>v.k=='a'||v.k=='b');
+  v.forEach((a,i)=>v.slice(i+1).forEach(b=>{const k=[a.o,b.o].sort().join('|');if(!m.has(k))m.set(k,{a:a.o,b:b.o,same:[],diff:[],alpha:0});m.get(k)[a.k==b.k?'same':'diff'].push(t.id)}))}
+ const old=tieOf;tieOf=m;ties=[...m.values()];ties.forEach(p=>{const o=old.get([p.a,p.b].sort().join('|'));if(o)p.alpha=o.alpha});least=M.area=='all'?3:ties.some(p=>p.same.length>1)?2:1}
+const tie=(a,b)=>tieOf.get([a,b].sort().join('|'));
+const strong=()=>ties.filter(p=>p.same.length>=least).length;
+const focus=()=>M.mode=='ring'&&M.topic?'':M.pick||M.over||'';
+
+// 圆盘的几何：机构按地区排成一圈，每家的看法排成向外的点阵
+let G=null;const S={rot:0,vr:0,to:0,net:0,hot:'',grow:0,glow:0,raf:0,last:0};
+const GAP=.07,groups=I.filter((x,i)=>!i||I[i-1][2]!=x[2]).length,SEC=(TAU-GAP*groups)/I.length,ANG={};
+{let a=-Math.PI/2+GAP/2;I.forEach((x,i)=>{if(i&&I[i-1][2]!=x[2])a+=GAP;ANG[x[0]]=a+SEC/2;a+=SEC})}
+function ringLayout(W,H,T,put,text){const narrow=W<560,R=narrow?W/2-64:Math.min(H/2-44,W/2-88),r0=R*(narrow?.5:.58),per={};if(narrow)H=2*R+136;
+
+ T.forEach(t=>t.v.forEach(v=>(per[v.o]??=[]).push([t,v])));
+ const most=Math.max(...I.map(x=>(per[x[0]]||[]).length)),p=Math.min(r0*SEC/3.05,(R*.97-r0)/Math.ceil(most/3),17);
+ G={W,H,cx:W/2,cy:H/2,R,r0,narrow,n:per};
+ I.forEach(([o])=>{const L0=(per[o]||[]).sort((a,b)=>rank(a)-rank(b));
+  L0.forEach(([t,v],j)=>{const row=Math.floor(j/3),wide=Math.min(3,L0.length-row*3);put(t,v,r0+p*(row+.5),(j%3-(wide-1)/2)*p,p/15)});
+  text(0,0,0,0,sn(o),'ring',`data-o="${o}"`)});
+ return H}
+const rank=([t,v])=>'cabxm'.indexOf(mk(t,v.k));
+const spot=(o,r,s=0)=>{const a=ANG[o]+S.rot,c=Math.cos(a),n=Math.sin(a);return [G.cx+c*r-n*s,G.cy+n*r+c*s]};
+// 选中的机构转到正右方（靠近说明栏），窄屏转到正上方
+function aim(){const o=M.pick,base=o?(G.narrow?-Math.PI/2:0)-ANG[o]:0;S.to=base+Math.round((S.rot-base)/TAU)*TAU}
+
+// 哪些点亮着
+function shade(){const f=focus(),ring=M.mode=='ring';
+ dots.forEach(d=>{let lit=true;
+  if(M.topic)lit=d.t==M.topic&&(ring||!M.pick||d.o==M.pick);
+  else if(f){lit=d.o==f;if(ring&&!lit){const p=tie(f,d.o);lit=!!p&&(p.same.includes(d.t)||p.diff.includes(d.t))}}
+  d.e.style.opacity=!M.seen||!d.on?0:lit?1:ring?.14:.18});
+ if(ring){q('#labels .ring').forEach(b=>{const o=b.dataset.o,near=M.topic?by[M.topic].v.some(v=>v.o==o):!f||o==f||!!tie(f,o);b.classList.toggle('far',!near);b.classList.toggle('hot',o==f)});
+  if(f!=S.hot&&f){S.hot=f;S.grow=0}S.on=!!f}
+ wake()}
+let overT=0;
+function hover(o){if((o||'')==(M.next||''))return;M.next=o||'';clearTimeout(overT);overT=setTimeout(()=>{if(M.over!=M.next){M.over=M.next;shade()}},o?50:140)}
+
+// 每一帧
+const jump=()=>still.matches;
+function wake(){if(jump()){frame(0);return}if(!S.raf){S.last=performance.now();S.raf=requestAnimationFrame(tick)}}
+// 画面刷新慢时，把经过的时间拆成几小步算完再画一次，动画就不会变成慢动作
+function tick(now){S.raf=0;const passed=Math.min(1,Math.max(.001,(now-S.last)/1000)),n=Math.ceil(passed/.024);S.last=now;let busy;for(let i=1;i<=n;i++)busy=frame(passed/n,i==n);if(busy)S.raf=requestAnimationFrame(tick)}
+function frame(dt,draw=true){if(!$('stage'))return false;const ring=M.mode=='ring',snap=!dt;let busy=false;
+ const ease=(v,to,k)=>{const n=snap||Math.abs(to-v)<.004?to:v+(to-v)*(1-Math.exp(-k*dt));if(n!=to)busy=true;return n};
+ if(ring&&G){const was=S.rot;
+  if(snap||Math.abs(S.to-S.rot)<.0004&&Math.abs(S.vr)<.002){S.rot=S.to;S.vr=0}else{S.vr+=(38*(S.to-S.rot)-10.5*S.vr)*dt;S.rot+=S.vr*dt;busy=true}
+  const t=S.rot-was;if(t){const c=Math.cos(t),n=Math.sin(t);dots.forEach(d=>{if(!d.on)return;const x=d.px-G.cx,y=d.py-G.cy;d.px=G.cx+x*c-y*n;d.py=G.cy+x*n+y*c;[d.vx,d.vy]=[d.vx*c-d.vy*n,d.vx*n+d.vy*c]})}}
+ for(const d of dots){if(!d.on)continue;if(ring)[d.x,d.y]=spot(d.o,d.lx,d.ly);
+  if(d.wait>0&&!snap){d.wait-=dt*1000;busy=true;continue}
+  const dx=d.x-d.px,dy=d.y-d.py;
+  if(snap||Math.abs(dx)+Math.abs(dy)<.15&&Math.abs(d.vx)+Math.abs(d.vy)<3){d.px=d.x;d.py=d.y;d.vx=d.vy=0}
+  else{d.vx+=(d.k*dx-1.45*Math.sqrt(d.k)*d.vx)*dt;d.vy+=(d.k*dy-1.45*Math.sqrt(d.k)*d.vy)*dt;d.px+=d.vx*dt;d.py+=d.vy*dt;busy=true}
+  d.ps=ease(d.ps,d.s,9);if(draw)d.e.style.transform=`translate(${d.px.toFixed(2)}px,${d.py.toFixed(2)}px) scale(${d.ps.toFixed(3)})`}
+ S.net=ease(S.net,ring&&M.seen?1:0,ring?3.2:12);S.glow=ease(S.glow,ring&&S.on?1:0,9);
+ if(S.grow<1){S.grow=snap?1:Math.min(1,S.grow+dt/.55);if(S.on)busy=true}
+ const f=focus();ties.forEach(p=>{const k=p.same.length;let to=k>=least?.2+.45*Math.min(1,k/12):0;
+  if(M.topic)to=p.same.includes(M.topic)?.6:0;else if(f)to*=.14;p.alpha=ease(p.alpha,to,9)});
+ if(G&&draw){net();if(ring)plates()}
+ return busy}
+function plates(){q('#labels .ring').forEach(b=>{const o=b.dataset.o,a=ANG[o]+S.rot,c=Math.cos(a),[x,y]=spot(o,G.R+(G.narrow?3:8+13*Math.abs(Math.sin(a))));
+ // 窄屏放不下横排的名字，改成沿半径方向
+ b.style.transform=G.narrow?`translate(${x}px,${y}px) translate(${c<0?-100:0}%,-50%) rotate(${c<0?a+Math.PI:a}rad)`:`translate(${x}px,${y}px) translate(${(c*50-50).toFixed(2)}%,-50%)`;
+ if(G.narrow)b.style.transformOrigin=c<0?'100% 50%':'0 50%'})}
+function net(){const cv=$('net'),st=$('stage'),r=Math.min(2,devicePixelRatio||1),W=st.clientWidth,H=st.clientHeight;if(!cv)return;
+ if(cv.width!=Math.round(W*r)||cv.height!=Math.round(H*r)){cv.width=Math.round(W*r);cv.height=Math.round(H*r)}
+ const g=cv.getContext('2d');g.setTransform(r,0,0,r,0,0);g.clearRect(0,0,W,H);if(S.net<.01)return;
+ const rn=G.r0-(G.narrow?8:16),gold='212,175,106',ink='236,231,216',thick=k=>(G.narrow?.5:.7)+k*(G.narrow?.14:.24);
+ // 从 a 画到 b 的弧线，只画前面一段，就有"长出来"的效果
+ const arc=(a,b,part)=>{const A=spot(a,rn),B=spot(b,rn),C=[G.cx+(A[0]+B[0]-2*G.cx)*.14,G.cy+(A[1]+B[1]-2*G.cy)*.14],mix=(p,q)=>[p[0]+(q[0]-p[0])*part,p[1]+(q[1]-p[1])*part],m=mix(A,C),e=mix(m,mix(C,B));g.beginPath();g.moveTo(...A);g.quadraticCurveTo(...m,...e);g.stroke()};
+ const grown=1-(1-S.net)**2;
+ ties.forEach(p=>{if(p.alpha<.01)return;g.strokeStyle=`rgba(${gold},${p.alpha*S.net})`;g.lineWidth=thick(p.same.length);arc(p.a,p.b,grown)});
+ if(M.topic){g.setLineDash([5,5]);g.lineWidth=1.2;g.strokeStyle=`rgba(${ink},${.6*S.net})`;ties.filter(p=>p.diff.includes(M.topic)).forEach(p=>arc(p.a,p.b,grown));g.setLineDash([])}
+ const linked=new Set();
+ if(S.hot&&S.glow>.01){const go=1-(1-S.grow)**3;ties.filter(p=>p.a==S.hot||p.b==S.hot).forEach(p=>{const o=p.a==S.hot?p.b:p.a;linked.add(o);
+  if(p.same.length){g.strokeStyle=`rgba(${gold},${S.glow*S.net*(p.same.length>=least?.95:.45)})`;g.lineWidth=thick(p.same.length);arc(S.hot,o,go)}
+  if(p.diff.length){g.setLineDash([5,5]);g.strokeStyle=`rgba(${ink},${S.glow*S.net*.85})`;g.lineWidth=1.2;arc(S.hot,o,go);g.setLineDash([])}})}
+ I.forEach(([o])=>{const [x,y]=spot(o,rn),k=(G.n[o]||[]).length,hot=S.on&&o==S.hot,far=M.topic?!by[M.topic].v.some(v=>v.o==o):S.on&&!hot&&!linked.has(o),z=(G.narrow?1.6:3)+Math.sqrt(k)*(G.narrow?.5:.95);
+  g.beginPath();g.arc(x,y,z*S.net,0,TAU);g.fillStyle=hot?`rgb(${gold})`:`rgba(${ink},${far?.22:.95})`;g.fill();
+  if(hot){g.beginPath();g.arc(x,y,z+5*S.glow,0,TAU);g.strokeStyle=`rgba(${gold},${.7*S.glow})`;g.lineWidth=1.5;g.stroke()}});
+ g.lineWidth=1;g.strokeStyle=`rgba(143,134,114,${.45*S.net})`;
+ I.forEach((x,i)=>{if(i&&I[i-1][2]==x[2])return;const last=I.filter(z=>z[2]==x[2]).at(-1);g.beginPath();g.arc(G.cx,G.cy,G.R,ANG[x[0]]-SEC/2+S.rot,ANG[last[0]]+SEC/2+S.rot);g.stroke()})}
+// 指针落在圆盘的哪一家
+function sector(e){const r=$('stage').getBoundingClientRect(),x=e.clientX-r.left-G.cx,y=e.clientY-r.top-G.cy,l=Math.hypot(x,y);if(l<G.r0-34||l>G.R+(G.narrow?60:34))return '';
+ const a=Math.atan2(y,x)-S.rot;return (I.find(([o])=>{let d=(a-ANG[o])%TAU;if(d>Math.PI)d-=TAU;if(d<-Math.PI)d+=TAU;return Math.abs(d)<=SEC/2})||[''])[0]}
+// 说明栏：和谁方向相同
+function friends(o){const l=ties.filter(p=>p.a==o||p.b==o).map(p=>({...p,o:p.a==o?p.b:p.a})).sort((a,b)=>b.same.length-a.same.length||b.diff.length-a.diff.length),top=l.slice(0,6),tn=x=>x.map(i=>by[i].n).join(U.com);
+ if(!l.length)return `<p>${L('这家在这里没有和别家可比的明确看法，所以没有连线。','This institution has no clear view here to compare with others, so it has no lines.')}</p>`;
+ return `<div class="ties"><h5>${L('和谁方向相同','Who it agrees with')}</h5>${top.map(p=>`<details class="tie"><summary><b>${nm(p.o)}</b><span>${[p.same.length?L(`${p.same.length} 个相同`,`${p.same.length} agreed`):'',p.diff.length?L(`${p.diff.length} 个分歧`,`${p.diff.length} disputed`):''].filter(Boolean).join(U.com)}</span></summary>${p.same.length?`<p>${L('相同：','Agreed: ')}${tn(p.same)}</p>`:''}${p.diff.length?`<p>${L('分歧：','Disputed: ')}${tn(p.diff)}</p>`:''}</details>`).join('')}${l.length>6?`<small>${L(`另有 ${l.length-6} 家没有列出。`,`${l.length-6} more not listed.`)}</small>`:''}</div><h5>${L('这家的全部看法','All its views')}</h5>`}
+still.addEventListener('change',()=>sync());
 const LV=()=>D.filter(t=>M.area=='all'||t.g==M.area);
 // 每种排法返回：每个点的位置，以及要画的文字标签
 function layout(W,H){let used=0;if(W<560)H=680;const pos=new Map(),labels=[],narrow=W<560,key=(t,v)=>t.id+'|'+v.o,put=(t,v,x,y,s=1)=>pos.set(key(t,v),[x,y,s]),T=LV();
  const text=(x,y,w,h,html,cls='',d='')=>labels.push({x,y,w,h,html,cls,d});
- if(M.mode=='talk'){const gs=M.area=='all'?AREAS:[M.area],gap=narrow?10:28,cw=(W-gap*(gs.length-1))/gs.length,max=gs.length==1?24:16,num=(g,s)=>T.filter(t=>t.g==g&&t.s==s).reduce((a,t)=>a+t.v.length,0);
+ if(M.mode=='ring')used=ringLayout(W,H,T,put,text);
+ else if(M.mode=='talk'){const gs=M.area=='all'?AREAS:[M.area],gap=narrow?10:28,cw=(W-gap*(gs.length-1))/gs.length,max=gs.length==1?24:16,num=(g,s)=>T.filter(t=>t.g==g&&t.s==s).reduce((a,t)=>a+t.v.length,0);
   // 点距从大到小试，直到整张图放得进固定高度
   let p=22,per;for(;p>9;p--){per=Math.max(1,Math.floor(Math.min(cw,p*max)/p));if(64+['c','d','m'].reduce((h,s)=>h+42+p*Math.ceil(Math.max(...gs.map(g=>num(g,s)))/per),0)<=H)break}
   let y=gs.length==1?0:!narrow?62:E()?90:W<320?82:64;if(gs.length>1)gs.forEach((g,i)=>text(i*(cw+gap),0,cw,52,`<b>${P(REPORT.areas[g].name)}</b><span>${n(D.filter(t=>t.g==g).reduce((s,t)=>s+t.v.length,0),'条看法','view','views')}</span>`,'head'));
@@ -369,66 +528,67 @@ function layout(W,H){let used=0;if(W<560)H=680;const pos=new Map(),labels=[],nar
    C.forEach((t,j)=>t.v.forEach(v=>put(t,v,x0+p/2+j*p,top+I.findIndex(x=>x[0]==v.o)*rh+rh/2,Math.min(1,p/13))));x0+=C.length*p+gap});used=top+I.length*rh}
  return {pos,labels,h:used}}
 function arrange(){const st=$('stage');if(!st)return;const W=st.clientWidth;st.style.height='';const H=st.clientHeight,{pos,labels,h}=layout(W,H);if(h!=H)st.style.height=h+'px';
- st.dataset.mode=M.mode;
+ st.dataset.mode=M.mode;st.classList.toggle('narrow',W<560);relate();const turned=S.mode!=M.mode;S.mode=M.mode;if(turned){clearTimeout(overT);M.over=M.next=''}if(M.mode=='ring')aim();
  dots.forEach((d,i)=>{const p=pos.get(d.id);d.on=!!p;const e=d.e;
-  if(p){d.x=p[0];d.y=p[1];e.style.transform=`translate(${p[0]}px,${p[1]}px) scale(${p[2]})`;e.style.transitionDelay=M.seen?i*1.5+'ms':'0ms'}
-  e.style.opacity=!M.seen||!p?0:(M.pick&&d.o!=M.pick)||(M.topic&&d.t!=M.topic)?.18:1;e.classList.toggle('sel',!!M.topic&&d.t==M.topic&&d.o==M.hit)});
- $('labels').innerHTML=labels.map(l=>{const s=`style="left:${l.x}px;top:${l.y}px;width:${l.w}px;height:${l.h}px"`,on=l.d&&(l.d==`data-t="${M.topic}"`||l.d==`data-o="${M.pick}"`)?' on':'';return l.d?`<button class="lb ${l.cls}${on}" ${l.d} ${s}><span>${l.html}</span></button>`:`<div class="lb ${l.cls}" ${s}>${l.html}</div>`}).join('')}
+  if(p){[d.lx,d.ly,d.s]=p;[d.x,d.y]=M.mode=='ring'?spot(d.o,d.lx,d.ly):p;if(d.px==null){d.px=d.x;d.py=d.y;d.ps=d.s}if(turned)d.wait=i*1.6;d.k=46+i*7%23}
+  e.classList.toggle('sel',!!M.topic&&d.t==M.topic&&d.o==M.hit)});
+ $('labels').innerHTML=labels.map(l=>{const s=`style="left:${l.x}px;top:${l.y}px;width:${l.w}px;height:${l.h}px"`,on=l.d&&(l.d==`data-t="${M.topic}"`||l.d==`data-o="${M.pick}"`)?' on':'';return l.d?`<button class="lb ${l.cls}${on}" ${l.d} ${s}><span>${l.html}</span></button>`:`<div class="lb ${l.cls}" ${s}>${l.html}</div>`}).join('');
+ if(turned&&!jump())$('labels').animate([{opacity:0},{opacity:0,offset:.3},{opacity:1}],700);shade()}
 const KEYS={agree:['c','m'],differ:['a','b','x','m']};
 function about(){const m=MODES[M.mode];if(M.area=='all')return [m.h(),m.p()];
  const T=LV(),a=P(REPORT.areas[M.area].name),num=s=>T.filter(t=>t.s==s).reduce((k,t)=>k+t.v.length,0),count=s=>T.filter(t=>t.s==s).length,k=new Set(T.flatMap(t=>t.v.map(v=>v.o))).size;
- return {talk:()=>[L(`${a}有 ${num('c')+num('d')+num('m')} 条看法`,`${a}: ${num('c')+num('d')+num('m')} views`),L(`${num('c')} 条属于一致的议题，${num('d')} 条属于有分歧的议题，${num('m')} 条属于谈得少的议题。`,`${num('c')} on agreed topics, ${num('d')} on disputed topics and ${num('m')} on little-covered topics.`)],
+ return {ring:()=>[L(`${a}：${strong()} 对机构有方向相同的议题`,`${a}: ${strong()} pairs of institutions share a direction`),L(`一条线，表示两家在这个领域至少有 ${least} 个议题方向相同，越粗越多。`,`A line means two institutions agree on at least ${least} topic${least>1?"s":""} in this area; thicker means more.`)],talk:()=>[L(`${a}有 ${num('c')+num('d')+num('m')} 条看法`,`${a}: ${num('c')+num('d')+num('m')} views`),L(`${num('c')} 条属于一致的议题，${num('d')} 条属于有分歧的议题，${num('m')} 条属于谈得少的议题。`,`${num('c')} on agreed topics, ${num('d')} on disputed topics and ${num('m')} on little-covered topics.`)],
   agree:()=>[L(`${a}有 ${count('c')} 个一致的议题`,`${a}: ${n(count('c'),'','agreed topic','agreed topics')}`),m.p()],
   differ:()=>[L(`${a}有 ${count('d')} 个分歧`,`${a}: ${n(count('d'),'','dispute','disputes')}`),L('左右两边是两种看法，中间是内部说法不一或没有选边的机构。','The two sides are the two views. In the middle are institutions that are split or take no side.')],
   who:()=>[L(`${I.length} 家机构里，${k} 家谈到${a}`,`${a}: covered by ${k} of ${I.length} institutions`),m.p()]}[M.mode]()}
 function pane(){const [head,body]=about(),back=`<button class="text" data-back><span class="wide">${L('返回图的说明','Back to the chart note')}</span><span class="slim">${L('关闭','Close')}</span></button>`;let h;
  if(M.topic){const t=by[M.topic];h=`${back}<h3>${t.n}</h3><p class="say">${t.c}</p>${t.w?`<p>${t.w}</p>`:''}${says(t,M.hit)}<p><a href="#t-${t.id}">${L('到正文里看这个议题','Go to this topic in the report')}</a></p>`}
- else if(M.pick){const x=inst(M.pick),l=LV().filter(t=>t.v.some(v=>v.o==M.pick));h=`${back}<h3>${nm(M.pick)}</h3><p class="say">${x[E()?7:3]}</p>${x[E()?8:4]?`<p>${x[E()?8:4]}</p>`:''}<ul>${l.map(t=>{const v=t.v.find(v=>v.o==M.pick);return `<li><b><i class="${mk(t,v.k)}"></i>${t.n}</b><p>${v.s}</p></li>`}).join('')}</ul>${l.length?'':`<p>${L('这家没有谈到这个领域。','This institution does not cover this area.')}</p>`}`}
- const note=`<h3>${clause(head)}</h3><p>${body}</p><ul class="key">${[['c',L('计入一致','Counts towards agreement')],['a',L('分歧中的看法一','First view in a dispute')],['b',L('分歧中的看法二','Second view in a dispute')],['x',U.k.x],['m',L('谈到，未计入或没有选边','Mentioned, not counted or no side taken')]].filter(([k])=>!KEYS[M.mode]||KEYS[M.mode].includes(k)).map(([k,s])=>`<li><i class="${k}"></i>${s}</li>`).join('')}</ul><p class="hint"><span class="wide">${L('点任意一个点、议题或机构，这里会显示具体说法和出处。','Select any dot, topic or institution to read the view and its source here.')}</span><span class="slim">${L('点图中的点或名称，可看具体说法和出处。','Tap a dot or name to read the view and its source.')}</span></p>`;
+ else if(M.pick){const x=inst(M.pick),l=LV().filter(t=>t.v.some(v=>v.o==M.pick));h=`${back}<h3>${nm(M.pick)}</h3><p class="say">${x[E()?7:3]}</p>${x[E()?8:4]?`<p>${x[E()?8:4]}</p>`:''}${M.mode=='ring'?friends(M.pick):''}<ul>${l.map(t=>{const v=t.v.find(v=>v.o==M.pick);return `<li><b><i class="${mk(t,v.k)}"></i>${t.n}</b><p>${v.s}</p></li>`}).join('')}</ul>${l.length?'':`<p>${L('这家没有谈到这个领域。','This institution does not cover this area.')}</p>`}`}
+ const note=`<h3>${clause(head)}</h3><p>${body}</p><ul class="key">${[['c',L('计入一致','Counts towards agreement')],['a',L('分歧中的看法一','First view in a dispute')],['b',L('分歧中的看法二','Second view in a dispute')],['x',U.k.x],['m',L('谈到，未计入或没有选边','Mentioned, not counted or no side taken')]].filter(([k])=>!KEYS[M.mode]||KEYS[M.mode].includes(k)).map(([k,s])=>`<li><i class="${k}"></i>${s}</li>`).join('')}${M.mode=='ring'?`<li><span class="ln"></span>${L('方向相同','Same direction')}</li><li><span class="ln dash"></span>${L('有分歧（突出一家时显示）','Disputed (shown when one is highlighted)')}</li>`:''}</ul><p class="hint"><span class="wide">${M.mode=='ring'?L('指向一家机构，看它和谁接近；点一下，这里会列出是哪些议题。','Point at an institution to see who it is close to; click to list the topics here.'):L('点任意一个点、议题或机构，这里会显示具体说法和出处。','Select any dot, topic or institution to read the view and its source here.')}</span><span class="slim">${M.mode=='ring'?L('点一家机构，看它和谁接近、在哪些议题上。','Tap an institution to see who it is close to, and on which topics.'):L('点图中的点或名称，可看具体说法和出处。','Tap a dot or name to read the view and its source.')}</span></p>`;
  $('note').innerHTML=note;$('pane').classList.toggle('detail',!!h);$('pane').innerHTML=h||note;$('pane').scrollTop=0;
  if(M.hit)q('#pane .hit').forEach(e=>{$('pane').scrollTop=e.offsetTop-60})}
-function controls(){q('#modes button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.m==M.mode));q('#chips button').forEach(b=>{b.setAttribute('aria-pressed',b.dataset.a==M.area);b.hidden=b.dataset.a=='all'&&M.mode=='who'&&M.area!='all'&&$('stage').clientWidth<560});$('inst').value=M.pick;$('play').textContent=M.timer?L('停止','Stop'):L('连续播放','Play all four')}
+function controls(){q('#modes button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.m==M.mode));q('#chips button').forEach(b=>{b.setAttribute('aria-pressed',b.dataset.a==M.area);b.hidden=b.dataset.a=='all'&&M.mode=='who'&&M.area!='all'&&$('stage').clientWidth<560});$('inst').value=M.pick;$('play').textContent=M.timer?L('停止','Stop'):L('连续播放','Play all')}
 const sync=()=>{controls();arrange();pane()};
 const stop=()=>{clearInterval(M.timer);M.timer=0};
 function mode(m){M.mode=m;M.topic=M.hit='';if(M.auto&&m!='who'){M.area='all';M.auto=false}if(m=='who'&&M.area=='all'&&$('stage').clientWidth<560){M.area='p';M.auto=true}sync()}
 const glide=()=>matchMedia('(prefers-reduced-motion:reduce)').matches?'auto':'smooth';
-function reveal(){if(!matchMedia('(max-width:1000px)').matches||!(M.topic||M.pick))return;const st=$('stage').getBoundingClientRect(),d=dots.find(d=>d.on&&d.t==M.topic&&d.o==M.hit),b=q('#labels .on')[0];
+function reveal(){if(!matchMedia('(max-width:1000px)').matches||!(M.topic||M.pick))return;if(M.mode=='ring'){$('stage').scrollIntoView({behavior:glide()});return}const st=$('stage').getBoundingClientRect(),d=dots.find(d=>d.on&&d.t==M.topic&&d.o==M.hit),b=q('#labels .on')[0];
  const y=d?st.top+d.y:b?b.getBoundingClientRect().bottom:0,over=y+(M.mode=='differ'&&!d?52:20)-$('pane').getBoundingClientRect().top;if(over>0)scrollBy({top:over,behavior:glide()})}
 const choose=(t,o)=>{stop();if(M.topic==t&&M.hit==(o||''))M.topic=M.hit='';else{M.topic=t;M.hit=o||''}sync();reveal()};
 const who=o=>{stop();M.pick=o;M.topic=M.hit='';sync();reveal()};
-const map=()=>`<section id="s-map"><h2>${L('全景图：谁和谁想得一样','The whole picture: who agrees with whom')}</h2><p class="lead">${L('一个点，是一家机构对一个议题的一条看法。换一个问题，同一批点会重新排列。','Each dot is one institution\'s view on one topic. Ask a different question and the same dots rearrange.')}</p>
+const map=()=>`<section id="s-map"><h2 class="vh">${L('全景图：谁和谁想得一样','The whole picture: who agrees with whom')}</h2><p class="lead vh">${L('一个点，是一家机构对一个议题的一条看法。换一个问题，同一批点会重新排列。','Each dot is one institution\'s view on one topic. Ask a different question and the same dots rearrange.')}</p>
  <div id="modes" role="group" aria-label="${L('排列方式','Arrangement')}">${Object.entries(MODES).map(([k,m])=>`<button data-m="${k}">${P(m.b)}</button>`).join('')}</div>
- <div class="tools"><div id="chips" role="group" aria-label="${L('领域','Area')}"><button data-a="all">${L('全部领域','All areas')}</button>${AREAS.map(g=>`<button data-a="${g}">${P(REPORT.areas[g].name)}</button>`).join('')}</div><label>${L('突出一家','Highlight')} <select id="inst"><option value="">${L('不突出','None')}</option>${I.map(x=>`<option value="${x[0]}">${nm(x[0])}</option>`).join('')}</select></label><button id="play" class="text"></button></div>
- <div class="map"><div id="note"></div><div id="stage"><div id="labels"></div><div id="dots" aria-hidden="true"></div><div id="tip" hidden></div></div><aside id="pane" tabindex="0" aria-live="polite" aria-label="${L('图的说明和具体说法','Chart note and details')}"></aside></div></section>`;
+ <div class="tools"><div id="chips" role="group" aria-label="${L('领域','Area')}"><button data-a="all">${L('全部领域','All areas')}</button>${AREAS.map(g=>`<button data-a="${g}">${P(REPORT.areas[g].name)}</button>`).join('')}</div><label><select id="inst" aria-label="${L('突出一家','Highlight')}"><option value="">${L('突出一家','Highlight one')}</option>${I.map(x=>`<option value="${x[0]}">${nm(x[0])}</option>`).join('')}</select></label><button id="play" class="text"></button></div>
+ <div class="map"><div id="note"></div><div id="stage"><canvas id="net" aria-hidden="true"></canvas><div id="labels"></div><div id="dots" aria-hidden="true"></div><div id="tip" hidden></div></div><aside id="pane" tabindex="0" aria-live="polite" aria-label="${L('图的说明和具体说法','Chart note and details')}"></aside></div></section>`;
 function near(e){const r=$('stage').getBoundingClientRect(),x=e.clientX-r.left,y=e.clientY-r.top;let b=null,m=15*15;for(const d of dots){if(!d.on||(M.pick&&d.o!=M.pick))continue;const z=(d.x-x)**2+(d.y-y)**2;if(z<m){m=z;b=d}}return b}
-function bindMap(){const box=$('dots');dots=D.flatMap(t=>t.v.map(v=>{const e=document.createElement('i');e.className=mk(t,v.k);box.append(e);return {id:t.id+'|'+v.o,t:t.id,o:v.o,v,e}}));
+function bindMap(){const box=$('dots');dots=D.flatMap(t=>t.v.map(v=>{const e=document.createElement('i');e.className=mk(t,v.k);box.append(e);return {id:t.id+'|'+v.o,t:t.id,o:v.o,v,e,vx:0,vy:0,wait:0}}));
  const st=$('stage'),tip=$('tip');
- st.onpointermove=e=>{if(e.pointerType=='touch')return;const d=near(e);st.classList.toggle('over',!!d);tip.hidden=!d;if(!d)return;tip.replaceChildren(...[['b',d.v.s],['span',nm(d.o)+U.sep+by[d.t].n]].map(([k,s])=>{const x=document.createElement(k);x.textContent=s;return x}));
+ st.onpointermove=e=>{if(e.pointerType=='touch')return;const d=near(e),lb=e.target.closest('[data-o]'),o=lb?lb.dataset.o:M.mode=='ring'?sector(e):d?d.o:'';hover(o);st.classList.toggle('over',!!(d||o));tip.hidden=!d;if(!d)return;tip.replaceChildren(...[['b',d.v.s],['span',nm(d.o)+U.sep+by[d.t].n]].map(([k,s])=>{const x=document.createElement(k);x.textContent=s;return x}));
   const W=st.clientWidth;tip.style.left=Math.min(Math.max(0,d.x-130),W-260)+'px';tip.style.top=d.y+(d.y>st.clientHeight-120?-14:14)+'px';tip.classList.toggle('up',d.y>st.clientHeight-120)};
- st.onpointerleave=()=>{tip.hidden=true};
- st.onclick=e=>{const b=e.target.closest('button');if(b)return;const d=near(e);if(d){tip.hidden=true;choose(d.t,d.o)}};
+ st.onpointerleave=()=>{tip.hidden=true;hover('')};
+ st.onclick=e=>{const b=e.target.closest('button');if(b)return;const d=near(e);if(M.mode=='ring'){const o=sector(e);tip.hidden=true;if(d&&d.o==M.pick)choose(d.t,d.o);else if(o||M.pick||M.topic)who(o==M.pick?'':o);return}if(d){tip.hidden=true;choose(d.t,d.o)}};
  $('inst').onchange=e=>{who(e.target.value);if(M.pick&&matchMedia('(max-width:1000px)').matches)$('stage').scrollIntoView({behavior:glide()})};
  // 第一次滚到图时，点从中间散开
- if(!M.seen){const box=st.getBoundingClientRect();dots.forEach(d=>d.e.style.transform=`translate(${box.width/2}px,${box.height/2}px)`);
-  new IntersectionObserver((es,ob)=>{if(es.some(x=>x.isIntersecting)){ob.disconnect();M.seen=true;sync()}},{rootMargin:'0px 0px -25% 0px'}).observe(st);controls();pane()}else sync()}
+ if(!M.seen){const box=st.getBoundingClientRect();dots.forEach(d=>{d.px=box.width/2;d.py=box.height/2;d.ps=.2;d.e.style.transform=`translate(${d.px}px,${d.py}px) scale(.2)`});
+  new IntersectionObserver((es,ob)=>{if(es.some(x=>x.isIntersecting)){ob.disconnect();M.seen=true;S.mode='';dots.forEach(d=>{d.px=st.clientWidth/2;d.py=st.clientHeight/2;d.vx=d.vy=0});sync()}},{rootMargin:'0px 0px -25% 0px'}).observe(st);controls();pane()}else sync()}
 
 // —— 页面 ——
-const NAV=()=>[['s-top',L('结论','Conclusions')],['s-map',L('全景图','Whole picture')],...AREAS.map((g,i)=>['s-'+g,`${i+1} ${P(REPORT.areas[g].name)}`]),['s-tm',L('检验时点','Key dates')],['s-nt',L('怎么读','Notes')]];
+const NAV=()=>[['s-top',L('结论','Conclusions')],...AREAS.map((g,i)=>['s-'+g,`${i+1} ${P(REPORT.areas[g].name)}`]),['s-tm',L('检验时点','Key dates')],['s-nt',L('怎么读','Notes')]];
 let spy;
 function render(){load();const e=E(),open=q('details[open]').map(d=>d.id||d.parentElement.id);
  document.documentElement.lang=e?'en':'zh-CN';document.title=U.title;$('lang').textContent=U.btn;$('lang').lang=e?'zh-CN':'en';
  $('scope').textContent=P(REPORT.scope);
- $('toc').innerHTML=NAV().map(([k,s])=>`<a href="#${k}">${s}</a>`).join('');
- $('view').innerHTML=home()+map()+AREAS.map(chapter).join('')+tests()+notes();
+ $('toc').innerHTML=`<a class="up" href="#open">${L('↑ 全景图','↑ Whole picture')}</a>`+NAV().map(([k,s])=>`<a href="#${k}">${s}</a>`).join('');
+ $('mapbox').innerHTML=map();$('view').innerHTML=home()+AREAS.map(chapter).join('')+tests()+notes();
  q('[data-en]').forEach(x=>{x.dataset.zh??=x.textContent;x.textContent=e?x.dataset.en:x.dataset.zh});
  open.forEach(i=>{const d=$(i);if(d)(d.tagName=='DETAILS'?d:d.querySelector('details')||d).open=true});
  bindMap();
  if(spy)spy.disconnect();spy=new IntersectionObserver(es=>es.forEach(x=>{if(x.isIntersecting)q('#toc a').forEach(a=>{const on=a.hash=='#'+x.target.id;on?a.setAttribute('aria-current','true'):a.removeAttribute('aria-current');if(on)$('toc').scrollLeft=a.offsetLeft-20})}),{rootMargin:'-15% 0px -84% 0px'});
  q('#view>section').forEach(s=>spy.observe(s))}
 function route(){let h='';try{h=decodeURIComponent(location.hash.slice(1))}catch(e){}
- if(h.startsWith('o-')&&inst(h.slice(2))){who(h.slice(2));$('s-map').scrollIntoView();return}
+ if(h.startsWith('o-')&&inst(h.slice(2))){who(h.slice(2));$('open').scrollIntoView();return}if(h=='s-map')h='open';
  const x=h&&$(h);if(!x)return;const d=x.tagName=='DETAILS'?x:h.startsWith('t-')&&x.querySelector('details');if(d)d.open=true;x.scrollIntoView()}
-document.addEventListener('click',e=>{const a=e.target.closest('a[href^="#"]');if(a){e.preventDefault();try{history.replaceState(null,'',a.hash)}catch(x){}route();return}
+document.addEventListener('click',e=>{const a=e.target.closest('a[href^="#"]');if(a){e.preventDefault();if(a.id=='cue'||a.hash=='#open'){$(a.id=='cue'?'s-top':'open').scrollIntoView({behavior:glide()});return}try{history.replaceState(null,'',a.hash)}catch(x){}route();return}
  const b=e.target.closest('button');if(!b)return;const d=b.dataset;
  if(b.id=='lang'){lang=E()?'zh':'en';try{localStorage.setItem('lang',lang)}catch(x){}stop();render()}
  else if(b.id=='play'){if(M.timer)stop();else{const k=Object.keys(MODES);M.pick='';M.area='all';mode(k[0]);M.timer=setInterval(()=>{const i=k.indexOf(M.mode)+1;if(i<k.length)mode(k[i]);if(i>=k.length-1){stop();controls()}},5000)}controls()}
